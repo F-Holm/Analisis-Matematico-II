@@ -820,7 +820,9 @@ $$V = \pi r^2h, \qquad A = 2\pi r^2 + 2\pi rh$$
 
 **a) Lagrange:** maximizar $V$ con $A$ fija ⇒ $\nabla V = \lambda\nabla A$:
 
-$$\begin{cases} 2\pi rh = \lambda(4\pi r + 2\pi h) \cr \pi r^2 = \lambda\thinspace2\pi r \end{cases}$$
+```math
+\begin{cases} 2\pi rh = \lambda(4\pi r + 2\pi h) \cr \pi r^2 = \lambda\thinspace2\pi r \end{cases}
+```
 
 - De la segunda: $\lambda = \dfrac r2$.
 - En la primera: $2\pi rh = 2\pi r^2 + \pi rh \Rightarrow \pi rh = 2\pi r^2 \Rightarrow h = 2r$.

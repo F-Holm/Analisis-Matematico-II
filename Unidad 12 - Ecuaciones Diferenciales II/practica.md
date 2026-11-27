@@ -548,7 +548,9 @@ En el circuito se observa una llave $LL$, una fuente de tensión $E$ constante, 
 
 Con $LL$ cerrada se cumple que: $E = v_R + v_L + v \quad (1)$
 
-Siendo<sup>(#)</sup> $i = C\thinspace v'$, resultan: $\begin{cases} v_R = R\thinspace i = RC\thinspace v' \cr v_L = L\thinspace i' = LC\thinspace v'' \end{cases}$
+Siendo<sup>(#)</sup> $i = C\thinspace v'$, resultan:
+
+$$\begin{cases} v_R = R\thinspace i = RC\thinspace v' \cr v_L = L\thinspace i' = LC\thinspace v'' \end{cases}$$
 
 Reemplazando en (1) se obtiene: $\boxed{LC\thinspace v'' + RC\thinspace v' + v = E}$
 
@@ -641,7 +643,11 @@ Halle y grafique la familia de líneas de campo en los siguientes casos, al graf
 - cartesiano: $\dfrac{dy}{dx} = \dfrac QP$;
 - paramétrico: $\bar X' = \bar f(\bar X)$, que para campos lineales se resuelve con autovalores.
 
-**a)** *Paramétrico:* $x' = 2y - x$, $y' = x$, con matriz $\begin{pmatrix} -1 & 2 \cr 1 & 0 \end{pmatrix}$.
+**a)** *Paramétrico:* $x' = 2y - x$, $y' = x$, con matriz
+
+```math
+\begin{pmatrix} -1 & 2 \cr 1 & 0 \end{pmatrix}
+```
 
 - Autovalores: $\lambda^2 + \lambda - 2 = 0 \Rightarrow \lambda = 1, -2$.
 - Autovectores: $(1,1)$ y $(2,-1)$.
@@ -734,12 +740,27 @@ Demuestre que si $\bar f : D \subset \Re^2 \to \Re^2$ es un campo de gradientes,
 
 Resuelva los siguientes sistemas de ecuaciones diferenciales lineales de 1° orden.
 
-- a) $\begin{cases} x' + y' = e^{-t} + y \cr 2x' + y' = \mathop{\mathrm{sen}}(t) - 2y \end{cases}$ con $x(0) = -2$, $y(0) = 1$.
-- b) $m\thinspace(x'', y'', z'') = (0, 0, -mg)$ tiro libre de masa puntual $m$ desde $(0,0,0)$ en el instante $t = 0$ con velocidad inicial $\bar v(0) = (v_x, 0, v_z)$; $g$ constante (ac. de la gravedad).
-- c) $\begin{cases} 4x' - y' + 3x = \mathop{\mathrm{sen}}(t) \cr x' + y = \cos(t) \end{cases}$ equivalente a $\begin{pmatrix} 4 & -1 \cr 1 & 0 \end{pmatrix}\begin{pmatrix} x' \cr y' \end{pmatrix} = \begin{pmatrix} -3 & 0 \cr 0 & -1 \end{pmatrix}\begin{pmatrix} x \cr y \end{pmatrix} + \begin{pmatrix} \mathop{\mathrm{sen}}(t) \cr \cos(t) \end{pmatrix}$.
-- d) $(x',\ y',\ z') = (y + z,\ 3x + z,\ 3x + y)$.
-- e) $\begin{pmatrix} 1 & 2 & 0 \cr 1 & 1 & 0 \cr 0 & -2 & 1 \end{pmatrix}\begin{pmatrix} y_1' \cr y_2' \cr y_3' \end{pmatrix} = \begin{pmatrix} -1 & -1 & -1 \cr -1 & 0 & -1 \cr 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} y_1 \cr y_2 \cr y_3 \end{pmatrix}$ con $y_1(0) = y_2(0) = 1$, $y_3(0) = -2$.
-- f) $(x',\ y') = (3x - y/2 - 3t^2 - t/2 + 3/2,\ 2y - 2t - 1)$ con $x(0) = 2$, $y(0) = 3$.
+**a)** Con $x(0) = -2$, $y(0) = 1$:
+
+$$\begin{cases} x' + y' = e^{-t} + y \cr 2x' + y' = \mathop{\mathrm{sen}}(t) - 2y \end{cases}$$
+
+**b)** $m\thinspace(x'', y'', z'') = (0, 0, -mg)$ tiro libre de masa puntual $m$ desde $(0,0,0)$ en el instante $t = 0$ con velocidad inicial $\bar v(0) = (v_x, 0, v_z)$; $g$ constante (ac. de la gravedad).
+
+**c)**
+
+$$\begin{cases} 4x' - y' + 3x = \mathop{\mathrm{sen}}(t) \cr x' + y = \cos(t) \end{cases}$$
+
+equivalente a
+
+$$\begin{pmatrix} 4 & -1 \cr 1 & 0 \end{pmatrix}\begin{pmatrix} x' \cr y' \end{pmatrix} = \begin{pmatrix} -3 & 0 \cr 0 & -1 \end{pmatrix}\begin{pmatrix} x \cr y \end{pmatrix} + \begin{pmatrix} \mathop{\mathrm{sen}}(t) \cr \cos(t) \end{pmatrix}$$
+
+**d)** $(x',\ y',\ z') = (y + z,\ 3x + z,\ 3x + y)$.
+
+**e)** Con $y_1(0) = y_2(0) = 1$, $y_3(0) = -2$:
+
+$$\begin{pmatrix} 1 & 2 & 0 \cr 1 & 1 & 0 \cr 0 & -2 & 1 \end{pmatrix}\begin{pmatrix} y_1' \cr y_2' \cr y_3' \end{pmatrix} = \begin{pmatrix} -1 & -1 & -1 \cr -1 & 0 & -1 \cr 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} y_1 \cr y_2 \cr y_3 \end{pmatrix}$$
+
+**f)** $(x',\ y') = (3x - y/2 - 3t^2 - t/2 + 3/2,\ 2y - 2t - 1)$ con $x(0) = 2$, $y(0) = 3$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -753,7 +774,7 @@ $$y' = e^{-t} + y - x' = 4y + 2e^{-t} - \mathop{\mathrm{sen}}t$$
 
 La ecuación de $y$ queda **desacoplada**.
 
-*Resolver $y$:*
+*Resolver* $y$:
 
 - $y_H = Ce^{4t}$.
 - Para $2e^{-t}$: $Ae^{-t}$ con $-5A = 2 \Rightarrow A = -\frac25$.
@@ -762,7 +783,7 @@ La ecuación de $y$ queda **desacoplada**.
 
 $$y = \frac{114}{85}e^{4t} - \frac25e^{-t} + \frac{1}{17}\cos t + \frac{4}{17}\mathop{\mathrm{sen}}t$$
 
-*Resolver $x$:* integrando $x' = \mathop{\mathrm{sen}}t - e^{-t} - 3y$:
+*Resolver* $x$, integrando $x' = \mathop{\mathrm{sen}}t - e^{-t} - 3y$:
 
 $$x = -\cos t + e^{-t} - 3\left(\frac{114}{340}e^{4t} + \frac25e^{-t} + \frac{1}{17}\mathop{\mathrm{sen}}t - \frac{4}{17}\cos t\right) + K$$
 
@@ -782,7 +803,13 @@ $$4x' + \mathop{\mathrm{sen}}t + x'' + 3x = \mathop{\mathrm{sen}}t \Rightarrow x
 
 $$y = \cos t - x' = 3C_1e^{-3t} + C_2e^{-t} + \cos t$$
 
-**d)** Matriz $A = \begin{pmatrix} 0 & 1 & 1 \cr 3 & 0 & 1 \cr 3 & 1 & 0 \end{pmatrix}$, con polinomio característico $-(\lambda^3 - 7\lambda - 6) = -(\lambda + 1)(\lambda + 2)(\lambda - 3)$:
+**d)** La matriz es
+
+```math
+A = \begin{pmatrix} 0 & 1 & 1 \cr 3 & 0 & 1 \cr 3 & 1 & 0 \end{pmatrix}
+```
+
+con polinomio característico $-(\lambda^3 - 7\lambda - 6) = -(\lambda + 1)(\lambda + 2)(\lambda - 3)$:
 
 | $\lambda$ | autovector |
 |---|---|
@@ -818,12 +845,37 @@ $$x' - 3x = -e^{2t} - 3t^2 - t + 1$$
 
 **Respuesta:**
 
-- a) $\begin{cases} x = -\frac15e^{-t} - \frac{171}{170}e^{4t} - \frac{5}{17}\cos(t) - \frac{3}{17}\mathop{\mathrm{sen}}(t) - \frac12 \cr y = -\frac25e^{-t} + \frac{114}{85}e^{4t} + \frac{1}{17}\cos(t) + \frac{4}{17}\mathop{\mathrm{sen}}(t) \end{cases}$
-- b) $(x,y,z) = (v_xt,\ 0,\ v_zt - \frac12gt^2)$.
-- c) $\begin{cases} x = C_1e^{-3t} + C_2e^{-t} \cr y = 3C_1e^{-3t} + C_2e^{-t} + \cos(t) \end{cases}$
-- d) $\begin{cases} x = C_1e^{-2t} + (2/3)C_2e^{3t} \cr y = -C_1e^{-2t} + C_2e^{3t} + C_3e^{-t} \cr z = -C_1e^{-2t} + C_2e^{3t} - C_3e^{-t} \end{cases}$
-- e) $\begin{cases} y_1 = 3 - 2e^{-t} \cr y_2 = e^{-t} \cr y_3 = e^{-t} - 3 \end{cases}$
-- f) $\begin{cases} x = e^{2t} + e^{3t} + t + t^2 \cr y = 2e^{2t} + t + 1 \end{cases}$
+**a)**
+
+```math
+\begin{cases} x = -\frac15e^{-t} - \frac{171}{170}e^{4t} - \frac{5}{17}\cos(t) - \frac{3}{17}\mathop{\mathrm{sen}}(t) - \frac12 \cr y = -\frac25e^{-t} + \frac{114}{85}e^{4t} + \frac{1}{17}\cos(t) + \frac{4}{17}\mathop{\mathrm{sen}}(t) \end{cases}
+```
+
+**b)** $(x,y,z) = (v_xt,\ 0,\ v_zt - \frac12gt^2)$.
+
+**c)**
+
+```math
+\begin{cases} x = C_1e^{-3t} + C_2e^{-t} \cr y = 3C_1e^{-3t} + C_2e^{-t} + \cos(t) \end{cases}
+```
+
+**d)**
+
+```math
+\begin{cases} x = C_1e^{-2t} + (2/3)C_2e^{3t} \cr y = -C_1e^{-2t} + C_2e^{3t} + C_3e^{-t} \cr z = -C_1e^{-2t} + C_2e^{3t} - C_3e^{-t} \end{cases}
+```
+
+**e)**
+
+```math
+\begin{cases} y_1 = 3 - 2e^{-t} \cr y_2 = e^{-t} \cr y_3 = e^{-t} - 3 \end{cases}
+```
+
+**f)**
+
+```math
+\begin{cases} x = e^{2t} + e^{3t} + t + t^2 \cr y = 2e^{2t} + t + 1 \end{cases}
+```
 
 </details>
 

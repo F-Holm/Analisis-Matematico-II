@@ -799,9 +799,19 @@ Es la combinación de los Tipos 22 y 16.
 
 **Ejemplo** ([Repaso R5](repaso-primer-parcial.md)).
 
-> Sean $f(u,v) = u^2v + v^3$, $D\vec g(x,y) = \begin{pmatrix} \mathop{\mathrm{sen}}(y - 2) & x\cos(y - 2) \cr 3 & 2y \end{pmatrix}$, $\vec g(1,2) = (3,1)$ y $h = f\circ\vec g$. Halle los versores de derivada máxima, mínima y nula de $h$ en $(1,2)$ y los valores de esas derivadas.
+> Sean $f(u,v) = u^2v + v^3$,
+>
+> ```math
+> D\vec g(x,y) = \begin{pmatrix} \mathop{\mathrm{sen}}(y - 2) & x\cos(y - 2) \cr 3 & 2y \end{pmatrix}
+> ```
+>
+> $\vec g(1,2) = (3,1)$ y $h = f\circ\vec g$. Halle los versores de derivada máxima, mínima y nula de $h$ en $(1,2)$ y los valores de esas derivadas.
 
-*Paso 1 — Jacobiana en $(1,2)$.* $D\vec g(1,2) = \begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix}$.
+*Paso 1 — Jacobiana en $(1,2)$.*
+
+```math
+D\vec g(1,2) = \begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix}
+```
 
 *Paso 2 — Gradiente de $f$ en $(3,1)$.* $\nabla f = (2uv,\ u^2 + 3v^2) = (6,\ 12)$.
 
@@ -856,7 +866,13 @@ $$\nabla h(2,1) = \left(-\tfrac73,\ -\tfrac23\right)\begin{pmatrix} 4 & -4 \cr 3
 
 - $\vec g(1,0) = (2, -3)$. Con $F = w - u + 2v + e^w - uv + 1$: $F(2,-3,w) = w + e^w - 1 = 0$ da $w = 0$.
 - En $(2, -3, 0)$: $F'_u = -1 - v = 2$, $F'_v = 2 - u = 0$, $F'_w = 1 + e^w = 2 \ne 0$. Entonces $\nabla f(2,-3) = (-1, 0)$.
-- $D\vec g(1,0) = \begin{pmatrix} 2 & 0 \cr -3 & 1 \end{pmatrix}$, así que $\nabla h(1,0) = (-2, 0)$.
+-
+
+  ```math
+  D\vec g(1,0) = \begin{pmatrix} 2 & 0 \cr -3 & 1 \end{pmatrix}
+  ```
+
+  así que $\nabla h(1,0) = (-2, 0)$.
 - $h$ es diferenciable, y $h'((1,0), (-1,2)) = (-2, 0)\cdot(-1, 2) = 2$.
 
 **Resultado:** vale 2. **No es direccional**, porque $(-1,2)$ no es versor ($\Vert(-1,2)\Vert = \sqrt5$). La direccional según $\frac{(-1,2)}{\sqrt5}$ vale $\frac{2}{\sqrt5}$.
@@ -933,7 +949,11 @@ $P_1$ es el plano tangente. El polinomio tiene en $\vec A$ el mismo valor y las 
 - Si $x = 0$: $4y^2 = 4$, así que $y = \pm1$.
 - Si $y = 0$: $x^2 = 4$, así que $x = \pm2$.
 
-*Paso 2 — Hessiano.* $Hf = \begin{pmatrix} 2y & 2x \cr 2x & 8y \end{pmatrix}$.
+*Paso 2 — Hessiano.*
+
+```math
+Hf = \begin{pmatrix} 2y & 2x \cr 2x & 8y \end{pmatrix}
+```
 
 | Punto | $H$ | $f''_{xx}$ | Clasificación | $f$ |
 |---|---|---|---|---|

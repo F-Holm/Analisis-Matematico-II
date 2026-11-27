@@ -27,21 +27,47 @@ Dadas $f$ y $g$, analice en cada caso si quedan definidas $f\circ g$ y $g\circ f
 
 *Jacobianas genéricas:*
 
-$$D\vec f(x,y) = \begin{pmatrix} y & x \cr 1 & -1 \end{pmatrix}, \qquad D\vec g(u,v) = \begin{pmatrix} 2u & 0 \cr -1 & 1 \end{pmatrix}$$
+```math
+D\vec f(x,y) = \begin{pmatrix} y & x \cr 1 & -1 \end{pmatrix}, \qquad D\vec g(u,v) = \begin{pmatrix} 2u & 0 \cr -1 & 1 \end{pmatrix}
+```
 
 *Composición* $f\circ g$ en $(1,1)$:
 
 - $\vec g(1,1) = (1, 0)$.
-- $D\vec f(1,0) = \begin{pmatrix} 0 & 1 \cr 1 & -1 \end{pmatrix}$ y $D\vec g(1,1) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}$.
+-
 
-$$D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} 0\cdot2 + 1\cdot(-1) & 0\cdot0 + 1\cdot1 \cr 1\cdot2 + (-1)(-1) & 1\cdot0 + (-1)\cdot1 \end{pmatrix} = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}$$
+  ```math
+  D\vec f(1,0) = \begin{pmatrix} 0 & 1 \cr 1 & -1 \end{pmatrix}
+  ```
+
+  y
+
+  ```math
+  D\vec g(1,1) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}
+  ```
+
+```math
+D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} 0\cdot2 + 1\cdot(-1) & 0\cdot0 + 1\cdot1 \cr 1\cdot2 + (-1)(-1) & 1\cdot0 + (-1)\cdot1 \end{pmatrix} = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}
+```
 
 *Composición* $g\circ f$ en $(1,1)$:
 
 - $\vec f(1,1) = (1, 0)$.
-- $D\vec g(1,0) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}$ y $D\vec f(1,1) = \begin{pmatrix} 1 & 1 \cr 1 & -1 \end{pmatrix}$.
+-
 
-$$D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr -1 + 1 & -1 - 1 \end{pmatrix} = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}$$
+  ```math
+  D\vec g(1,0) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}
+  ```
+
+  y
+
+  ```math
+  D\vec f(1,1) = \begin{pmatrix} 1 & 1 \cr 1 & -1 \end{pmatrix}
+  ```
+
+```math
+D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr -1 + 1 & -1 - 1 \end{pmatrix} = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}
+```
 
 **b)** $f: \Re^2\to\Re$ (dominio $y \ge 0$) y $\vec g: \Re\to\Re^2$.
 
@@ -51,10 +77,18 @@ $$(f\circ g)'(u) = \sqrt{2-u} - \frac{u}{2\sqrt{2-u}} \ \Rightarrow\ (f\circ g)'
 
 *Composición* $g\circ f$: $\vec g(x\sqrt y) = (x\sqrt y,\ 2 - x\sqrt y)$, con dominio $y \ge 0$. Interior: $y > 0$.
 
-- $D\vec g = \begin{pmatrix} 1 \cr -1 \end{pmatrix}$ (constante).
+-
+
+  ```math
+  D\vec g = \begin{pmatrix} 1 \cr -1 \end{pmatrix}
+  ```
+
+  (constante).
 - $Df(1,1) = \left(\sqrt y,\ \dfrac{x}{2\sqrt y}\right)\Big|_{(1,1)} = \left(1,\ \tfrac12\right)$.
 
-$$D(\vec g\circ f)(1,1) = \begin{pmatrix} 1 \cr -1 \end{pmatrix}\left(1\ \ \tfrac12\right) = \begin{pmatrix} 1 & \tfrac12 \cr -1 & -\tfrac12 \end{pmatrix}$$
+```math
+D(\vec g\circ f)(1,1) = \begin{pmatrix} 1 \cr -1 \end{pmatrix}\left(1\ \ \tfrac12\right) = \begin{pmatrix} 1 & \tfrac12 \cr -1 & -\tfrac12 \end{pmatrix}
+```
 
 **c)**
 
@@ -66,26 +100,80 @@ $$D(\vec g\circ f)(1,1) = \begin{pmatrix} 1 \cr -1 \end{pmatrix}\left(1\ \ \tfra
 *Composición* $f\circ g$: el dominio es el de $\vec g$, $u \le 1$, porque $\vec f$ está definida en todo $\Re^2$. Calculamos en $(0,1,1)$:
 
 - $\vec g(0,1,1) = (-1,\ 1\cdot\sqrt1) = (-1, 1)$.
-- $D\vec f(x,y) = \begin{pmatrix} y^2 & 2xy \cr -1 & 1 \cr 1 & 0 \end{pmatrix}$, que en $(-1,1)$ es $\begin{pmatrix} 1 & -2 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}$.
-- $D\vec g(u,v,w) = \begin{pmatrix} 1 & -1 & 0 \cr \frac{-w}{2\sqrt{1-u}} & 0 & \sqrt{1-u} \end{pmatrix}$, que en $(0,1,1)$ es $\begin{pmatrix} 1 & -1 & 0 \cr -\frac12 & 0 & 1 \end{pmatrix}$.
+-
 
-$$D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 1 + 1 & -1 & -2 \cr -1 - \frac12 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 & -2 \cr -\frac32 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}$$
+  ```math
+  D\vec f(x,y) = \begin{pmatrix} y^2 & 2xy \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
+  ```
+
+  que en $(-1,1)$ es
+
+  ```math
+  \begin{pmatrix} 1 & -2 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
+  ```
+-
+
+  ```math
+  D\vec g(u,v,w) = \begin{pmatrix} 1 & -1 & 0 \cr \frac{-w}{2\sqrt{1-u}} & 0 & \sqrt{1-u} \end{pmatrix}
+  ```
+
+  que en $(0,1,1)$ es
+
+  ```math
+  \begin{pmatrix} 1 & -1 & 0 \cr -\frac12 & 0 & 1 \end{pmatrix}
+  ```
+
+```math
+D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 1 + 1 & -1 & -2 \cr -1 - \frac12 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 & -2 \cr -\frac32 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}
+```
 
 *Composición* $g\circ f$: $\vec g(xy^2,\ y - x,\ x) = (xy^2 - y + x,\ x\sqrt{1 - xy^2})$, con dominio $xy^2 \le 1$. Calculamos en $(0,1)$:
 
 - $\vec f(0,1) = (0, 1, 0)$.
-- $D\vec g(0,1,0) = \begin{pmatrix} 1 & -1 & 0 \cr 0 & 0 & 1 \end{pmatrix}$ y $D\vec f(0,1) = \begin{pmatrix} 1 & 0 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}$.
+-
 
-$$D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 1 + 1 & -1 \cr 1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}$$
+  ```math
+  D\vec g(0,1,0) = \begin{pmatrix} 1 & -1 & 0 \cr 0 & 0 & 1 \end{pmatrix}
+  ```
+
+  y
+
+  ```math
+  D\vec f(0,1) = \begin{pmatrix} 1 & 0 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
+  ```
+
+```math
+D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 1 + 1 & -1 \cr 1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}
+```
 
 </details>
 
 **Respuesta:**
 
-- a) Ambas quedan definidas con dominio $\Re^2$. $D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}$; $\ D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}$.
-- b) Dominio de $f\circ g = \lbrace u \in \Re / u \le 2\rbrace$; dominio de $g\circ f = \lbrace(x,y) \in \Re^2 / y \ge 0\rbrace$. $D(f\circ g)(1) = (0.5)$; $\ D(g\circ f)(1,1) = \begin{pmatrix} 1 & 1/2 \cr -1 & -1/2 \end{pmatrix}$.
+- a) Ambas quedan definidas con dominio $\Re^2$.
+
+  ```math
+  D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}
+  ```
+
+  ```math
+  \ D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}
+  ```
+- b) Dominio de $f\circ g = \lbrace u \in \Re / u \le 2\rbrace$; dominio de $g\circ f = \lbrace(x,y) \in \Re^2 / y \ge 0\rbrace$. $D(f\circ g)(1) = (0.5)$;
+
+  ```math
+  \ D(g\circ f)(1,1) = \begin{pmatrix} 1 & 1/2 \cr -1 & -1/2 \end{pmatrix}
+  ```
 - c) Ninguna queda definida; tampoco sus matrices jacobianas.
-- d) Dominio de $\vec f\circ\vec g = \lbrace(u,v,w) \in \Re^3 / u \le 1\rbrace$; dominio de $\vec g\circ\vec f = \lbrace(x,y) \in \Re^2 / xy^2 \le 1\rbrace$. $D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 2 & -1 & -2 \cr -3/2 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}$; $\ D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}$.
+- d) Dominio de $\vec f\circ\vec g = \lbrace(u,v,w) \in \Re^3 / u \le 1\rbrace$; dominio de $\vec g\circ\vec f = \lbrace(x,y) \in \Re^2 / xy^2 \le 1\rbrace$.
+
+  ```math
+  D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 2 & -1 & -2 \cr -3/2 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}
+  ```
+
+  ```math
+  \ D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}
+  ```
 
 </details>
 
@@ -118,7 +206,13 @@ Dada $h : D \subset \Re^2 \to \Re \ /\ h(x,y) = x\ln(1 - xy)$ siendo $D$ su domi
 
 ### 03) Composición, derivada direccional y recta normal
 
-Si $z = 2uv - 2\sqrt{v - u}$ con $\begin{cases} u = x - y^2 \cr v = x + 2xy - 1 \end{cases}$, resulta $z = h(x,y)$.
+Si $z = 2uv - 2\sqrt{v - u}$ con
+
+```math
+\begin{cases} u = x - y^2 \cr v = x + 2xy - 1 \end{cases}
+```
+
+resulta $z = h(x,y)$.
 
 - a) Reconozca las funciones $f$ y $g$ que generan $h$ como $h = f\circ g$.
 - b) Calcule la derivada direccional de $h$ en $(2,1)$, en la dirección que va hacia el $(5,5)$.
@@ -175,7 +269,11 @@ Eliminamos $t$:
 
 - a) $f(u,v) = 2uv - 2\sqrt{v - u}$, $\ g(x,y) = (x - y^2,\ x + 2xy - 1)$.
 - b) $-3$.
-- c) $\begin{cases} x + y = 3 \cr x + 15z = 92 \end{cases}$.
+- c)
+
+  ```math
+  \begin{cases} x + y = 3 \cr x + 15z = 92 \end{cases}
+  ```
 - d) No.
 
 </details>
@@ -636,7 +734,9 @@ Siendo $C$ la curva intersección de las superficies: $x^2 - y^2 = 12$ y $z = x 
 
 **Paso 3 — Dirección tangente.**
 
-$$\bar d = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 8 & -4 & 0 \cr 1 & 4 & -1 \end{vmatrix} = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)$$
+```math
+\bar d = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 8 & -4 & 0 \cr 1 & 4 & -1 \end{vmatrix} = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)
+```
 
 **Paso 4 — Recta tangente.** $\vec X = (4 + t,\ 2 + 2t,\ 8 + 9t)$.
 
@@ -836,7 +936,13 @@ $$\lVert\nabla h\rVert = \sqrt{4 + \frac94} = \sqrt{\frac{25}{4}} = \frac52$$
 
 ### 22) Aproximación con una variable implícita
 
-Dada $w = u^2v + 3v^2$ con $\begin{cases} u = x + y^2 \cr v = g(x,y) \end{cases}$, resulta $w = h(x,y)$. Calcule aproximadamente $h(2.98,\ 2.01)$ sabiendo que $g$ queda definida por $xv + \ln(v + y - 2) - 3 = 0$.
+Dada $w = u^2v + 3v^2$ con
+
+```math
+\begin{cases} u = x + y^2 \cr v = g(x,y) \end{cases}
+```
+
+resulta $w = h(x,y)$. Calcule aproximadamente $h(2.98,\ 2.01)$ sabiendo que $g$ queda definida por $xv + \ln(v + y - 2) - 3 = 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -1054,8 +1160,20 @@ Proponga dos funciones discontinuas (no son continuas en todo punto) cuya compos
 
 **Respuesta:** por ejemplo:
 
-- $g(x) = \begin{cases} 1 & x \ge 0 \cr -1 & x < 0 \end{cases}$, discontinua en 0.
-- $f(u) = \begin{cases} 0 & u = \pm1 \cr 1 & u \ne \pm1 \end{cases}$, discontinua en $\pm1$.
+-
+
+  ```math
+  g(x) = \begin{cases} 1 & x \ge 0 \cr -1 & x < 0 \end{cases}
+  ```
+
+  discontinua en 0.
+-
+
+  ```math
+  f(u) = \begin{cases} 0 & u = \pm1 \cr 1 & u \ne \pm1 \end{cases}
+  ```
+
+  discontinua en $\pm1$.
 
 Como $g$ sólo toma los valores $\pm1$, $(f\circ g)(x) = 0$ para todo $x$: es **constante**, y por lo tanto continua y derivable en todo punto.
 

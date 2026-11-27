@@ -31,7 +31,9 @@ Halle la intersección de la recta tangente a dicha curva en el punto $A$ con el
 
 **Paso 2 — Dirección tangente.**
 
-$$\vec d = \nabla F_1\times\nabla F_2 = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & -1 \cr -1 & 4 & 1 \end{vmatrix} = (5,\ -1,\ 9)$$
+```math
+\vec d = \nabla F_1\times\nabla F_2 = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & -1 \cr -1 & 4 & 1 \end{vmatrix} = (5,\ -1,\ 9)
+```
 
 **Paso 3 — Recta tangente.** $\vec X = (5 + 5t,\ -t,\ 4 + 9t)$.
 
@@ -135,7 +137,13 @@ Sea $f(x,y) = x^2\thinspace e^y + y^3 - 3y$ analice si $f$ produce extremos loca
 
 ### R5) Direcciones de derivada máxima, mínima y nula de una composición
 
-Sean $f, \vec g$ definidos en $\mathbb{R}^2$ con $f(u,v) = u^2v + v^3$ y $D\vec g(x,y) = \begin{pmatrix} \mathop{\mathrm{sen}}(y - 2) & x\cos(y - 2) \cr 3 & 2y \end{pmatrix}$ la matriz jacobiana de $\vec g$. Sabiendo que $\vec g(1,2) = (3,1)$ y que $h = f\circ\vec g$, **halle** los versores según los cuales la función $h$ tiene derivadas direccionales máxima, mínima y nula en el punto $(1,2)$ y **calcule** los versores de dichas derivadas.
+Sean $f, \vec g$ definidos en $\mathbb{R}^2$ con $f(u,v) = u^2v + v^3$ y
+
+```math
+D\vec g(x,y) = \begin{pmatrix} \mathop{\mathrm{sen}}(y - 2) & x\cos(y - 2) \cr 3 & 2y \end{pmatrix}
+```
+
+la matriz jacobiana de $\vec g$. Sabiendo que $\vec g(1,2) = (3,1)$ y que $h = f\circ\vec g$, **halle** los versores según los cuales la función $h$ tiene derivadas direccionales máxima, mínima y nula en el punto $(1,2)$ y **calcule** los versores de dichas derivadas.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -143,13 +151,19 @@ Sean $f, \vec g$ definidos en $\mathbb{R}^2$ con $f(u,v) = u^2v + v^3$ y $D\vec 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Jacobiana de $\vec g$ en $(1,2)$.** $D\vec g(1,2) = \begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix}$.
+**Paso 1 — Jacobiana de $\vec g$ en $(1,2)$.**
+
+```math
+D\vec g(1,2) = \begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix}
+```
 
 **Paso 2 — Gradiente de $f$ en $\vec g(1,2) = (3,1)$.** $\nabla f = (2uv,\ u^2 + 3v^2) = (6,\ 12)$.
 
 **Paso 3 — Regla de la cadena.**
 
-$$\nabla h(1,2) = (6,\ 12)\begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix} = (36,\ 54) = 18\thinspace(2,\ 3)$$
+```math
+\nabla h(1,2) = (6,\ 12)\begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix} = (36,\ 54) = 18\thinspace(2,\ 3)
+```
 
 **Paso 4 — Direcciones y valores.** $\lVert\nabla h\rVert = 18\sqrt{13}$.
 
@@ -255,7 +269,13 @@ $\det = 22\cdot8 - 16 = 160 > 0$ y $g''_{xx} > 0$ ⇒ **mínimo local**. $\black
 
 </details>
 
-**Respuesta:** $\nabla g(1,-1) = \vec 0$ y $Hg(1,-1) = \begin{pmatrix} 22 & 4 \cr 4 & 8 \end{pmatrix}$ es definido positivo ⇒ mínimo local.
+**Respuesta:** $\nabla g(1,-1) = \vec 0$ y
+
+```math
+Hg(1,-1) = \begin{pmatrix} 22 & 4 \cr 4 & 8 \end{pmatrix}
+```
+
+es definido positivo ⇒ mínimo local.
 
 </details>
 
@@ -295,7 +315,13 @@ No es lineal en $\vec r$, así que $f$ no es diferenciable en el origen. Por eje
 
 ### R10) Aproximación con una función implícita
 
-Siendo $h = f(\vec g(x,y))$, **calcule** aproximadamente $h(1.02,\ 1.98)$ cuando la matriz jacobiana $D\vec g(1,2) = \begin{pmatrix} 1 & 3 \cr 2 & 4 \end{pmatrix}$, $\vec g(1,2) = (3,4)$, estando $f(u,v)$ definida implícitamente por la ecuación $w + u\ln(w + v - 9) - 2u = 0$.
+Siendo $h = f(\vec g(x,y))$, **calcule** aproximadamente $h(1.02,\ 1.98)$ cuando la matriz jacobiana
+
+```math
+D\vec g(1,2) = \begin{pmatrix} 1 & 3 \cr 2 & 4 \end{pmatrix}
+```
+
+$\vec g(1,2) = (3,4)$, estando $f(u,v)$ definida implícitamente por la ecuación $w + u\ln(w + v - 9) - 2u = 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -315,7 +341,9 @@ Entonces $f'_u = \dfrac24 = \dfrac12$ y $f'_v = -\dfrac34$.
 
 **Paso 3 — Regla de la cadena.**
 
-$$\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\begin{pmatrix} 1 & 3 \cr 2 & 4 \end{pmatrix} = \left(-1,\ -\tfrac32\right)$$
+```math
+\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\begin{pmatrix} 1 & 3 \cr 2 & 4 \end{pmatrix} = \left(-1,\ -\tfrac32\right)
+```
 
 **Paso 4 — Aproximación.**
 
@@ -393,7 +421,13 @@ Sea **C** la curva definida como intersección de las superficies de ecuaciones 
 
 ### R13) Continuidad, derivadas direccionales y diferenciabilidad
 
-*Ejercicio resuelto en la pizarra (el enunciado se reconstruye de la resolución):* Dada $f(x,y) = \begin{cases} y^2\cos\negthinspace\left(\dfrac{1}{x^2 + y^2}\right) & (x,y) \ne (0,0) \cr 0 & (x,y) = (0,0) \end{cases}$, analizar continuidad, existencia de derivadas direccionales y diferenciabilidad en el origen.
+*Ejercicio resuelto en la pizarra (el enunciado se reconstruye de la resolución):* Dada
+
+```math
+f(x,y) = \begin{cases} y^2\cos\negthinspace\left(\dfrac{1}{x^2 + y^2}\right) & (x,y) \ne (0,0) \cr 0 & (x,y) = (0,0) \end{cases}
+```
+
+analizar continuidad, existencia de derivadas direccionales y diferenciabilidad en el origen.
 
 <details>
 <summary><b>Solución</b></summary>

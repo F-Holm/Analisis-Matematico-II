@@ -142,7 +142,13 @@ $$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1\negthinspace\negthinspace\
 
 ### Pizarrón) Circulación sobre una curva cerrada
 
-*Ejercicio del pizarrón:* $\vec f(x,y,z) = (2x;\ z;\ y)$, calcular $\oint_C\vec f\cdot d\vec s$ si $C: \begin{cases} z - x = 2 \cr x^2 + y^2 + z^2 = 4z \end{cases}$ (sentido antihorario).
+*Ejercicio del pizarrón:* $\vec f(x,y,z) = (2x;\ z;\ y)$, calcular $\oint_C\vec f\cdot d\vec s$ si
+
+```math
+C: \begin{cases} z - x = 2 \cr x^2 + y^2 + z^2 = 4z \end{cases}
+```
+
+(sentido antihorario).
 
 <details>
 <summary><b>Solución</b></summary>
@@ -427,7 +433,11 @@ $$\Phi = \int_{-\pi/2}^{\pi/2}\cos\theta\thinspace(2 + 2\mathop{\mathrm{sen}}\th
 
 ### Pizarrón) Circulación de $\vec g + \nabla h$
 
-*Diapositiva final:* Sea $\vec g(x,y,z) = (y,\ xy,\ z)$, $h(x,y,z) = z^2\thinspace w(x) - 2z\thinspace w(y)$, $w \in C^1$. Calcular la circulación de $\vec f(x,y,z) = (\vec g + \nabla h)(x,y,z)$ a través del arco $C: \begin{cases} x^2 + y^2 + z^2 = 8 \cr y = \sqrt{x^2 + z^2} \end{cases}$
+*Diapositiva final:* Sea $\vec g(x,y,z) = (y,\ xy,\ z)$, $h(x,y,z) = z^2\thinspace w(x) - 2z\thinspace w(y)$, $w \in C^1$. Calcular la circulación de $\vec f(x,y,z) = (\vec g + \nabla h)(x,y,z)$ a través del arco
+
+```math
+C: \begin{cases} x^2 + y^2 + z^2 = 8 \cr y = \sqrt{x^2 + z^2} \end{cases}
+```
 
 <details>
 <summary><b>Solución</b></summary>

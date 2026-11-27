@@ -352,7 +352,9 @@ Es constante: igual en todos los puntos.
 - $\bar g' = (2, 1, 3t^2) \to (2, 1, 12)$.
 - $\bar g'' = (0, 0, 6t) \to (0, 0, 12)$.
 
-$$\bar g'\times\bar g'' = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & 12 \cr 0 & 0 & 12 \end{vmatrix} = (12,\ -24,\ 0)$$
+```math
+\bar g'\times\bar g'' = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & 12 \cr 0 & 0 & 12 \end{vmatrix} = (12,\ -24,\ 0)
+```
 
 *Curvatura:* $\lVert\bar g'\rVert = \sqrt{149}$ y $\lVert\bar g'\times\bar g''\rVert = \sqrt{720} = 12\sqrt5$ ⇒ $cf = \dfrac{12\sqrt5}{149^{3/2}}$ y $\rho = \dfrac{1}{cf} = \dfrac{149^{3/2}}{12\sqrt5}$.
 
@@ -679,7 +681,13 @@ No hay contradicción: la simetría sólo garantiza potencial en dominios **simp
 
 ### 17) Campo de gradientes a partir de su jacobiana
 
-Sean $\bar f$ un campo de gradientes con matriz jacobiana $D\bar f(x,y) = \begin{pmatrix} 2y - 6x & 2x \cr 2x & 0 \end{pmatrix}$ y $C$ una curva abierta cualquiera con puntos extremos $\bar A$ perteneciente al eje $y$ y $\bar B$ perteneciente a la curva de ecuación $y = x - x^{-1}$. Demuestre que $\displaystyle\int_C\bar f\cdot d\bar s = 0$, sabiendo que la gráfica de su función potencial pasa por $(1,1,3)$ con plano tangente de ecuación $z = y + 2$.
+Sean $\bar f$ un campo de gradientes con matriz jacobiana
+
+```math
+D\bar f(x,y) = \begin{pmatrix} 2y - 6x & 2x \cr 2x & 0 \end{pmatrix}
+```
+
+y $C$ una curva abierta cualquiera con puntos extremos $\bar A$ perteneciente al eje $y$ y $\bar B$ perteneciente a la curva de ecuación $y = x - x^{-1}$. Demuestre que $\displaystyle\int_C\bar f\cdot d\bar s = 0$, sabiendo que la gráfica de su función potencial pasa por $(1,1,3)$ con plano tangente de ecuación $z = y + 2$.
 
 <details>
 <summary><b>Solución</b></summary>

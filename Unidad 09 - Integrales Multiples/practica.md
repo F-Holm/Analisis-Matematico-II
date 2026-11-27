@@ -129,7 +129,11 @@ Calcule las siguientes integrales en ambos órdenes de integración y verifique 
 - a) $\displaystyle\iint_D dx\thinspace dy$, $D$ definido por: $0 \le y \le \mathop{\mathrm{sen}}(x)$, $0 \le x \le \pi$.
 - b) $\displaystyle\iint_D x\thinspace dx\thinspace dy$, $D = [-1,1]\times[-1,1]$.
 - c) $\displaystyle\iint_D |x|\thinspace dx\thinspace dy$, $D = [-1,1]\times[-1,1]$.
-- d) $\displaystyle\iint_D f(x,y)\thinspace dx\thinspace dy$, $D$ definido por: $x^2 - 1 \le y \le 1 - x^2$, $f(x,y) = \begin{cases} xy & \text{si } x \ge 0 \cr -2x & \text{si } x < 0 \end{cases}$.
+- d) $\displaystyle\iint_D f(x,y)\thinspace dx\thinspace dy$, $D$ definido por: $x^2 - 1 \le y \le 1 - x^2$,
+
+  ```math
+  f(x,y) = \begin{cases} xy & \text{si } x \ge 0 \cr -2x & \text{si } x < 0 \end{cases}
+  ```
 - e) $\displaystyle\int_0^1dx\int_0^x(x + y)\thinspace dy + \int_1^4dx\int_0^1(x + y)\thinspace dy$.
 - f) $\displaystyle\iint_D e^{-x}\thinspace dx\thinspace dy$, $D$ definido por: $e^x \le y \le e^{2x} \ \wedge\ 0 \le x \le \ln2$.
 
@@ -350,7 +354,13 @@ Resuelva los siguientes ejercicios usando el cambio de coordenadas indicado.
 
 ![Región 06 a en el plano xy](img/tp09-ej06a.svg)
 
-*Jacobiano:* $x = v$, $y = u - v$ ⇒ $\dfrac{\partial(x,y)}{\partial(u,v)} = \begin{vmatrix} 0 & 1 \cr 1 & -1 \end{vmatrix} = -1$ ⇒ $|J| = 1$.
+*Jacobiano:* $x = v$, $y = u - v$ ⇒
+
+```math
+\dfrac{\partial(x,y)}{\partial(u,v)} = \begin{vmatrix} 0 & 1 \cr 1 & -1 \end{vmatrix} = -1
+```
+
+⇒ $|J| = 1$.
 
 *Región en $(u,v)$:* $u = x + y$ y $v = x$.
 
@@ -364,7 +374,9 @@ $$\int_{-2}^2du\int_{(u-2)/2}^{2}\frac{dv}{6 - u} = \int_{-2}^2\frac{2 - \frac{u
 
 **b)** *Jacobiano:*
 
-$$\left|\frac{\partial(x,y)}{\partial(\rho,\varphi)}\right| = \left|\begin{vmatrix} a\cos\varphi & -a\rho\mathop{\mathrm{sen}}\varphi \cr b\mathop{\mathrm{sen}}\varphi & b\rho\cos\varphi \end{vmatrix}\right| = ab\thinspace\rho$$
+```math
+\left|\frac{\partial(x,y)}{\partial(\rho,\varphi)}\right| = \left|\begin{vmatrix} a\cos\varphi & -a\rho\mathop{\mathrm{sen}}\varphi \cr b\mathop{\mathrm{sen}}\varphi & b\rho\cos\varphi \end{vmatrix}\right| = ab\thinspace\rho
+```
 
 *Región:* $\frac{x^2}{a^2} + \frac{y^2}{b^2} = \rho^2$ ⇒ $1 \le \rho \le 2$, con $\varphi\in[0,2\pi]$.
 
@@ -378,7 +390,11 @@ Es el área de la elipse grande, $4\pi ab$, menos la de la chica, $\pi ab$.
 
 *Cambio:* $u = x - y$, $v = x + y$. Como $|x| + |y| = \max(|x+y|, |x-y|)$, la región es el cuadrado $|u| \le 4$, $|v| \le 4$.
 
-*Jacobiano:* $x = \frac{u+v}{2}$, $y = \frac{v-u}{2}$ ⇒ $|J| = \left|\begin{vmatrix} \frac12 & \frac12 \cr -\frac12 & \frac12 \end{vmatrix}\right| = \frac12$.
+*Jacobiano:* $x = \frac{u+v}{2}$, $y = \frac{v-u}{2}$ ⇒
+
+```math
+|J| = \left|\begin{vmatrix} \frac12 & \frac12 \cr -\frac12 & \frac12 \end{vmatrix}\right| = \frac12
+```
 
 $$\int_{-4}^4\negthinspace\int_{-4}^4u^4\cdot\frac12\thinspace du\thinspace dv = \frac12\cdot8\cdot\frac{2\cdot4^5}{5} = \frac{8192}{5} = 1638{,}4$$
 
@@ -386,7 +402,11 @@ $$\int_{-4}^4\negthinspace\int_{-4}^4u^4\cdot\frac12\thinspace du\thinspace dv =
 
 ![Región 06 d en el plano xy](img/tp09-ej06d.svg)
 
-*Jacobiano:* $x = u + v$, $y = u - v$ ⇒ $|J| = \left|\begin{vmatrix} 1 & 1 \cr 1 & -1 \end{vmatrix}\right| = 2$.
+*Jacobiano:* $x = u + v$, $y = u - v$ ⇒
+
+```math
+|J| = \left|\begin{vmatrix} 1 & 1 \cr 1 & -1 \end{vmatrix}\right| = 2
+```
 
 *Integrando:* $x + y = 2u$ ⇒ $(2u - 2)^2 = 4(u - 1)^2$.
 

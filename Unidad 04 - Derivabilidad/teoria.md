@@ -227,7 +227,11 @@ $$D\vec F = \begin{pmatrix} \frac{\partial F_1}{\partial x_1} & \cdots & \frac{\
 - Las **filas** son los gradientes de cada componente.
 - Las **columnas** son los vectores derivados respecto de cada variable.
 
-**Ejemplo:** $\vec F(x,y,z) = (2x^2y + z,\ 2z^2x + 3y)$ ⇒ $D\vec F = \begin{pmatrix} 4xy & 2x^2 & 1 \cr 2z^2 & 3 & 4zx \end{pmatrix}$.
+**Ejemplo:** $\vec F(x,y,z) = (2x^2y + z,\ 2z^2x + 3y)$ ⇒
+
+```math
+D\vec F = \begin{pmatrix} 4xy & 2x^2 & 1 \cr 2z^2 & 3 & 4zx \end{pmatrix}
+```
 
 **Derivada direccional con la jacobiana:** si $\vec F$ tiene derivadas parciales continuas en $\vec X_0$,
 

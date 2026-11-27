@@ -278,7 +278,13 @@ Definidas donde está definida $f$: $x \ne 0$.
 Analice por definición la existencia de las derivadas parciales de $f$ en el punto $\bar A$; cuando sea posible verifique aplicando la regla práctica de derivación.
 
 - a) $f(x,y) = 3x^2 + 2xy$, $\bar A = (1,2)$.
-- b) $f(x,y) = \begin{cases} x^2 + 2y & \text{si } x \ge 1 \cr 2x - y & \text{si } x < 1 \end{cases}$, $\bar A = (1,1)$.
+- b)
+
+  ```math
+  f(x,y) = \begin{cases} x^2 + 2y & \text{si } x \ge 1 \cr 2x - y & \text{si } x < 1 \end{cases}
+  ```
+
+  $\bar A = (1,1)$.
 - c) $f(x,y) = \sqrt{x^4 + 2y^2}$, $\bar A = (0,0)$.
 - d) $f(x,y) = |x| + |y|$, $\bar A = (0,0)$.
 
@@ -337,7 +343,11 @@ $$f'_x(a,b) = \lim_{h\to0}\frac{f(a+h, b) - f(a,b)}{h}, \qquad f'_y(a,b) = \lim_
 
 ### 06) Discontinua y con pocas direccionales
 
-Dada $f(x,y) = \begin{cases} \dfrac{xy}{x^2 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$
+Dada
+
+```math
+f(x,y) = \begin{cases} \dfrac{xy}{x^2 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+```
 
 - a) Pruebe que $f$ no es continua en $(0,0)$.
 - b) Pruebe que $f'(\bar 0, \breve r)$ sólo queda definida para $\breve r$: $(1,0)$, $(-1,0)$, $(0,1)$ y $(0,-1)$.
@@ -376,7 +386,13 @@ Con $a^2 + b^2 = 1$, los casos con $ab = 0$ son exactamente $(\pm1, 0)$ y $(0, \
 
 ### 07) Derivable en toda dirección pero discontinua
 
-Dada $g(x,y) = \begin{cases} \dfrac{x^3y}{x^6 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$, demuestre que para todo $\breve r \in \Re^2$ la función es derivable en el origen, aun cuando $g$ es discontinua en $(0,0)$.
+Dada
+
+```math
+g(x,y) = \begin{cases} \dfrac{x^3y}{x^6 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+```
+
+demuestre que para todo $\breve r \in \Re^2$ la función es derivable en el origen, aun cuando $g$ es discontinua en $(0,0)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -524,8 +540,20 @@ $$f'(\bar A, \breve r) = \lim_{t\to0}\frac{g(t) - g(0)}{t} = \lim_{t\to0}\left(-
 
 Estudie la derivabilidad en distintas direcciones en el punto $\bar A$ que se indica en cada caso.
 
-- a) $f(x,y) = \begin{cases} \dfrac{xy - x}{x^2 + (y - 1)^2} & \text{si } (x,y) \ne (0,1) \cr 0 & \text{si } (x,y) = (0,1) \end{cases}$, $\quad \bar A = (0,1)$.
-- b) $f(x,y) = \begin{cases} \dfrac{y^2}{x} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,y) \end{cases}$, $\quad \bar A = (0,0)$.
+- a)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{xy - x}{x^2 + (y - 1)^2} & \text{si } (x,y) \ne (0,1) \cr 0 & \text{si } (x,y) = (0,1) \end{cases}
+  ```
+
+  $\quad \bar A = (0,1)$.
+- b)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{y^2}{x} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,y) \end{cases}
+  ```
+
+  $\quad \bar A = (0,0)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -558,7 +586,13 @@ La función es derivable en **todas** las direcciones.
 **Respuesta:**
 
 - a) Sólo es derivable, con resultado 0, según $(0,1)$, $(0,-1)$, $(1,0)$ y $(-1,0)$.
-- b) $f'(\bar 0, (u,v)) = \begin{cases} v^2/u & \text{si } u \ne 0 \cr 0 & \text{si } u = 0 \end{cases}$ con $u^2 + v^2 = 1$.
+- b)
+
+  ```math
+  f'(\bar 0, (u,v)) = \begin{cases} v^2/u & \text{si } u \ne 0 \cr 0 & \text{si } u = 0 \end{cases}
+  ```
+
+  con $u^2 + v^2 = 1$.
 
 </details>
 
@@ -697,7 +731,9 @@ Sea $f(\bar X) = \bar k\cdot\bar X$ con $\bar k$ constante; utilice la propiedad
 
 **Paso 2 — Sistema.** Con $\bar k = (k_1, k_2)$:
 
-$$\begin{cases} 3k_1 + 4k_2 = 2 \cr -k_1 + k_2 = 4 \end{cases}$$
+```math
+\begin{cases} 3k_1 + 4k_2 = 2 \cr -k_1 + k_2 = 4 \end{cases}
+```
 
 **Paso 3 — Resolver.**
 

@@ -85,7 +85,11 @@ Como el término $x^2$ se puede absorber en $k$, también se escribe $y = Cx^2 +
 
 ### E1) Continuidad y derivadas direccionales
 
-Sea $f(x,y) = \begin{cases} \dfrac{x\mathop{\mathrm{sen}}(y)}{y}, & \text{si } y \ne 0, \cr 0, & \text{si } y = 0. \end{cases}$
+Sea
+
+```math
+f(x,y) = \begin{cases} \dfrac{x\mathop{\mathrm{sen}}(y)}{y}, & \text{si } y \ne 0, \cr 0, & \text{si } y = 0. \end{cases}
+```
 
 Analice la continuidad y la existencia de derivadas en distintas direcciones de $f$ en $(0,0)$.
 
@@ -112,7 +116,9 @@ $$\lim_{t\to0}\frac{f(at, bt) - 0}{t} = \lim_{t\to0}\frac{1}{t}\cdot\frac{at\mat
 
 Existe en **todas** las direcciones:
 
-$$f'(\vec 0, (a,b)) = \begin{cases} a & b \ne 0 \cr 0 & b = 0 \end{cases}$$
+```math
+f'(\vec 0, (a,b)) = \begin{cases} a & b \ne 0 \cr 0 & b = 0 \end{cases}
+```
 
 > **Observación:** la resolución manuscrita de la cátedra da como resultado $a$ para todas las direcciones, pero con $b = 0$ la función vale 0 sobre el eje $x$, así que ahí la derivada es 0. Esto muestra además que $f$ **no es diferenciable** en el origen: $\nabla f(\vec 0) = (0,0)$ y, sin embargo, $f'(\vec 0,(a,b)) = a \ne 0$ para $b \ne 0$, $a \ne 0$.
 
@@ -188,11 +194,15 @@ $$f'_x(2,4) = -\frac73, \qquad f'_y(2,4) = -\frac23$$
 
 **Paso 4 — Jacobiana de $\vec g$ en $(2,1)$.**
 
-$$D\vec g = \begin{pmatrix} 2u & -4v \cr 3 & -4v \end{pmatrix} = \begin{pmatrix} 4 & -4 \cr 3 & -4 \end{pmatrix}$$
+```math
+D\vec g = \begin{pmatrix} 2u & -4v \cr 3 & -4v \end{pmatrix} = \begin{pmatrix} 4 & -4 \cr 3 & -4 \end{pmatrix}
+```
 
 **Paso 5 — Regla de la cadena.**
 
-$$\nabla h(2,1) = \left(-\tfrac73,\ -\tfrac23\right)\begin{pmatrix} 4 & -4 \cr 3 & -4 \end{pmatrix} = \left(-\tfrac{28}{3} - 2,\ \tfrac{28}{3} + \tfrac83\right) = \left(-\tfrac{34}{3},\ 12\right)$$
+```math
+\nabla h(2,1) = \left(-\tfrac73,\ -\tfrac23\right)\begin{pmatrix} 4 & -4 \cr 3 & -4 \end{pmatrix} = \left(-\tfrac{28}{3} - 2,\ \tfrac{28}{3} + \tfrac83\right) = \left(-\tfrac{34}{3},\ 12\right)
+```
 
 **Paso 6 — Máxima.**
 
@@ -234,7 +244,11 @@ $$f'_x = 2x + y^2 - 1 = 0, \qquad f'_y = 2xy = 0$$
 - $x = 0$ ⇒ $y^2 = 1$ ⇒ $(0, 1)$ y $(0, -1)$.
 - $y = 0$ ⇒ $x = \frac12$ ⇒ $\left(\frac12, 0\right)$.
 
-*Hessiano:* $Hf = \begin{pmatrix} 2 & 2y \cr 2y & 2x \end{pmatrix}$.
+*Hessiano:*
+
+```math
+Hf = \begin{pmatrix} 2 & 2y \cr 2y & 2x \end{pmatrix}
+```
 
 - $(0, \pm1)$: $\det = 0 - 4 < 0$ ⇒ **puntos silla**.
 - $\left(\frac12, 0\right)$: $\det = 2\cdot1 = 2 > 0$, con $f''_{xx} = 2 > 0$ ⇒ **mínimo local**, $f = \frac14 - \frac12 = -\frac14$.
