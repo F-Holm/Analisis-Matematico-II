@@ -935,8 +935,16 @@ $$k = \frac{\ln 2}{1/2\ \text{h}} = 2\ln 2\ \text{h}^{-1} \approx 1{,}386\ \text
 
 Verifique que las siguientes familias de curvas son ortogonales.
 
-- a) $\begin{cases} x^2 + 4y^2 = C_1 \cr y = C_2\thinspace x^4 \end{cases}$
-- b) $\begin{cases} x^2 - y^2 + \ln(\cos(2\thinspace x\thinspace y)) = C_1 \cr x^2 - y^2 + \ln(\mathop{\mathrm{sen}}(2\thinspace x\thinspace y)) = C_2 \end{cases}$
+- a)
+
+  ```math
+  \begin{cases} x^2 + 4y^2 = C_1 \cr y = C_2\thinspace x^4 \end{cases}
+  ```
+- b)
+
+  ```math
+  \begin{cases} x^2 - y^2 + \ln(\cos(2\thinspace x\thinspace y)) = C_1 \cr x^2 - y^2 + \ln(\mathop{\mathrm{sen}}(2\thinspace x\thinspace y)) = C_2 \end{cases}
+  ```
 
 <details>
 <summary><b>Solución</b></summary>

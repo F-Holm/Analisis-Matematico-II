@@ -352,7 +352,11 @@ Represente geométricamente los conjuntos de nivel de los siguientes campos esca
 - d) $f(x, y) = |x| + y$.
 - e) $f(x, y, z) = \ln(x^2 + y^2 + z^2)$.
 - f) $f(x, y) = x / (x^2 + y^2)$.
-- g) $f(x, y, z) = \begin{cases} \dfrac{|z|}{x^2 + y^2} & \text{si } (x, y, z) \neq (0, 0, z) \cr 0 & \text{si } (x, y, z) = (0, 0, 0) \end{cases}$.
+- g)
+
+  ```math
+  f(x, y, z) = \begin{cases} \dfrac{|z|}{x^2 + y^2} & \text{si } (x, y, z) \neq (0, 0, z) \cr 0 & \text{si } (x, y, z) = (0, 0, 0) \end{cases}
+  ```
 
 <details>
 <summary><b>Solución</b></summary>
@@ -672,11 +676,29 @@ $$\vec X(u) = (2\cos u,\ 2\mathop{\mathrm{sen}}u,\ 2\cos u), \quad 0 \le u \le \
 **Respuesta:**
 
 - b) $\vec X = (2\cos(u),\ 2\mathop{\mathrm{sen}}(u),\ 2\cos(u))$ con $0 \le u \le \pi/2$.
-- c) Sobre $xy$: $\vec X = (2\cos(u),\ 2\mathop{\mathrm{sen}}(u),\ 0) \wedge u \in [0, \pi/2]$; $\ \begin{cases} x^2 + y^2 = 4 \cr z = 0 \end{cases}$ con $x \ge 0 \wedge y \ge 0$.
+- c) Sobre $xy$: $\vec X = (2\cos(u),\ 2\mathop{\mathrm{sen}}(u),\ 0) \wedge u \in [0, \pi/2]$;
 
-  Sobre $xz$: $\vec X = (u, 0, u) \wedge u \in [0, 2]$; $\ \begin{cases} z = x \cr y = 0 \end{cases}$ con $0 \le x \le 2$.
+  ```math
+  \ \begin{cases} x^2 + y^2 = 4 \cr z = 0 \end{cases}
+  ```
 
-  Sobre $yz$: $\vec X = (0,\ 2\mathop{\mathrm{sen}}(u),\ 2\cos(u)) \wedge u \in [0, \pi/2]$; $\ \begin{cases} y^2 + z^2 = 4 \cr x = 0 \end{cases}$ con $y \ge 0 \wedge z \ge 0$.
+  con $x \ge 0 \wedge y \ge 0$.
+
+  Sobre $xz$: $\vec X = (u, 0, u) \wedge u \in [0, 2]$;
+
+  ```math
+  \ \begin{cases} z = x \cr y = 0 \end{cases}
+  ```
+
+  con $0 \le x \le 2$.
+
+  Sobre $yz$: $\vec X = (0,\ 2\mathop{\mathrm{sen}}(u),\ 2\cos(u)) \wedge u \in [0, \pi/2]$;
+
+  ```math
+  \ \begin{cases} y^2 + z^2 = 4 \cr x = 0 \end{cases}
+  ```
+
+  con $y \ge 0 \wedge z \ge 0$.
 
 </details>
 

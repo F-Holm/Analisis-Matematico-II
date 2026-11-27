@@ -9,7 +9,13 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 > - $\nabla f \equiv \mathop{\mathrm{grad}}(f)$ simboliza al ***gradiente*** del campo escalar $f$.
 > - Dado el campo vectorial $\bar f : D \subset \Re^3 \to \Re^3 \ /\ \bar f(x,y,z) = (P(x,y,z),\ Q(x,y,z),\ R(x,y,z))$:
 >   - $\nabla\cdot\bar f \equiv \mathop{\mathrm{div}}(\bar f)$ simboliza a la ***divergencia*** de $\bar f$, $\ \mathop{\mathrm{div}}(\bar f) \doteq P'_x + Q'_y + R'_z$.
->   - $\nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \cr P & Q & R \end{vmatrix} \doteq (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$ es el ***rotor*** de $\bar f$.
+>   -
+>
+>     ```math
+>     \nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \cr P & Q & R \end{vmatrix} \doteq (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)
+>     ```
+>
+>     es el ***rotor*** de $\bar f$.
 > - Un campo es:
 >   - ***solenoidal,*** si su divergencia es nula en todo punto.
 >   - ***irrotacional,*** si su rotor es nulo en todo punto.
@@ -171,7 +177,13 @@ $$\oint_{\partial D^+} = -\frac{64}{3} + \frac43 = -20 \ ✓$$
 
 ### 05) Circulación sobre un arco usando Green
 
-La región plana $D$ sombreada en la figura tiene como frontera el segmento $\overline{AB}$ y el arco de curva $C$ de ecuación $y = x^2 - x^4$. Dado $\bar f = (P,Q) \in C^1$ con matriz jacobiana $D\bar f(x,y) = \begin{pmatrix} P'_ x(x,y) & 3x - 1 \cr 3x + 2 & Q'_ y(x,y) \end{pmatrix}$, calcule la circulación de $\bar f$ desde $\bar A$ hasta $\bar B$ a lo largo de $C$ sabiendo que a lo largo del segmento resulta $\displaystyle\int_{\overline{AB}}\bar f\cdot d\bar s = 17$.
+La región plana $D$ sombreada en la figura tiene como frontera el segmento $\overline{AB}$ y el arco de curva $C$ de ecuación $y = x^2 - x^4$. Dado $\bar f = (P,Q) \in C^1$ con matriz jacobiana
+
+```math
+D\bar f(x,y) = \begin{pmatrix} P'_ x(x,y) & 3x - 1 \cr 3x + 2 & Q'_ y(x,y) \end{pmatrix}
+```
+
+calcule la circulación de $\bar f$ desde $\bar A$ hasta $\bar B$ a lo largo de $C$ sabiendo que a lo largo del segmento resulta $\displaystyle\int_{\overline{AB}}\bar f\cdot d\bar s = 17$.
 
 ![Región sombreada entre el eje x y la curva y = x² − x⁴, con A = (−1,0) y B = (1,0)](img/tp11-ej05-region.png)
 
@@ -636,7 +648,11 @@ En $\Re^3$, demuestre que:
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** $\mathop{\mathrm{rot}}\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = \bar 0$ equivale a $R'_y = Q'_z$, $P'_z = R'_x$ y $Q'_x = P'_y$, que son exactamente las simetrías de la jacobiana $\begin{pmatrix} P'_x & P'_y & P'_z \cr Q'_x & Q'_y & Q'_z \cr R'_x & R'_y & R'_z \end{pmatrix}$.
+**a)** $\mathop{\mathrm{rot}}\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = \bar 0$ equivale a $R'_y = Q'_z$, $P'_z = R'_x$ y $Q'_x = P'_y$, que son exactamente las simetrías de la jacobiana
+
+```math
+\begin{pmatrix} P'_x & P'_y & P'_z \cr Q'_x & Q'_y & Q'_z \cr R'_x & R'_y & R'_z \end{pmatrix}
+```
 
 **b)**
 

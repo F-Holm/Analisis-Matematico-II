@@ -15,7 +15,11 @@ Analice la existencia de los siguiente límites de funciones escalares de una va
 - a) $\displaystyle\lim_{x\to1} \frac{x^2 - 1}{x - 1}$.
 - b) $\displaystyle\lim_{x\to0} \frac{\mathop{\mathrm{sen}}(x)}{|x|}$.
 - c) $\displaystyle\lim_{x\to0} \sqrt{x}$.
-- d) $\displaystyle\lim_{x\to0} f(x)$ si $f(x) = \begin{cases} 2x - 1 & \text{si } x \ge 0 \cr x^2 & \text{si } x < 0 \end{cases}$.
+- d) $\displaystyle\lim_{x\to0} f(x)$ si
+
+  ```math
+  f(x) = \begin{cases} 2x - 1 & \text{si } x \ge 0 \cr x^2 & \text{si } x < 0 \end{cases}
+  ```
 
 <details>
 <summary><b>Solución</b></summary>
@@ -128,9 +132,23 @@ Represente el conjunto imagen de las siguientes funciones vectoriales de una var
 - c) $\vec g : [0, \pi] \subset \Re \to \Re^2 \ /\ \vec g(\varphi) = (\cos(\varphi),\ \mathop{\mathrm{sen}}(\varphi))$
 - d) $\vec g : \Re \to \Re^3 \ /\ \vec g(t) = (t,\ 2t,\ 1 - t)$
 - e) $\vec g : D \subset \Re \to \Re^2 \ /\ \vec g(x) = (x,\ x^2)$ con $D = \lbrace x \in \Re \ /\ |x| > 1\rbrace$
-- f) $\vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}$
+- f)
 
-> **Fe de erratas (31/07/18):** en el ítem 04-f dice $\vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}$, **debe decir** $\vec g(u) = \begin{cases} (u,\ u^2 + 1) & \text{si } u \ge 0 \cr (u,\ u^2) & \text{si } u < 0 \end{cases}$.
+  ```math
+  \vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}
+  ```
+
+> **Fe de erratas (31/07/18):** en el ítem 04-f dice
+>
+> ```math
+> \vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}
+> ```
+>
+> **debe decir**
+>
+> ```math
+> \vec g(u) = \begin{cases} (u,\ u^2 + 1) & \text{si } u \ge 0 \cr (u,\ u^2) & \text{si } u < 0 \end{cases}
+> ```
 
 <details>
 <summary><b>Solución</b></summary>
@@ -196,9 +214,21 @@ Analice la existencia de los siguientes límites de campos escalares.
 - l) $\displaystyle\lim_{(x,y)\to(0,1)} e^{-y/x^2}$
 - m) $\displaystyle\lim_{(x,y)\to(0,0)} (y^3 + 1)\cos\negthinspace\left(\frac{1}{x^2 + y^2}\right)$
 - n) $\displaystyle\lim_{(x,y)\to(0,0)} (x + y)\mathop{\mathrm{sen}}(1/x)\cos(1/y)$
-- o) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si $f(x,y) = \begin{cases} x^3/(x^2 - y^2) & \text{si } x^2 - y^2 \ne 0 \cr 0 & \text{si } x^2 - y^2 = 0 \end{cases}$
-- p) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si $f(x,y) = \begin{cases} xy & \text{si } y \ge x \cr x\mathop{\mathrm{sen}}(\frac{1}{y}) & \text{si } y < x \end{cases}$
-- q) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si $f(x,y) = \begin{cases} (x + y)/(x^2 + xy + y^2) & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$
+- o) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
+
+  ```math
+  f(x,y) = \begin{cases} x^3/(x^2 - y^2) & \text{si } x^2 - y^2 \ne 0 \cr 0 & \text{si } x^2 - y^2 = 0 \end{cases}
+  ```
+- p) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
+
+  ```math
+  f(x,y) = \begin{cases} xy & \text{si } y \ge x \cr x\mathop{\mathrm{sen}}(\frac{1}{y}) & \text{si } y < x \end{cases}
+  ```
+- q) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
+
+  ```math
+  f(x,y) = \begin{cases} (x + y)/(x^2 + xy + y^2) & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+  ```
 
 <details>
 <summary><b>Solución</b></summary>
@@ -490,7 +520,9 @@ Sea $C$ la curva de ecuación $\vec X = (t,\ t^2,\ 2t^2)$ con $t \in \Re$.
 
 **a)** Eliminamos el parámetro: $x = t$, $y = t^2 = x^2$, $z = 2t^2 = 2x^2$. Entonces:
 
-$$C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases} \quad\text{o también}\quad C: \begin{cases} y = x^2 \cr z = 2y \end{cases}$$
+```math
+C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases} \quad\text{o también}\quad C: \begin{cases} y = x^2 \cr z = 2y \end{cases}
+```
 
 Son dos cilindros parabólicos (primera forma), o un cilindro parabólico y un plano (segunda forma).
 
@@ -510,7 +542,19 @@ Verificamos con los puntos de $C$: $x^2 + y = t^2 + t^2 = 2t^2 = z$ ✓. Todos l
 
 **Respuesta:**
 
-- a) Por ejemplo $C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases}$ (1); también podría ser $C: \begin{cases} y = x^2 \cr z = 2y \end{cases}$ (2).
+- a) Por ejemplo
+
+  ```math
+  C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases}
+  ```
+
+  (1); también podría ser
+
+  ```math
+  C: \begin{cases} y = x^2 \cr z = 2y \end{cases}
+  ```
+
+  (2).
 - b) La forma (2) muestra que los puntos de $C$ están sobre el plano de ecuación $z = 2y$; por lo tanto $C$ es una curva plana.
 - c) La ecuación cartesiana de la superficie es $z = x^2 + y$, y con ella cumplen todos los puntos de $C$.
 
@@ -522,14 +566,46 @@ Verificamos con los puntos de $C$: $x^2 + y = t^2 + t^2 = 2t^2 = z$ ✓. Todos l
 
 Analice la continuidad en el origen de los siguientes campos escalares.
 
-- a) $f(x,y) = \begin{cases} x^3/(x^2 + y) & \text{si } x^2 + y \ne 0 \cr 0 & \text{si } x^2 + y = 0 \end{cases}$
-- b) $f(x,y) = \begin{cases} \dfrac{1 - \cos(xy)}{x} & \text{si } x \ne 0 \cr 0 & \text{si } x = 0 \end{cases}$
-- c) $f(x,y) = \begin{cases} \mathop{\mathrm{sen}}(y)\mathop{\mathrm{sen}}(1/x) & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,y) \end{cases}$
-- d) $f(x,y) = \begin{cases} \dfrac{xy^3}{x^2 + y^6} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$
-- e) $f(x,y) = \begin{cases} \dfrac{y^2 - 4x^2}{y - 2x} & \text{si } y \ne 2x \cr 1 - x - y & \text{si } y = 2x \end{cases}$
-- f) $f(x,y) = \begin{cases} \dfrac{xy}{x^2 - y^2} & \text{si } |y| \ne |x| \cr 0 & \text{si } |y| = |x| \end{cases}$
-- g) $f(x,y) = \begin{cases} \dfrac{y^2}{x + y} & \text{si } x + y \ne 0 \cr 0 & \text{si } x + y = 0 \end{cases}$
-- h) $f(x,y) = \begin{cases} \dfrac{(2 + x^2)\mathop{\mathrm{sen}}(y)}{y} & \text{si } y \ne 0 \cr 2 & \text{si } y = 0 \end{cases}$
+- a)
+
+  ```math
+  f(x,y) = \begin{cases} x^3/(x^2 + y) & \text{si } x^2 + y \ne 0 \cr 0 & \text{si } x^2 + y = 0 \end{cases}
+  ```
+- b)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{1 - \cos(xy)}{x} & \text{si } x \ne 0 \cr 0 & \text{si } x = 0 \end{cases}
+  ```
+- c)
+
+  ```math
+  f(x,y) = \begin{cases} \mathop{\mathrm{sen}}(y)\mathop{\mathrm{sen}}(1/x) & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,y) \end{cases}
+  ```
+- d)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{xy^3}{x^2 + y^6} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+  ```
+- e)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{y^2 - 4x^2}{y - 2x} & \text{si } y \ne 2x \cr 1 - x - y & \text{si } y = 2x \end{cases}
+  ```
+- f)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{xy}{x^2 - y^2} & \text{si } |y| \ne |x| \cr 0 & \text{si } |y| = |x| \end{cases}
+  ```
+- g)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{y^2}{x + y} & \text{si } x + y \ne 0 \cr 0 & \text{si } x + y = 0 \end{cases}
+  ```
+- h)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{(2 + x^2)\mathop{\mathrm{sen}}(y)}{y} & \text{si } y \ne 0 \cr 2 & \text{si } y = 0 \end{cases}
+  ```
 
 <details>
 <summary><b>Solución</b></summary>
@@ -790,7 +866,11 @@ Indique un ejemplo de campo escalar con una discontinuidad evitable.
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** $f(x,y) = \begin{cases} \dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}$.
+**Respuesta:**
+
+```math
+f(x,y) = \begin{cases} \dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}
+```
 
 El límite en el origen existe y vale 1, pero $f(0,0) = 0 \ne 1$. Redefiniendo $f(0,0) = 1$ queda continua.
 
@@ -805,7 +885,11 @@ Indique un ejemplo de campo escalar con una discontinuidad esencial.
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** $f(x,y) = \begin{cases} \dfrac{2xy}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}$.
+**Respuesta:**
+
+```math
+f(x,y) = \begin{cases} \dfrac{2xy}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}
+```
 
 El límite en el origen no existe: por $y = mx$ da $\dfrac{2m}{1+m^2}$. Ningún valor de $f(0,0)$ la hace continua.
 

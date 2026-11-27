@@ -173,7 +173,11 @@ $$w = x^a y^b \ \Rightarrow\ \varepsilon_{\text{rel}\thinspace w} = |a|\thinspac
 - De $\mathbb{R}$ en $\mathbb{R}$ son $T(x) = kx$: rectas por el origen.
 - De $\mathbb{R}^2$ en $\mathbb{R}$ son $T(x,y) = ax + by$: planos por el origen.
 - De $\mathbb{R}^n$ en $\mathbb{R}$ son $T(\vec x) = \sum a_ix_i$, con $a_i = T(\breve e_i)$. Son polinomios, así que son **continuas**.
-- Una T.L. queda definida por las imágenes de una base. Su **matriz asociada** (de $m\times n$) tiene por columnas las imágenes de los versores canónicos. Ejemplo: $T(x,y) = (2x,\ 3y,\ x - y)$ tiene $T(1,0) = (2,0,1)$, $T(0,1) = (0,3,-1)$ y matriz $\begin{pmatrix} 2 & 0 \cr 0 & 3 \cr 1 & -1 \end{pmatrix}$.
+- Una T.L. queda definida por las imágenes de una base. Su **matriz asociada** (de $m\times n$) tiene por columnas las imágenes de los versores canónicos. Ejemplo: $T(x,y) = (2x,\ 3y,\ x - y)$ tiene $T(1,0) = (2,0,1)$, $T(0,1) = (0,3,-1)$ y matriz
+
+  ```math
+  \begin{pmatrix} 2 & 0 \cr 0 & 3 \cr 1 & -1 \end{pmatrix}
+  ```
 
 **Diferencial en una variable.** Si $f$ es derivable en $x_0$, el cociente incremental es su límite más un infinitésimo:
 

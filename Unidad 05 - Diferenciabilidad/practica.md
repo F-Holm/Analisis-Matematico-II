@@ -8,7 +8,9 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 >
 > - Dada $f : \Re^n \to \Re^m \ /\ f(X) = (f_1(x), \cdots, f_m(x))$, cuando $f$ es derivable<sup>(\*)</sup> en $A$, queda definida la matriz jacobiana de $f$ en $A$ que denotamos como $Df(A)$:
 >
-> $$Df(A) = \begin{pmatrix} \frac{\partial f_1}{\partial x_1}(A) & \cdots & \frac{\partial f_1}{\partial x_n}(A) \cr \vdots & & \vdots \cr \frac{\partial f_m}{\partial x_1}(A) & \cdots & \frac{\partial f_m}{\partial x_n}(A) \end{pmatrix}.$$
+> ```math
+> Df(A) = \begin{pmatrix} \frac{\partial f_1}{\partial x_1}(A) & \cdots & \frac{\partial f_1}{\partial x_n}(A) \cr \vdots & & \vdots \cr \frac{\partial f_m}{\partial x_1}(A) & \cdots & \frac{\partial f_m}{\partial x_n}(A) \end{pmatrix}.
+> ```
 >
 > - Siendo $f$ un campo escalar derivable en $\bar A$, el vector cuyas componentes son los elementos de $Df(\bar A)$ se denomina gradiente de $f$ en $\bar A$ y lo denotamos $\nabla f(\bar A) \equiv \mathop{\mathrm{grad}} f(\bar A)$:
 >
@@ -27,7 +29,13 @@ Exprese $Df(X)$ y halle el conjunto $W$ tal que $Df$ sea continua en $W$.
 - a) $\vec f(t) = \left(t^3 - 2,\ \dfrac{t^2 - 1}{t + 1},\ \dfrac{\cos(t)}{2t - \pi}\right)$
 - b) $f(x,y) = \dfrac{xy}{x^2 + y^2}$
 - c) $\vec f(x,y,z) = (x^2 + y,\ z\ln(x^2 + z^2))$
-- d) $\vec f(\bar X) = \dfrac{k\thinspace\breve r}{r^2}$ con $\begin{cases} \bar r = \bar X = (x,y,z) \cr r = \Vert\bar r\Vert \end{cases}$, $k =$ cte.
+- d) $\vec f(\bar X) = \dfrac{k\thinspace\breve r}{r^2}$ con
+
+  ```math
+  \begin{cases} \bar r = \bar X = (x,y,z) \cr r = \Vert\bar r\Vert \end{cases}
+  ```
+
+  $k =$ cte.
 - e) $f(x,y) = \dfrac{xy^2}{x^2 + y^4}$ si $(x,y) \ne (0,0)$, $f(0,0) = 0$.
 - f) $f(x,y) = (x^2y^3,\ (y - x)^2)$
 
@@ -91,12 +99,42 @@ Son polinomios ⇒ $W = \Re^2$.
 
 **Respuesta:**
 
-- a) $D\vec f(t) = \begin{pmatrix} 3t^2 \cr 1 \cr -\dfrac{2\cos(t)}{(2t-\pi)^2} - \dfrac{\mathop{\mathrm{sen}}(t)}{2t - \pi} \end{pmatrix}$, $\ W = \lbrace t \in \Re / t \ne -1 \wedge t \ne \pi/2\rbrace$.
+- a)
+
+  ```math
+  D\vec f(t) = \begin{pmatrix} 3t^2 \cr 1 \cr -\dfrac{2\cos(t)}{(2t-\pi)^2} - \dfrac{\mathop{\mathrm{sen}}(t)}{2t - \pi} \end{pmatrix}
+  ```
+
+  $\ W = \lbrace t \in \Re / t \ne -1 \wedge t \ne \pi/2\rbrace$.
 - b) $Df(x,y) = \left(\dfrac{y^3 - x^2y}{(x^2+y^2)^2}\ \ \dfrac{x^3 - xy^2}{(x^2+y^2)^2}\right)$, $\ W = \Re^2 - \lbrace\bar 0\rbrace$.
-- c) $D\vec f(x,y,z) = \begin{pmatrix} 2x & 1 & 0 \cr \dfrac{2xz}{x^2+z^2} & 0 & \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2) \end{pmatrix}$, $\ W = \lbrace(x,y,z) \in \Re^3 / x^2 + z^2 \ne 0\rbrace$.
-- d) $D\vec f(x,y,z) = \begin{pmatrix} kr^{-3}(1 - 3x^2/r^2) & -3kxy/r^5 & -3kxz/r^5 \cr -3kxy/r^5 & kr^{-3}(1 - 3y^2/r^2) & -3kyz/r^5 \cr -3kxz/r^5 & -3kyz/r^5 & kr^{-3}(1 - 3z^2/r^2) \end{pmatrix}$, $\ W = \Re^3 - \lbrace\bar 0\rbrace$.
-- e) $Df(x,y) = \begin{cases} \left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) & \text{si } (x,y) \ne (0,0) \cr (0\ \ 0) & \text{si } (x,y) = (0,0) \end{cases}$, $\ W = \Re^2 - \lbrace\bar 0\rbrace$ (acercándose por rectas es sencillo probar que $f'_y$ no es continua en el origen).
-- f) $D\vec f(x,y) = \begin{pmatrix} 2xy^3 & 3x^2y^2 \cr 2(x - y) & 2(y - x) \end{pmatrix}$, $\ W = \Re^2$.
+- c)
+
+  ```math
+  D\vec f(x,y,z) = \begin{pmatrix} 2x & 1 & 0 \cr \dfrac{2xz}{x^2+z^2} & 0 & \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2) \end{pmatrix}
+  ```
+
+  $\ W = \lbrace(x,y,z) \in \Re^3 / x^2 + z^2 \ne 0\rbrace$.
+- d)
+
+  ```math
+  D\vec f(x,y,z) = \begin{pmatrix} kr^{-3}(1 - 3x^2/r^2) & -3kxy/r^5 & -3kxz/r^5 \cr -3kxy/r^5 & kr^{-3}(1 - 3y^2/r^2) & -3kyz/r^5 \cr -3kxz/r^5 & -3kyz/r^5 & kr^{-3}(1 - 3z^2/r^2) \end{pmatrix}
+  ```
+
+  $\ W = \Re^3 - \lbrace\bar 0\rbrace$.
+- e)
+
+  ```math
+  Df(x,y) = \begin{cases} \left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) & \text{si } (x,y) \ne (0,0) \cr (0\ \ 0) & \text{si } (x,y) = (0,0) \end{cases}
+  ```
+
+  $\ W = \Re^2 - \lbrace\bar 0\rbrace$ (acercándose por rectas es sencillo probar que $f'_y$ no es continua en el origen).
+- f)
+
+  ```math
+  D\vec f(x,y) = \begin{pmatrix} 2xy^3 & 3x^2y^2 \cr 2(x - y) & 2(y - x) \end{pmatrix}
+  ```
+
+  $\ W = \Re^2$.
 
 </details>
 
@@ -162,7 +200,13 @@ También se ve con el gradiente: $\nabla f(0,0) = (0, 0)$ (las direccionales seg
 
 </details>
 
-**Respuesta:** $f'(\bar 0, (u,v)) = \begin{cases} u^2/v & \text{si } v \ne 0 \cr 0 & \text{si } v = 0 \end{cases}$ con $u^2 + v^2 = 1$; no es continua en $\bar 0$ ⇒ no es diferenciable en $\bar 0$.
+**Respuesta:**
+
+```math
+f'(\bar 0, (u,v)) = \begin{cases} u^2/v & \text{si } v \ne 0 \cr 0 & \text{si } v = 0 \end{cases}
+```
+
+con $u^2 + v^2 = 1$; no es continua en $\bar 0$ ⇒ no es diferenciable en $\bar 0$.
 
 </details>
 
@@ -172,8 +216,20 @@ También se ve con el gradiente: $\nabla f(0,0) = (0, 0)$ (las direccionales seg
 
 En los siguientes casos analice la derivabilidad en distintas direcciones y la diferenciabilidad de la función en el origen de coordenadas.
 
-- a) $f(x,y) = \begin{cases} \dfrac{x^4}{x + y} & \text{si } x + y \ne 0 \cr 0 & \text{si } x + y = 0 \end{cases}$, observe que $f$ no es continua en $(0,0)$.
-- b) $f(x,y) = \begin{cases} \dfrac{x^2y}{x^2 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$. Verifique que en $(0,0)$ la función tiene dos direcciones de derivada direccional máxima y cuatro direcciones para las cuales la derivada resulta nula (cada dirección se especifica mediante el versor correspondiente).
+- a)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{x^4}{x + y} & \text{si } x + y \ne 0 \cr 0 & \text{si } x + y = 0 \end{cases}
+  ```
+
+  observe que $f$ no es continua en $(0,0)$.
+- b)
+
+  ```math
+  f(x,y) = \begin{cases} \dfrac{x^2y}{x^2 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+  ```
+
+  . Verifique que en $(0,0)$ la función tiene dos direcciones de derivada direccional máxima y cuatro direcciones para las cuales la derivada resulta nula (cada dirección se especifica mediante el versor correspondiente).
 
 <details>
 <summary><b>Solución</b></summary>
@@ -429,7 +485,9 @@ $$\bar X'_u = \left(1,\ -\frac{v^2}{u^2},\ \frac1v\right) \to (1,\ -1,\ \tfrac12
 
 **Paso 3 — Vector normal** $\vec n = \bar X'_u \times \bar X'_v$:
 
-$$\vec n = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 1 & -1 & \tfrac12 \cr -4 & 2 & -\tfrac12 \end{vmatrix} = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)$$
+```math
+\vec n = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 1 & -1 & \tfrac12 \cr -4 & 2 & -\tfrac12 \end{vmatrix} = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)
+```
 
 Es $\ne \vec 0$ y las derivadas son continuas cerca de $(2,2)$ ⇒ **$\bar A$ es regular**. Multiplicando por $-2$ se obtiene un normal más cómodo: $(1, 3, 4)$.
 
@@ -444,7 +502,11 @@ $$1(x + 2) + 3(y - 2) + 4(z - 1) = 0 \ \Rightarrow\ x + 3y + 4z = 8$$
 
 </details>
 
-**Respuesta:** Plano tangente: $x + 3y + 4z = 8$. Recta normal: $r_0 = \begin{cases} y - 3x = 8 \cr z - 4x = 9 \end{cases}$.
+**Respuesta:** Plano tangente: $x + 3y + 4z = 8$. Recta normal:
+
+```math
+r_0 = \begin{cases} y - 3x = 8 \cr z - 4x = 9 \end{cases}
+```
 
 </details>
 
@@ -468,7 +530,9 @@ La tercera componente es $-1 \ne 0$ ⇒ $\nabla F \ne \vec 0$ en todo punto, y $
 
 **Plano horizontal.** La normal tiene que ser paralela a $\breve k$, o sea $z'_x = z'_y = 0$:
 
-$$\begin{cases} 2x - y^3 + 1 = 0 \cr -3xy^2 = 0 \end{cases}$$
+```math
+\begin{cases} 2x - y^3 + 1 = 0 \cr -3xy^2 = 0 \end{cases}
+```
 
 De la segunda, $x = 0$ o $y = 0$:
 
@@ -658,7 +722,9 @@ Sea $f \in C^1$, si $f'(\bar A,(3,4)) = 4$ y $f'(\bar A,(2,7)) = -6$.
 
 **Paso 1 — Planteo.** Como $f \in C^1$, es diferenciable y $f'(\bar A, \vec r) = \nabla f(\bar A)\cdot\vec r$ para **cualquier** vector $\vec r$. Llamamos $\nabla f(\bar A) = (a, b)$:
 
-$$\begin{cases} 3a + 4b = 4 \cr 2a + 7b = -6 \end{cases}$$
+```math
+\begin{cases} 3a + 4b = 4 \cr 2a + 7b = -6 \end{cases}
+```
 
 **Paso 2 — Resolver.** Multiplicamos la primera por 2 y la segunda por 3, y restamos:
 
@@ -966,7 +1032,9 @@ Además, sobre $x = y^{3/2}$ con $y \ge 0$ el límite da $1/3$. En ningún caso 
 
 **Respuesta:** Verifique que la $f$ propuesta cumple con la definición de diferenciabilidad en $(0,0)$. Por otra parte,
 
-$$f'_x(x,y) = \begin{cases} \dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}$$
+```math
+f'_x(x,y) = \begin{cases} \dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
+```
 
 con lo cual $f'_ x$ no es continua en $(0,0)$. Esto puede demostrarse analizando límites por curvas: por ejemplo, acercándose por $x = y^2$, $\lim\limits_{y\to0} f'_ x(y^2, y) = \infty$. También puede analizarse por $x = y^{3/2}$ con $y \ge 0$, que resulta $\lim\limits_{y\to0^+} f'_ x(y^{3/2}, y) = 1/3$.
 
