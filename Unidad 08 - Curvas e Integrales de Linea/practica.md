@@ -352,7 +352,7 @@ Es constante: igual en todos los puntos.
 - $\bar g' = (2, 1, 3t^2) \to (2, 1, 12)$.
 - $\bar g'' = (0, 0, 6t) \to (0, 0, 12)$.
 
-$$\bar g'\times\bar g'' = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 2\vphantom{2 1 12} \cr 0\vphantom{0 0 12}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{2 1 12} \cr 0\vphantom{0 0 12}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr 12\vphantom{2 1 12} \cr 12\vphantom{0 0 12}}\right| = (12,\ -24,\ 0)$$
+$$\bar g'\times\bar g'' = \left|\matrix{\breve\imath \cr 2 \cr 0}\quad \matrix{\breve\jmath \cr 1 \cr 0}\quad \matrix{\breve k \cr 12 \cr 12}\right| = (12,\ -24,\ 0)$$
 
 *Curvatura:* $\lVert\bar g'\rVert = \sqrt{149}$ y $\lVert\bar g'\times\bar g''\rVert = \sqrt{720} = 12\sqrt5$ ⇒ $cf = \dfrac{12\sqrt5}{149^{3/2}}$ y $\rho = \dfrac{1}{cf} = \dfrac{149^{3/2}}{12\sqrt5}$.
 

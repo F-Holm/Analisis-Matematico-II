@@ -179,7 +179,7 @@ Calcule la masa de la chapa $D: |x| + |y| \le 1$ si su densidad es $\delta(x,y) 
 
 **Paso 2 — Jacobiano.**
 
-$$\left|\frac{\partial(u,v)}{\partial(x,y)}\right| = \left|\left|\matrix{1\vphantom{1 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{1 1} \cr -1\vphantom{1 -1}}\right|\right| = 2 \Rightarrow dx\thinspace dy = \tfrac12\thinspace du\thinspace dv$$
+$$\left|\frac{\partial(u,v)}{\partial(x,y)}\right| = \left|\left|\matrix{1 \cr 1}\quad \matrix{1 \cr -1}\right|\right| = 2 \Rightarrow dx\thinspace dy = \tfrac12\thinspace du\thinspace dv$$
 
 **Paso 3 — Integral.**
 

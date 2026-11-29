@@ -152,7 +152,7 @@ Calcule el área de la región del primer cuadrante limitada por las curvas $xy 
 
 **Paso 2 — Jacobiano.**
 
-$$\frac{\partial(u,v)}{\partial(x,y)} = \left|\matrix{y\vphantom{y x} \cr -\frac{y}{x^2}\vphantom{-\frac{y}{x^2} \frac1x}}\quad \matrix{x\vphantom{y x} \cr \frac1x\vphantom{-\frac{y}{x^2} \frac1x}}\right| = \frac{y}{x} + \frac{y}{x} = 2v \Rightarrow \left|\frac{\partial(x,y)}{\partial(u,v)}\right| = \frac{1}{2v}$$
+$$\frac{\partial(u,v)}{\partial(x,y)} = \left|\matrix{y \cr -\frac{y}{x^2}}\quad \matrix{x \cr \frac1x}\right| = \frac{y}{x} + \frac{y}{x} = 2v \Rightarrow \left|\frac{\partial(x,y)}{\partial(u,v)}\right| = \frac{1}{2v}$$
 
 **Paso 3 — Integral.**
 

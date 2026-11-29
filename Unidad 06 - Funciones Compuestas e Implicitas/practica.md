@@ -27,33 +27,33 @@ Dadas $f$ y $g$, analice en cada caso si quedan definidas $f\circ g$ y $g\circ f
 
 *Jacobianas genéricas:*
 
-$$D\vec f(x,y) = \left(\matrix{y\vphantom{y x} \cr 1\vphantom{1 -1}}\quad \matrix{x\vphantom{y x} \cr -1\vphantom{1 -1}}\right), \qquad D\vec g(u,v) = \left(\matrix{2u\vphantom{2u 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2u 0} \cr 1\vphantom{-1 1}}\right)$$
+$$D\vec f(x,y) = \left(\matrix{y \cr 1}\quad \matrix{x \cr -1}\right), \qquad D\vec g(u,v) = \left(\matrix{2u \cr -1}\quad \matrix{0 \cr 1}\right)$$
 
 *Composición* $f\circ g$ en $(1,1)$:
 
 - $\vec g(1,1) = (1, 0)$.
 -
 
-  $$D\vec f(1,0) = \left(\matrix{0\vphantom{0 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{0 1} \cr -1\vphantom{1 -1}}\right)$$
+  $$D\vec f(1,0) = \left(\matrix{0 \cr 1}\quad \matrix{1 \cr -1}\right)$$
 
   y
 
-  $$D\vec g(1,1) = \left(\matrix{2\vphantom{2 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2 0} \cr 1\vphantom{-1 1}}\right)$$
+  $$D\vec g(1,1) = \left(\matrix{2 \cr -1}\quad \matrix{0 \cr 1}\right)$$
 
-$$D(\vec f\circ\vec g)(1,1) = \left(\matrix{0\cdot2 + 1\cdot(-1)\vphantom{0\cdot2 + 1\cdot(-1) 0\cdot0 + 1\cdot1} \cr 1\cdot2 + (-1)(-1)\vphantom{1\cdot2 + (-1)(-1) 1\cdot0 + (-1)\cdot1}}\quad \matrix{0\cdot0 + 1\cdot1\vphantom{0\cdot2 + 1\cdot(-1) 0\cdot0 + 1\cdot1} \cr 1\cdot0 + (-1)\cdot1\vphantom{1\cdot2 + (-1)(-1) 1\cdot0 + (-1)\cdot1}}\right) = \left(\matrix{-1\vphantom{-1 1} \cr 3\vphantom{3 -1}}\quad \matrix{1\vphantom{-1 1} \cr -1\vphantom{3 -1}}\right)$$
+$$D(\vec f\circ\vec g)(1,1) = \left(\matrix{0\cdot2 + 1\cdot(-1) \cr 1\cdot2 + (-1)(-1)}\quad \matrix{0\cdot0 + 1\cdot1 \cr 1\cdot0 + (-1)\cdot1}\right) = \left(\matrix{-1 \cr 3}\quad \matrix{1 \cr -1}\right)$$
 
 *Composición* $g\circ f$ en $(1,1)$:
 
 - $\vec f(1,1) = (1, 0)$.
 -
 
-  $$D\vec g(1,0) = \left(\matrix{2\vphantom{2 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2 0} \cr 1\vphantom{-1 1}}\right)$$
+  $$D\vec g(1,0) = \left(\matrix{2 \cr -1}\quad \matrix{0 \cr 1}\right)$$
 
   y
 
-  $$D\vec f(1,1) = \left(\matrix{1\vphantom{1 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{1 1} \cr -1\vphantom{1 -1}}\right)$$
+  $$D\vec f(1,1) = \left(\matrix{1 \cr 1}\quad \matrix{1 \cr -1}\right)$$
 
-$$D(\vec g\circ\vec f)(1,1) = \left(\matrix{2\vphantom{2 2} \cr -1 + 1\vphantom{-1 + 1 -1 - 1}}\quad \matrix{2\vphantom{2 2} \cr -1 - 1\vphantom{-1 + 1 -1 - 1}}\right) = \left(\matrix{2\vphantom{2 2} \cr 0\vphantom{0 -2}}\quad \matrix{2\vphantom{2 2} \cr -2\vphantom{0 -2}}\right)$$
+$$D(\vec g\circ\vec f)(1,1) = \left(\matrix{2 \cr -1 + 1}\quad \matrix{2 \cr -1 - 1}\right) = \left(\matrix{2 \cr 0}\quad \matrix{2 \cr -2}\right)$$
 
 **b)** $f: \Re^2\to\Re$ (dominio $y \ge 0$) y $\vec g: \Re\to\Re^2$.
 
@@ -70,7 +70,7 @@ $$(f\circ g)'(u) = \sqrt{2-u} - \frac{u}{2\sqrt{2-u}} \ \Rightarrow\ (f\circ g)'
   (constante).
 - $Df(1,1) = \left(\sqrt y,\ \dfrac{x}{2\sqrt y}\right)\Big|_{(1,1)} = \left(1,\ \tfrac12\right)$.
 
-$$D(\vec g\circ f)(1,1) = \left(\matrix{1 \cr -1}\right)\left(1\ \ \tfrac12\right) = \left(\matrix{1\vphantom{1 \tfrac12} \cr -1\vphantom{-1 -\tfrac12}}\quad \matrix{\tfrac12\vphantom{1 \tfrac12} \cr -\tfrac12\vphantom{-1 -\tfrac12}}\right)$$
+$$D(\vec g\circ f)(1,1) = \left(\matrix{1 \cr -1}\right)\left(1\ \ \tfrac12\right) = \left(\matrix{1 \cr -1}\quad \matrix{\tfrac12 \cr -\tfrac12}\right)$$
 
 **c)**
 
@@ -84,33 +84,33 @@ $$D(\vec g\circ f)(1,1) = \left(\matrix{1 \cr -1}\right)\left(1\ \ \tfrac12\righ
 - $\vec g(0,1,1) = (-1,\ 1\cdot\sqrt1) = (-1, 1)$.
 -
 
-  $$D\vec f(x,y) = \left(\matrix{y^2\vphantom{y^2 2xy} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{2xy\vphantom{y^2 2xy} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
+  $$D\vec f(x,y) = \left(\matrix{y^2 \cr -1 \cr 1}\quad \matrix{2xy \cr 1 \cr 0}\right)$$
 
   que en $(-1,1)$ es
 
-  $$\left(\matrix{1\vphantom{1 -2} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{-2\vphantom{1 -2} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
+  $$\left(\matrix{1 \cr -1 \cr 1}\quad \matrix{-2 \cr 1 \cr 0}\right)$$
 -
 
-  $$D\vec g(u,v,w) = \left(\matrix{1\vphantom{1 -1 0} \cr \frac{-w}{2\sqrt{1-u}}\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\quad \matrix{0\vphantom{1 -1 0} \cr \sqrt{1-u}\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\right)$$
+  $$D\vec g(u,v,w) = \left(\matrix{1 \cr \frac{-w}{2\sqrt{1-u}}}\quad \matrix{-1 \cr 0}\quad \matrix{0 \cr \sqrt{1-u}}\right)$$
 
   que en $(0,1,1)$ es
 
-  $$\left(\matrix{1\vphantom{1 -1 0} \cr -\frac12\vphantom{-\frac12 0 1}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{-\frac12 0 1}}\quad \matrix{0\vphantom{1 -1 0} \cr 1\vphantom{-\frac12 0 1}}\right)$$
+  $$\left(\matrix{1 \cr -\frac12}\quad \matrix{-1 \cr 0}\quad \matrix{0 \cr 1}\right)$$
 
-$$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{1 + 1\vphantom{1 + 1 -1 -2} \cr -1 - \frac12\vphantom{-1 - \frac12 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{1 + 1 -1 -2} \cr 1\vphantom{-1 - \frac12 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{1 + 1 -1 -2} \cr 1\vphantom{-1 - \frac12 1 1} \cr 0\vphantom{1 -1 0}}\right) = \left(\matrix{2\vphantom{2 -1 -2} \cr -\frac32\vphantom{-\frac32 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{2 -1 -2} \cr 1\vphantom{-\frac32 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{2 -1 -2} \cr 1\vphantom{-\frac32 1 1} \cr 0\vphantom{1 -1 0}}\right)$$
+$$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{1 + 1 \cr -1 - \frac12 \cr 1}\quad \matrix{-1 \cr 1 \cr -1}\quad \matrix{-2 \cr 1 \cr 0}\right) = \left(\matrix{2 \cr -\frac32 \cr 1}\quad \matrix{-1 \cr 1 \cr -1}\quad \matrix{-2 \cr 1 \cr 0}\right)$$
 
 *Composición* $g\circ f$: $\vec g(xy^2,\ y - x,\ x) = (xy^2 - y + x,\ x\sqrt{1 - xy^2})$, con dominio $xy^2 \le 1$. Calculamos en $(0,1)$:
 
 - $\vec f(0,1) = (0, 1, 0)$.
 -
 
-  $$D\vec g(0,1,0) = \left(\matrix{1\vphantom{1 -1 0} \cr 0\vphantom{0 0 1}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{0 0 1}}\quad \matrix{0\vphantom{1 -1 0} \cr 1\vphantom{0 0 1}}\right)$$
+  $$D\vec g(0,1,0) = \left(\matrix{1 \cr 0}\quad \matrix{-1 \cr 0}\quad \matrix{0 \cr 1}\right)$$
 
   y
 
-  $$D\vec f(0,1) = \left(\matrix{1\vphantom{1 0} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{0\vphantom{1 0} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
+  $$D\vec f(0,1) = \left(\matrix{1 \cr -1 \cr 1}\quad \matrix{0 \cr 1 \cr 0}\right)$$
 
-$$D(\vec g\circ\vec f)(0,1) = \left(\matrix{1 + 1\vphantom{1 + 1 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{1 + 1 -1} \cr 0\vphantom{1 0}}\right) = \left(\matrix{2\vphantom{2 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{2 -1} \cr 0\vphantom{1 0}}\right)$$
+$$D(\vec g\circ\vec f)(0,1) = \left(\matrix{1 + 1 \cr 1}\quad \matrix{-1 \cr 0}\right) = \left(\matrix{2 \cr 1}\quad \matrix{-1 \cr 0}\right)$$
 
 </details>
 
@@ -118,18 +118,18 @@ $$D(\vec g\circ\vec f)(0,1) = \left(\matrix{1 + 1\vphantom{1 + 1 -1} \cr 1\vphan
 
 - a) Ambas quedan definidas con dominio $\Re^2$.
 
-  $$D(\vec f\circ\vec g)(1,1) = \left(\matrix{-1\vphantom{-1 1} \cr 3\vphantom{3 -1}}\quad \matrix{1\vphantom{-1 1} \cr -1\vphantom{3 -1}}\right)$$
+  $$D(\vec f\circ\vec g)(1,1) = \left(\matrix{-1 \cr 3}\quad \matrix{1 \cr -1}\right)$$
 
-  $$\ D(\vec g\circ\vec f)(1,1) = \left(\matrix{2\vphantom{2 2} \cr 0\vphantom{0 -2}}\quad \matrix{2\vphantom{2 2} \cr -2\vphantom{0 -2}}\right)$$
+  $$\ D(\vec g\circ\vec f)(1,1) = \left(\matrix{2 \cr 0}\quad \matrix{2 \cr -2}\right)$$
 - b) Dominio de $f\circ g = \lbrace u \in \Re / u \le 2\rbrace$; dominio de $g\circ f = \lbrace(x,y) \in \Re^2 / y \ge 0\rbrace$. $D(f\circ g)(1) = (0.5)$;
 
-  $$\ D(g\circ f)(1,1) = \left(\matrix{1\vphantom{1 1/2} \cr -1\vphantom{-1 -1/2}}\quad \matrix{1/2\vphantom{1 1/2} \cr -1/2\vphantom{-1 -1/2}}\right)$$
+  $$\ D(g\circ f)(1,1) = \left(\matrix{1 \cr -1}\quad \matrix{1/2 \cr -1/2}\right)$$
 - c) Ninguna queda definida; tampoco sus matrices jacobianas.
 - d) Dominio de $\vec f\circ\vec g = \lbrace(u,v,w) \in \Re^3 / u \le 1\rbrace$; dominio de $\vec g\circ\vec f = \lbrace(x,y) \in \Re^2 / xy^2 \le 1\rbrace$.
 
-  $$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{2\vphantom{2 -1 -2} \cr -3/2\vphantom{-3/2 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{2 -1 -2} \cr 1\vphantom{-3/2 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{2 -1 -2} \cr 1\vphantom{-3/2 1 1} \cr 0\vphantom{1 -1 0}}\right)$$
+  $$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{2 \cr -3/2 \cr 1}\quad \matrix{-1 \cr 1 \cr -1}\quad \matrix{-2 \cr 1 \cr 0}\right)$$
 
-  $$\ D(\vec g\circ\vec f)(0,1) = \left(\matrix{2\vphantom{2 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{2 -1} \cr 0\vphantom{1 0}}\right)$$
+  $$\ D(\vec g\circ\vec f)(0,1) = \left(\matrix{2 \cr 1}\quad \matrix{-1 \cr 0}\right)$$
 
 </details>
 
@@ -688,7 +688,7 @@ Siendo $C$ la curva intersección de las superficies: $x^2 - y^2 = 12$ y $z = x 
 
 **Paso 3 — Dirección tangente.**
 
-$$\bar d = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 8\vphantom{8 -4 0} \cr 1\vphantom{1 4 -1}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr -4\vphantom{8 -4 0} \cr 4\vphantom{1 4 -1}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr 0\vphantom{8 -4 0} \cr -1\vphantom{1 4 -1}}\right| = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)$$
+$$\bar d = \left|\matrix{\breve\imath \cr 8 \cr 1}\quad \matrix{\breve\jmath \cr -4 \cr 4}\quad \matrix{\breve k \cr 0 \cr -1}\right| = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)$$
 
 **Paso 4 — Recta tangente.** $\vec X = (4 + t,\ 2 + 2t,\ 8 + 9t)$.
 
@@ -1114,12 +1114,12 @@ Proponga dos funciones discontinuas (no son continuas en todo punto) cuya compos
 
 -
 
-  $$g(x) = \left\lbrace\matrix{1\vphantom{1 x \ge 0} \cr -1\vphantom{-1 x < 0}}\quad \matrix{x \ge 0\vphantom{1 x \ge 0} \cr x < 0\vphantom{-1 x < 0}}\right.$$
+  $$g(x) = \left\lbrace\matrix{1 \cr -1}\quad \matrix{x \ge 0 \cr x \lt 0}\right.$$
 
   discontinua en 0.
 -
 
-  $$f(u) = \left\lbrace\matrix{0\vphantom{0 u = \pm1} \cr 1\vphantom{1 u \ne \pm1}}\quad \matrix{u = \pm1\vphantom{0 u = \pm1} \cr u \ne \pm1\vphantom{1 u \ne \pm1}}\right.$$
+  $$f(u) = \left\lbrace\matrix{0 \cr 1}\quad \matrix{u = \pm1 \cr u \ne \pm1}\right.$$
 
   discontinua en $\pm1$.
 

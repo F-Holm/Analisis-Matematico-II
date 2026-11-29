@@ -354,7 +354,7 @@ Represente geométricamente los conjuntos de nivel de los siguientes campos esca
 - f) $f(x, y) = x / (x^2 + y^2)$.
 - g)
 
-  $$f(x, y, z) = \left\lbrace\matrix{\dfrac{|z|}{x^2 + y^2}\vphantom{\dfrac{|z|}{x^2 + y^2} \text{si } (x, y, z) \neq (0, 0, z)} \cr 0\vphantom{0 \text{si } (x, y, z) = (0, 0, 0)}}\quad \matrix{\text{si } (x, y, z) \neq (0, 0, z)\vphantom{\dfrac{|z|}{x^2 + y^2} \text{si } (x, y, z) \neq (0, 0, z)} \cr \text{si } (x, y, z) = (0, 0, 0)\vphantom{0 \text{si } (x, y, z) = (0, 0, 0)}}\right.$$
+  $$f(x, y, z) = \left\lbrace\matrix{\dfrac{|z|}{x^2 + y^2} \cr 0}\quad \matrix{\text{si } (x, y, z) \neq (0, 0, z) \cr \text{si } (x, y, z) = (0, 0, 0)}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>

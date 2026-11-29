@@ -136,7 +136,7 @@ Calcule las siguientes integrales en ambos órdenes de integración y verifique 
 - c) $\displaystyle\iint_D |x|\thinspace dx\thinspace dy$, $D = [-1,1]\times[-1,1]$.
 - d) $\displaystyle\iint_D f(x,y)\thinspace dx\thinspace dy$, $D$ definido por: $x^2 - 1 \le y \le 1 - x^2$,
 
-  $$f(x,y) = \left\lbrace\matrix{xy\vphantom{xy \text{si } x \ge 0} \cr -2x\vphantom{-2x \text{si } x < 0}}\quad \matrix{\text{si } x \ge 0\vphantom{xy \text{si } x \ge 0} \cr \text{si } x < 0\vphantom{-2x \text{si } x < 0}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{xy \cr -2x}\quad \matrix{\text{si } x \ge 0 \cr \text{si } x \lt 0}\right.$$
 - e) $\displaystyle\int_ 0^1dx\int_ 0^x(x + y)\thinspace dy + \int_ 1^4dx\int_ 0^1(x + y)\thinspace dy$.
 - f) $\displaystyle\iint_D e^{-x}\thinspace dx\thinspace dy$, $D$ definido por: $e^x \le y \le e^{2x} \ \wedge\ 0 \le x \le \ln2$.
 
@@ -370,7 +370,7 @@ Resuelva los siguientes ejercicios usando el cambio de coordenadas indicado.
 
 *Jacobiano:* $x = v$, $y = u - v$ ⇒
 
-$$\dfrac{\partial(x,y)}{\partial(u,v)} = \left|\matrix{0\vphantom{0 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{0 1} \cr -1\vphantom{1 -1}}\right| = -1$$
+$$\dfrac{\partial(x,y)}{\partial(u,v)} = \left|\matrix{0 \cr 1}\quad \matrix{1 \cr -1}\right| = -1$$
 
 ⇒ $|J| = 1$.
 
@@ -386,7 +386,7 @@ $$\int_ {-2}^2du\int_ {(u-2)/2}^{2}\frac{dv}{6 - u} = \int_ {-2}^2\frac{2 - \fra
 
 **b)** *Jacobiano:*
 
-$$\left|\frac{\partial(x,y)}{\partial(\rho,\varphi)}\right| = \left|\left|\matrix{a\cos\varphi\vphantom{a\cos\varphi -a\rho\mathop{\mathrm{sen}}\varphi} \cr b\mathop{\mathrm{sen}}\varphi\vphantom{b\mathop{\mathrm{sen}}\varphi b\rho\cos\varphi}}\quad \matrix{-a\rho\mathop{\mathrm{sen}}\varphi\vphantom{a\cos\varphi -a\rho\mathop{\mathrm{sen}}\varphi} \cr b\rho\cos\varphi\vphantom{b\mathop{\mathrm{sen}}\varphi b\rho\cos\varphi}}\right|\right| = ab\thinspace\rho$$
+$$\left|\frac{\partial(x,y)}{\partial(\rho,\varphi)}\right| = \left|\left|\matrix{a\cos\varphi \cr b\mathop{\mathrm{sen}}\varphi}\quad \matrix{-a\rho\mathop{\mathrm{sen}}\varphi \cr b\rho\cos\varphi}\right|\right| = ab\thinspace\rho$$
 
 *Región:* $\frac{x^2}{a^2} + \frac{y^2}{b^2} = \rho^2$ ⇒ $1 \le \rho \le 2$, con $\varphi\in[0,2\pi]$.
 
@@ -402,7 +402,7 @@ Es el área de la elipse grande, $4\pi ab$, menos la de la chica, $\pi ab$.
 
 *Jacobiano:* $x = \frac{u+v}{2}$, $y = \frac{v-u}{2}$ ⇒
 
-$$|J| = \left|\left|\matrix{\frac12\vphantom{\frac12 \frac12} \cr -\frac12\vphantom{-\frac12 \frac12}}\quad \matrix{\frac12\vphantom{\frac12 \frac12} \cr \frac12\vphantom{-\frac12 \frac12}}\right|\right| = \frac12$$
+$$|J| = \left|\left|\matrix{\frac12 \cr -\frac12}\quad \matrix{\frac12 \cr \frac12}\right|\right| = \frac12$$
 
 $$\int_ {-4}^4\negthinspace\int_ {-4}^4u^4\cdot\frac12\thinspace du\thinspace dv = \frac12\cdot8\cdot\frac{2\cdot4^5}{5} = \frac{8192}{5} = 1638{,}4$$
 
@@ -412,7 +412,7 @@ $$\int_ {-4}^4\negthinspace\int_ {-4}^4u^4\cdot\frac12\thinspace du\thinspace dv
 
 *Jacobiano:* $x = u + v$, $y = u - v$ ⇒
 
-$$|J| = \left|\left|\matrix{1\vphantom{1 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{1 1} \cr -1\vphantom{1 -1}}\right|\right| = 2$$
+$$|J| = \left|\left|\matrix{1 \cr 1}\quad \matrix{1 \cr -1}\right|\right| = 2$$
 
 *Integrando:* $x + y = 2u$ ⇒ $(2u - 2)^2 = 4(u - 1)^2$.
 
