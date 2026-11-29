@@ -29,18 +29,18 @@
 
 ## Qué suele tomar
 
-Recuento sobre los 14 parciales y recuperatorios de esta carpeta.
+Recuento sobre los 15 parciales y recuperatorios de esta carpeta.
 
 | Ejercicio | Frecuencia | Tipos |
 |---|---|---|
-| Área, masa o flujo de una superficie | 13 de 14 | 14 a 18 |
-| Volumen o masa de un sólido | 10 de 14 | 9 a 13 |
-| Integral de línea o campo conservativo | 9 de 14 | 1 a 5 |
-| Green | unos 9 de 14 | 19 a 23 |
-| Gauss, a menudo junto con un volumen | unos 9 de 14 | 27 a 29 |
-| Stokes | unos 9 de 14 | 30 a 32 |
-| EDO, casi siempre dentro de otro ejercicio o en un teórico | 10 de 14 | 22, 29, 33 a 37 |
-| Teórico de conservativos o potencial | 7 de los 12 con teóricos | 3, 24, 38 |
+| Área, masa o flujo de una superficie | 14 de 15 | 14 a 18 |
+| Volumen o masa de un sólido | 11 de 15 | 9 a 13 |
+| Integral de línea o campo conservativo | 10 de 15 | 1 a 5 |
+| Green | unos 9 de 15 | 19 a 23 |
+| Gauss, a menudo junto con un volumen | unos 9 de 15 | 27 a 29 |
+| Stokes | unos 10 de 15 | 30 a 32 |
+| EDO, casi siempre dentro de otro ejercicio o en un teórico | 11 de 15 | 22, 29, 33 a 37 |
+| Teórico de conservativos o potencial | 8 de los 13 con teóricos | 3, 24, 38 |
 
 ## Parciales reales
 
@@ -56,6 +56,7 @@ Recuento sobre los 14 parciales y recuperatorios de esta carpeta.
 | [2.º Parcial (15/11/2022) — tema 1](segundo-parcial-2022-11-15.md) | área de paraboloide, Green en triángulo, potencial, Gauss en sector de cono, polares, EDO desde soluciones |
 | [Recuperatorio (01/12/2023)](recuperatorio-segundo-parcial-2023-12-01.md) | trabajo sobre media elipse, flujo por paraboloide, EDO de 3.er orden, volumen con parámetro, Green y área, potencial |
 | [2.º Parcial (19/11/2024) — cuatro temas](segundo-parcial-2024-11-19.md) | Green, EDO, Stokes, áreas, trabajo, volúmenes, flujo, campos conservativos |
+| [2.º Parcial (17/11/2026) — temas 1 y 2](segundo-parcial-2026-11-17.md) | campo singular conservativo (V/F), cilíndricas, masa entre esfera y paraboloide, área de paraboloide, Stokes en esfera y cono, EDO para que el campo sea conservativo |
 | [2.º Parcial sin fecha — A](segundo-parcial-sin-fecha-a.md) | flujo por cilindro parabólico, masa, potencial en el espacio, Green en sector de corona, flujo del rotor, gradiente |
 | [2.º Parcial sin fecha — B](segundo-parcial-sin-fecha-b.md) | Stokes en cuarto de cilindro, Gauss, área encerrada por una línea de campo, área de un plano |
 | [2.º Parcial sin fecha — C](segundo-parcial-sin-fecha-c.md) | Gauss, Stokes en elipsoide y plano, trabajo sobre línea de campo, área de un dominio, Green y área, potencial |
