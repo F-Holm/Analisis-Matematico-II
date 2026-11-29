@@ -53,6 +53,7 @@ Material general: [resumen de UTNianos](UTNianos/Resumen%20AM2.pdf), [respuestas
 | [2.º Parcial (15/11/2022) — tema 1](Segundo%20Parcial/segundo-parcial-2022-11-15.md) | área de paraboloide, Green en triángulo, potencial, Gauss en sector de cono, polares, EDO desde soluciones |
 | [Recuperatorio (01/12/2023)](Segundo%20Parcial/recuperatorio-segundo-parcial-2023-12-01.md) | trabajo sobre media elipse, flujo por paraboloide, EDO de 3.er orden, volumen con parámetro, Green y área, potencial |
 | [2.º Parcial (19/11/2024) — cuatro temas](Segundo%20Parcial/segundo-parcial-2024-11-19.md) | Green, EDO, Stokes, áreas, trabajo, volúmenes, flujo, campos conservativos |
+| [2.º Parcial (17/11/2026) — temas 1 y 2](Segundo%20Parcial/segundo-parcial-2026-11-17.md) | campo singular conservativo (V/F), cilíndricas, masa entre esfera y paraboloide, área de paraboloide, Stokes en esfera y cono, EDO para que el campo sea conservativo |
 | [2.º Parcial sin fecha — A](Segundo%20Parcial/segundo-parcial-sin-fecha-a.md) | flujo por cilindro parabólico, masa, potencial en el espacio, Green en sector de corona, flujo del rotor, gradiente |
 | [2.º Parcial sin fecha — B](Segundo%20Parcial/segundo-parcial-sin-fecha-b.md) | Stokes en cuarto de cilindro, Gauss, área encerrada por una línea de campo, área de un plano |
 | [2.º Parcial sin fecha — C](Segundo%20Parcial/segundo-parcial-sin-fecha-c.md) | Gauss, Stokes en elipsoide y plano, trabajo sobre línea de campo, área de un dominio, Green y área, potencial |
