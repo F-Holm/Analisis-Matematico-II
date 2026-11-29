@@ -9,7 +9,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 > - Trabajando con funciones de varias variables:
 >   - $f'(\bar A, \bar r) \equiv \dfrac{\partial f}{\partial \bar r}(\bar A)$ simbolizan la derivada de $f$ respecto de $\bar r$ en el punto $\bar A$.
 >   - Siendo $\bar r \ne \bar 0$, su dirección viene dada por $\breve r = \bar r/\Vert\bar r\Vert$; las componentes de $\breve r$ son los cosenos directores de la dirección. La derivada de $f$ respecto $\breve r$ (vector unitario o versor) también se denomina "derivada direccional" o derivada en la dirección de $\bar r$.
->   - Las derivadas parciales son derivadas direccionales en la dirección de los versores canónicos; es decir, $f'(\bar A, \breve e_k) \equiv f'_{x_k}(\bar A) \equiv \dfrac{\partial f}{\partial x_k}(\bar A)$ donde $\breve e_k = (0, \cdots, 0, 1, 0, \cdots, 0)$ (con el 1 en la posición $k$) es el $k$-ésimo versor canónico.
+>   - Las derivadas parciales son derivadas direccionales en la dirección de los versores canónicos; es decir, $f'(\bar A, \breve e_ k) \equiv f'_ {x_ k}(\bar A) \equiv \dfrac{\partial f}{\partial x_ k}(\bar A)$ donde $\breve e_ k = (0, \cdots, 0, 1, 0, \cdots, 0)$ (con el 1 en la posición $k$) es el $k$-ésimo versor canónico.
 > - Una derivada queda definida cuando el límite correspondiente existe y tiene norma finita, entendiéndose que:
 >   - para funciones de una variable la derivada $f'(a)$ se estudia suponiendo que $a$ es interior al dominio de $f$.<sup>(\*)</sup>
 >   - en el caso de funciones de varias variables, $f'(\bar A, \bar r)$ se estudia suponiendo que $f$ está definida en un entorno de $\bar A$ sobre la recta que pasa por dicho punto con dirección $\breve r$; es decir, no es necesario que $\bar A$ sea interior al dominio de la función.
@@ -20,15 +20,15 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 ### 01) Recta tangente y plano normal a una curva intersección
 
-Definida la curva $C$ como intersección de dos superficies $S_1$ y $S_2$ ($C = S_1 \cap S_2$):
+Definida la curva $C$ como intersección de dos superficies $S_ 1$ y $S_ 2$ ($C = S_ 1 \cap S_ 2$):
 
 * parametrícela convenientemente y halle una ecuación para la recta tangente a $C$ en $\bar A$,
 * halle una ecuación cartesiana y una ecuación vectorial para el plano normal a $C$ en $\bar A$,
 * analice si $C$ es una curva plana o alabeada.
 
-- a) $S_1:\ y = x^2 \qquad S_2:\ y + z = 5 \qquad \bar A = (2,4,1)$.
-- b) $S_1:\ z = x^2 - y^2 \qquad S_2:\ z = x + y \qquad \bar A = (2,1,3)$.
-- c) $S_1:\ x^2 + y^2 + z^2 = 8 \qquad S_2:\ z = \sqrt{x^2 + y^2} \qquad \bar A = (0,2,2)$.
+- a) $S_ 1:\ y = x^2 \qquad S_ 2:\ y + z = 5 \qquad \bar A = (2,4,1)$.
+- b) $S_ 1:\ z = x^2 - y^2 \qquad S_ 2:\ z = x + y \qquad \bar A = (2,1,3)$.
+- c) $S_ 1:\ x^2 + y^2 + z^2 = 8 \qquad S_ 2:\ z = \sqrt{x^2 + y^2} \qquad \bar A = (0,2,2)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -43,7 +43,7 @@ Definida la curva $C$ como intersección de dos superficies $S_1$ y $S_2$ ($C = 
 
 **a)**
 
-*Parametrización:* $S_1$ da $y$ en función de $x$, y $S_2$ da $z = 5 - y = 5 - x^2$. Tomando $x$ como parámetro:
+*Parametrización:* $S_ 1$ da $y$ en función de $x$, y $S_ 2$ da $z = 5 - y = 5 - x^2$. Tomando $x$ como parámetro:
 
 $$\vec g(x) = (x,\ x^2,\ 5 - x^2), \quad x \in \Re$$
 
@@ -81,7 +81,7 @@ $$y = x - 1, \quad z = x + y = 2x - 1 \ \Rightarrow\ \vec g(x) = (x,\ x - 1,\ 2x
 
 **c)**
 
-*Parametrización:* de $S_2$, $z^2 = x^2 + y^2$ con $z \ge 0$. Reemplazando en $S_1$:
+*Parametrización:* de $S_ 2$, $z^2 = x^2 + y^2$ con $z \ge 0$. Reemplazando en $S_ 1$:
 
 $$z^2 + z^2 = 8 \ \Rightarrow\ z = 2, \qquad x^2 + y^2 = 4$$
 
@@ -133,14 +133,14 @@ Dada $C$ de ecuación $\bar X = (u^2,\ u - 2,\ u + 3)$ con $u \in \Re$, analice 
 
 $$T:\ \vec X = (9 + 6t,\ 1 + t,\ 6 + t), \quad t \in \Re$$
 
-**a) Eje $z$** (puntos con $x = 0$ e $y = 0$):
+**a) Eje** $z$ (puntos con $x = 0$ e $y = 0$):
 
 - $x = 0 \Rightarrow t = -\frac32$.
 - Entonces $y = 1 - \frac32 = -\frac12 \ne 0$.
 
 No hay ningún $t$ que anule ambas ⇒ **no** lo interseca.
 
-**b) Superficie $z = x - 2y^2$.** Reemplazamos el punto genérico de $T$:
+**b) Superficie** $z = x - 2y^2$. Reemplazamos el punto genérico de $T$:
 
 $$6 + t = (9 + 6t) - 2(1 + t)^2 = 9 + 6t - 2 - 4t - 2t^2 = 7 + 2t - 2t^2$$
 
@@ -149,7 +149,7 @@ $$2t^2 - t - 1 = 0 \ \Rightarrow\ t = \frac{1 \pm \sqrt{1 + 8}}{4} = \frac{1 \pm
 - $t = 1$: $(15,\ 2,\ 7)$.
 - $t = -\frac12$: $(6,\ 0{,}5,\ 5{,}5)$.
 
-**c) Línea $(v, 2v, 32/v)$.** Igualamos coordenada a coordenada:
+**c) Línea** $(v, 2v, 32/v)$. Igualamos coordenada a coordenada:
 
 $$9 + 6t = v, \qquad 1 + t = 2v, \qquad 6 + t = \frac{32}{v}$$
 
@@ -186,11 +186,11 @@ Halle la ecuación de un plano que contenga tres puntos no alineados de la curva
 - $t = \pi$: $P_2 = (-2, 0, \pi)$.
 - $t = 2\pi$: $P_3 = (2, 0, 2\pi)$.
 
-No están alineados: $P_2 - P_1 = (-4, 0, \pi)$ y $P_3 - P_1 = (0, 0, 2\pi)$ no son paralelos.
+No están alineados: $P_ 2 - P_ 1 = (-4, 0, \pi)$ y $P_ 3 - P_ 1 = (0, 0, 2\pi)$ no son paralelos.
 
 **Paso 2 — Plano.** Los tres tienen $y = 0$ ⇒ el plano que los contiene es $y = 0$ (el plano $xz$). Es **el único**, porque por tres puntos no alineados pasa un solo plano.
 
-**Paso 3 — $C$ no es plana.** Si $C$ estuviera en un plano, ese plano contendría a $P_1$, $P_2$ y $P_3$, así que sería $y = 0$. Pero el punto $t = \pi/2$, $(0, 2, \pi/2) \in C$, tiene $y = 2 \ne 0$. Contradicción ⇒ $C$ es **alabeada**. Es una hélice.
+**Paso 3 —** $C$ **no es plana.** Si $C$ estuviera en un plano, ese plano contendría a $P_ 1$, $P_ 2$ y $P_ 3$, así que sería $y = 0$. Pero el punto $t = \pi/2$, $(0, 2, \pi/2) \in C$, tiene $y = 2 \ne 0$. Contradicción ⇒ $C$ es **alabeada**. Es una hélice.
 
 </details>
 
@@ -221,8 +221,8 @@ Halle las funciones derivadas parciales de 1º orden de las siguientes funciones
 
 **a)**
 
-- $f'_x$: con $y$ constante, $\dfrac{\partial}{\partial x}(x^4) = 4x^3$, $\dfrac{\partial}{\partial x}(2xy) = 2y$ y $\dfrac{\partial}{\partial x}(xy^3) = y^3$. Queda $f'_x = 4x^3 + 2y + y^3$.
-- $f'_y$: con $x$ constante, $f'_y = 2x + 3xy^2$.
+- $f'_ x$: con $y$ constante, $\dfrac{\partial}{\partial x}(x^4) = 4x^3$, $\dfrac{\partial}{\partial x}(2xy) = 2y$ y $\dfrac{\partial}{\partial x}(xy^3) = y^3$. Queda $f'_ x = 4x^3 + 2y + y^3$.
+- $f'_ y$: con $x$ constante, $f'_ y = 2x + 3xy^2$.
 
 Ambas son polinomios ⇒ definidas en $\Re^2$.
 
@@ -248,26 +248,26 @@ Definidas en $\Re^2$.
 
 Definidas donde está definida $f$: $x \ne 0$.
 
-**e)** Por el teorema fundamental del cálculo, $\dfrac{d}{db}\displaystyle\int_a^b g = g(b)$ y $\dfrac{d}{da}\displaystyle\int_a^b g = -g(a)$:
+**e)** Por el teorema fundamental del cálculo, $\dfrac{d}{db}\displaystyle\int_ a^b g = g(b)$ y $\dfrac{d}{da}\displaystyle\int_ a^b g = -g(a)$:
 
 - $f'_x = -e^{\mathop{\mathrm{sen}}(x)}$.
 - $f'_y = e^{\mathop{\mathrm{sen}}(y)}$.
 
 **f)** El límite superior es $b = x^2 + y^2$ y el inferior $a = x$. Con la regla de la cadena:
 
-- $f'_x = e^{b^2}\thinspace b'_x - e^{a^2}\thinspace a'_x = e^{(x^2+y^2)^2}\cdot 2x - e^{x^2}$.
+- $f'_ x = e^{b^2}\thinspace b'_ x - e^{a^2}\thinspace a'_ x = e^{(x^2+y^2)^2}\cdot 2x - e^{x^2}$.
 - $f'_y = e^{(x^2+y^2)^2}\cdot 2y$.
 
 </details>
 
 **Respuesta:**
 
-- a) $f'_x(x,y) = 4x^3 + 2y + y^3$, $\ f'_y(x,y) = 2x + 3xy^2$, ambas definidas en $\Re^2$.
-- b) $f'_x(x,y,z) = 2y\thinspace e^{2x}$, $\ f'_y(x,y,z) = e^{2x} + 3z\thinspace e^{3y}$, $\ f'_z(x,y,z) = e^{3y}$, las tres def. en $\Re^3$.
-- c) $f'_x(x,y) = (1 + 2x^2)\thinspace e^{x^2+y^2}$, $\ f'_y(x,y) = 2xy\thinspace e^{x^2+y^2}$, ambas definidas en $\Re^2$.
-- d) $f'_x(x,y) = \dfrac{-y}{x^2+y^2}$, $\ f'_y(x,y) = \dfrac{x}{x^2+y^2}$, ambas definidas en $\lbrace(x,y) \in \Re^2 / x \ne 0\rbrace$.
-- e) $f'_x(x,y) = -e^{\mathop{\mathrm{sen}}(x)}$, $\ f'_y(x,y) = e^{\mathop{\mathrm{sen}}(y)}$, ambas definidas en $\Re^2$.
-- f) $f'_x(x,y) = 2x\thinspace e^{(x^2+y^2)^2} - e^{x^2}$, $\ f'_y(x,y) = 2y\thinspace e^{(x^2+y^2)^2}$, ambas definidas en $\Re^2$.
+- a) $f'_ x(x,y) = 4x^3 + 2y + y^3$, $\ f'_ y(x,y) = 2x + 3xy^2$, ambas definidas en $\Re^2$.
+- b) $f'_ x(x,y,z) = 2y\thinspace e^{2x}$, $\ f'_ y(x,y,z) = e^{2x} + 3z\thinspace e^{3y}$, $\ f'_ z(x,y,z) = e^{3y}$, las tres def. en $\Re^3$.
+- c) $f'_ x(x,y) = (1 + 2x^2)\thinspace e^{x^2+y^2}$, $\ f'_ y(x,y) = 2xy\thinspace e^{x^2+y^2}$, ambas definidas en $\Re^2$.
+- d) $f'_ x(x,y) = \dfrac{-y}{x^2+y^2}$, $\ f'_ y(x,y) = \dfrac{x}{x^2+y^2}$, ambas definidas en $\lbrace(x,y) \in \Re^2 / x \ne 0\rbrace$.
+- e) $f'_ x(x,y) = -e^{\mathop{\mathrm{sen}}(x)}$, $\ f'_ y(x,y) = e^{\mathop{\mathrm{sen}}(y)}$, ambas definidas en $\Re^2$.
+- f) $f'_ x(x,y) = 2x\thinspace e^{(x^2+y^2)^2} - e^{x^2}$, $\ f'_ y(x,y) = 2y\thinspace e^{(x^2+y^2)^2}$, ambas definidas en $\Re^2$.
 
 </details>
 
@@ -280,9 +280,7 @@ Analice por definición la existencia de las derivadas parciales de $f$ en el pu
 - a) $f(x,y) = 3x^2 + 2xy$, $\bar A = (1,2)$.
 - b)
 
-  ```math
-  f(x,y) = \begin{cases} x^2 + 2y & \text{si } x \ge 1 \cr 2x - y & \text{si } x < 1 \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{x^2 + 2y\vphantom{x^2 + 2y \text{si } x \ge 1} \cr 2x - y\vphantom{2x - y \text{si } x < 1}}\quad \matrix{\text{si } x \ge 1\vphantom{x^2 + 2y \text{si } x \ge 1} \cr \text{si } x < 1\vphantom{2x - y \text{si } x < 1}}\right.$$
 
   $\bar A = (1,1)$.
 - c) $f(x,y) = \sqrt{x^4 + 2y^2}$, $\bar A = (0,0)$.
@@ -296,14 +294,14 @@ Analice por definición la existencia de las derivadas parciales de $f$ en el pu
 
 **Definiciones:**
 
-$$f'_x(a,b) = \lim_{h\to0}\frac{f(a+h, b) - f(a,b)}{h}, \qquad f'_y(a,b) = \lim_{k\to0}\frac{f(a, b+k) - f(a,b)}{k}$$
+$$f'_ x(a,b) = \lim_ {h\to0}\frac{f(a+h, b) - f(a,b)}{h}, \qquad f'_ y(a,b) = \lim_ {k\to0}\frac{f(a, b+k) - f(a,b)}{k}$$
 
 **a)** $f(1,2) = 3 + 4 = 7$.
 
 - $f(1+h, 2) = 3(1 + 2h + h^2) + 4(1 + h) = 7 + 10h + 3h^2$, así que $f'_x(1,2) = \lim\dfrac{10h + 3h^2}{h} = \lim(10 + 3h) = 10$.
 - $f(1, 2 + k) = 3 + 2(2 + k) = 7 + 2k$, así que $f'_y(1,2) = \lim\dfrac{2k}{k} = 2$.
 
-*Verificación con la regla:* $f'_x = 6x + 2y$, que en $(1,2)$ vale 10 ✓. $f'_y = 2x$, que vale 2 ✓.
+*Verificación con la regla:* $f'_ x = 6x + 2y$, que en $(1,2)$ vale 10 ✓. $f'_ y = 2x$, que vale 2 ✓.
 
 **b)** $f(1,1) = 1 + 2 = 3$, con la rama $x \ge 1$.
 
@@ -314,12 +312,12 @@ $$f'_x(a,b) = \lim_{h\to0}\frac{f(a+h, b) - f(a,b)}{h}, \qquad f'_y(a,b) = \lim_
 
 ⇒ $\nexists f'_x(1,1)$. Además $f$ es discontinua en $(1,1)$: por la izquierda tiende a $2 - 1 = 1 \ne 3$.
 
-*Derivada* $f'_y$: con $x = 1$ fijo siempre usamos la rama $x \ge 1$: $f(1, 1+k) = 1 + 2 + 2k$, así que $\dfrac{2k}{k} \to 2$ ⇒ $f'_y(1,1) = 2$. Coincide con la regla práctica de la rama $x \ge 1$.
+*Derivada* $f'_ y$: con $x = 1$ fijo siempre usamos la rama $x \ge 1$: $f(1, 1+k) = 1 + 2 + 2k$, así que $\dfrac{2k}{k} \to 2$ ⇒ $f'_ y(1,1) = 2$. Coincide con la regla práctica de la rama $x \ge 1$.
 
 **c)** $f(0,0) = 0$.
 
-- $f'_x$: $\dfrac{\sqrt{h^4}}{h} = \dfrac{h^2}{h} = h \to 0$ ⇒ $f'_x(0,0) = 0$.
-- $f'_y$: $\dfrac{\sqrt{2k^2}}{k} = \sqrt2\thinspace\dfrac{|k|}{k}$, que vale $\sqrt2$ por derecha y $-\sqrt2$ por izquierda ⇒ $\nexists f'_y(0,0)$.
+- $f'_ x$: $\dfrac{\sqrt{h^4}}{h} = \dfrac{h^2}{h} = h \to 0$ ⇒ $f'_ x(0,0) = 0$.
+- $f'_ y$: $\dfrac{\sqrt{2k^2}}{k} = \sqrt2\thinspace\dfrac{|k|}{k}$, que vale $\sqrt2$ por derecha y $-\sqrt2$ por izquierda ⇒ $\nexists f'_ y(0,0)$.
 
 *Regla práctica:* $f'_x = \dfrac{2x^3}{\sqrt{x^4+2y^2}}$ no está definida en el origen; ahí sólo sirve la definición.
 
@@ -332,10 +330,10 @@ $$f'_x(a,b) = \lim_{h\to0}\frac{f(a+h, b) - f(a,b)}{h}, \qquad f'_y(a,b) = \lim_
 
 **Respuesta:**
 
-- a) $f'_x(1,2) = 10$, $f'_y(1,2) = 2$.
-- b) $\nexists f'_x(1,1)$, $f'_y(1,1) = 2$.
-- c) $f'_x(0,0) = 0$, $\nexists f'_y(0,0)$.
-- d) $\nexists f'_x(0,0)$, $\nexists f'_y(0,0)$.
+- a) $f'_ x(1,2) = 10$, $f'_ y(1,2) = 2$.
+- b) $\nexists f'_ x(1,1)$, $f'_ y(1,1) = 2$.
+- c) $f'_ x(0,0) = 0$, $\nexists f'_ y(0,0)$.
+- d) $\nexists f'_ x(0,0)$, $\nexists f'_ y(0,0)$.
 
 </details>
 
@@ -366,7 +364,7 @@ Depende de $m$ ⇒ no existe el límite en el origen ⇒ $f$ no es continua ahí
 
 **b)** Sea $\breve r = (a, b)$ con $a^2 + b^2 = 1$:
 
-$$f'(\bar 0, \breve r) = \lim_{h\to0}\frac{f(ha, hb) - 0}{h} = \lim_{h\to0}\frac{1}{h}\cdot\frac{h^2ab}{h^2(a^2+b^2)} = \lim_{h\to0}\frac{ab}{h}$$
+$$f'(\bar 0, \breve r) = \lim_ {h\to0}\frac{f(ha, hb) - 0}{h} = \lim_ {h\to0}\frac{1}{h}\cdot\frac{h^2ab}{h^2(a^2+b^2)} = \lim_ {h\to0}\frac{ab}{h}$$
 
 - Si $ab \ne 0$: el cociente tiende a $\pm\infty$ ⇒ no existe.
 - Si $ab = 0$ (o sea $a = 0$ o $b = 0$): el límite es 0.
@@ -402,7 +400,7 @@ demuestre que para todo $\breve r \in \Re^2$ la función es derivable en el orig
 
 **Paso 1 — Derivada direccional.** Sea $\breve r = (a, b)$ con $a^2 + b^2 = 1$:
 
-$$g'(\bar 0, \breve r) = \lim_{h\to0}\frac{g(ha, hb)}{h} = \lim_{h\to0}\frac{1}{h}\cdot\frac{h^4a^3b}{h^6a^6 + h^2b^2} = \lim_{h\to0}\frac{h\thinspace a^3b}{h^4a^6 + b^2}$$
+$$g'(\bar 0, \breve r) = \lim_ {h\to0}\frac{g(ha, hb)}{h} = \lim_ {h\to0}\frac{1}{h}\cdot\frac{h^4a^3b}{h^6a^6 + h^2b^2} = \lim_ {h\to0}\frac{h\thinspace a^3b}{h^4a^6 + b^2}$$
 
 - Si $b \ne 0$: el denominador tiende a $b^2 \ne 0$ y el numerador a 0 ⇒ el límite es $0$.
 - Si $b = 0$: $g(ha, 0) = 0$ ⇒ el límite es $0$.
@@ -429,7 +427,7 @@ $$g(x, x^3) = \frac{x^3\cdot x^3}{x^6 + x^6} = \frac12 \ne 0 = g(0,0)$$
 
 Dada $h : \Re^2 \to \Re \ /\ h(x,y) = x^{1/3}y^{1/3}$
 
-- a) Demuestre que $\dfrac{\partial f}{\partial x}(0,0) = \dfrac{\partial f}{\partial y}(0,0) = 0$ y que la únicas direcciones para las que existe derivada direccional son $\breve e_1$, $-\breve e_1$, $\breve e_2$ y $-\breve e_2$.
+- a) Demuestre que $\dfrac{\partial f}{\partial x}(0,0) = \dfrac{\partial f}{\partial y}(0,0) = 0$ y que la únicas direcciones para las que existe derivada direccional son $\breve e_ 1$, $-\breve e_ 1$, $\breve e_ 2$ y $-\breve e_ 2$.
 - b) Verifique que $h$ es continua en el origen.
 
 > **Fe de erratas (31/07/18):** en el ítem 08-a dice $\dfrac{\partial f}{\partial x}(0,0) = \dfrac{\partial f}{\partial y}(0,0) = 0$, **debe decir** $\dfrac{\partial h}{\partial x}(0,0) = \dfrac{\partial h}{\partial y}(0,0) = 0$.
@@ -451,12 +449,12 @@ $x^{1/3} = \sqrt[3]{x}$ está definida para todo $x$ real, también los negativo
 
 *Direccionales:* sea $\breve r = (a, b)$ unitario.
 
-$$h'(\bar 0, \breve r) = \lim_{t\to0}\frac{\sqrt[3]{ta}\thinspace\sqrt[3]{tb}}{t} = \lim_{t\to0}\frac{t^{2/3}\sqrt[3]{ab}}{t} = \lim_{t\to0}\frac{\sqrt[3]{ab}}{t^{1/3}}$$
+$$h'(\bar 0, \breve r) = \lim_ {t\to0}\frac{\sqrt[3]{ta}\thinspace\sqrt[3]{tb}}{t} = \lim_ {t\to0}\frac{t^{2/3}\sqrt[3]{ab}}{t} = \lim_ {t\to0}\frac{\sqrt[3]{ab}}{t^{1/3}}$$
 
 - Si $ab \ne 0$: el cociente tiende a $\pm\infty$ ⇒ no existe.
 - Si $ab = 0$: vale 0.
 
-Los versores con $ab = 0$ son $\pm\breve e_1$ y $\pm\breve e_2$.
+Los versores con $ab = 0$ son $\pm\breve e_ 1$ y $\pm\breve e_ 2$.
 
 **b)** $|h(x,y)| = \sqrt[3]{|xy|} \to 0 = h(0,0)$ cuando $(x,y)\to(0,0)$. También vale que $h$ es producto de funciones continuas ⇒ es continua.
 
@@ -524,7 +522,7 @@ $$g(t) = 1 - \left(1 + \tfrac65t + \tfrac{9}{25}t^2\right) + 2\left(1 - \tfrac85
 
 **Paso 3 — Cociente incremental.** $g(0) = f(1,-1) = 2$, así que:
 
-$$f'(\bar A, \breve r) = \lim_{t\to0}\frac{g(t) - g(0)}{t} = \lim_{t\to0}\left(-\frac{22}{5} + \frac{23}{25}t\right) = -\frac{22}{5}$$
+$$f'(\bar A, \breve r) = \lim_ {t\to0}\frac{g(t) - g(0)}{t} = \lim_ {t\to0}\left(-\frac{22}{5} + \frac{23}{25}t\right) = -\frac{22}{5}$$
 
 *Control (Unidad 5):* $\nabla f(1,-1) = (-2x, 4y)\big|_{(1,-1)} = (-2, -4)$, y $\nabla f\cdot\breve r = -\frac65 - \frac{16}{5} = -\frac{22}{5}$ ✓.
 
@@ -542,16 +540,12 @@ Estudie la derivabilidad en distintas direcciones en el punto $\bar A$ que se in
 
 - a)
 
-  ```math
-  f(x,y) = \begin{cases} \dfrac{xy - x}{x^2 + (y - 1)^2} & \text{si } (x,y) \ne (0,1) \cr 0 & \text{si } (x,y) = (0,1) \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{xy - x}{x^2 + (y - 1)^2}\vphantom{\dfrac{xy - x}{x^2 + (y - 1)^2} \text{si } (x,y) \ne (0,1)} \cr 0\vphantom{0 \text{si } (x,y) = (0,1)}}\quad \matrix{\text{si } (x,y) \ne (0,1)\vphantom{\dfrac{xy - x}{x^2 + (y - 1)^2} \text{si } (x,y) \ne (0,1)} \cr \text{si } (x,y) = (0,1)\vphantom{0 \text{si } (x,y) = (0,1)}}\right.$$
 
   $\quad \bar A = (0,1)$.
 - b)
 
-  ```math
-  f(x,y) = \begin{cases} \dfrac{y^2}{x} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,y) \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{y^2}{x}\vphantom{\dfrac{y^2}{x} \text{si } (x,y) \ne (0,y)} \cr 0\vphantom{0 \text{si } (x,y) = (0,y)}}\quad \matrix{\text{si } (x,y) \ne (0,y)\vphantom{\dfrac{y^2}{x} \text{si } (x,y) \ne (0,y)} \cr \text{si } (x,y) = (0,y)\vphantom{0 \text{si } (x,y) = (0,y)}}\right.$$
 
   $\quad \bar A = (0,0)$.
 
@@ -572,12 +566,12 @@ Sólo es derivable según $(0, \pm1)$ y $(\pm1, 0)$, y en esas direcciones vale 
 
 **b)** Con $\breve r = (u, v)$ unitario:
 
-- **Si $u \ne 0$:** $(hu, hv)$ no está sobre el eje $y$, así que:
+- **Si** $u \ne 0$: $(hu, hv)$ no está sobre el eje $y$, así que:
 
 $$\frac{f(hu, hv)}{h} = \frac{1}{h}\cdot\frac{h^2v^2}{hu} = \frac{v^2}{u}$$
 
   Es constante, así que el límite existe y vale $\dfrac{v^2}{u}$.
-- **Si $u = 0$:** $(0, hv)$ está sobre el eje $y$, donde $f = 0$ ⇒ la derivada es 0.
+- **Si** $u = 0$: $(0, hv)$ está sobre el eje $y$, donde $f = 0$ ⇒ la derivada es 0.
 
 La función es derivable en **todas** las direcciones.
 
@@ -588,9 +582,7 @@ La función es derivable en **todas** las direcciones.
 - a) Sólo es derivable, con resultado 0, según $(0,1)$, $(0,-1)$, $(1,0)$ y $(-1,0)$.
 - b)
 
-  ```math
-  f'(\bar 0, (u,v)) = \begin{cases} v^2/u & \text{si } u \ne 0 \cr 0 & \text{si } u = 0 \end{cases}
-  ```
+  $$f'(\bar 0, (u,v)) = \left\lbrace\matrix{v^2/u\vphantom{v^2/u \text{si } u \ne 0} \cr 0\vphantom{0 \text{si } u = 0}}\quad \matrix{\text{si } u \ne 0\vphantom{v^2/u \text{si } u \ne 0} \cr \text{si } u = 0\vphantom{0 \text{si } u = 0}}\right.$$
 
   con $u^2 + v^2 = 1$.
 
@@ -613,29 +605,29 @@ Determine los dominios en los que quedan definidas las derivadas parciales de 1�
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** $f'_x = \dfrac{2x}{x^2+y^2}$ y $f'_y = \dfrac{2y}{x^2+y^2}$. Las derivadas segundas también son racionales con denominador $(x^2+y^2)^2$. Todas están definidas donde $f$ lo está: $\Re^2 - \lbrace\bar 0\rbrace$.
+**a)** $f'_ x = \dfrac{2x}{x^2+y^2}$ y $f'_ y = \dfrac{2y}{x^2+y^2}$. Las derivadas segundas también son racionales con denominador $(x^2+y^2)^2$. Todas están definidas donde $f$ lo está: $\Re^2 - \lbrace\bar 0\rbrace$.
 
 **b)** El dominio de $\vec f$ es $y > 0$, $x \ne 0$. Derivadas:
 
-- $\vec f'_x = (\ln y,\ -y/x^2)$ y $\vec f'_y = (x/y,\ 1/x)$.
+- $\vec f'_ x = (\ln y,\ -y/x^2)$ y $\vec f'_ y = (x/y,\ 1/x)$.
 - Las segundas tienen $\ln$, $1/y$ y potencias de $1/x$.
 
 Todas están definidas en $\lbrace x \ne 0,\ y > 0\rbrace$.
 
 **c)** **Fuera del origen** la regla práctica da:
 
-$$f'_x = \frac{2xy^2}{(x^2+y^2)^2}, \qquad f'_y = \frac{-2x^2y}{(x^2+y^2)^2}$$
+$$f'_ x = \frac{2xy^2}{(x^2+y^2)^2}, \qquad f'_ y = \frac{-2x^2y}{(x^2+y^2)^2}$$
 
 Las segundas también son racionales y están definidas en $\Re^2 - \lbrace\bar 0\rbrace$.
 
 **En el origen** hay que usar la definición:
 
 - $f'_ x(0,0)$: $f(h,0) = 1$ si $h \ne 0$, así que $\dfrac{1 - 0}{h}$ explota ⇒ $\nexists$. Por lo tanto tampoco existen $f''_ {xx}(0,0)$ ni $f''_ {xy}(0,0)$, que se calculan a partir de $f'_ x$.
-- $f'_y(0,0)$: $f(0,k) = 0$ ⇒ $f'_y(0,0) = 0$. Entonces $f'_y$ está definida en **todo** $\Re^2$.
-- $f''_{yx}(0,0) = \lim\dfrac{f'_y(h,0) - f'_y(0,0)}{h}$, y $f'_y(h, 0) = 0$ (la fórmula tiene el factor $y$) ⇒ vale $0$.
-- $f''_{yy}(0,0) = \lim\dfrac{f'_y(0,k) - 0}{k}$, y $f'_y(0,k) = 0$ (la fórmula tiene el factor $x^2$) ⇒ vale $0$.
+- $f'_ y(0,0)$: $f(0,k) = 0$ ⇒ $f'_ y(0,0) = 0$. Entonces $f'_ y$ está definida en **todo** $\Re^2$.
+- $f''_ {yx}(0,0) = \lim\dfrac{f'_ y(h,0) - f'_ y(0,0)}{h}$, y $f'_ y(h, 0) = 0$ (la fórmula tiene el factor $y$) ⇒ vale $0$.
+- $f''_ {yy}(0,0) = \lim\dfrac{f'_ y(0,k) - 0}{k}$, y $f'_ y(0,k) = 0$ (la fórmula tiene el factor $x^2$) ⇒ vale $0$.
 
-**d)** El dominio es $yz > 0$. $f'_x = y\ln(yz)$, $f'_y = x\ln(yz) + x$ y $f'_z = \dfrac{xy}{z}$. Las segundas involucran $\ln(yz)$, $1/y$ y $1/z$, todas definidas en $yz > 0$.
+**d)** El dominio es $yz > 0$. $f'_ x = y\ln(yz)$, $f'_ y = x\ln(yz) + x$ y $f'_ z = \dfrac{xy}{z}$. Las segundas involucran $\ln(yz)$, $1/y$ y $1/z$, todas definidas en $yz > 0$.
 
 </details>
 
@@ -663,7 +655,7 @@ Sea $P$ una partícula que se desplaza en el espacio $xyz$ según la trayectoria
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Instante en que atraviesa $S$.** Reemplazamos $x = 3t^2$, $y = 2 - t$, $z = 2t^2$ en $x = y^2 + z$:
+**Paso 1 — Instante en que atraviesa** $S$. Reemplazamos $x = 3t^2$, $y = 2 - t$, $z = 2t^2$ en $x = y^2 + z$:
 
 $$3t^2 = (2 - t)^2 + 2t^2 = 4 - 4t + 3t^2 \ \Rightarrow\ 4t = 4 \ \Rightarrow\ t_1 = 1\ \text{s}$$
 
@@ -671,7 +663,7 @@ $$3t^2 = (2 - t)^2 + 2t^2 = 4 - 4t + 3t^2 \ \Rightarrow\ 4t = 4 \ \Rightarrow\ t
 
 *Fórmula:* $\cos\alpha = \dfrac{\vec v\cdot\vec a}{\Vert\vec v\Vert\thinspace\Vert\vec a\Vert}$, con $\vec v = \bar X'(t) = (6t, -1, 4t)$ y $\vec a = \bar X''(t) = (6, 0, 4)$.
 
-*Cálculo en $t = 1$:* $\vec v = (6, -1, 4)$, $\vec a = (6, 0, 4)$.
+*Cálculo en* $t = 1$: $\vec v = (6, -1, 4)$, $\vec a = (6, 0, 4)$.
 
 - $\vec v\cdot\vec a = 36 + 0 + 16 = 52$.
 - $\Vert\vec v\Vert = \sqrt{53}$ y $\Vert\vec a\Vert = \sqrt{52}$.
@@ -682,7 +674,7 @@ $$\cos\alpha = \frac{52}{\sqrt{53}\sqrt{52}} = \sqrt{\frac{52}{53}} = 2\sqrt{\fr
 
 $$3t^2 - 2t^2 + 2(2 - t) = 7 \ \Rightarrow\ t^2 - 2t - 3 = 0 \ \Rightarrow\ (t - 3)(t + 1) = 0$$
 
-Como $t \ge 0$: $t_2 = 3$ s. Tiempo transcurrido desde $S$: $t_2 - t_1 = 3 - 1 = 2$ s.
+Como $t \ge 0$: $t_ 2 = 3$ s. Tiempo transcurrido desde $S$: $t_ 2 - t_ 1 = 3 - 1 = 2$ s.
 
 </details>
 
@@ -707,7 +699,7 @@ Sea $L : \Re^n \to \Re$ ($n > 1$) una transformación lineal, aplicando la defin
 
 Por definición, y usando la linealidad, $L(\bar A + h\bar r) = L(\bar A) + h\thinspace L(\bar r)$:
 
-$$L'(\bar A, \bar r) = \lim_{h\to0}\frac{L(\bar A + h\bar r) - L(\bar A)}{h} = \lim_{h\to0}\frac{L(\bar A) + h\thinspace L(\bar r) - L(\bar A)}{h} = \lim_{h\to0}L(\bar r) = L(\bar r) \quad\blacksquare$$
+$$L'(\bar A, \bar r) = \lim_ {h\to0}\frac{L(\bar A + h\bar r) - L(\bar A)}{h} = \lim_ {h\to0}\frac{L(\bar A) + h\thinspace L(\bar r) - L(\bar A)}{h} = \lim_ {h\to0}L(\bar r) = L(\bar r) \quad\blacksquare$$
 
 </details>
 
@@ -729,16 +721,14 @@ Sea $f(\bar X) = \bar k\cdot\bar X$ con $\bar k$ constante; utilice la propiedad
 
 **Paso 1 — Propiedad.** $f(\bar X) = \bar k\cdot\bar X$ es lineal, así que por el ejercicio 14, $f'(\bar A, \bar r) = f(\bar r) = \bar k\cdot\bar r$, sin importar el punto $\bar A$.
 
-**Paso 2 — Sistema.** Con $\bar k = (k_1, k_2)$:
+**Paso 2 — Sistema.** Con $\bar k = (k_ 1, k_ 2)$:
 
-```math
-\begin{cases} 3k_1 + 4k_2 = 2 \cr -k_1 + k_2 = 4 \end{cases}
-```
+$$\left\lbrace\matrix{3k_ 1 + 4k_ 2 = 2 \cr -k_ 1 + k_ 2 = 4}\right.$$
 
 **Paso 3 — Resolver.**
 
-- De la segunda: $k_2 = 4 + k_1$.
-- Reemplazando en la primera: $3k_1 + 16 + 4k_1 = 2 \Rightarrow k_1 = -2$, y entonces $k_2 = 2$.
+- De la segunda: $k_ 2 = 4 + k_ 1$.
+- Reemplazando en la primera: $3k_ 1 + 16 + 4k_ 1 = 2 \Rightarrow k_ 1 = -2$, y entonces $k_ 2 = 2$.
 
 </details>
 
@@ -750,7 +740,7 @@ Sea $f(\bar X) = \bar k\cdot\bar X$ con $\bar k$ constante; utilice la propiedad
 
 ### 16) Derivadas parciales perpendiculares
 
-Dado $\bar v(x,y) = (y + x\thinspace g(x),\ y^2)$, halle $g(x)$ para que $\bar v'_x \perp \bar v'_y$ con $\bar v(1,1) = (3,1)$.
+Dado $\bar v(x,y) = (y + x\thinspace g(x),\ y^2)$, halle $g(x)$ para que $\bar v'_ x \perp \bar v'_ y$ con $\bar v(1,1) = (3,1)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -760,11 +750,11 @@ Dado $\bar v(x,y) = (y + x\thinspace g(x),\ y^2)$, halle $g(x)$ para que $\bar v
 
 **Paso 1 — Derivadas parciales** (suponiendo $g$ derivable):
 
-$$\bar v'_x = (g(x) + x\thinspace g'(x),\ 0), \qquad \bar v'_y = (1,\ 2y)$$
+$$\bar v'_ x = (g(x) + x\thinspace g'(x),\ 0), \qquad \bar v'_ y = (1,\ 2y)$$
 
 **Paso 2 — Perpendicularidad** (producto escalar nulo):
 
-$$\bar v'_x\cdot\bar v'_y = g(x) + x\thinspace g'(x) = 0$$
+$$\bar v'_ x\cdot\bar v'_ y = g(x) + x\thinspace g'(x) = 0$$
 
 **Paso 3 — Resolver la EDO.** Observamos que $g + xg' = (x\thinspace g)'$. Entonces $(x\thinspace g)' = 0 \Rightarrow x\thinspace g(x) = C \Rightarrow g(x) = \dfrac{C}{x}$.
 
@@ -819,15 +809,15 @@ Para tiempo $t \ge 0$ dos puntos siguen trayectorias definidas por $\bar X = (t 
 
 **Paso 1 — Interpretación.** "Trayectorias paralelas en todo momento" significa que los **vectores tangentes** (las velocidades) son paralelos en cada instante.
 
-$$\bar X_1' = (1,\ g'(t),\ 2t), \qquad \bar X_2' = (2,\ g''(t),\ 4t)$$
+$$\bar X_ 1' = (1,\ g'(t),\ 2t), \qquad \bar X_ 2' = (2,\ g''(t),\ 4t)$$
 
-**Paso 2 — Paralelismo.** $\bar X_2' = \lambda\thinspace\bar X_1'$. De la primera componente, $\lambda = 2$, y la tercera lo confirma: $4t = 2\cdot 2t$ ✓. La segunda da:
+**Paso 2 — Paralelismo.** $\bar X_ 2' = \lambda\thinspace\bar X_ 1'$. De la primera componente, $\lambda = 2$, y la tercera lo confirma: $4t = 2\cdot 2t$ ✓. La segunda da:
 
 $$g''(t) = 2\thinspace g'(t)$$
 
 **Paso 3 — Resolver.** Es una EDO de variables separables en $w = g'$: $w' = 2w \Rightarrow g'(t) = C\thinspace e^{2t}$.
 
-**Paso 4 — Condiciones en $t = 1$.**
+**Paso 4 — Condiciones en** $t = 1$.
 
 - $\bar X_2(1) = (2,\ g'(1),\ 2) = (2,2,2) \Rightarrow g'(1) = 2 \Rightarrow C\thinspace e^2 = 2 \Rightarrow g'(t) = 2e^{2(t-1)}$.
 - Integrando: $g(t) = e^{2(t-1)} + D$.
@@ -855,13 +845,13 @@ denominada "ecuación de onda" o "ecuación de la cuerda vibrante", debida a D'A
 <details>
 <summary>Solución paso a paso</summary>
 
-**Derivadas respecto de $t$:**
+**Derivadas respecto de** $t$:
 
-$$y'_t = 2(x - at)(-a) + 2(x + at)(a), \qquad y''_{tt} = 2a^2 + 2a^2 = 4a^2$$
+$$y'_ t = 2(x - at)(-a) + 2(x + at)(a), \qquad y''_ {tt} = 2a^2 + 2a^2 = 4a^2$$
 
-**Derivadas respecto de $x$:**
+**Derivadas respecto de** $x$:
 
-$$y'_x = 2(x - at) + 2(x + at), \qquad y''_{xx} = 2 + 2 = 4$$
+$$y'_ x = 2(x - at) + 2(x + at), \qquad y''_ {xx} = 2 + 2 = 4$$
 
 **Verificación:** $a^2\thinspace y''_ {xx} = 4a^2 = y''_ {tt}$ ✓.
 
@@ -904,7 +894,7 @@ Suma: $-\mathop{\mathrm{sen}}x\mathop{\mathrm{senh}}y + \mathop{\mathrm{sen}}x\m
 
 Sea $U = f(x,y,z)$ con $f$ campo escalar que en cada punto $(x,y,z)$ tiene un valor inversamente proporcional a la distancia desde el punto al origen de coordenadas; verifique que:
 
-$$U''_{xx} + U''_{yy} + U''_{zz} = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrace.$$
+$$U''_ {xx} + U''_ {yy} + U''_ {zz} = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrace.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -914,9 +904,9 @@ $$U''_{xx} + U''_{yy} + U''_{zz} = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrac
 
 **Paso 1 — Planteo.** "Inversamente proporcional a la distancia" significa $U = \dfrac{k}{r}$, con $r = \sqrt{x^2+y^2+z^2}$ y $k$ constante.
 
-**Paso 2 — Derivada de $r$.** $r'_x = \dfrac{x}{r}$ (y análogamente para $y$ y $z$).
+**Paso 2 — Derivada de** $r$. $r'_x = \dfrac{x}{r}$ (y análogamente para $y$ y $z$).
 
-**Paso 3 — Primera derivada.** $U'_x = -\dfrac{k}{r^2}\thinspace r'_x = -\dfrac{k\thinspace x}{r^3}$.
+**Paso 3 — Primera derivada.** $U'_ x = -\dfrac{k}{r^2}\thinspace r'_ x = -\dfrac{k\thinspace x}{r^3}$.
 
 **Paso 4 — Segunda derivada** (regla del cociente):
 
@@ -926,7 +916,7 @@ Por simetría: $U''_ {yy} = -k\dfrac{r^2 - 3y^2}{r^5}$ y $U''_ {zz} = -k\dfrac{r
 
 **Paso 5 — Suma.**
 
-$$U''_{xx} + U''_{yy} + U''_{zz} = -k\thinspace\frac{3r^2 - 3(x^2+y^2+z^2)}{r^5} = -k\thinspace\frac{3r^2 - 3r^2}{r^5} = 0 \ ✓$$
+$$U''_ {xx} + U''_ {yy} + U''_ {zz} = -k\thinspace\frac{3r^2 - 3(x^2+y^2+z^2)}{r^5} = -k\thinspace\frac{3r^2 - 3r^2}{r^5} = 0 \ ✓$$
 
 Vale para $r \ne 0$, es decir en $\Re^3 - \lbrace\bar 0\rbrace$.
 
@@ -942,7 +932,7 @@ Vale para $r \ne 0$, es decir en $\Re^3 - \lbrace\bar 0\rbrace$.
 
 Sea $\vec f = (P, Q, R) \ /\ \vec f(x,y,z) = \dfrac{k\thinspace\vec r}{r^3}$ con $k$ constante, $\vec r = (x,y,z)$, $r = \Vert\vec r\Vert$. Verifique que:
 
-$$P'_x + Q'_y + R'_z = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrace.$$
+$$P'_ x + Q'_ y + R'_ z = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrace.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -954,15 +944,15 @@ $$P'_x + Q'_y + R'_z = 0 \ \text{ en } \ \Re^3 - \lbrace\bar 0\rbrace.$$
 
 $$P = \frac{k\thinspace x}{r^3}, \quad Q = \frac{k\thinspace y}{r^3}, \quad R = \frac{k\thinspace z}{r^3}, \quad \text{con } r^3 = (x^2+y^2+z^2)^{3/2}$$
 
-**Paso 2 — Derivada de $P$ respecto de $x$** (cociente, con $(r^3)'_x = 3r^2\cdot\frac{x}{r} = 3rx$):
+**Paso 2 — Derivada de** $P$ **respecto de** $x$ (cociente, con $(r^3)'_x = 3r^2\cdot\frac{x}{r} = 3rx$):
 
 $$P'_x = k\thinspace\frac{r^3 - x\cdot 3rx}{r^6} = k\thinspace\frac{r^2 - 3x^2}{r^5}$$
 
-**Paso 3 — Análogas.** $Q'_y = k\dfrac{r^2 - 3y^2}{r^5}$ y $R'_z = k\dfrac{r^2 - 3z^2}{r^5}$.
+**Paso 3 — Análogas.** $Q'_ y = k\dfrac{r^2 - 3y^2}{r^5}$ y $R'_ z = k\dfrac{r^2 - 3z^2}{r^5}$.
 
 **Paso 4 — Suma.**
 
-$$P'_x + Q'_y + R'_z = k\thinspace\frac{3r^2 - 3r^2}{r^5} = 0 \ ✓$$
+$$P'_ x + Q'_ y + R'_ z = k\thinspace\frac{3r^2 - 3r^2}{r^5} = 0 \ ✓$$
 
 Observación: $\vec f = -\nabla\negthinspace\left(\dfrac{k}{r}\right)$, así que este ejercicio es el 21 escrito de otra forma.
 
@@ -1012,9 +1002,9 @@ En la figura se representa la superficie de ecuación $z = f(x,y)$; opine con fu
 
 **Idea:** $f''_ {xx}(0,0)$ es la derivada segunda (concavidad) de la curva $z = f(x, 0)$, que es la intersección de la superficie con el plano $xz$, en $x = 0$. Análogamente, $f''_ {yy}(0,0)$ es la de $z = f(0, y)$, que es el corte con el plano $yz$.
 
-**$f''_ {xx}(0,0) = 0$:** el dibujo intenta mostrar que la intersección de la superficie con el plano $xz$ ($y = 0$) es una **recta paralela al eje $x$**: sobre el eje $x$, la superficie es "plana" en esa dirección. Si $f(x, 0) = c$ es constante, sus derivadas primera y segunda son 0 ⇒ $f''_ {xx}(0,0) = 0$.
+$f''_ {xx}(0,0) = 0$: el dibujo intenta mostrar que la intersección de la superficie con el plano $xz$ ($y = 0$) es una **recta paralela al eje** $x$: sobre el eje $x$, la superficie es "plana" en esa dirección. Si $f(x, 0) = c$ es constante, sus derivadas primera y segunda son 0 ⇒ $f''_ {xx}(0,0) = 0$.
 
-**$f''_ {yy}(0,0) \le 0$:** en el corte con el plano $yz$, el origen aparece en la parte alta de una "loma" que baja hacia la derecha. Esa curva es cóncava hacia abajo, lo que es compatible con $f''_ {yy}(0,0) \le 0$.
+$f''_ {yy}(0,0) \le 0$: en el corte con el plano $yz$, el origen aparece en la parte alta de una "loma" que baja hacia la derecha. Esa curva es cóncava hacia abajo, lo que es compatible con $f''_ {yy}(0,0) \le 0$.
 
 **Cuidado:** un gráfico sólo permite **opinar**, no demostrar. Lo que se afirma depende de que el dibujo represente fielmente la superficie.
 
@@ -1037,7 +1027,7 @@ Exprese la definición de $f'''_{xyx}(a,b)$.
 
 **Respuesta:** con la convención de subíndices (se deriva en el orden en que se leen), $f'''_ {xyx}$ es la derivada respecto de $x$ de $f''_ {xy}$, que a su vez es la derivada respecto de $y$ de $f'_ x$:
 
-$$f'''_{xyx}(a,b) = \lim_{h\to0}\frac{f''_{xy}(a + h,\ b) - f''_{xy}(a,b)}{h}, \qquad \text{donde } f''_{xy}(x,y) = \lim_{k\to0}\frac{f'_x(x, y + k) - f'_x(x,y)}{k}$$
+$$f'''_ {xyx}(a,b) = \lim_ {h\to0}\frac{f''_ {xy}(a + h,\ b) - f''_ {xy}(a,b)}{h}, \qquad \text{donde } f''_ {xy}(x,y) = \lim_ {k\to0}\frac{f'_ x(x, y + k) - f'_ x(x,y)}{k}$$
 
 </details>
 
@@ -1053,13 +1043,13 @@ Siendo $f \in C^3(E(\bar A))$, aplicando el teorema de Schwarz demuestre que: $f
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Aplicar Schwarz a $g = f'_x$.** Como $f \in C^3$, la función $g = f'_x$ es $C^2$ en el entorno. Por Schwarz aplicado a $g$, $(g'_x)'_y = (g'_y)'_x$, es decir:
+**Paso 1 — Aplicar Schwarz a** $g = f'_ x$. Como $f \in C^3$, la función $g = f'_ x$ es $C^2$ en el entorno. Por Schwarz aplicado a $g$, $(g'_ x)'_ y = (g'_ y)'_ x$, es decir:
 
-$$f'''_{xxy} = f'''_{xyx}$$
+$$f'''_ {xxy} = f'''_ {xyx}$$
 
-**Paso 2 — Aplicar Schwarz a $f$.** $f$ es $C^2$, así que $f''_ {xy} = f''_ {yx}$ en **todo el entorno**. Al ser iguales como funciones, también lo son sus derivadas respecto de $x$:
+**Paso 2 — Aplicar Schwarz a** $f$. $f$ es $C^2$, así que $f''_ {xy} = f''_ {yx}$ en **todo el entorno**. Al ser iguales como funciones, también lo son sus derivadas respecto de $x$:
 
-$$f'''_{xyx} = (f''_{xy})'_x = (f''_{yx})'_x = f'''_{yxx}$$
+$$f'''_ {xyx} = (f''_ {xy})'_ x = (f''_ {yx})'_ x = f'''_ {yxx}$$
 
 **Conclusión:** $f'''_ {xxy}(\bar A) = f'''_ {xyx}(\bar A) = f'''_ {yxx}(\bar A)$. $\blacksquare$
 
@@ -1085,7 +1075,7 @@ Demuestre la propiedad de homogeneidad.
 
 **Demostración.** Usamos el cambio de variable $s = \lambda h$; cuando $h \to 0$ también $s \to 0$:
 
-$$f'(\bar A, \lambda\bar r) = \lim_{h\to0}\frac{f(\bar A + h\lambda\bar r) - f(\bar A)}{h} = \lim_{s\to0}\lambda\thinspace\frac{f(\bar A + s\bar r) - f(\bar A)}{s} = \lambda\thinspace f'(\bar A, \bar r)$$
+$$f'(\bar A, \lambda\bar r) = \lim_ {h\to0}\frac{f(\bar A + h\lambda\bar r) - f(\bar A)}{h} = \lim_ {s\to0}\lambda\thinspace\frac{f(\bar A + s\bar r) - f(\bar A)}{s} = \lambda\thinspace f'(\bar A, \bar r)$$
 
 Si $\lambda = 0$, la derivada respecto de $\bar 0$ es trivialmente 0. $\blacksquare$
 
@@ -1106,7 +1096,7 @@ Si existe $f'(\bar A, \bar r)$, demuestre que existe $f'(\bar A, -\bar r)$ y $f'
 
 **Respuesta:** es la homogeneidad con $\lambda = -1$. Directamente, con $s = -h$:
 
-$$f'(\bar A, -\bar r) = \lim_{h\to0}\frac{f(\bar A - h\bar r) - f(\bar A)}{h} = -\lim_{s\to0}\frac{f(\bar A + s\bar r) - f(\bar A)}{s} = -f'(\bar A, \bar r) \quad\blacksquare$$
+$$f'(\bar A, -\bar r) = \lim_ {h\to0}\frac{f(\bar A - h\bar r) - f(\bar A)}{h} = -\lim_ {s\to0}\frac{f(\bar A + s\bar r) - f(\bar A)}{s} = -f'(\bar A, \bar r) \quad\blacksquare$$
 
 </details>
 

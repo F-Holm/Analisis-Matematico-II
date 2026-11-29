@@ -30,10 +30,10 @@ Si la función incógnita depende de varias variables, las derivadas son parcial
 ## 2. Orden, grado y linealidad
 
 - **Orden:** el mayor orden de derivación con que aparece la función incógnita.
-- **Grado:** si la ecuación tiene **forma polinómica** en $y, y', \dots, y^{(n)}$ (sólo sumas, productos y potencias naturales), el grado es el **exponente de la derivada de mayor orden**. Si aparece una función trascendente de $y$ o de sus derivadas (por ejemplo $\mathop{\mathrm{sen}}(y')$), **no se define grado**.
+- **Grado:** si la ecuación tiene **forma polinómica** en $y, y', \dots, y^{(n)}$ (sólo sumas, productos y potencias naturales), el grado es el **exponente de la derivada de mayor orden**. Si aparece una función trascendente de $y$ o de sus derivadas (por ejemplo $\mathop{\mathrm{sen}}(y'){}$), **no se define grado**.
 - **Lineal:** la EDO es lineal si $y, y', \dots, y^{(n)}$ aparecen todas a la **primera potencia**, sin multiplicarse entre sí y sin estar dentro de otras funciones. Su forma general es:
 
-$$a_n(x)\thinspace y^{(n)} + a_{n-1}(x)\thinspace y^{(n-1)} + \dots + a_1(x)\thinspace y' + a_0(x)\thinspace y = f(x)$$
+$$a_ n(x)\thinspace y^{(n)} + a_ {n-1}(x)\thinspace y^{(n-1)} + \dots + a_ 1(x)\thinspace y' + a_ 0(x)\thinspace y = f(x)$$
 
 **Ejemplos (del material):**
 
@@ -48,11 +48,11 @@ $$a_n(x)\thinspace y^{(n)} + a_{n-1}(x)\thinspace y^{(n-1)} + \dots + a_1(x)\thi
 
 ## 3. Soluciones de una EDO
 
-**Solución en un intervalo $I$:** toda función $\varphi(x)$, derivable al menos hasta el orden de la ecuación, que reemplazada en la EDO la verifica **idénticamente** para todo $x \in I$.
+**Solución en un intervalo** $I$: toda función $\varphi(x)$, derivable al menos hasta el orden de la ecuación, que reemplazada en la EDO la verifica **idénticamente** para todo $x \in I$.
 
 Hay tres tipos de solución:
 
-- **Solución general (S.G.):** depende de $n$ **constantes arbitrarias esenciales** ($n$ = orden). Es una familia $n$-paramétrica de curvas: $\varphi(x, C_1, \dots, C_n)$.
+- **Solución general (S.G.):** depende de $n$ **constantes arbitrarias esenciales** ($n$ = orden). Es una familia $n$-paramétrica de curvas: $\varphi(x, C_ 1, \dots, C_ n)$.
 - **Solución particular (S.P.):** se obtiene de la S.G. dándole valores a las constantes, usando $n$ condiciones (por ejemplo, condiciones iniciales).
 - **Solución singular (S.S.):** es una solución que **no** se puede obtener de la S.G. para ningún valor de las constantes. Suele ser la **envolvente** de la familia de la S.G.
 
@@ -60,7 +60,7 @@ Hay tres tipos de solución:
 
 **Problema de valores iniciales (PVI):**
 
-$$\begin{cases} F(x, y, y') = 0 \cr y(x_0) = y_0 \end{cases}$$
+$$\begin{cases} F(x, y, y') = 0 \cr y(x_ 0) = y_ 0 \end{cases}$$
 
 **Ejemplo 1.8.** $p(t) = C e^{2t}$ es la S.G. de $p' - 2p = 0$. La condición $p(0) = 10$ da la S.P. $p(t) = 10e^{2t}$. Las curvas de la familia no se cortan: por cada punto del plano pasa **una única** solución.
 
@@ -70,7 +70,7 @@ $$\begin{cases} F(x, y, y') = 0 \cr y(x_0) = y_0 \end{cases}$$
 
 En este ejemplo **no hay unicidad**: por el punto $(1,1)$ pasan la S.P. $y^2 + 1 = 2x$ y la S.S. $y = x$.
 
-> **Existencia y unicidad.** Existe un teorema (que no se demuestra en el curso) que garantiza que el PVI $y' = F(x,y)$, $y(x_0)=y_0$ tiene solución única cerca de $x_0$ si $F$ y $\partial F/\partial y$ son continuas en un entorno de $(x_0, y_0)$.
+> **Existencia y unicidad.** Existe un teorema (que no se demuestra en el curso) que garantiza que el PVI $y' = F(x,y)$, $y(x_ 0)=y_ 0$ tiene solución única cerca de $x_ 0$ si $F$ y $\partial F/\partial y$ son continuas en un entorno de $(x_ 0, y_ 0)$.
 
 ---
 
@@ -122,7 +122,7 @@ $$y_H(x) = K\thinspace e^{-\int \frac{q(x)}{p(x)}\thinspace dx}, \qquad K \in \m
 
 **Consecuencia:**
 
-$$\boxed{\thinspace y = y_H + y_P\thinspace}$$
+$$\boxed{\thinspace y = y_ H + y_ P\thinspace}$$
 
 (S.G. de la no homogénea = S.G. de la homogénea + **una** solución particular de la no homogénea).
 
@@ -134,7 +134,7 @@ $$\boxed{\thinspace y = y_H + y_P\thinspace}$$
 
 $$p(x)\thinspace K'(x)\thinspace\varphi(x) = f(x) \ \Rightarrow\ K(x) = \int \frac{f(x)}{p(x)\thinspace\varphi(x)}\thinspace dx$$
 
-4. Basta una primitiva: $y = y_H + y_P$.
+4. Basta una primitiva: $y = y_ H + y_ P$.
 
 **Fórmula equivalente (factor integrante).** Si la ecuación está en forma normal $y' + P(x)\thinspace y = Q(x)$:
 
@@ -148,13 +148,13 @@ $$y = e^{-\int P\thinspace dx}\left[\int Q(x)\thinspace e^{\int P\thinspace dx}\
 
 ### Ecuación de Bernoulli (actividad 1.9)
 
-$y' + q(x)\thinspace y = y^n f(x)$. Para $n = 0$ o $n = 1$ es lineal. Si $n \ne 0, 1$, el cambio $z = y^{1-n}$ la convierte en una ecuación **lineal en $z$**.
+$y' + q(x)\thinspace y = y^n f(x)$. Para $n = 0$ o $n = 1$ es lineal. Si $n \ne 0, 1$, el cambio $z = y^{1-n}$ la convierte en una ecuación **lineal en** $z$.
 
 ---
 
 ## 6. Ecuaciones homogéneas de primer orden (pizarrón)
 
-**Función homogénea de grado $k$:** $f(\lambda x, \lambda y) = \lambda^k f(x,y)$. Si $k = 0$, $f(\lambda x, \lambda y) = f(x,y)$ y $f$ depende sólo del cociente $y/x$.
+**Función homogénea de grado** $k$: $f(\lambda x, \lambda y) = \lambda^k f(x,y)$. Si $k = 0$, $f(\lambda x, \lambda y) = f(x,y)$ y $f$ depende sólo del cociente $y/x$.
 
 **EDO homogénea:** $y' = f(x, y)$ con $f$ homogénea de grado 0, es decir, $y' = g\negthinspace\left(\dfrac{y}{x}\right)$.
 
@@ -168,7 +168,7 @@ que es de **variables separables** en $z$ y $x$. Al final se vuelve a $y = z\thi
 
 ## 7. Reducción de orden
 
-Si en una EDO de orden 2 o superior **no aparece $y$** (sólo sus derivadas), se puede bajar el orden con la sustitución $w = y'$ (o $w = y''$ si tampoco aparece $y'$). Así se obtiene una EDO de primer orden en $w$. Después se integra para volver a $y$, y cada integración agrega una constante.
+Si en una EDO de orden 2 o superior **no aparece** $y$ (sólo sus derivadas), se puede bajar el orden con la sustitución $w = y'$ (o $w = y''$ si tampoco aparece $y'$). Así se obtiene una EDO de primer orden en $w$. Después se integra para volver a $y$, y cada integración agrega una constante.
 
 **Ejemplo:** $x\thinspace y'' - 2y' = 0$. Con $w = y'$ queda $x\thinspace w' = 2w$, que es separable: $w = C x^2$. Luego $y = \dfrac{C}{3}x^3 + D$.
 
@@ -206,9 +206,9 @@ Se traduce la condición geométrica del enunciado a una igualdad con estas expr
 
 ## 9. Familias ortogonales (trayectorias ortogonales)
 
-**Definición:** dos familias $F_1$ y $F_2$ son **ortogonales** si cada curva de una corta a las de la otra con **rectas tangentes perpendiculares** en los puntos de intersección.
+**Definición:** dos familias $F_ 1$ y $F_ 2$ son **ortogonales** si cada curva de una corta a las de la otra con **rectas tangentes perpendiculares** en los puntos de intersección.
 
-Como dos rectas perpendiculares tienen pendientes $m_1\thinspace m_2 = -1$:
+Como dos rectas perpendiculares tienen pendientes $m_ 1\thinspace m_ 2 = -1$:
 
 **Procedimiento:**
 
@@ -233,7 +233,7 @@ Al conjunto de una familia y su ortogonal se lo llama **red ortogonal** (por eje
 **Condiciones que definen la S.G. de una EDO de 1.er orden.** Una familia $y = f(x, C)$ es la S.G. si:
 
 1. para todo $C$, $f(x, C)$ satisface la ecuación;
-2. dada una condición inicial $y(x_0) = y_0$ (en la región donde vale el teorema de existencia), se puede hallar $C_0$ tal que $y = f(x, C_0)$ la cumple.
+2. dada una condición inicial $y(x_ 0) = y_ 0$ (en la región donde vale el teorema de existencia), se puede hallar $C_ 0$ tal que $y = f(x, C_ 0)$ la cumple.
 
 Esa $y = f(x, C_0)$ es una **S.P.** Para orden $n$ hacen falta $n$ constantes **independientes** (que no se puedan reducir a menos).
 
@@ -241,12 +241,12 @@ Esa $y = f(x, C_0)$ es una **S.P.** Para orden $n$ hacen falta $n$ constantes **
 
 $y = x\thinspace y' - (y')^2$. Se sustituye $y' = u$:
 
-$$y = x\thinspace u - u^2 \quad (*) \ \Rightarrow\ y' = u + x\thinspace u' - 2u\thinspace u'$$
+$$y = x\thinspace u - u^2 \quad (\ast ) \ \Rightarrow\ y' = u + x\thinspace u' - 2u\thinspace u'$$
 
 Igualando con $y' = u$: $u'\thinspace(x - 2u) = 0$.
 
-- $u' = 0 \Rightarrow u = C$, y en $(*)$: $y = Cx - C^2$ (**S.G.**, una familia de rectas).
-- $x = 2u \Rightarrow u = \dfrac x2$, y en $(*)$: $y = \dfrac{x^2}{2} - \dfrac{x^2}{4} = \dfrac{x^2}{4}$ (**S.S.**, la envolvente de las rectas).
+- $u' = 0 \Rightarrow u = C$, y en $(\ast )$: $y = Cx - C^2$ (**S.G.**, una familia de rectas).
+- $x = 2u \Rightarrow u = \dfrac x2$, y en $(\ast )$: $y = \dfrac{x^2}{2} - \dfrac{x^2}{4} = \dfrac{x^2}{4}$ (**S.S.**, la envolvente de las rectas).
 
 ---
 
@@ -310,17 +310,17 @@ Si la familia viene dada como $\rho = \rho(\varphi)$, cada curva es la imagen de
 
 $$\vec x\thinspace'(\varphi) = (\rho'\cos\varphi - \rho\mathop{\mathrm{sen}}\varphi,\ \rho'\mathop{\mathrm{sen}}\varphi + \rho\cos\varphi)$$
 
-Para una curva $\rho_1(\varphi)$ ortogonal, en el punto de corte ($\rho_1 = \rho$) el producto escalar de los tangentes es 0. Desarrollando:
+Para una curva $\rho_ 1(\varphi)$ ortogonal, en el punto de corte ($\rho_ 1 = \rho$) el producto escalar de los tangentes es 0. Desarrollando:
 
-$$\rho'\thinspace\rho_1' + \rho^2 = 0 \ \Rightarrow\ \boxed{\rho_1' = -\frac{\rho^2}{\rho'}}$$
+$$\rho'\thinspace\rho_ 1' + \rho^2 = 0 \ \Rightarrow\ \boxed{\rho_ 1' = -\frac{\rho^2}{\rho'}}$$
 
 Es decir: en la EDO de la familia (en polares) se reemplaza $\dfrac{d\rho}{d\varphi}$ por $-\dfrac{\rho^2}{d\rho/d\varphi}$.
 
-Para aplicarlo, primero se escribe $\dfrac{\rho'}{\rho}$ de la familia **sin el parámetro**; la familia ortogonal cumple $\dfrac{\rho_1'}{\rho_1} = -\dfrac{\rho}{\rho'}$.
+Para aplicarlo, primero se escribe $\dfrac{\rho'}{\rho}$ de la familia **sin el parámetro**; la familia ortogonal cumple $\dfrac{\rho_ 1'}{\rho_ 1} = -\dfrac{\rho}{\rho'}$.
 
 **Ejemplo:** cardioides $\rho = a(1 + \cos\varphi)$. Derivando, $\dfrac{\rho'}{\rho} = \dfrac{-\mathop{\mathrm{sen}}\varphi}{1 + \cos\varphi}$ (ya sin $a$). La ortogonal cumple:
 
-$$\frac{\rho_1'}{\rho_1} = \frac{1 + \cos\varphi}{\mathop{\mathrm{sen}}\varphi} = \cot\frac{\varphi}{2} \ \Rightarrow\ \ln\rho_1 = 2\ln\left|\mathop{\mathrm{sen}}\frac{\varphi}{2}\right| + c \ \Rightarrow\ \rho_1 = b\thinspace(1 - \cos\varphi)$$
+$$\frac{\rho_ 1'}{\rho_ 1} = \frac{1 + \cos\varphi}{\mathop{\mathrm{sen}}\varphi} = \cot\frac{\varphi}{2} \ \Rightarrow\ \ln\rho_ 1 = 2\ln\left|\mathop{\mathrm{sen}}\frac{\varphi}{2}\right| + c \ \Rightarrow\ \rho_ 1 = b\thinspace(1 - \cos\varphi)$$
 
 La familia ortogonal son las cardioides "opuestas".
 
@@ -331,7 +331,7 @@ La familia ortogonal son las cardioides "opuestas".
 1. **Identificar el tipo de EDO**, en este orden:
    - ¿Es de variables separables? Es la más fácil.
    - ¿Es lineal en $y$ ($p\thinspace y' + q\thinspace y = f$)? Usar variación de parámetros.
-   - ¿Es homogénea ($y' = g(y/x)$)? Usar $y = zx$.
+   - ¿Es homogénea ($y' = g(y/x){}$)? Usar $y = zx$.
    - ¿Falta $y$ en una de orden superior? Reducir el orden con $w = y'$.
 2. **Cuidar las divisiones:** al dividir por algo que depende de $y$, verificar aparte las soluciones constantes que se pierden (posibles soluciones singulares).
 3. **Condiciones iniciales:** primero hallar la S.G. y recién al final reemplazar la condición para obtener la constante.
@@ -346,11 +346,11 @@ La familia ortogonal son las cardioides "opuestas".
 | Tema | Fórmula |
 |---|---|
 | Variables separables | $f(y)\thinspace y' = g(x) \Rightarrow \int f(y)\thinspace dy = \int g(x)\thinspace dx + C$ |
-| Lineal: S.G. | $y = y_H + y_P$ |
+| Lineal: S.G. | $y = y_ H + y_ P$ |
 | Lineal homogénea | $y_H = K\thinspace e^{-\int q/p\thinspace dx}$ |
 | Variación de parámetros | $y_P = K(x)\thinspace\varphi(x)$, con $p\thinspace K'\thinspace\varphi = f$ |
 | Factor integrante ($y' + P y = Q$) | $y = e^{-\int P}\left[\int Q\thinspace e^{\int P}\thinspace dx + C\right]$ |
-| Homogénea ($y' = g(y/x)$) | $y = z\thinspace x$, $\ y' = z'x + z$ |
+| Homogénea ($y' = g(y/x){}$) | $y = z\thinspace x$, $\ y' = z'x + z$ |
 | Bernoulli ($y' + q y = f y^n$) | $z = y^{1-n}$ |
 | Reducción de orden | $w = y'$ si no aparece $y$ |
 | Familia ortogonal | $y' \to -1/y'$ |

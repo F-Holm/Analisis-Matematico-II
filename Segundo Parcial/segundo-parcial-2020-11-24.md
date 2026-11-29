@@ -24,24 +24,24 @@ Sea $\bar f(x,y) = (3x^7 + 4yg(x); 2g'(x) + 3y + 5x)$, con $g \in C^1$. Halle g 
 
 **Paso 1 — Green.** Para toda curva $C$ cerrada, simple y positiva que encierra una región $D$:
 
-$$\oint_C\bar f\cdot d\bar s = \iint_D(Q'_x - P'_y)\thinspace dA = 5\iint_D dA$$
+$$\oint_ C\bar f\cdot d\bar s = \iint_ D(Q'_ x - P'_ y)\thinspace dA = 5\iint_ D dA$$
 
-Para que valga en **toda** región hace falta $Q'_x - P'_y = 5$ en todo punto.
+Para que valga en **toda** región hace falta $Q'_ x - P'_ y = 5$ en todo punto.
 
-**Paso 2 — Ecuación para $g$.**
+**Paso 2 — Ecuación para** $g$.
 
-$$Q'_x - P'_y = 2g''(x) + 5 - 4g(x) = 5 \quad\Longrightarrow\quad g'' - 2g = 0$$
+$$Q'_ x - P'_ y = 2g''(x) + 5 - 4g(x) = 5 \quad\Longrightarrow\quad g'' - 2g = 0$$
 
 Ecuación característica $r^2 - 2 = 0 \Rightarrow r = \pm\sqrt2$:
 
-$$g(x) = C_1e^{\sqrt2 x} + C_2e^{-\sqrt2 x}$$
+$$g(x) = C_ 1e^{\sqrt2 x} + C_ 2e^{-\sqrt2 x}$$
 
 **Paso 3 — Condiciones.** $\bar f(0,1) = (4g(0),\ 2g'(0) + 3)$:
 
-- $4g(0) = 8 \Rightarrow C_1 + C_2 = 2$.
-- $2g'(0) + 3 = 3 - 4\sqrt2 \Rightarrow g'(0) = -2\sqrt2 \Rightarrow \sqrt2(C_1 - C_2) = -2\sqrt2 \Rightarrow C_1 - C_2 = -2$.
+- $4g(0) = 8 \Rightarrow C_ 1 + C_ 2 = 2$.
+- $2g'(0) + 3 = 3 - 4\sqrt2 \Rightarrow g'(0) = -2\sqrt2 \Rightarrow \sqrt2(C_ 1 - C_ 2) = -2\sqrt2 \Rightarrow C_ 1 - C_ 2 = -2$.
 
-Entonces $C_1 = 0$, $C_2 = 2$.
+Entonces $C_ 1 = 0$, $C_ 2 = 2$.
 
 </details>
 
@@ -67,7 +67,7 @@ b) Sea h: R → R una función $C^1$, calcule el flujo de $\bar f(x,y,z) = (h(z)
 
 **Paso 2 — Volumen.**
 
-$$V = \iint_D(4 - y)\thinspace dA = 4\cdot\text{Área}(D) - \iint_D y\thinspace dA = 4\cdot 4\pi - \bar y\cdot\text{Área}(D) = 16\pi - 2\cdot 4\pi = 8\pi$$
+$$V = \iint_ D(4 - y)\thinspace dA = 4\cdot\text{Área}(D) - \iint_ D y\thinspace dA = 4\cdot 4\pi - \bar y\cdot\text{Área}(D) = 16\pi - 2\cdot 4\pi = 8\pi$$
 
 ($\bar y = 2$ es la ordenada del centro del disco.) En polares: $x = r\cos\theta$, $y = r\mathop{\mathrm{sen}}\theta$, $0 \le r \le 4\mathop{\mathrm{sen}}\theta$, $0 \le \theta \le \pi$ da el mismo resultado.
 
@@ -99,15 +99,15 @@ Calcule la circulación de $\bar f(x,y,z) = (x^5 + y + 5,\ z + \mathop{\mathrm{s
 
 **Paso 1 — Rotor.** Con $P = x^5 + y + 5$, $Q = z + \mathop{\mathrm{sen}}(y^2)$, $R = z^{10} - 3x + 3$:
 
-$$\nabla\times\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (0 - 1,\ 0 + 3,\ 0 - 1) = (-1,\ 3,\ -1)$$
+$$\nabla\times\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (0 - 1,\ 0 + 3,\ 0 - 1) = (-1,\ 3,\ -1)$$
 
 **Paso 2 — Parametrización.** $\vec T(x,z) = (x,\ 4 - x^2,\ z)$ con $0 \le x \le 2$ (primer octante: $y \ge 0$), $0 \le z \le 4$.
 
-$\vec T'_x\times\vec T'_z = (1,-2x,0)\times(0,0,1) = (-2x, -1, 0)$. Se elige la opuesta, $\vec n = (2x, 1, 0)$, que apunta hacia afuera del cilindro (lejos del eje $z$).
+$\vec T'_ x\times\vec T'_ z = (1,-2x,0)\times(0,0,1) = (-2x, -1, 0)$. Se elige la opuesta, $\vec n = (2x, 1, 0)$, que apunta hacia afuera del cilindro (lejos del eje $z$).
 
 **Paso 3 — Stokes.**
 
-$$\oint_{\partial S}\bar f\cdot d\bar s = \iint_D(-1, 3, -1)\cdot(2x, 1, 0)\thinspace dx\thinspace dz = \int_0^4\negthinspace\negthinspace\int_0^2(3 - 2x)\thinspace dx\thinspace dz = 4\cdot(6 - 4) = 8$$
+$$\oint_ {\partial S}\bar f\cdot d\bar s = \iint_ D(-1, 3, -1)\cdot(2x, 1, 0)\thinspace dx\thinspace dz = \int_ 0^4\negthinspace\negthinspace\int_ 0^2(3 - 2x)\thinspace dx\thinspace dz = 4\cdot(6 - 4) = 8$$
 
 **Paso 4 — Sentido del borde.** Con esa normal el borde se recorre $(0,4,0)\to(0,4,4)\to(2,0,4)\to(2,0,0)\to(0,4,0)$.
 
@@ -131,11 +131,11 @@ El área de la porción de superficie descripta por $7 - \sqrt{x^2 + y^2} = z$, 
 
 **Paso 1 — Región en polares.** $z = 7 - r$, así que $4 \le z \le 6 \iff 1 \le r \le 3$. El primer cuadrante es $0 \le \theta \le \frac{\pi}{2}$.
 
-**Paso 2 — Elemento de área.** Para $z = f(x,y)$: $dS = \sqrt{1 + f'^2_x + f'^2_y}\thinspace dA$. En un cono $f'^2_x + f'^2_y = \frac{x^2 + y^2}{x^2 + y^2} = 1$, así que $dS = \sqrt2\thinspace dA$.
+**Paso 2 — Elemento de área.** Para $z = f(x,y)$: $dS = \sqrt{1 + f'^2_ x + f'^2_ y}\thinspace dA$. En un cono $f'^2_ x + f'^2_ y = \frac{x^2 + y^2}{x^2 + y^2} = 1$, así que $dS = \sqrt2\thinspace dA$.
 
 **Paso 3 — Calcular.**
 
-$$A = \int_0^{\pi/2}\negthinspace\negthinspace\int_1^3\sqrt2\thinspace r\thinspace dr\thinspace d\theta = \sqrt2\cdot\frac{\pi}{2}\cdot\frac{9 - 1}{2} = 2\sqrt2\thinspace\pi$$
+$$A = \int_ 0^{\pi/2}\negthinspace\negthinspace\int_ 1^3\sqrt2\thinspace r\thinspace dr\thinspace d\theta = \sqrt2\cdot\frac{\pi}{2}\cdot\frac{9 - 1}{2} = 2\sqrt2\thinspace\pi$$
 
 </details>
 

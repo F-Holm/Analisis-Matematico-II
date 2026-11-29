@@ -26,20 +26,20 @@ Utilice este resultado para calcular el trabajo de $\vec f(x,y,z) = (y^2 + 2xz,\
 
 **Demostración.** Sea $\vec g: [a,b] \to D$ una parametrización de $C$ con $\vec g(a) = \bar A$ y $\vec g(b) = \bar B$. Por la regla de la cadena, $\dfrac{d}{dt}\phi(\vec g(t)) = \nabla\phi(\vec g(t))\cdot\vec g'(t) = \vec f(\vec g(t))\cdot\vec g'(t)$. Entonces:
 
-$$\int_C\vec f\cdot d\vec s = \int_a^b\frac{d}{dt}\phi(\vec g(t))\thinspace dt = \phi(\vec g(b)) - \phi(\vec g(a)) = \phi(\bar B) - \phi(\bar A) \quad\blacksquare$$
+$$\int_ C\vec f\cdot d\vec s = \int_ a^b\frac{d}{dt}\phi(\vec g(t))\thinspace dt = \phi(\vec g(b)) - \phi(\vec g(a)) = \phi(\bar B) - \phi(\bar A) \quad\blacksquare$$
 
 **Aplicación.**
 
 *Simetría de la jacobiana* (dominio $\mathbb{R}^3$, simplemente conexo):
 
-- $P'_y = 2y = Q'_x$;
-- $P'_z = 2x = R'_x$;
-- $Q'_z = 2z = R'_y$.
+- $P'_ y = 2y = Q'_ x$;
+- $P'_ z = 2x = R'_ x$;
+- $Q'_ z = 2z = R'_ y$.
 
 *Potencial:*
 
 - $\phi = \int(y^2 + 2xz)\thinspace dx = xy^2 + x^2z + D(y,z)$.
-- $\phi'_y = 2xy + D'_y = 2xy + z^2 \Rightarrow D = yz^2 + E(z)$.
+- $\phi'_ y = 2xy + D'_ y = 2xy + z^2 \Rightarrow D = yz^2 + E(z)$.
 - $\phi'_z = x^2 + 2yz + E'(z) = x^2 + 2yz \Rightarrow E = k$.
 
 *Trabajo:* con $\phi = xy^2 + x^2z + yz^2$, $W = \phi(1,2,1) - \phi(0,0,0) = 4 + 1 + 2 = 7$.
@@ -71,16 +71,16 @@ $$f(x) = 0 - 3\cdot2 + 2(2x + 1) = 4x - 4$$
 
 **b)**
 
-- *Homogénea:* $r^2 - 3r + 2 = 0 \Rightarrow r = 1,\ r = 2$ ⇒ $y_H = C_1e^x + C_2e^{2x}$.
+- *Homogénea:* $r^2 - 3r + 2 = 0 \Rightarrow r = 1,\ r = 2$ ⇒ $y_ H = C_ 1e^x + C_ 2e^{2x}$.
 - *Particular:* por a), $y_P = 2x + 1$.
-- *S.G.:* $y = C_1e^x + C_2e^{2x} + 2x + 1$.
+- *S.G.:* $y = C_ 1e^x + C_ 2e^{2x} + 2x + 1$.
 
 *Condiciones:*
 
-- $y(0) = C_1 + C_2 + 1 = 1 \Rightarrow C_1 + C_2 = 0$.
-- $y'(0) = C_1 + 2C_2 + 2 = 0 \Rightarrow C_1 + 2C_2 = -2$.
+- $y(0) = C_ 1 + C_ 2 + 1 = 1 \Rightarrow C_ 1 + C_ 2 = 0$.
+- $y'(0) = C_ 1 + 2C_ 2 + 2 = 0 \Rightarrow C_ 1 + 2C_ 2 = -2$.
 
-Restando: $C_2 = -2$ y $C_1 = 2$.
+Restando: $C_ 2 = -2$ y $C_ 1 = 2$.
 
 </details>
 
@@ -107,13 +107,13 @@ Calcule la circulación de $\vec f(x,y,z) = (z,\ x,\ y)$ a lo largo de la curva 
 
 **Paso 1 — Rotor.**
 
-$$\mathop{\mathrm{rot}}\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (1,\ 1,\ 1)$$
+$$\mathop{\mathrm{rot}}\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (1,\ 1,\ 1)$$
 
-**Paso 2 — Superficie.** Se toma el trozo de plano $z = 3 - y$ encerrado por la curva: $\vec T(x,y) = (x,\ y,\ 3 - y)$ con $D: x^2 + y^2 \le 4$. La normal $\vec N = (-z'_x,\ -z'_y,\ 1) = (0,\ 1,\ 1)$ apunta hacia arriba, compatible con el sentido antihorario visto desde arriba.
+**Paso 2 — Superficie.** Se toma el trozo de plano $z = 3 - y$ encerrado por la curva: $\vec T(x,y) = (x,\ y,\ 3 - y)$ con $D: x^2 + y^2 \le 4$. La normal $\vec N = (-z'_ x,\ -z'_ y,\ 1) = (0,\ 1,\ 1)$ apunta hacia arriba, compatible con el sentido antihorario visto desde arriba.
 
 **Paso 3 — Stokes.**
 
-$$\oint_C\vec f\cdot d\vec s = \iint_D(1,1,1)\cdot(0,1,1)\thinspace dx\thinspace dy = \iint_D 2\thinspace dx\thinspace dy = 2\cdot4\pi = 8\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ D(1,1,1)\cdot(0,1,1)\thinspace dx\thinspace dy = \iint_ D 2\thinspace dx\thinspace dy = 2\cdot4\pi = 8\pi$$
 
 *Control directo:* con $\vec\alpha(t) = (2\cos t,\ 2\mathop{\mathrm{sen}}t,\ 3 - 2\mathop{\mathrm{sen}}t)$, $t\in[0,2\pi]$, la integral de línea también da $8\pi$.
 
@@ -139,7 +139,7 @@ Calcule el volumen del cuerpo limitado por las superficies $z = x^2 + y^2$ y $z 
 
 **Paso 2 — Planteo en cilíndricas.** Para cada $(r,\theta)$, $z$ va de $r^2$ a $8 - r^2$:
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(8 - 2r^2)\thinspace r\thinspace dr\thinspace d\theta$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(8 - 2r^2)\thinspace r\thinspace dr\thinspace d\theta$$
 
 **Paso 3 — Calcular.**
 
@@ -167,7 +167,7 @@ Calcule el flujo de $\vec f(x,y,z) = (x^3,\ y^3,\ z^3)$ a través de la semiesfe
 
 **Paso 2 — Divergencia.** $\mathop{\mathrm{div}}\vec f = 3x^2 + 3y^2 + 3z^2 = 3\rho^2$. En esféricas:
 
-$$\iiint_V 3\rho^2\thinspace dV = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/2}\negthinspace\negthinspace\int_0^1 3\rho^4\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot1\cdot\frac35 = \frac{6\pi}{5}$$
+$$\iiint_ V 3\rho^2\thinspace dV = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/2}\negthinspace\negthinspace\int_ 0^1 3\rho^4\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot1\cdot\frac35 = \frac{6\pi}{5}$$
 
 **Paso 3 — Tapa.** Sobre $z = 0$: $\vec f\cdot(0,0,-1) = -z^3 = 0$ ⇒ $\Phi_T = 0$.
 
@@ -193,11 +193,11 @@ Calcule la masa de la superficie $S: z = \sqrt{x^2 + y^2}$, $z \le 2$, si su den
 
 **Paso 1 — Densidad.** La distancia al plano $xy$ es $\delta = z = \sqrt{x^2 + y^2}$.
 
-**Paso 2 — Elemento de área.** Para $z = \sqrt{x^2 + y^2}$: $z'_x = x/z$, $z'_y = y/z$ ⇒ $d\sigma = \sqrt{1 + \dfrac{x^2 + y^2}{z^2}}\thinspace dA = \sqrt2\thinspace dA$. La proyección es el disco $x^2 + y^2 \le 4$.
+**Paso 2 — Elemento de área.** Para $z = \sqrt{x^2 + y^2}$: $z'_ x = x/z$, $z'_ y = y/z$ ⇒ $d\sigma = \sqrt{1 + \dfrac{x^2 + y^2}{z^2}}\thinspace dA = \sqrt2\thinspace dA$. La proyección es el disco $x^2 + y^2 \le 4$.
 
 **Paso 3 — Polares.**
 
-$$M = \iint_D\sqrt{x^2 + y^2}\cdot\sqrt2\thinspace dA = \sqrt2\int_0^{2\pi}\negthinspace\negthinspace\int_0^2 r\cdot r\thinspace dr\thinspace d\theta = \sqrt2\cdot2\pi\cdot\frac83 = \frac{16\sqrt2\thinspace\pi}{3}$$
+$$M = \iint_ D\sqrt{x^2 + y^2}\cdot\sqrt2\thinspace dA = \sqrt2\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2 r\cdot r\thinspace dr\thinspace d\theta = \sqrt2\cdot2\pi\cdot\frac83 = \frac{16\sqrt2\thinspace\pi}{3}$$
 
 </details>
 

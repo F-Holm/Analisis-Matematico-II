@@ -29,13 +29,13 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 **Paso 1 — Parametrización** de la mitad $z \ge 0$: $\vec T(u,v) = (u,\ v,\ \sqrt{5 - u^2})$.
 
-$$\vec T'_u\times\vec T'_v = \left(\frac{u}{\sqrt{5 - u^2}},\ 0,\ 1\right), \qquad \lVert\vec T'_u\times\vec T'_v\rVert = \sqrt{\frac{u^2}{5 - u^2} + 1} = \frac{\sqrt5}{\sqrt{5 - u^2}}$$
+$$\vec T'_ u\times\vec T'_ v = \left(\frac{u}{\sqrt{5 - u^2}},\ 0,\ 1\right), \qquad \lVert\vec T'_ u\times\vec T'_ v\rVert = \sqrt{\frac{u^2}{5 - u^2} + 1} = \frac{\sqrt5}{\sqrt{5 - u^2}}$$
 
 **Paso 2 — Región.** $0 \le v \le u \le 1$.
 
 **Paso 3 — Área de una mitad.**
 
-$$\int_0^1\negthinspace\negthinspace\int_0^u\frac{\sqrt5}{\sqrt{5 - u^2}}\thinspace dv\thinspace du = \sqrt5\int_0^1\frac{u}{\sqrt{5 - u^2}}\thinspace du = \sqrt5\left[-\sqrt{5 - u^2}\right]_0^1 = \sqrt5(\sqrt5 - 2) = 5 - 2\sqrt5$$
+$$\int_ 0^1\negthinspace\negthinspace\int_ 0^u\frac{\sqrt5}{\sqrt{5 - u^2}}\thinspace dv\thinspace du = \sqrt5\int_ 0^1\frac{u}{\sqrt{5 - u^2}}\thinspace du = \sqrt5\left[-\sqrt{5 - u^2}\right]_ 0^1 = \sqrt5(\sqrt5 - 2) = 5 - 2\sqrt5$$
 
 **Paso 4 — Total.** La superficie $x^2 + z^2 = 5$ tiene dos mitades ($z \ge 0$ y $z \le 0$), y el pizarrón multiplica por 2:
 
@@ -65,14 +65,14 @@ Sea $\vec f(x,y,z) = (x + g'(x),\ y\thinspace g'(x),\ -2z\thinspace g(x))$ con $
 
 $$\mathop{\mathrm{div}}\vec f = (1 + g'') + g' - 2g = 1 \ \Rightarrow\ g'' + g' - 2g = 0$$
 
-**Paso 3 — Resolver.** $r^2 + r - 2 = 0 \Rightarrow r = 1,\ -2$ ⇒ $g = C_1e^x + C_2e^{-2x}$.
+**Paso 3 — Resolver.** $r^2 + r - 2 = 0 \Rightarrow r = 1,\ -2$ ⇒ $g = C_ 1e^x + C_ 2e^{-2x}$.
 
 **Paso 4 — Condiciones.** $\vec f(0,0,1) = (g'(0),\ 0,\ -2g(0)) = (2, 0, 0)$:
 
-- $g(0) = C_1 + C_2 = 0$;
-- $g'(0) = C_1 - 2C_2 = 2$.
+- $g(0) = C_ 1 + C_ 2 = 0$;
+- $g'(0) = C_ 1 - 2C_ 2 = 2$.
 
-Entonces $C_2 = -\frac23$ y $C_1 = \frac23$.
+Entonces $C_ 2 = -\frac23$ y $C_ 1 = \frac23$.
 
 </details>
 
@@ -130,7 +130,7 @@ $$\Phi_\Sigma = \frac{20\pi(5\sqrt5 - 7)}{3} + 20\pi = \frac{20\pi(5\sqrt5 - 4)}
 
 **Paso 2 — Integral en cilíndricas.**
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1\negthinspace\negthinspace\int_r^{2 - r^2}r\thinspace dz\thinspace dr\thinspace d\varphi = 2\pi\int_0^1(2r - r^3 - r^2)\thinspace dr = 2\pi\left(1 - \frac14 - \frac13\right) = \frac{5\pi}{6}$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1\negthinspace\negthinspace\int_ r^{2 - r^2}r\thinspace dz\thinspace dr\thinspace d\varphi = 2\pi\int_ 0^1(2r - r^3 - r^2)\thinspace dr = 2\pi\left(1 - \frac14 - \frac13\right) = \frac{5\pi}{6}$$
 
 </details>
 
@@ -176,7 +176,7 @@ Dado $\vec f(x,y,z) = (x^2,\ yz,\ 2xz)$, **calcule** el flujo de $\vec f$ a trav
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Parametrización.** $\vec T(u,v) = (u,\ v,\ 16 - u^2)$, con $\vec T'_u\times\vec T'_v = (2u,\ 0,\ 1)$ (hacia arriba).
+**Paso 1 — Parametrización.** $\vec T(u,v) = (u,\ v,\ 16 - u^2)$, con $\vec T'_ u\times\vec T'_ v = (2u,\ 0,\ 1)$ (hacia arriba).
 
 **Paso 2 — Región.** 1.er octante e $y \le x$, con $z \ge 0 \Rightarrow u \le 4$: $0 \le v \le u \le 4$.
 
@@ -186,7 +186,7 @@ $$\vec f\cdot\vec N = 2u\cdot u^2 + 2u(16 - u^2) = 32u$$
 
 **Paso 4 — Integral.**
 
-$$\int_0^4\negthinspace\negthinspace\int_0^u 32u\thinspace dv\thinspace du = \int_0^4 32u^2\thinspace du = \frac{2048}{3}$$
+$$\int_ 0^4\negthinspace\negthinspace\int_ 0^u 32u\thinspace dv\thinspace du = \int_ 0^4 32u^2\thinspace du = \frac{2048}{3}$$
 
 </details>
 
@@ -206,13 +206,13 @@ Dado $\vec f(x,y) = (x^2,\ xy)$, **calcule** la circulación en sentido positivo
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $Q'_x - P'_y = y - 0 = y$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = y - 0 = y$.
 
 **Paso 2 — Región en polares.** $1 \le r \le 2\cos\varphi$. Las circunferencias se cortan donde $2\cos\varphi = 1$, es decir $\varphi = \frac\pi3$; con $y \ge 0$ queda $\varphi\in[0, \frac\pi3]$.
 
 **Paso 3 — Integral.**
 
-$$\int_0^{\pi/3}\negthinspace\negthinspace\int_1^{2\cos\varphi}r\mathop{\mathrm{sen}}\varphi\thinspace r\thinspace dr\thinspace d\varphi = \int_0^{\pi/3}\left(\frac83\cos^3\varphi - \frac13\right)\mathop{\mathrm{sen}}\varphi\thinspace d\varphi$$
+$$\int_ 0^{\pi/3}\negthinspace\negthinspace\int_ 1^{2\cos\varphi}r\mathop{\mathrm{sen}}\varphi\thinspace r\thinspace dr\thinspace d\varphi = \int_ 0^{\pi/3}\left(\frac83\cos^3\varphi - \frac13\right)\mathop{\mathrm{sen}}\varphi\thinspace d\varphi$$
 
 **Paso 4 — Calcular.**
 
@@ -267,7 +267,7 @@ Dado $\vec f(x,y,z) = (xy,\ -y^2,\ z^2)$, **calcule** la circulación de $\vec f
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — ¿Conservativo?** $P'_y = x \ne Q'_x = 0$ ⇒ no. Hay que parametrizar.
+**Paso 1 — ¿Conservativo?** $P'_ y = x \ne Q'_ x = 0$ ⇒ no. Hay que parametrizar.
 
 **Paso 2 — Parametrización.** $\vec\gamma(t) = (t,\ 9 - t^2,\ 9 - t^2)$, con $t$ de 3 a 0 (sentido de $A$ a $B$), y $\vec\gamma' = (1,\ -2t,\ -2t)$.
 
@@ -277,7 +277,7 @@ $$\vec f\cdot\vec\gamma' = t(9 - t^2) + 2t(9 - t^2)^2 - 2t(9 - t^2)^2 = t(9 - t^
 
 **Paso 4 — Integral.**
 
-$$\int_3^0 t(9 - t^2)\thinspace dt = -\left[\frac{9t^2}{2} - \frac{t^4}{4}\right]_0^3 = -\frac{81}{4}$$
+$$\int_ 3^0 t(9 - t^2)\thinspace dt = -\left[\frac{9t^2}{2} - \frac{t^4}{4}\right]_ 0^3 = -\frac{81}{4}$$
 
 </details>
 
@@ -323,7 +323,7 @@ Dado $\vec f(x,y) = (y,\ -x)$, **calcule** la longitud de la línea de campo que
 
 **Paso 1 — Líneas de campo.** $y' = \dfrac{-x}{y} \Rightarrow y\thinspace dy = -x\thinspace dx \Rightarrow x^2 + y^2 = C$: circunferencias centradas en el origen.
 
-**Paso 2 — La que pasa por $(3,4)$:** $x^2 + y^2 = 25$, de radio 5.
+**Paso 2 — La que pasa por** $(3,4)$: $x^2 + y^2 = 25$, de radio 5.
 
 **Paso 3 — Longitud.** $2\pi\cdot5 = 10\pi$.
 
@@ -375,7 +375,7 @@ $$(\varphi + xy\varphi') + (1 - \varphi - xy\varphi') + (6z - 1) = 6z$$
 
 **Paso 2 — Integral triple sobre el casquete** $H$: $1 \le z \le \sqrt5$, por secciones de área $\pi(5 - z^2)$:
 
-$$\iiint_H 6z\thinspace dV = 6\pi\int_1^{\sqrt5}z(5 - z^2)\thinspace dz = 6\pi\left[\frac{5z^2}{2} - \frac{z^4}{4}\right]_1^{\sqrt5} = 6\pi\left(\frac{25}{4} - \frac94\right) = 24\pi$$
+$$\iiint_ H 6z\thinspace dV = 6\pi\int_ 1^{\sqrt5}z(5 - z^2)\thinspace dz = 6\pi\left[\frac{5z^2}{2} - \frac{z^4}{4}\right]_ 1^{\sqrt5} = 6\pi\left(\frac{25}{4} - \frac94\right) = 24\pi$$
 
 **Paso 3 — Tapa** $z = 1$, $r \le 2$, con normal saliente $(0,0,-1)$: $\vec f\cdot\breve n = -(3 - 1) = -2$ ⇒ $\Phi_T = -2\cdot4\pi = -8\pi$.
 
@@ -417,11 +417,11 @@ Sea $S$ en el primer octante el trozo sombreado de superficie cilíndrica circul
 
 $$\vec f\cdot\breve n = (5 - 4 - 4\mathop{\mathrm{sen}}\theta)\cos\theta + 4\cos\theta\mathop{\mathrm{sen}}\theta = \cos\theta$$
 
-**Paso 4 — Límites en $z$.** De $4 - y = 2 - 2\mathop{\mathrm{sen}}\theta$ hasta $4$: longitud $2 + 2\mathop{\mathrm{sen}}\theta$.
+**Paso 4 — Límites en** $z$. De $4 - y = 2 - 2\mathop{\mathrm{sen}}\theta$ hasta $4$: longitud $2 + 2\mathop{\mathrm{sen}}\theta$.
 
 **Paso 5 — Integral.**
 
-$$\Phi = \int_{-\pi/2}^{\pi/2}\cos\theta\thinspace(2 + 2\mathop{\mathrm{sen}}\theta)\cdot2\thinspace d\theta = 4\int_{-\pi/2}^{\pi/2}\cos\theta\thinspace d\theta + 4\int_{-\pi/2}^{\pi/2}\cos\theta\mathop{\mathrm{sen}}\theta\thinspace d\theta = 8 + 0 = 8$$
+$$\Phi = \int_ {-\pi/2}^{\pi/2}\cos\theta\thinspace(2 + 2\mathop{\mathrm{sen}}\theta)\cdot2\thinspace d\theta = 4\int_ {-\pi/2}^{\pi/2}\cos\theta\thinspace d\theta + 4\int_ {-\pi/2}^{\pi/2}\cos\theta\mathop{\mathrm{sen}}\theta\thinspace d\theta = 8 + 0 = 8$$
 
 </details>
 

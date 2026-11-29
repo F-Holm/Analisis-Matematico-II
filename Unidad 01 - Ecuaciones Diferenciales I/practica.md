@@ -86,7 +86,7 @@ Verifique que:
 
 - a) $y = e^{-x} + x - 1$ es una solución de $y' + y = x$ que cumple con $y(0) = 0$.
 - b) $y = (2 - \ln(x))\thinspace\sqrt{x}$ satisface la ecuación diferencial $4\thinspace x^2\thinspace y'' + y = 0 \ \forall x / x > 0$ y tiene recta tangente de ecuación $y = 2$ en el punto $(1, 2)$.
-- c) $y^2 = C_1 x + C_2$ es S.G. de $y\thinspace y'^2 + y^2\thinspace y'' = 0$. Halle la S.P. que en $(1, y_0)$ tiene recta tangente de ecuación $y = 2x - 1$.
+- c) $y^2 = C_ 1 x + C_ 2$ es S.G. de $y\thinspace y'^2 + y^2\thinspace y'' = 0$. Halle la S.P. que en $(1, y_ 0)$ tiene recta tangente de ecuación $y = 2x - 1$.
 - d) $y = x$ es una solución de $y\thinspace y'^2 + y^2\thinspace y'' = x$.
 - e) $y = C\thinspace x + C^2$ es S.G., $y = -x^2/4$ es S.S. de $y' = x\thinspace y' + (y')^2$. Halle las soluciones que pasan por $(2, -1)$.
 - f) $x^2 + 4y^2 = C$ es S.G. de $4\thinspace y\thinspace y' = -x$. Halle la S.P. que pasa por $(-2, 1)$.
@@ -123,9 +123,9 @@ $$4x^2\thinspace y'' = 4x^2\cdot\frac{\ln x - 2}{4x^{3/2}} = (\ln x - 2)\sqrt{x}
 
 Por lo tanto $4x^2y'' + y = 0$ para todo $x > 0$ ✓. (Hace falta $x > 0$ por $\ln x$ y $\sqrt{x}$.)
 
-*Recta tangente en $(1,2)$:* $y(1) = (2 - 0)\cdot 1 = 2$ ✓ y $y'(1) = -\dfrac{\ln 1}{2} = 0$. La tangente es $y - 2 = 0\thinspace(x - 1)$, es decir, $y = 2$ ✓.
+*Recta tangente en* $(1,2)$: $y(1) = (2 - 0)\cdot 1 = 2$ ✓ y $y'(1) = -\dfrac{\ln 1}{2} = 0$. La tangente es $y - 2 = 0\thinspace(x - 1)$, es decir, $y = 2$ ✓.
 
-**c)** $y^2 = C_1x + C_2$.
+**c)** $y^2 = C_ 1x + C_ 2$.
 
 *Verificación:* derivamos implícitamente respecto de $x$:
 
@@ -135,7 +135,7 @@ Derivamos otra vez:
 
 $$2y'^2 + 2y\thinspace y'' = 0 \ \Rightarrow\ y'^2 + y\thinspace y'' = 0$$
 
-Multiplicando por $y$: $y\thinspace y'^2 + y^2\thinspace y'' = 0$ ✓. Además $C_1$ y $C_2$ son **esenciales**: no se pueden reunir en una sola constante. Hay 2 constantes y la ecuación es de orden 2 ⇒ es S.G.
+Multiplicando por $y$: $y\thinspace y'^2 + y^2\thinspace y'' = 0$ ✓. Además $C_ 1$ y $C_ 2$ son **esenciales**: no se pueden reunir en una sola constante. Hay 2 constantes y la ecuación es de orden 2 ⇒ es S.G.
 
 *S.P.:* que la recta tangente en $(1, y_0)$ sea $y = 2x - 1$ significa dos cosas:
 
@@ -144,7 +144,7 @@ Multiplicando por $y$: $y\thinspace y'^2 + y^2\thinspace y'' = 0$ ✓. Además $
 
 Usamos (1) en $x = 1$: $C_1 = 2\thinspace y(1)\thinspace y'(1) = 2\cdot 1\cdot 2 = 4$.
 
-Usamos la familia en $(1, 1)$: $1^2 = C_1\cdot 1 + C_2 \Rightarrow C_2 = 1 - 4 = -3$.
+Usamos la familia en $(1, 1)$: $1^2 = C_ 1\cdot 1 + C_ 2 \Rightarrow C_ 2 = 1 - 4 = -3$.
 
 S.P.: $y^2 = 4x - 3$.
 
@@ -158,7 +158,7 @@ S.P.: $y^2 = 4x - 3$.
 
 No se obtiene de $Cx + C^2$ para ningún $C$ constante (es una parábola y la S.G. son rectas): es **singular**, y de hecho es la envolvente de las rectas.
 
-*Soluciones que pasan por $(2, -1)$:*
+*Soluciones que pasan por* $(2, -1)$:
 
 - De la S.G.: $-1 = 2C + C^2 \Rightarrow C^2 + 2C + 1 = 0 \Rightarrow (C+1)^2 = 0 \Rightarrow C = -1$. Queda $y = -x + 1$.
 - De la S.S.: $-\dfrac{2^2}{4} = -1$ ✓, así que **también pasa**.
@@ -169,7 +169,7 @@ Por ese punto pasan dos soluciones: no hay unicidad. Además, la recta $y = 1 - 
 
 *Verificación:* derivando, $2x + 8y\thinspace y' = 0 \Rightarrow 4y\thinspace y' = -x$ ✓. Hay 1 constante y la ecuación es de orden 1 ⇒ es S.G.
 
-*S.P. por $(-2, 1)$:* $C = (-2)^2 + 4\cdot 1^2 = 8$.
+*S.P. por* $(-2, 1)$: $C = (-2)^2 + 4\cdot 1^2 = 8$.
 
 </details>
 
@@ -192,7 +192,7 @@ Halle la ecuación diferencial correspondiente a las siguientes familias de curv
 - b) $x^2 + y^2 = r^2$
 - c) $y = \mathop{\mathrm{sen}}(a\thinspace x + b)$
 - d) $y = a\thinspace e^x + b\thinspace x\thinspace e^x$
-- e) $y = C_1\thinspace x + C_2\thinspace x^{-1} + C_3$
+- e) $y = C_ 1\thinspace x + C_ 2\thinspace x^{-1} + C_ 3$
 - f) $y = b\thinspace a^x$
 
 <details>
@@ -233,11 +233,11 @@ $$y^2\thinspace y'' - y\thinspace y'^2 = y'' \ \Rightarrow\ y''\thinspace(1 - y^
 - Derivando (A): $y'' - y' = b\thinspace e^x$ (B).
 - Igualando (A) y (B): $y'' - y' = y' - y$ ⇒ $y'' - 2y' + y = 0$.
 
-**e)** $y = C_1x + C_2x^{-1} + C_3$ (3 parámetros ⇒ orden 3).
+**e)** $y = C_ 1x + C_ 2x^{-1} + C_ 3$ (3 parámetros ⇒ orden 3).
 
-$$y' = C_1 - C_2x^{-2}, \qquad y'' = 2C_2x^{-3}, \qquad y''' = -6C_2x^{-4}$$
+$$y' = C_ 1 - C_ 2x^{-2}, \qquad y'' = 2C_ 2x^{-3}, \qquad y''' = -6C_ 2x^{-4}$$
 
-Dividimos $y'''$ por $y''$: $\dfrac{y'''}{y''} = \dfrac{-6C_2x^{-4}}{2C_2x^{-3}} = -\dfrac{3}{x}$ ⇒ $x\thinspace y''' + 3y'' = 0$, con $x \ne 0$.
+Dividimos $y'''$ por $y''$: $\dfrac{y'''}{y''} = \dfrac{-6C_ 2x^{-4}}{2C_ 2x^{-3}} = -\dfrac{3}{x}$ ⇒ $x\thinspace y''' + 3y'' = 0$, con $x \ne 0$.
 
 **f)** $y = b\thinspace a^x$ (2 parámetros).
 
@@ -321,9 +321,9 @@ Dadas las funciones $f, g$ derivables, se sabe que en general $(f\thinspace g)' 
 
 $$f'\thinspace g + f\thinspace g' = f'\thinspace g'$$
 
-Esta es una **EDO en la incógnita $g$**.
+Esta es una **EDO en la incógnita** $g$.
 
-**Paso 2 — Derivada de $f$.** $f'(x) = (3x^2 + 2)\thinspace e^{x^3+2x} = (3x^2+2)\thinspace f$.
+**Paso 2 — Derivada de** $f$. $f'(x) = (3x^2 + 2)\thinspace e^{x^3+2x} = (3x^2+2)\thinspace f$.
 
 **Paso 3 — Reemplazar y simplificar.** Dividimos todo por $f$, que nunca se anula porque es una exponencial:
 
@@ -369,17 +369,17 @@ Compruebe que todas las curvas de la familia $y = 1/(C - x)$ con $C \in \Re$, $x
 
 **Paso 2 — Buscar todas las soluciones resolviendo la EDO.** $y' = y^2$ es separable:
 
-- **Caso $y \equiv 0$:** $y' = 0 = 0^2$ ✓. **Es solución.**
-- **Caso $y \ne 0$:** $\dfrac{y'}{y^2} = 1 \Rightarrow -\dfrac{1}{y} = x - C \Rightarrow y = \dfrac{1}{C - x}$, que es la familia dada.
+- **Caso** $y \equiv 0$: $y' = 0 = 0^2$ ✓. **Es solución.**
+- **Caso** $y \ne 0$: $\dfrac{y'}{y^2} = 1 \Rightarrow -\dfrac{1}{y} = x - C \Rightarrow y = \dfrac{1}{C - x}$, que es la familia dada.
 
-**Paso 3 — ¿$y = 0$ pertenece a la familia?** $\dfrac{1}{C-x} = 0$ no se cumple para ningún $C$ real. Sólo se obtiene como límite cuando $C \to \pm\infty$. Por lo tanto $y \equiv 0$ es **otra solución**, que no está incluida en la familia.
+**Paso 3 — ¿**$y = 0$ **pertenece a la familia?** $\dfrac{1}{C-x} = 0$ no se cumple para ningún $C$ real. Sólo se obtiene como límite cuando $C \to \pm\infty$. Por lo tanto $y \equiv 0$ es **otra solución**, que no está incluida en la familia.
 
 **Paso 4 — Gráfico y conclusión.** Cada curva $y = \dfrac{1}{C - x}$ es una hipérbola equilátera con asíntota vertical $x = C$ y asíntota horizontal $y = 0$:
 
 - a la izquierda de $x = C$ es positiva y creciente;
 - a la derecha de $x = C$ es negativa y creciente.
 
-La solución $y = 0$ es justamente la asíntota horizontal común de todas las curvas. Por cada punto $(x_0, y_0)$ con $y_0 \ne 0$ pasa exactamente una curva de la familia ($C = x_0 + 1/y_0$), y por los puntos del eje $x$ pasa sólo $y \equiv 0$.
+La solución $y = 0$ es justamente la asíntota horizontal común de todas las curvas. Por cada punto $(x_ 0, y_ 0)$ con $y_ 0 \ne 0$ pasa exactamente una curva de la familia ($C = x_ 0 + 1/y_ 0$), y por los puntos del eje $x$ pasa sólo $y \equiv 0$.
 
 </details>
 
@@ -418,7 +418,7 @@ $$(2 - y)\thinspace dy = (x^2 + 1)\thinspace dx \ \Rightarrow\ 2y - \frac{y^2}{2
 
 $$3y^2 - 12y + 2x^3 + 6x + 6C = 0 \ \Rightarrow\ 3(y-2)^2 + 2x^3 + 6x + K = 0$$
 
-*Condición $y(-3) = 4$:* $3\cdot 4 + 2(-27) + 6(-3) + K = 0 \Rightarrow 12 - 54 - 18 + K = 0 \Rightarrow K = 60$.
+*Condición* $y(-3) = 4$: $3\cdot 4 + 2(-27) + 6(-3) + K = 0 \Rightarrow 12 - 54 - 18 + K = 0 \Rightarrow K = 60$.
 
 **b)** $x\thinspace y' - y = 2x^2y \Rightarrow x\thinspace y' = y\thinspace(1 + 2x^2)$.
 
@@ -448,7 +448,7 @@ $$(3y^2 + 1)\thinspace dy = \frac{x^2 + 1}{x^2}\thinspace dx = \left(1 + x^{-2}\
 
 $$y^3 + y = x - \frac{1}{x} + C$$
 
-*Condición $y(1) = 2$:* $8 + 2 = 1 - 1 + C \Rightarrow C = 10$.
+*Condición* $y(1) = 2$: $8 + 2 = 1 - 1 + C \Rightarrow C = 10$.
 
 *Forma sin denominadores* (multiplicamos por $x$): $x\thinspace y^3 + x\thinspace y = x^2 - 1 + 10x \Rightarrow x\thinspace y^3 + x\thinspace y - x^2 - 10x + 1 = 0$.
 
@@ -528,7 +528,7 @@ Sea $\Im$ la familia de curvas tales que en cada punto tienen pendiente igual al
 
 $$\frac{y'}{y} = x \ \Rightarrow\ \ln|y| = \frac{x^2}{2} + c \ \Rightarrow\ y = K\thinspace e^{x^2/2}$$
 
-**Paso 3 — Condición $(0, -2)$.** $-2 = K\thinspace e^0 \Rightarrow K = -2$.
+**Paso 3 — Condición** $(0, -2)$. $-2 = K\thinspace e^0 \Rightarrow K = -2$.
 
 </details>
 
@@ -609,7 +609,7 @@ Sea $\Im$ la familia de curvas tales que su recta normal en cada punto es tangen
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Pendiente de la parábola que pasa por $(x, y)$.** Como $y = kx^2$, el parámetro de esa parábola es $k = \dfrac{y}{x^2}$. Su pendiente en el punto es:
+**Paso 1 — Pendiente de la parábola que pasa por** $(x, y)$. Como $y = kx^2$, el parámetro de esa parábola es $k = \dfrac{y}{x^2}$. Su pendiente en el punto es:
 
 $$m_{\text{par}} = 2kx = 2\thinspace\frac{y}{x^2}\thinspace x = \frac{2y}{x}$$
 
@@ -625,7 +625,7 @@ Es decir, la curva buscada es **ortogonal** a las parábolas $y = kx^2$.
 
 $$2y\thinspace dy = -x\thinspace dx \ \Rightarrow\ y^2 = -\frac{x^2}{2} + c \ \Rightarrow\ x^2 + 2y^2 = C$$
 
-**Paso 5 — Punto $(0,1)$.** $0 + 2 = C \Rightarrow C = 2$.
+**Paso 5 — Punto** $(0,1)$. $0 + 2 = C \Rightarrow C = 2$.
 
 </details>
 
@@ -645,13 +645,13 @@ Halle las curvas que en cada punto tienen recta normal con ordenada al origen ig
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Recta normal en $(x, y)$.**
+**Paso 1 — Recta normal en** $(x, y)$.
 
 $$Y - y = -\frac{1}{y'}\thinspace(X - x)$$
 
 **Paso 2 — Ordenada al origen** ($X = 0$): $\ Y_0 = y + \dfrac{x}{y'}$.
 
-**Paso 3 — Condición $Y_0 = 5$:**
+**Paso 3 — Condición** $Y_0 = 5$:
 
 $$y + \frac{x}{y'} = 5 \ \Rightarrow\ \frac{x}{y'} = 5 - y \ \Rightarrow\ (5 - y)\thinspace y' = x$$
 
@@ -692,7 +692,7 @@ Resuelva las siguientes ecuaciones diferenciales lineales de 1° orden.
 
 1. Resolver la homogénea: $y_H = C\thinspace\varphi(x)$.
 2. Proponer $y_P = K(x)\thinspace\varphi(x)$. Al reemplazar, los términos con $K$ se cancelan y queda $K'(x)\thinspace\varphi(x) =$ (término independiente en forma normal).
-3. $y = y_H + y_P$.
+3. $y = y_ H + y_ P$.
 
 **a)** $x\thinspace y' - y = x^3$. En forma normal: $y' - \dfrac{y}{x} = x^2$.
 
@@ -723,7 +723,7 @@ $$K = \frac12\cdot\frac{(x^2+4)^{-3/2}}{-3/2} = -\frac{1}{3}(x^2+4)^{-3/2}$$
 
 - $y_P = -\dfrac{1}{3}$. Se puede verificar: si $y = -\frac13$, $y' = 0$ y $-3x\left(-\frac13\right) = x$ ✓.
 - *S.G.:* $y = C\thinspace(x^2+4)^{3/2} - \dfrac13$.
-- *Condición $y(0) = 1$:* $C\cdot 4^{3/2} - \dfrac13 = 1 \Rightarrow 8C = \dfrac43 \Rightarrow C = \dfrac16$.
+- *Condición* $y(0) = 1$: $C\cdot 4^{3/2} - \dfrac13 = 1 \Rightarrow 8C = \dfrac43 \Rightarrow C = \dfrac16$.
 - *S.P.:* $y = \dfrac{(x^2+4)^{3/2}}{6} - \dfrac13 \ \Rightarrow\ 6y = (x^2+4)^{3/2} - 2$.
 
 **d)** $y' - \dfrac{2}{x}\thinspace y = x^2\mathop{\mathrm{sen}}(3x)$.
@@ -806,7 +806,7 @@ $$K = -(x+1)\cos x + \int\cos x\thinspace dx = -(x+1)\cos x + \mathop{\mathrm{se
 
 $$y = \frac{C - (x+1)\cos x + \mathop{\mathrm{sen}}x}{x+1} = \frac{C + \mathop{\mathrm{sen}}x}{x+1} - \cos x$$
 
-**Paso 4 — Condición $y(\pi/2) = 1$.** Como $\cos(\pi/2) = 0$ y $\mathop{\mathrm{sen}}(\pi/2) = 1$:
+**Paso 4 — Condición** $y(\pi/2) = 1$. Como $\cos(\pi/2) = 0$ y $\mathop{\mathrm{sen}}(\pi/2) = 1$:
 
 $$1 = \frac{C + 1}{\pi/2 + 1} \ \Rightarrow\ C = \frac{\pi}{2}$$
 
@@ -840,7 +840,7 @@ Así que $K = e^x(\mathop{\mathrm{sen}}x - \cos x)$ y $y_P = K\thinspace e^{-x} 
 
 **Paso 3 — S.G.** $y = \mathop{\mathrm{sen}}x - \cos x + C\thinspace e^{-x}$.
 
-**Paso 4 — Condición $y(0) = 1$.** $0 - 1 + C = 1 \Rightarrow C = 2$.
+**Paso 4 — Condición** $y(0) = 1$. $0 - 1 + C = 1 \Rightarrow C = 2$.
 
 </details>
 
@@ -855,7 +855,7 @@ Así que $K = e^x(\mathop{\mathrm{sen}}x - \cos x)$ y $y_P = K\thinspace e^{-x} 
 Determine la posición $x$ en función del tiempo $t$ de un punto que se desplaza sobre una recta si ...
 
 - a) ... su velocidad $v \doteq x'$ es constante (movimiento rectilíneo uniforme), siendo $x(0) = x_o$.
-- b) ... su aceleración $a \doteq v' = x''$ es constante (movimiento rectilíneo uniformemente acelerado), siendo $x(0) = x_o$ y $x'(0) = v_o$.
+- b) ... su aceleración $a \doteq v' = x''$ es constante (movimiento rectilíneo uniformemente acelerado), siendo $x(0) = x_ o$ y $x'(0) = v_ o$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -863,19 +863,19 @@ Determine la posición $x$ en función del tiempo $t$ de un punto que se desplaz
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** EDO: $x'(t) = v$, con $v$ constante. Integrando, $x(t) = v\thinspace t + C$. Con $x(0) = x_o$ ⇒ $C = x_o$.
+**a)** EDO: $x'(t) = v$, con $v$ constante. Integrando, $x(t) = v\thinspace t + C$. Con $x(0) = x_ o$ ⇒ $C = x_ o$.
 
 **b)** EDO: $x''(t) = a$, con $a$ constante. Es de orden 2 ⇒ se integra dos veces y aparecen 2 constantes.
 
-- Primera integración: $x'(t) = a\thinspace t + C_1$. Con $x'(0) = v_o$ ⇒ $C_1 = v_o$.
-- Segunda integración: $x(t) = \dfrac12 a\thinspace t^2 + v_o\thinspace t + C_2$. Con $x(0) = x_o$ ⇒ $C_2 = x_o$.
+- Primera integración: $x'(t) = a\thinspace t + C_ 1$. Con $x'(0) = v_ o$ ⇒ $C_ 1 = v_ o$.
+- Segunda integración: $x(t) = \dfrac12 a\thinspace t^2 + v_ o\thinspace t + C_ 2$. Con $x(0) = x_ o$ ⇒ $C_ 2 = x_ o$.
 
 </details>
 
 **Respuesta:**
 
 - a) $x = x_o + v\thinspace t$
-- b) $x = x_o + v_o\thinspace t + \frac12\thinspace a\thinspace t^2$
+- b) $x = x_ o + v_ o\thinspace t + \frac12\thinspace a\thinspace t^2$
 
 </details>
 
@@ -883,9 +883,9 @@ Determine la posición $x$ en función del tiempo $t$ de un punto que se desplaz
 
 ### 18) Ley de enfriamiento de Newton
 
-Sea un cuerpo cuya temperatura $T$ es mayor que la temperatura $T_A$ del ambiente que lo rodea, si $T_A$ se mantiene constante la temperatura del cuerpo disminuye con una velocidad ($dT / dt$) que es proporcional a la diferencia $T - T_A$. Es decir, $dT / dt = -k\thinspace(T - T_A)$ donde $k$ es una constante positiva y $t$ es el tiempo.<sup>(#)</sup>
+Sea un cuerpo cuya temperatura $T$ es mayor que la temperatura $T_ A$ del ambiente que lo rodea, si $T_ A$ se mantiene constante la temperatura del cuerpo disminuye con una velocidad ($dT / dt$) que es proporcional a la diferencia $T - T_ A$. Es decir, $dT / dt = -k\thinspace(T - T_ A)$ donde $k$ es una constante positiva y $t$ es el tiempo.<sup>(#)</sup>
 
-Suponga que en el instante inicial $t = 0$ la temperatura del cuerpo es $T_0 > T_A$, …
+Suponga que en el instante inicial $t = 0$ la temperatura del cuerpo es $T_ 0 > T_ A$, …
 
 - a) … halle la expresión de la temperatura del cuerpo para $t \ge 0$.
 - b) … demuestre que a medida que transcurre el tiempo ($t \to \infty$) la temperatura del cuerpo tiende a la del ambiente.
@@ -899,21 +899,21 @@ Suponga que en el instante inicial $t = 0$ la temperatura del cuerpo es $T_0 > T
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** La EDO $\dfrac{dT}{dt} = -k\thinspace(T - T_A)$ es de variables separables. Como $T > T_A$, podemos dividir por $T - T_A$:
+**a)** La EDO $\dfrac{dT}{dt} = -k\thinspace(T - T_ A)$ es de variables separables. Como $T > T_ A$, podemos dividir por $T - T_ A$:
 
-$$\frac{dT}{T - T_A} = -k\thinspace dt \ \Rightarrow\ \ln(T - T_A) = -k\thinspace t + c \ \Rightarrow\ T - T_A = A\thinspace e^{-kt}$$
+$$\frac{dT}{T - T_ A} = -k\thinspace dt \ \Rightarrow\ \ln(T - T_ A) = -k\thinspace t + c \ \Rightarrow\ T - T_ A = A\thinspace e^{-kt}$$
 
-Condición inicial: en $t = 0$, $T_0 - T_A = A$. Por lo tanto:
+Condición inicial: en $t = 0$, $T_ 0 - T_ A = A$. Por lo tanto:
 
-$$T(t) = T_A + (T_0 - T_A)\thinspace e^{-kt}$$
+$$T(t) = T_ A + (T_ 0 - T_ A)\thinspace e^{-kt}$$
 
 **b)** Como $k > 0$, $e^{-kt} \xrightarrow[t\to\infty]{} 0$, y entonces:
 
-$$\lim_{t\to\infty} T(t) = T_A + (T_0 - T_A)\cdot 0 = T_A$$
+$$\lim_ {t\to\infty} T(t) = T_ A + (T_ 0 - T_ A)\cdot 0 = T_ A$$
 
-**c)** *Fórmula:* con $T_A = 0$ queda $T(t) = T_0\thinspace e^{-kt}$. La condición $T(t_1) = \dfrac{T_0}{2}$ da:
+**c)** *Fórmula:* con $T_ A = 0$ queda $T(t) = T_ 0\thinspace e^{-kt}$. La condición $T(t_ 1) = \dfrac{T_ 0}{2}$ da:
 
-$$T_0\thinspace e^{-k t_1} = \frac{T_0}{2} \ \Rightarrow\ e^{-k t_1} = \frac12 \ \Rightarrow\ k = \frac{\ln 2}{t_1}$$
+$$T_ 0\thinspace e^{-k t_ 1} = \frac{T_ 0}{2} \ \Rightarrow\ e^{-k t_ 1} = \frac12 \ \Rightarrow\ k = \frac{\ln 2}{t_ 1}$$
 
 *Cálculo:* con $t_1 = 30\ \text{min} = \frac12\ \text{hora}$:
 
@@ -923,7 +923,7 @@ $$k = \frac{\ln 2}{1/2\ \text{h}} = 2\ln 2\ \text{h}^{-1} \approx 1{,}386\ \text
 
 **Respuesta:**
 
-- a) $T = T_A + (T_0 - T_A)\thinspace e^{-kt}$
+- a) $T = T_ A + (T_ 0 - T_ A)\thinspace e^{-kt}$
 - b) Con $k > 0$: $T \xrightarrow[t\to\infty]{} T_A$
 - c) $k = 2\ln(2)\ \text{hora}^{-1}$
 
@@ -952,13 +952,13 @@ Verifique que las siguientes familias de curvas son ortogonales.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Criterio:** dos familias son ortogonales si en cada punto de intersección sus pendientes cumplen $y'_1\cdot y'_2 = -1$. Para esto, hallamos la EDO de cada familia, eliminando la constante, y multiplicamos las pendientes. Esto equivale a la sugerencia de la guía: comprobar que se pasa de una EDO a la otra reemplazando $y'$ por $-1/y'$.
+**Criterio:** dos familias son ortogonales si en cada punto de intersección sus pendientes cumplen $y'_ 1\cdot y'_ 2 = -1$. Para esto, hallamos la EDO de cada familia, eliminando la constante, y multiplicamos las pendientes. Esto equivale a la sugerencia de la guía: comprobar que se pasa de una EDO a la otra reemplazando $y'$ por $-1/y'$.
 
 **a)**
 
 - Familia 1: $2x + 8y\thinspace y' = 0 \Rightarrow y'_1 = -\dfrac{x}{4y}$.
-- Familia 2: $y' = 4C_2\thinspace x^3$, y como $C_2 = \dfrac{y}{x^4}$, queda $y'_2 = \dfrac{4y}{x}$.
-- Producto: $y'_1\cdot y'_2 = -\dfrac{x}{4y}\cdot\dfrac{4y}{x} = -1$ ✓
+- Familia 2: $y' = 4C_ 2\thinspace x^3$, y como $C_ 2 = \dfrac{y}{x^4}$, queda $y'_ 2 = \dfrac{4y}{x}$.
+- Producto: $y'_ 1\cdot y'_ 2 = -\dfrac{x}{4y}\cdot\dfrac{4y}{x} = -1$ ✓
 
 **b)** Llamamos $t = \tan(2xy)$. Usamos que $\dfrac{d}{dx}(2xy) = 2(y + x\thinspace y')$.
 
@@ -976,7 +976,7 @@ $$y'_2 = -\frac{y + t\thinspace x}{x - t\thinspace y}$$
 
 *Producto:*
 
-$$y'_1\cdot y'_2 = \frac{x - ty}{y + tx}\cdot\left(-\frac{y + tx}{x - ty}\right) = -1 \ ✓$$
+$$y'_ 1\cdot y'_ 2 = \frac{x - ty}{y + tx}\cdot\left(-\frac{y + tx}{x - ty}\right) = -1 \ ✓$$
 
 </details>
 
@@ -1070,7 +1070,7 @@ Determine $a$ de manera que las familias $y^3 = A\thinspace x$ y $x^2 + a\thinsp
 
 **Paso 2 — EDO de la familia 2.** $x^2 + a y^2 = B^2 \Rightarrow 2x + 2a\thinspace y\thinspace y' = 0 \Rightarrow y'_2 = -\dfrac{x}{a\thinspace y}$.
 
-**Paso 3 — Condición de ortogonalidad** $y'_1\thinspace y'_2 = -1$ en todo punto de intersección:
+**Paso 3 — Condición de ortogonalidad** $y'_ 1\thinspace y'_ 2 = -1$ en todo punto de intersección:
 
 $$\frac{y}{3x}\cdot\left(-\frac{x}{a\thinspace y}\right) = -\frac{1}{3a} = -1 \ \Rightarrow\ a = \frac13$$
 
@@ -1104,7 +1104,7 @@ $$\int y\thinspace dy = -\int (x+1)\thinspace dx \ \Rightarrow\ \frac{y^2}{2} = 
 
 Son circunferencias con centro $(-1, 0)$. Tiene sentido geométricamente: las rectas por un punto son ortogonales a las circunferencias centradas en ese punto.
 
-**Paso 5 — La que pasa por $(1, 2)$.**
+**Paso 5 — La que pasa por** $(1, 2)$.
 
 $$R^2 = (1 + 1)^2 + 2^2 = 8 \ \Rightarrow\ R = 2\sqrt2$$
 
@@ -1134,15 +1134,15 @@ Dada $x\thinspace y'' - 2\thinspace y' = 0$ halle la S.P./ $y(1) = y'(1) = 3$ ap
 
 **Paso 1 — Sustitución.** Con $w = y'$, $w' = y''$, la ecuación queda $x\thinspace w' - 2w = 0$, que es de **primer orden** en $w$.
 
-**Paso 2 — Resolver para $w$** (separable):
+**Paso 2 — Resolver para** $w$ (separable):
 
 $$\frac{w'}{w} = \frac{2}{x} \ \Rightarrow\ \ln|w| = 2\ln|x| + c \ \Rightarrow\ w = C_1\thinspace x^2$$
 
-**Paso 3 — Usar $y'(1) = 3$**, que es una condición sobre $w$: $w(1) = C_1 = 3$, así que $y' = 3x^2$.
+**Paso 3 — Usar** $y'(1) = 3$, que es una condición sobre $w$: $w(1) = C_1 = 3$, así que $y' = 3x^2$.
 
-**Paso 4 — Volver a $y$ integrando.** $y = x^3 + C_2$.
+**Paso 4 — Volver a** $y$ **integrando.** $y = x^3 + C_2$.
 
-**Paso 5 — Usar $y(1) = 3$.** $1 + C_2 = 3 \Rightarrow C_2 = 2$.
+**Paso 5 — Usar** $y(1) = 3$. $1 + C_ 2 = 3 \Rightarrow C_ 2 = 2$.
 
 </details>
 
@@ -1172,7 +1172,7 @@ $$K = -\frac{x}{2}e^{-2x} - \frac14e^{-2x}$$
 
 Por lo tanto $w_P = -\dfrac{x}{2} - \dfrac14$, y $w = A\thinspace e^{2x} - \dfrac{x}{2} - \dfrac14$.
 
-**Paso 4 — Volver a $y$** ($y' = w$) integrando:
+**Paso 4 — Volver a** $y$ ($y' = w$) integrando:
 
 $$y = \frac{A}{2}e^{2x} - \frac{x^2}{4} - \frac{x}{4} + B$$
 
@@ -1202,17 +1202,17 @@ Halle la S.G. de $y''' - y'' = x$.
 
 No aparecen ni $y$ ni $y'$ ⇒ usamos $w = y''$, con $w' = y'''$. Se resuelven las dos versiones.
 
-**Versión corregida: $y''' - y'' = 0$**
+**Versión corregida:** $y''' - y'' = 0$
 
 - $w' - w = 0 \Rightarrow w = C_1\thinspace e^x$.
-- $y' = \int w = C_1 e^x + C_2$.
-- $y = C_1 e^x + C_2 x + C_3$.
+- $y' = \int w = C_ 1 e^x + C_ 2$.
+- $y = C_ 1 e^x + C_ 2 x + C_ 3$.
 
-**Versión original: $y''' - y'' = x$** (es la que está resuelta a mano en [TP01-Resuelto-Ej25.pdf](../aula-virtual/01-Ecuaciones-Diferenciales-1/TP01-Resuelto-Ej25.pdf))
+**Versión original:** $y''' - y'' = x$ (es la que está resuelta a mano en [TP01-Resuelto-Ej25.pdf](../aula-virtual/01-Ecuaciones-Diferenciales-1/TP01-Resuelto-Ej25.pdf))
 
 - Queda $w' - w = x$, que es lineal.
 - *Homogénea:* $w_H = A\thinspace e^x$.
-- *Variación:* $w_P = A(x)\thinspace e^x \Rightarrow A'\thinspace e^x = x \Rightarrow A' = x\thinspace e^{-x}$. Por partes, $A = -e^{-x}(x + 1)$, así que $w_P = -x - 1$.
+- *Variación:* $w_ P = A(x)\thinspace e^x \Rightarrow A'\thinspace e^x = x \Rightarrow A' = x\thinspace e^{-x}$. Por partes, $A = -e^{-x}(x + 1)$, así que $w_ P = -x - 1$.
 - $y'' = w = A\thinspace e^x - x - 1$.
 - Primera integración: $y' = A\thinspace e^x - \dfrac{x^2}{2} - x + B$.
 - Segunda integración: $y = A\thinspace e^x - \dfrac{x^3}{6} - \dfrac{x^2}{2} + B\thinspace x + C$.
@@ -1221,7 +1221,7 @@ No aparecen ni $y$ ni $y'$ ⇒ usamos $w = y''$, con $w' = y'''$. Se resuelven l
 
 **Respuesta:**
 
-- Con la corrección ($y''' - y'' = 0$): $y = C_1\thinspace e^x + C_2\thinspace x + C_3$.
+- Con la corrección ($y''' - y'' = 0$): $y = C_ 1\thinspace e^x + C_ 2\thinspace x + C_ 3$.
 - Con el enunciado original ($= x$): $y = A\thinspace e^x - \dfrac{x^3}{6} - \dfrac{x^2}{2} + Bx + C$.
 
 </details>
@@ -1230,7 +1230,7 @@ No aparecen ni $y$ ni $y'$ ⇒ usamos $w = y''$, con $w' = y'''$. Se resuelven l
 
 ### 26) Relación entre dos EDO
 
-Si $y_p$ es S.P. que pasa por (2,3) de $x^2\thinspace y'' - 2\thinspace y = f(x)$, verifique que $y = x\thinspace y_p$ es S.P. de la ecuación diferencial $x\thinspace y'' - 2\thinspace y' = f(x)$ que pasa por (2,$y_0$). Halle $y_0$.
+Si $y_ p$ es S.P. que pasa por (2,3) de $x^2\thinspace y'' - 2\thinspace y = f(x)$, verifique que $y = x\thinspace y_ p$ es S.P. de la ecuación diferencial $x\thinspace y'' - 2\thinspace y' = f(x)$ que pasa por $(2,y_ 0)$. Halle $y_ 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -1238,17 +1238,17 @@ Si $y_p$ es S.P. que pasa por (2,3) de $x^2\thinspace y'' - 2\thinspace y = f(x)
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Derivar $y = x\thinspace y_p$** con la regla del producto:
+**Paso 1 — Derivar** $y = x\thinspace y_p$ con la regla del producto:
 
-$$y' = y_p + x\thinspace y_p', \qquad y'' = y_p' + y_p' + x\thinspace y_p'' = 2y_p' + x\thinspace y_p''$$
+$$y' = y_ p + x\thinspace y_ p', \qquad y'' = y_ p' + y_ p' + x\thinspace y_ p'' = 2y_ p' + x\thinspace y_ p''$$
 
-**Paso 2 — Reemplazar en $x\thinspace y'' - 2y'$:**
+**Paso 2 — Reemplazar en** $x\thinspace y'' - 2y'$:
 
-$$x\thinspace(2y_p' + x\thinspace y_p'') - 2\thinspace(y_p + x\thinspace y_p') = 2x\thinspace y_p' + x^2y_p'' - 2y_p - 2x\thinspace y_p' = x^2\thinspace y_p'' - 2\thinspace y_p$$
+$$x\thinspace(2y_ p' + x\thinspace y_ p'') - 2\thinspace(y_ p + x\thinspace y_ p') = 2x\thinspace y_ p' + x^2y_ p'' - 2y_ p - 2x\thinspace y_ p' = x^2\thinspace y_ p'' - 2\thinspace y_ p$$
 
-**Paso 3 — Usar la hipótesis.** Como $y_p$ verifica $x^2y_p'' - 2y_p = f(x)$, queda $x\thinspace y'' - 2y' = f(x)$ ✓.
+**Paso 3 — Usar la hipótesis.** Como $y_ p$ verifica $x^2y_ p'' - 2y_ p = f(x)$, queda $x\thinspace y'' - 2y' = f(x)$ ✓.
 
-**Paso 4 — Valor en $x = 2$.** $y(2) = 2\cdot y_p(2) = 2\cdot 3 = 6$.
+**Paso 4 — Valor en** $x = 2$. $y(2) = 2\cdot y_p(2) = 2\cdot 3 = 6$.
 
 </details>
 
@@ -1276,9 +1276,9 @@ Sea $y = f(x)$ la S.P. de $x\thinspace(x + y') = y$ que pasa por $(a,0)$ con $a 
 
 **Paso 4 — S.G.** $y = C\thinspace x - x^2$.
 
-**Paso 5 — Condición $(a, 0)$.** $0 = C\thinspace a - a^2 \Rightarrow C = a$, ya que $a \ne 0$. Entonces $f(x) = a\thinspace x - x^2 = x\thinspace(a - x)$.
+**Paso 5 — Condición** $(a, 0)$. $0 = C\thinspace a - a^2 \Rightarrow C = a$, ya que $a \ne 0$. Entonces $f(x) = a\thinspace x - x^2 = x\thinspace(a - x)$.
 
-**Paso 6 — Máximo en $[0, a]$.**
+**Paso 6 — Máximo en** $[0, a]$.
 
 - $f$ es continua en el intervalo cerrado $[0,a]$ ⇒ por el teorema de Weierstrass **alcanza un máximo absoluto**.
 - Puntos críticos: $f'(x) = a - 2x = 0 \Rightarrow x = \dfrac{a}{2} \in [0, a]$, y $f''(x) = -2 < 0$ ⇒ es un máximo.
@@ -1335,7 +1335,7 @@ $$y^2\thinspace(x^2 - 1) = 32\thinspace(y - 1)^2$$
 
 $$(1 - 1)^2 = C\cdot 1^2\cdot\big((\pm1)^2 - 1\big) \ \Rightarrow\ 0 = C\cdot 0$$
 
-Esto se cumple **para todo $C$**. Por lo tanto, todas las curvas de la familia pasan por esos dos puntos: hay infinitas soluciones. No contradice el teorema, porque $x = \pm 1$ son puntos singulares, donde $F$ no es continua.
+Esto se cumple **para todo** $C$. Por lo tanto, todas las curvas de la familia pasan por esos dos puntos: hay infinitas soluciones. No contradice el teorema, porque $x = \pm 1$ son puntos singulares, donde $F$ no es continua.
 
 </details>
 
@@ -1359,7 +1359,7 @@ Se sabe que $y = x^3 - x$ es una solución de la ecuación diferencial $y' + \be
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Hallar $\beta(x)$.** Reemplazamos la solución conocida $y = x^3 - x$ (con $y' = 3x^2 - 1$) en la ecuación:
+**Paso 1 — Hallar** $\beta(x)$. Reemplazamos la solución conocida $y = x^3 - x$ (con $y' = 3x^2 - 1$) en la ecuación:
 
 $$3x^2 - 1 + \beta(x)\thinspace(x^3 - x) = 2x^2 \ \Rightarrow\ \beta(x) = \frac{1 - x^2}{x\thinspace(x^2 - 1)} = -\frac{1}{x}$$
 
@@ -1367,9 +1367,9 @@ $$3x^2 - 1 + \beta(x)\thinspace(x^3 - x) = 2x^2 \ \Rightarrow\ \beta(x) = \frac{
 
 **Paso 3 — Homogénea.** $y_H = C\thinspace x$.
 
-**Paso 4 — Solución particular.** Ya tenemos una: $y_P = x^3 - x$. Así, $y = Cx + x^3 - x$, que reordenando queda $y = x^3 + C'x$. Se obtiene lo mismo por variación de parámetros: $K'x = 2x^2 \Rightarrow K = x^2 \Rightarrow y_P = x^3$.
+**Paso 4 — Solución particular.** Ya tenemos una: $y_ P = x^3 - x$. Así, $y = Cx + x^3 - x$, que reordenando queda $y = x^3 + C'x$. Se obtiene lo mismo por variación de parámetros: $K'x = 2x^2 \Rightarrow K = x^2 \Rightarrow y_ P = x^3$.
 
-**Paso 5 — Condición $y(1) = 4$.** $1 + C' = 4 \Rightarrow C' = 3$.
+**Paso 5 — Condición** $y(1) = 4$. $1 + C' = 4 \Rightarrow C' = 3$.
 
 </details>
 
@@ -1395,9 +1395,9 @@ $$(x\thinspace y' - y)\thinspace(x\thinspace y' + y) = 0$$
 
 Hay entonces dos EDO de primer grado.
 
-**Paso 2 — Caso $x\thinspace y' = y$.** $\dfrac{y'}{y} = \dfrac1x \Rightarrow y = C\thinspace x$. Por $(1,1)$: $C = 1 \Rightarrow y = x$.
+**Paso 2 — Caso** $x\thinspace y' = y$. $\dfrac{y'}{y} = \dfrac1x \Rightarrow y = C\thinspace x$. Por $(1,1)$: $C = 1 \Rightarrow y = x$.
 
-**Paso 3 — Caso $x\thinspace y' = -y$.** $\dfrac{y'}{y} = -\dfrac1x \Rightarrow y = \dfrac{C}{x}$. Por $(1,1)$: $C = 1 \Rightarrow y = \dfrac{1}{x}$.
+**Paso 3 — Caso** $x\thinspace y' = -y$. $\dfrac{y'}{y} = -\dfrac1x \Rightarrow y = \dfrac{C}{x}$. Por $(1,1)$: $C = 1 \Rightarrow y = \dfrac{1}{x}$.
 
 </details>
 
@@ -1419,7 +1419,7 @@ Hay entonces dos EDO de primer grado.
 
 Hay que resolver $y\thinspace y'^2 + y^2\thinspace y'' = 0$.
 
-**Paso 1 — Sacar factor común $y$.**
+**Paso 1 — Sacar factor común** $y$.
 
 $$y\thinspace\big(y'^2 + y\thinspace y''\big) = 0$$
 
@@ -1433,13 +1433,13 @@ Así que la ecuación es $(y\thinspace y')' = 0$.
 
 **Paso 3 — Integrar dos veces.**
 
-$$y\thinspace y' = A \ \Rightarrow\ \frac{y^2}{2} = A\thinspace x + B \ \Rightarrow\ y^2 = C_1\thinspace x + C_2$$
+$$y\thinspace y' = A \ \Rightarrow\ \frac{y^2}{2} = A\thinspace x + B \ \Rightarrow\ y^2 = C_ 1\thinspace x + C_ 2$$
 
-con $C_1 = 2A$ y $C_2 = 2B$. La solución $y \equiv 0$ queda incluida con $C_1 = C_2 = 0$.
+con $C_ 1 = 2A$ y $C_ 2 = 2B$. La solución $y \equiv 0$ queda incluida con $C_ 1 = C_ 2 = 0$.
 
 </details>
 
-**Respuesta:** $y^2 = C_1\thinspace x + C_2$.
+**Respuesta:** $y^2 = C_ 1\thinspace x + C_ 2$.
 
 </details>
 

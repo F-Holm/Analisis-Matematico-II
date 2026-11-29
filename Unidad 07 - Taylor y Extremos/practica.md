@@ -50,9 +50,9 @@ $$p = 4 + 11v + u^2 - uv + 6v^2 + v^3$$
 
 ### 02) Mismo plano tangente
 
-Dadas las superficies de ecuación $z = f(x,y)$ y $z = p(x,y)$, donde $p$ es la función polinómica que resulta de desarrollar $f$ en un entorno de $(x_0,y_0)$ hasta el orden $n$, verifique que ambas superficies tienen el mismo plano tangente en el punto $(x_0,y_0,f(x_0,y_0))$.<sup>(\*)</sup>
+Dadas las superficies de ecuación $z = f(x,y)$ y $z = p(x,y)$, donde $p$ es la función polinómica que resulta de desarrollar $f$ en un entorno de $(x_ 0,y_ 0)$ hasta el orden $n$, verifique que ambas superficies tienen el mismo plano tangente en el punto $(x_ 0,y_ 0,f(x_ 0,y_ 0))$.<sup>(\*)</sup>
 
-<sup>(\*)</sup> En general, en $(x_0,y_0)$ coinciden los valores de $f$ y $p$ y los de todas sus derivadas hasta el orden $n$ inclusive.
+<sup>(\*)</sup> En general, en $(x_ 0,y_ 0)$ coinciden los valores de $f$ y $p$ y los de todas sus derivadas hasta el orden $n$ inclusive.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -62,23 +62,23 @@ Dadas las superficies de ecuación $z = f(x,y)$ y $z = p(x,y)$, donde $p$ es la 
 
 **Paso 1 — Forma del polinomio** ($n \ge 1$):
 
-$$p(x,y) = f(x_0,y_0) + f'_x(x_0,y_0)\thinspace(x - x_0) + f'_y(x_0,y_0)\thinspace(y - y_0) + (\text{términos de grado} \ge 2)$$
+$$p(x,y) = f(x_ 0,y_ 0) + f'_ x(x_ 0,y_ 0)\thinspace(x - x_ 0) + f'_ y(x_ 0,y_ 0)\thinspace(y - y_ 0) + (\text{términos de grado} \ge 2)$$
 
 **Paso 2 — Valores en el punto.**
 
-- $p(x_0,y_0) = f(x_0,y_0)$, porque todos los demás términos se anulan.
-- $p'_x(x_0,y_0) = f'_x(x_0,y_0)$: al derivar, los términos de grado $\ge 2$ siguen teniendo algún factor $(x - x_0)$ o $(y - y_0)$, que se anula en el punto.
-- Por lo mismo, $p'_y(x_0,y_0) = f'_y(x_0,y_0)$.
+- $p(x_ 0,y_ 0) = f(x_ 0,y_ 0)$, porque todos los demás términos se anulan.
+- $p'_ x(x_ 0,y_ 0) = f'_ x(x_ 0,y_ 0)$: al derivar, los términos de grado $\ge 2$ siguen teniendo algún factor $(x - x_ 0)$ o $(y - y_ 0)$, que se anula en el punto.
+- Por lo mismo, $p'_ y(x_ 0,y_ 0) = f'_ y(x_ 0,y_ 0)$.
 
 **Paso 3 — Plano tangente.** El plano tangente de cada superficie es:
 
-$$z = g(x_0,y_0) + g'_x(x_0,y_0)(x - x_0) + g'_y(x_0,y_0)(y - y_0)$$
+$$z = g(x_ 0,y_ 0) + g'_ x(x_ 0,y_ 0)(x - x_ 0) + g'_ y(x_ 0,y_ 0)(y - y_ 0)$$
 
 con $g = f$ o $g = p$. Como coinciden los tres datos, los planos son iguales. Además, es justamente $z = P_1(x,y)$.
 
 </details>
 
-**Respuesta:** Se verifica: $f$ y $p$ tienen el mismo valor y las mismas derivadas primeras en $(x_0,y_0)$, que son los únicos datos que determinan el plano tangente.
+**Respuesta:** Se verifica: $f$ y $p$ tienen el mismo valor y las mismas derivadas primeras en $(x_ 0,y_ 0)$, que son los únicos datos que determinan el plano tangente.
 
 </details>
 
@@ -99,9 +99,9 @@ Desarrolle los siguientes campos por Taylor hasta 2° orden en un entorno de $\b
 <details>
 <summary>Solución paso a paso</summary>
 
-**Fórmula** ($n = 2$, con $h = x - x_0$, $k = y - y_0$):
+**Fórmula** ($n = 2$, con $h = x - x_ 0$, $k = y - y_ 0$):
 
-$$P_2 = f + f'_x h + f'_y k + \tfrac12\left(f''_{xx}h^2 + 2f''_{xy}hk + f''_{yy}k^2\right)$$
+$$P_ 2 = f + f'_ x h + f'_ y k + \tfrac12\left(f''_ {xx}h^2 + 2f''_ {xy}hk + f''_ {yy}k^2\right)$$
 
 **a)** En $(2,3)$ vale $\sqrt{6 - x} = 2$.
 
@@ -208,19 +208,19 @@ Calcule en forma aproximada:
 **a)** $f(x,y) = x^y$, con $\vec A = (1, 2)$ y $\vec h = (-0{,}02;\ 0{,}01)$.
 
 - $f(1,2) = 1$.
-- $f'_x = y\thinspace x^{y-1} \to 2$ y $f'_y = x^y\ln x \to 0$.
+- $f'_ x = y\thinspace x^{y-1} \to 2$ y $f'_ y = x^y\ln x \to 0$.
 - $0{,}98^{2{,}01} \approx 1 + 2(-0{,}02) + 0 = 0{,}96$. (Calculadora: $0{,}9602$.)
 
 **b)** $f(x,y) = \sqrt x + \sqrt[3]{y}$, con $\vec A = (4, 8)$ y $\vec h = (-0{,}01;\ 0{,}06)$.
 
 - $f(4,8) = 2 + 2 = 4$.
-- $f'_x = \dfrac{1}{2\sqrt x} \to \dfrac14$ y $f'_y = \dfrac{1}{3y^{2/3}} \to \dfrac{1}{12}$.
+- $f'_ x = \dfrac{1}{2\sqrt x} \to \dfrac14$ y $f'_ y = \dfrac{1}{3y^{2/3}} \to \dfrac{1}{12}$.
 - $\approx 4 - \dfrac{0{,}01}{4} + \dfrac{0{,}06}{12} = 4 - 0{,}0025 + 0{,}005 = 4{,}0025$.
 
 **c)** $f(x,y) = x/y$, con $\vec A = (9, 3)$ y $\vec h = (-0{,}03;\ 0{,}02)$.
 
 - $f(9,3) = 3$.
-- $f'_x = \dfrac1y \to \dfrac13$ y $f'_y = -\dfrac{x}{y^2} \to -1$.
+- $f'_ x = \dfrac1y \to \dfrac13$ y $f'_ y = -\dfrac{x}{y^2} \to -1$.
 - $\approx 3 - 0{,}01 - 0{,}02 = 2{,}97$. (Calculadora: $2{,}9702$.)
 
 </details>
@@ -237,7 +237,7 @@ Calcule en forma aproximada:
 
 ### 05) Hallar $g$ a partir de una aproximación lineal
 
-Dada $f(x,y) = y\thinspace g(x)$ con $g$ derivable, halle $g(x)$ tal que en un entorno del punto $(x_0,y_0)$ con $y_0 \ne 0$ resulte $f(x,y) \cong g(x_0)\thinspace(x + y - x_0)$.
+Dada $f(x,y) = y\thinspace g(x)$ con $g$ derivable, halle $g(x)$ tal que en un entorno del punto $(x_ 0,y_ 0)$ con $y_ 0 \ne 0$ resulte $f(x,y) \cong g(x_ 0)\thinspace(x + y - x_ 0)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -245,21 +245,21 @@ Dada $f(x,y) = y\thinspace g(x)$ con $g$ derivable, halle $g(x)$ tal que en un e
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Aproximación lineal de $f$ en $(x_0,y_0)$.** $f'_x = y\thinspace g'(x)$ y $f'_y = g(x)$:
+**Paso 1 — Aproximación lineal de** $f$ **en** $(x_ 0,y_ 0)$. $f'_ x = y\thinspace g'(x)$ y $f'_ y = g(x)$:
 
-$$f \approx y_0\thinspace g(x_0) + y_0\thinspace g'(x_0)(x - x_0) + g(x_0)(y - y_0)$$
+$$f \approx y_ 0\thinspace g(x_ 0) + y_ 0\thinspace g'(x_ 0)(x - x_ 0) + g(x_ 0)(y - y_ 0)$$
 
 **Paso 2 — Reescribir la expresión pedida** en la misma forma:
 
-$$g(x_0)(x + y - x_0) = g(x_0)(x - x_0) + g(x_0)(y - y_0) + y_0\thinspace g(x_0)$$
+$$g(x_ 0)(x + y - x_ 0) = g(x_ 0)(x - x_ 0) + g(x_ 0)(y - y_ 0) + y_ 0\thinspace g(x_ 0)$$
 
-**Paso 3 — Igualar coeficientes.** Los términos constantes y los de $(y - y_0)$ ya coinciden. Para el de $(x - x_0)$:
+**Paso 3 — Igualar coeficientes.** Los términos constantes y los de $(y - y_ 0)$ ya coinciden. Para el de $(x - x_ 0)$:
 
-$$y_0\thinspace g'(x_0) = g(x_0)$$
+$$y_ 0\thinspace g'(x_ 0) = g(x_ 0)$$
 
-Esto debe valer para todo $x_0$, con $y_0$ fijo.
+Esto debe valer para todo $x_ 0$, con $y_ 0$ fijo.
 
-**Paso 4 — Resolver la EDO.** $g' = \dfrac{g}{y_0} \Rightarrow g(x) = K\thinspace e^{x/y_0}$.
+**Paso 4 — Resolver la EDO.** $g' = \dfrac{g}{y_ 0} \Rightarrow g(x) = K\thinspace e^{x/y_ 0}$.
 
 </details>
 
@@ -353,7 +353,7 @@ Estudie la existencia de extremos relativos (locales) y de extremos absolutos en
 
 **a)** *Puntos estacionarios:*
 
-$$f'_x = 2x + y^2 = 0, \qquad f'_y = 2y + 2xy = 2y(1 + x) = 0$$
+$$f'_ x = 2x + y^2 = 0, \qquad f'_ y = 2y + 2xy = 2y(1 + x) = 0$$
 
 - $y = 0$ ⇒ $x = 0$: punto $(0,0)$.
 - $x = -1$ ⇒ $y^2 = 2$: puntos $(-1, \pm\sqrt2)$.
@@ -365,7 +365,7 @@ $$f'_x = 2x + y^2 = 0, \qquad f'_y = 2y + 2xy = 2y(1 + x) = 0$$
 
 *¿Es absoluto?* No: sobre $x = -2$, $f = 4 + y^2 - 2y^2 = 4 - y^2 \to -\infty$. Tampoco hay máximo absoluto.
 
-**b)** *Puntos estacionarios:* $f'_x = 3x^2 - 2x + y = 0$ y $f'_y = x = 0$ ⇒ $y = 0$. Único punto: $(0,0)$.
+**b)** *Puntos estacionarios:* $f'_ x = 3x^2 - 2x + y = 0$ y $f'_ y = x = 0$ ⇒ $y = 0$. Único punto: $(0,0)$.
 
 *Hessiano:* $f''_ {xx} = 6x - 2 \to -2$, $f''_ {xy} = 1$ y $f''_ {yy} = 0$ ⇒ $H = 0 - 1 = -1 < 0$ ⇒ silla. **No hay extremos.**
 
@@ -413,7 +413,7 @@ Analice la existencia de extremos absolutos de $f(x,y) = x/(x^2 + y^2 + 1)$ en l
 
 **Paso 1 — Interior.** Derivadas:
 
-$$f'_x = \frac{(x^2+y^2+1) - 2x^2}{(x^2+y^2+1)^2} = \frac{1 - x^2 + y^2}{(\cdot)^2}, \qquad f'_y = \frac{-2xy}{(\cdot)^2}$$
+$$f'_ x = \frac{(x^2+y^2+1) - 2x^2}{(x^2+y^2+1)^2} = \frac{1 - x^2 + y^2}{(\cdot)^2}, \qquad f'_ y = \frac{-2xy}{(\cdot)^2}$$
 
 - $f'_y = 0$ ⇒ $x = 0$ o $y = 0$.
 - $x = 0$: $f'_x = \dfrac{1 + y^2}{(\cdot)^2} \ne 0$ ⇒ no hay puntos.
@@ -452,7 +452,7 @@ Demuestre que la gráfica de $f(x,y) = 6 + x^3$ tiene infinitos puntos con plano
 
 **Planos horizontales.** $\nabla f = (3x^2, 0) = \vec 0 \iff x = 0$. Todos los puntos $(0, y)$ (el eje $y$, infinitos puntos) tienen plano tangente $z = 6$.
 
-**No son extremos.** En $(0, y_0)$, $f - 6 = x^3$: es positivo para $x > 0$ y negativo para $x < 0$. Todo entorno de $(0,y_0)$ tiene puntos de ambos tipos ⇒ no es extremo.
+**No son extremos.** En $(0, y_ 0)$, $f - 6 = x^3$: es positivo para $x > 0$ y negativo para $x < 0$. Todo entorno de $(0,y_ 0)$ tiene puntos de ambos tipos ⇒ no es extremo.
 
 </details>
 
@@ -474,7 +474,7 @@ Una chapa circular plana $S = \lbrace(x,y) \in \Re^2 / x^2 + y^2 \le 4\rbrace$ t
 
 **Paso 1 — Interior.**
 
-$$\sigma'_x = 2y^2 - 2x = 0, \qquad \sigma'_y = 4xy = 0$$
+$$\sigma'_ x = 2y^2 - 2x = 0, \qquad \sigma'_ y = 4xy = 0$$
 
 - Si $x = 0$: $y = 0$.
 - Si $y = 0$: $x = 0$.
@@ -539,7 +539,7 @@ El polinomio de Taylor (de orden 2) tiene el mismo valor y las mismas derivadas 
 
 ### 13) Resistores en paralelo
 
-Conectando en paralelo $n$ resistores con resistencias eléctricas $R_1, \dots, R_n$ se obtiene una resistencia eléctrica equivalente $R_{EQ}$ tal que $(R_{EQ})^{-1} = (R_1)^{-1} + \cdots + (R_n)^{-1}$. Sabiendo que $R_1, \dots, R_n$ son positivas, demuestre que $R_{EQ}$ es menor que cada una de ellas (con lo cual es menor que la menor).
+Conectando en paralelo $n$ resistores con resistencias eléctricas $R_ 1, \dots, R_ n$ se obtiene una resistencia eléctrica equivalente $R_ {EQ}$ tal que $(R_ {EQ})^{-1} = (R_ 1)^{-1} + \cdots + (R_ n)^{-1}$. Sabiendo que $R_ 1, \dots, R_ n$ son positivas, demuestre que $R_ {EQ}$ es menor que cada una de ellas (con lo cual es menor que la menor).
 
 <details>
 <summary><b>Solución</b></summary>
@@ -547,17 +547,17 @@ Conectando en paralelo $n$ resistores con resistencias eléctricas $R_1, \dots, 
 <details>
 <summary>Solución paso a paso</summary>
 
-Fijamos un índice $k$. Como todos los $R_i > 0$, todos los términos $\dfrac{1}{R_i}$ son positivos, y entonces (con $n \ge 2$):
+Fijamos un índice $k$. Como todos los $R_ i > 0$, todos los términos $\dfrac{1}{R_ i}$ son positivos, y entonces (con $n \ge 2$):
 
-$$\frac{1}{R_{EQ}} = \frac{1}{R_k} + \sum_{i \ne k}\frac{1}{R_i} > \frac{1}{R_k}$$
+$$\frac{1}{R_ {EQ}} = \frac{1}{R_ k} + \sum_ {i \ne k}\frac{1}{R_ i} > \frac{1}{R_ k}$$
 
-Tomando recíprocos (invierte la desigualdad entre positivos): $R_{EQ} < R_k$.
+Tomando recíprocos (invierte la desigualdad entre positivos): $R_ {EQ} < R_ k$.
 
 Como vale para todo $k$, en particular vale para el menor. $\blacksquare$
 
 </details>
 
-**Respuesta:** Observe que la suma de números positivos siempre resulta mayor que el mayor de ellos: $\frac{1}{R_{EQ}} > \frac{1}{R_k}$ para cada $k$, y por lo tanto $R_{EQ} < R_k$.
+**Respuesta:** Observe que la suma de números positivos siempre resulta mayor que el mayor de ellos: $\frac{1}{R_ {EQ}} > \frac{1}{R_ k}$ para cada $k$, y por lo tanto $R_ {EQ} < R_ k$.
 
 </details>
 
@@ -565,11 +565,11 @@ Como vale para todo $k$, en particular vale para el menor. $\blacksquare$
 
 ### 14) Derivadas segundas de una implícita en un punto estacionario
 
-Dada $z = f(x,y)$ definida implícitamente por $F(x,y,z) = 0$, suponga $F \in C^2$ y el punto $\bar A = (x_0,y_0,z_0) \ /\ F(\bar A) = 0 \ \wedge\ F'_z(\bar A) \ne 0$.
+Dada $z = f(x,y)$ definida implícitamente por $F(x,y,z) = 0$, suponga $F \in C^2$ y el punto $\bar A = (x_ 0,y_ 0,z_ 0) \ /\ F(\bar A) = 0 \ \wedge\ F'_ z(\bar A) \ne 0$.
 
-Demuestre que si $(x_0,y_0)$ es punto estacionario de $f$ entonces:
+Demuestre que si $(x_ 0,y_ 0)$ es punto estacionario de $f$ entonces:
 
-$$f''_{xx}(x_0,y_0) = -\frac{F''_{xx}(\bar A)}{F'_z(\bar A)}, \quad f''_{xy}(x_0,y_0) = -\frac{F''_{xy}(\bar A)}{F'_z(\bar A)}, \quad f''_{yy}(x_0,y_0) = -\frac{F''_{yy}(\bar A)}{F'_z(\bar A)}.$$
+$$f''_ {xx}(x_ 0,y_ 0) = -\frac{F''_ {xx}(\bar A)}{F'_ z(\bar A)}, \quad f''_ {xy}(x_ 0,y_ 0) = -\frac{F''_ {xy}(\bar A)}{F'_ z(\bar A)}, \quad f''_ {yy}(x_ 0,y_ 0) = -\frac{F''_ {yy}(\bar A)}{F'_ z(\bar A)}.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -577,17 +577,17 @@ $$f''_{xx}(x_0,y_0) = -\frac{F''_{xx}(\bar A)}{F'_z(\bar A)}, \quad f''_{xy}(x_0
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Primeras derivadas.** Por Cauchy-Dini, $f'_x = -\dfrac{F'_x(x,y,f(x,y))}{F'_z(x,y,f(x,y))}$. En el punto estacionario $f'_x = f'_y = 0$, y como $F'_z \ne 0$:
+**Paso 1 — Primeras derivadas.** Por Cauchy-Dini, $f'_ x = -\dfrac{F'_ x(x,y,f(x,y))}{F'_ z(x,y,f(x,y))}$. En el punto estacionario $f'_ x = f'_ y = 0$, y como $F'_ z \ne 0$:
 
-$$F'_x(\bar A) = F'_y(\bar A) = 0$$
+$$F'_ x(\bar A) = F'_ y(\bar A) = 0$$
 
-**Paso 2 — Derivar otra vez.** Derivamos respecto de $x$ el cociente $f'_x = -\dfrac{F'_x}{F'_z}$, teniendo en cuenta que $z = f(x,y)$ también depende de $x$:
+**Paso 2 — Derivar otra vez.** Derivamos respecto de $x$ el cociente $f'_ x = -\dfrac{F'_ x}{F'_ z}$, teniendo en cuenta que $z = f(x,y)$ también depende de $x$:
 
-$$f''_{xx} = -\frac{\left(F''_{xx} + F''_{xz}\thinspace f'_x\right)F'_z - F'_x\left(F''_{zx} + F''_{zz}\thinspace f'_x\right)}{(F'_z)^2}$$
+$$f''_ {xx} = -\frac{\left(F''_ {xx} + F''_ {xz}\thinspace f'_ x\right)F'_ z - F'_ x\left(F''_ {zx} + F''_ {zz}\thinspace f'_ x\right)}{(F'_ z)^2}$$
 
-**Paso 3 — Evaluar en el punto estacionario.** Ahí $f'_x = 0$ y $F'_x = 0$:
+**Paso 3 — Evaluar en el punto estacionario.** Ahí $f'_ x = 0$ y $F'_ x = 0$:
 
-$$f''_{xx} = -\frac{F''_{xx}\thinspace F'_z}{(F'_z)^2} = -\frac{F''_{xx}(\bar A)}{F'_z(\bar A)}$$
+$$f''_ {xx} = -\frac{F''_ {xx}\thinspace F'_ z}{(F'_ z)^2} = -\frac{F''_ {xx}(\bar A)}{F'_ z(\bar A)}$$
 
 **Paso 4 — Las otras dos.** Con el mismo razonamiento:
 
@@ -596,7 +596,7 @@ $$f''_{xx} = -\frac{F''_{xx}\thinspace F'_z}{(F'_z)^2} = -\frac{F''_{xx}(\bar A)
 
 </details>
 
-**Respuesta:** Aplique derivada de función definida implícitamente y derivada de la composición de funciones. Por ejemplo, para obtener la expresión de $f''_{xy}(x_0,y_0)$ tenga en cuenta que $f'_x(x,y) = -\dfrac{F'_x(x,y,z)}{F'_z(x,y,z)}$ con $z = f(x,y)$; al evaluar en el punto estacionario se anulan los términos con $F'_x$, $F'_y$, $f'_x$ y $f'_y$.
+**Respuesta:** Aplique derivada de función definida implícitamente y derivada de la composición de funciones. Por ejemplo, para obtener la expresión de $f''_ {xy}(x_ 0,y_ 0)$ tenga en cuenta que $f'_ x(x,y) = -\dfrac{F'_ x(x,y,z)}{F'_ z(x,y,z)}$ con $z = f(x,y)$; al evaluar en el punto estacionario se anulan los términos con $F'_ x$, $F'_ y$, $f'_ x$ y $f'_ y$.
 
 </details>
 
@@ -604,7 +604,7 @@ $$f''_{xx} = -\frac{F''_{xx}\thinspace F'_z}{(F'_z)^2} = -\frac{F''_{xx}(\bar A)
 
 ### 15) Dos funciones implícitas en un elipsoide
 
-Aplicando el teorema de existencia de las funciones definidas implícitamente, demuestre que $x^2 + 4y^2 + z^2 = 36$ define dos funciones $\varphi_1$ y $\varphi_2$ de las variables $x$ e $y$ que producen extremos relativos en $(0,0)$; uno es máximo y el otro es mínimo. Halle las funciones correspondientes e interprete geométricamente.
+Aplicando el teorema de existencia de las funciones definidas implícitamente, demuestre que $x^2 + 4y^2 + z^2 = 36$ define dos funciones $\varphi_ 1$ y $\varphi_ 2$ de las variables $x$ e $y$ que producen extremos relativos en $(0,0)$; uno es máximo y el otro es mínimo. Halle las funciones correspondientes e interprete geométricamente.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -612,16 +612,16 @@ Aplicando el teorema de existencia de las funciones definidas implícitamente, d
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Puntos con $(x,y) = (0,0)$:** $z^2 = 36 \Rightarrow z = \pm6$.
+**Paso 1 — Puntos con** $(x,y) = (0,0)$: $z^2 = 36 \Rightarrow z = \pm6$.
 
-**Paso 2 — Cauchy-Dini.** $F = x^2 + 4y^2 + z^2 - 36$ es $C^\infty$ y $F'_z = 2z = \pm12 \ne 0$. En cada uno de los dos puntos queda definida una función: $\varphi_1$ (con $z = 6$) y $\varphi_2$ (con $z = -6$).
+**Paso 2 — Cauchy-Dini.** $F = x^2 + 4y^2 + z^2 - 36$ es $C^\infty$ y $F'_ z = 2z = \pm12 \ne 0$. En cada uno de los dos puntos queda definida una función: $\varphi_ 1$ (con $z = 6$) y $\varphi_ 2$ (con $z = -6$).
 
-**Paso 3 — Estacionario.** $\varphi'_x = -\dfrac{2x}{2z}$ y $\varphi'_y = -\dfrac{8y}{2z}$ se anulan en $(0,0)$ ✓.
+**Paso 3 — Estacionario.** $\varphi'_ x = -\dfrac{2x}{2z}$ y $\varphi'_ y = -\dfrac{8y}{2z}$ se anulan en $(0,0)$ ✓.
 
 **Paso 4 — Clasificación** (con el ejercicio 14). $F''_ {xx} = 2$, $F''_ {yy} = 8$ y $F''_ {xy} = 0$.
 
-- $\varphi_1$ ($F'_ z = 12$): $\varphi''_ {xx} = -\frac{2}{12} < 0$, $\varphi''_ {yy} = -\frac{8}{12}$, $\varphi''_ {xy} = 0$ ⇒ $H = \frac{16}{144} > 0$ ⇒ **máximo**, $\varphi_1(0,0) = 6$.
-- $\varphi_2$ ($F'_ z = -12$): $\varphi''_ {xx} = \frac{2}{12} > 0$ y $H > 0$ ⇒ **mínimo**, $\varphi_2(0,0) = -6$.
+- $\varphi_ 1$ ($F'_ z = 12$): $\varphi''_ {xx} = -\frac{2}{12} < 0$, $\varphi''_ {yy} = -\frac{8}{12}$, $\varphi''_ {xy} = 0$ ⇒ $H = \frac{16}{144} > 0$ ⇒ **máximo**, $\varphi_ 1(0,0) = 6$.
+- $\varphi_ 2$ ($F'_ z = -12$): $\varphi''_ {xx} = \frac{2}{12} > 0$ y $H > 0$ ⇒ **mínimo**, $\varphi_ 2(0,0) = -6$.
 
 **Paso 5 — Funciones explícitas:** $\varphi_{1,2} = \pm\sqrt{36 - x^2 - 4y^2}$.
 
@@ -629,7 +629,7 @@ Aplicando el teorema de existencia de las funciones definidas implícitamente, d
 
 </details>
 
-**Respuesta:** $\varphi_1(x,y) = \sqrt{36 - x^2 - 4y^2}$, con $\varphi_1(0,0)$ máximo; $\varphi_2(x,y) = -\sqrt{36 - x^2 - 4y^2}$, con $\varphi_2(0,0)$ mínimo.
+**Respuesta:** $\varphi_ 1(x,y) = \sqrt{36 - x^2 - 4y^2}$, con $\varphi_ 1(0,0)$ máximo; $\varphi_ 2(x,y) = -\sqrt{36 - x^2 - 4y^2}$, con $\varphi_ 2(0,0)$ mínimo.
 
 </details>
 
@@ -647,7 +647,7 @@ Dada la superficie $S$ de ecuación $x^2 + 4y^2 + 9z^2 = 1$. Suponiendo una repr
 
 **Paso 1 — Estacionarios.** Con $F = x^2 + 4y^2 + 9z^2 - 1$ y $F'_z = 18z \ne 0$ (para $z \ne 0$):
 
-$$\varphi'_x = -\frac{2x}{18z} = 0, \qquad \varphi'_y = -\frac{8y}{18z} = 0 \ \Rightarrow\ (x,y) = (0,0)$$
+$$\varphi'_ x = -\frac{2x}{18z} = 0, \qquad \varphi'_ y = -\frac{8y}{18z} = 0 \ \Rightarrow\ (x,y) = (0,0)$$
 
 Ahí $9z^2 = 1 \Rightarrow z = \pm\frac13$.
 
@@ -655,12 +655,12 @@ Ahí $9z^2 = 1 \Rightarrow z = \pm\frac13$.
 
 **Paso 3 — Clasificación** (ejercicio 14, con $F''_ {xx} = 2$, $F''_ {yy} = 8$, $F''_ {xy} = 0$):
 
-- $\varphi_1$ ($z = \frac13$, $F'_z = 6$): las derivadas segundas son negativas ⇒ **máximo**, $\frac13$.
-- $\varphi_2$ ($z = -\frac13$, $F'_z = -6$): las derivadas segundas son positivas ⇒ **mínimo**, $-\frac13$.
+- $\varphi_ 1$ ($z = \frac13$, $F'_ z = 6$): las derivadas segundas son negativas ⇒ **máximo**, $\frac13$.
+- $\varphi_ 2$ ($z = -\frac13$, $F'_ z = -6$): las derivadas segundas son positivas ⇒ **mínimo**, $-\frac13$.
 
 </details>
 
-**Respuesta:** No es única. $\varphi_1(x,y) = \sqrt{\dfrac{1 - x^2 - 4y^2}{9}}$, con $\varphi_1(0,0)$ máximo; $\varphi_2(x,y) = -\sqrt{\dfrac{1 - x^2 - 4y^2}{9}}$, con $\varphi_2(0,0)$ mínimo.
+**Respuesta:** No es única. $\varphi_ 1(x,y) = \sqrt{\dfrac{1 - x^2 - 4y^2}{9}}$, con $\varphi_ 1(0,0)$ máximo; $\varphi_ 2(x,y) = -\sqrt{\dfrac{1 - x^2 - 4y^2}{9}}$, con $\varphi_ 2(0,0)$ mínimo.
 
 </details>
 
@@ -685,7 +685,7 @@ Analice la existencia de extremos relativos, clasifíquelos y calcule sus valore
 
 **a)** *Estacionarios:*
 
-$$f'_x = 12x^2 - \frac{12}{x^2} = 0 \Rightarrow x^4 = 1 \Rightarrow x = \pm1, \qquad f'_y = 0 \Rightarrow y = \pm1$$
+$$f'_ x = 12x^2 - \frac{12}{x^2} = 0 \Rightarrow x^4 = 1 \Rightarrow x = \pm1, \qquad f'_ y = 0 \Rightarrow y = \pm1$$
 
 Hay 4 puntos: $(\pm1, \pm1)$.
 
@@ -695,7 +695,7 @@ Hay 4 puntos: $(\pm1, \pm1)$.
 - $(-1,-1)$: $f''_ {xx} = f''_ {yy} = -48$ ⇒ $H > 0$ y $f''_ {xx} < 0$ ⇒ **máximo**, $f = -32$.
 - $(1,-1)$ y $(-1,1)$: $f''_ {xx}$ y $f''_ {yy}$ tienen signos opuestos ⇒ $H < 0$ ⇒ silla.
 
-**b)** *Estacionarios:* $f'_y = -2y + 2x = 0 \Rightarrow y = x$. Reemplazando en $f'_x = 1 - 3x^2 + 2y = 0$: $3x^2 - 2x - 1 = 0 \Rightarrow x = 1$ o $x = -\frac13$.
+**b)** *Estacionarios:* $f'_ y = -2y + 2x = 0 \Rightarrow y = x$. Reemplazando en $f'_ x = 1 - 3x^2 + 2y = 0$: $3x^2 - 2x - 1 = 0 \Rightarrow x = 1$ o $x = -\frac13$.
 
 *Hessiano:* $f''_ {xx} = -6x$, $f''_ {xy} = 2$ y $f''_ {yy} = -2$.
 
@@ -704,7 +704,7 @@ Hay 4 puntos: $(\pm1, \pm1)$.
 
 **c)** $f \ge 0$, y $f = 0$ sobre toda la recta $4x - 3y = 2$ ⇒ **mínimo relativo en sentido amplio** en cada punto de esa recta.
 
-**d)** Con $F = xy - z\cos(yz) + 1$, los estacionarios cumplen $F'_x = F'_y = 0$:
+**d)** Con $F = xy - z\cos(yz) + 1$, los estacionarios cumplen $F'_ x = F'_ y = 0$:
 
 - $F'_x = y = 0$.
 - $F'_y = x + z^2\mathop{\mathrm{sen}}(yz)$; con $y = 0$ queda $x = 0$.
@@ -724,7 +724,7 @@ $$g(u,v) = u(u - v) + u\thinspace v^2 = u^2 - uv + uv^2$$
 
 *Estacionarios:*
 
-$$g'_u = 2u - v + v^2 = 0, \qquad g'_v = -u + 2uv = u(2v - 1) = 0$$
+$$g'_ u = 2u - v + v^2 = 0, \qquad g'_ v = -u + 2uv = u(2v - 1) = 0$$
 
 - $u = 0$: $v^2 - v = 0 \Rightarrow v = 0$ o $v = 1$.
 - $v = \frac12$: $2u - \frac12 + \frac14 = 0 \Rightarrow u = \frac18$.
@@ -786,7 +786,7 @@ $$d^2 = (2\cos t)^2 + (3\mathop{\mathrm{sen}}t - 5)^2 = 4 - 4\mathop{\mathrm{sen
 
 con $s = \mathop{\mathrm{sen}}t \in [-1, 1]$.
 
-**Paso 4 — Optimizar en $[-1,1]$.** $\dfrac{d}{ds}(5s^2 - 30s + 29) = 10s - 30 < 0$ para $s \le 1$ ⇒ la función es decreciente:
+**Paso 4 — Optimizar en** $[-1,1]$. $\dfrac{d}{ds}(5s^2 - 30s + 29) = 10s - 30 < 0$ para $s \le 1$ ⇒ la función es decreciente:
 
 - mínimo en $s = 1$: $d^2 = 4$, punto $(1, 5)$;
 - máximo en $s = -1$: $d^2 = 64$, punto $(1, -1)$.
@@ -820,9 +820,7 @@ $$V = \pi r^2h, \qquad A = 2\pi r^2 + 2\pi rh$$
 
 **a) Lagrange:** maximizar $V$ con $A$ fija ⇒ $\nabla V = \lambda\nabla A$:
 
-```math
-\begin{cases} 2\pi rh = \lambda(4\pi r + 2\pi h) \cr \pi r^2 = \lambda\thinspace2\pi r \end{cases}
-```
+$$\left\lbrace\matrix{2\pi rh = \lambda(4\pi r + 2\pi h) \cr \pi r^2 = \lambda\thinspace2\pi r}\right.$$
 
 - De la segunda: $\lambda = \dfrac r2$.
 - En la primera: $2\pi rh = 2\pi r^2 + \pi rh \Rightarrow \pi rh = 2\pi r^2 \Rightarrow h = 2r$.
@@ -903,7 +901,7 @@ En 17a, además, el dominio ($x \ne 0$, $y \ne 0$) está formado por **cuatro cu
 
 ### Cuestionario b)
 
-Proponga $f$ tal que $f(x_0,y_0)$ sea mínimo local y el Hessiano sea nulo en $(x_0,y_0)$.
+Proponga $f$ tal que $f(x_ 0,y_ 0)$ sea mínimo local y el Hessiano sea nulo en $(x_ 0,y_ 0)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -919,18 +917,18 @@ Proponga $f$ tal que $f(x_0,y_0)$ sea mínimo local y el Hessiano sea nulo en $(
 
 ### Cuestionario c)
 
-Dada $f$ diferenciable, si $f(x_0,y_0)$ es extremo local, demuestre que el plano tangente a la gráfica de $f$ en $(x_0,y_0,f(x_0,y_0))$ es paralelo al plano $xy$.
+Dada $f$ diferenciable, si $f(x_ 0,y_ 0)$ es extremo local, demuestre que el plano tangente a la gráfica de $f$ en $(x_ 0,y_ 0,f(x_ 0,y_ 0))$ es paralelo al plano $xy$.
 
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** sea $g(t) = f(x_0 + t, y_0)$. Como $f(x_0,y_0)$ es extremo local de $f$, $g(0)$ es extremo local de $g$. $g$ es derivable (porque $f$ es diferenciable), así que por Fermat en una variable:
+**Respuesta:** sea $g(t) = f(x_ 0 + t, y_ 0)$. Como $f(x_ 0,y_ 0)$ es extremo local de $f$, $g(0)$ es extremo local de $g$. $g$ es derivable (porque $f$ es diferenciable), así que por Fermat en una variable:
 
-$$g'(0) = f'_x(x_0,y_0) = 0$$
+$$g'(0) = f'_ x(x_ 0,y_ 0) = 0$$
 
-Del mismo modo, $f'_y(x_0,y_0) = 0$. El plano tangente es entonces:
+Del mismo modo, $f'_ y(x_ 0,y_ 0) = 0$. El plano tangente es entonces:
 
-$$z = f(x_0,y_0) + 0\cdot(x - x_0) + 0\cdot(y - y_0) = f(x_0,y_0)$$
+$$z = f(x_ 0,y_ 0) + 0\cdot(x - x_ 0) + 0\cdot(y - y_ 0) = f(x_ 0,y_ 0)$$
 
 Es un plano horizontal, paralelo al plano $xy$. $\blacksquare$
 

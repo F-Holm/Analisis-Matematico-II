@@ -29,21 +29,21 @@ Sea C el borde de un rectángulo de altura h y base b. Mostrar que la integral $
 
 **Teorema de Green:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dA$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dA$$
 
 **Paso 1 — Hipótesis.** $P = xy^2$ y $Q = x^2y + 2x$ son polinomios ⇒ $C^1$ en $\mathbb{R}^2$. El borde de un rectángulo es una curva cerrada, simple y suave a trozos.
 
-**Paso 2 — Integrando.** $Q'_x - P'_y = (2xy + 2) - 2xy = 2$, constante.
+**Paso 2 — Integrando.** $Q'_ x - P'_ y = (2xy + 2) - 2xy = 2$, constante.
 
 **Paso 3 — Resultado.** Recorriendo el borde en sentido positivo:
 
-$$\oint_C\vec f\cdot d\vec s = \iint_D 2\thinspace dA = 2\cdot\text{Área}(D) = 2bh$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ D 2\thinspace dA = 2\cdot\text{Área}(D) = 2bh$$
 
 Sólo depende del área del rectángulo, no de dónde esté ubicado (ni de cómo esté rotado). En sentido horario vale $-2bh$.
 
 </details>
 
-**Respuesta:** Por Green, $\oint_C = \iint_D 2\thinspace dA = 2bh$ (sentido positivo), que sólo depende de $b$ y $h$.
+**Respuesta:** Por Green, $\oint_ C = \iint_ D 2\thinspace dA = 2bh$ (sentido positivo), que sólo depende de $b$ y $h$.
 
 </details>
 
@@ -68,14 +68,14 @@ $$f(x) = 2 + 8x + 5x^2$$
 
 **b)** La recta tangente $y = 2x$ en $x = 0$ da $y(0) = 0$ e $y'(0) = 2$.
 
-- *Homogénea:* $r^2 + 4r + 5 = 0 \Rightarrow r = -2 \pm i$ ⇒ $y_H = e^{-2x}(C_1\cos x + C_2\mathop{\mathrm{sen}}x)$.
+- *Homogénea:* $r^2 + 4r + 5 = 0 \Rightarrow r = -2 \pm i$ ⇒ $y_ H = e^{-2x}(C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x)$.
 - *Particular:* por a), $y_P = x^2$.
-- *S.G.:* $y = e^{-2x}(C_1\cos x + C_2\mathop{\mathrm{sen}}x) + x^2$.
+- *S.G.:* $y = e^{-2x}(C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x) + x^2$.
 
 *Condiciones:*
 
 - $y(0) = C_1 = 0$.
-- $y'(0) = -2C_1 + C_2 + 0 = 2 \Rightarrow C_2 = 2$.
+- $y'(0) = -2C_ 1 + C_ 2 + 0 = 2 \Rightarrow C_ 2 = 2$.
 
 </details>
 
@@ -106,11 +106,11 @@ Calcular $\int_C\vec G\cdot d\vec s$ donde $\vec G(x,y,z) = (yz + \mathop{\mathr
 
 $$\vec G\cdot\vec\alpha' = -\mathop{\mathrm{sen}}\nolimits^2t - \arctan(1)\mathop{\mathrm{sen}}t + e\mathop{\mathrm{sen}}t\cos t + \mathop{\mathrm{sen}}(1)\cos t$$
 
-**Paso 3 — Integrar en $[0,2\pi]$.** Todos los términos se anulan salvo el primero:
+**Paso 3 — Integrar en** $[0,2\pi]$. Todos los términos se anulan salvo el primero:
 
-$$\oint_C\vec G\cdot d\vec s = -\int_0^{2\pi}\mathop{\mathrm{sen}}\nolimits^2t\thinspace dt = -\pi$$
+$$\oint_ C\vec G\cdot d\vec s = -\int_ 0^{2\pi}\mathop{\mathrm{sen}}\nolimits^2t\thinspace dt = -\pi$$
 
-*Control con Stokes:* la tercera componente del rotor es $Q'_x - P'_y = 0 - z = -1$ sobre el disco $z = 1$ (normal $\breve k$), de área $\pi$ ⇒ $-\pi$ ✓.
+*Control con Stokes:* la tercera componente del rotor es $Q'_ x - P'_ y = 0 - z = -1$ sobre el disco $z = 1$ (normal $\breve k$), de área $\pi$ ⇒ $-\pi$ ✓.
 
 </details>
 
@@ -156,7 +156,7 @@ Determinar el trabajo ejercido por la fuerza $\vec f(x,y) = (y\cos(xy);\ x\cos(x
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Potencial.** $\vec f = \nabla\mathop{\mathrm{sen}}(xy)$: en efecto, $(\mathop{\mathrm{sen}}(xy))'_x = y\cos(xy)$ y $(\mathop{\mathrm{sen}}(xy))'_y = x\cos(xy)$.
+**Paso 1 — Potencial.** $\vec f = \nabla\mathop{\mathrm{sen}}(xy)$: en efecto, $(\mathop{\mathrm{sen}}(xy))'_ x = y\cos(xy)$ y $(\mathop{\mathrm{sen}}(xy))'_ y = x\cos(xy)$.
 
 **Paso 2 — Extremos.** De $(0, 0)$ a $(\pi/4,\ \tan(\pi/4)) = (\pi/4,\ 1)$.
 
@@ -188,7 +188,7 @@ Calcular el volumen del sólido definido por: $y - x^2 \le 0$; $y \ge 0$; $z + x
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^4dx\int_0^{x^2}dy\int_0^{4 - x}dz = \int_0^4 x^2(4 - x)\thinspace dx = \frac{4\cdot64}{3} - \frac{256}{4} = \frac{256}{3} - 64 = \frac{64}{3}$$
+$$V = \int_ 0^4dx\int_ 0^{x^2}dy\int_ 0^{4 - x}dz = \int_ 0^4 x^2(4 - x)\thinspace dx = \frac{4\cdot64}{3} - \frac{256}{4} = \frac{256}{3} - 64 = \frac{64}{3}$$
 
 </details>
 
@@ -315,11 +315,11 @@ Mostrar que el volumen de un sólido V puede calcularse con: $\frac13\iint_{\par
 
 **Teorema de la divergencia:** si $V$ es un sólido cuya frontera $\partial V$ es una superficie cerrada, suave a trozos, orientada con normal saliente, y $\vec F \in C^1$ en un abierto que contiene a $V$:
 
-$$\oint\negthinspace\negthinspace\negthinspace\oint_{\partial V}\vec F\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec F\thinspace dV$$
+$$\oint\negthinspace\negthinspace\negthinspace\oint_ {\partial V}\vec F\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec F\thinspace dV$$
 
 **Aplicación.** $\vec F = (x,y,z)$ es $C^1$ en $\mathbb{R}^3$ y $\mathop{\mathrm{div}}\vec F = 1 + 1 + 1 = 3$:
 
-$$\frac13\oint\negthinspace\negthinspace\negthinspace\oint_{\partial V}\vec F\cdot\breve n\thinspace d\sigma = \frac13\iiint_V 3\thinspace dV = \text{Vol}(V) \quad\blacksquare$$
+$$\frac13\oint\negthinspace\negthinspace\negthinspace\oint_ {\partial V}\vec F\cdot\breve n\thinspace d\sigma = \frac13\iiint_ V 3\thinspace dV = \text{Vol}(V) \quad\blacksquare$$
 
 </details>
 
@@ -343,7 +343,7 @@ Determinar si el campo $\vec F(x,y) = \left(\dfrac{1 - y}{x^2 + (y - 1)^2};\ \df
 
 **Paso 2 — Jacobiana simétrica.**
 
-$$P'_y = \frac{w^2 - u^2}{r^4} = Q'_x$$
+$$P'_ y = \frac{w^2 - u^2}{r^4} = Q'_ x$$
 
 Es **condición necesaria** para ser conservativo, pero en un dominio con un agujero no es suficiente.
 
@@ -391,7 +391,7 @@ $$\vec F\cdot\vec N = \rho^3 + \rho^3 = 2\rho^3$$
 
 **Paso 4 — Integral.**
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_1^2 2\rho^3\thinspace d\rho\thinspace d\theta = 2\pi\cdot\frac{16 - 1}{2} = 15\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 1^2 2\rho^3\thinspace d\rho\thinspace d\theta = 2\pi\cdot\frac{16 - 1}{2} = 15\pi$$
 
 **Camino 2: teorema de la divergencia (Gauss)**
 
@@ -401,21 +401,21 @@ $$\mathop{\mathrm{div}}\vec F = \frac{\partial(-zx)}{\partial x} + \frac{\partia
 
 **Paso 2 — Cerrar la superficie.** El tronco de cono está abierto arriba y abajo, así que hacen falta dos tapas. Junto con ellas, $S$ encierra el sólido $H$: $\sqrt{x^2 + y^2} \le -z$, con $-2 \le z \le -1$. Como $\vec F$ es $C^1$ en todo $\mathbb{R}^3$, vale Gauss con normal exterior:
 
-$$\Phi_S + \Phi_{T_1} + \Phi_{T_2} = \iiint_H\mathop{\mathrm{div}}\vec F\thinspace dV = 0$$
+$$\Phi_ S + \Phi_ {T_ 1} + \Phi_ {T_ 2} = \iiint_ H\mathop{\mathrm{div}}\vec F\thinspace dV = 0$$
 
 En la pared del cono, la normal exterior a $H$ apunta hacia afuera del eje y hacia arriba: es la misma orientación del camino 1.
 
 **Paso 3 — Tapa de arriba.** $T_1$: $z = -1$, $x^2 + y^2 \le 1$. El sólido queda debajo, así que la normal exterior es $(0, 0, 1)$:
 
-$$\vec F\cdot(0,0,1) = z^2 = 1 \quad\Rightarrow\quad \Phi_{T_1} = 1\cdot\pi\cdot1^2 = \pi$$
+$$\vec F\cdot(0,0,1) = z^2 = 1 \quad\Rightarrow\quad \Phi_ {T_ 1} = 1\cdot\pi\cdot1^2 = \pi$$
 
 **Paso 4 — Tapa de abajo.** $T_2$: $z = -2$, $x^2 + y^2 \le 4$. El sólido queda encima, así que la normal exterior es $(0, 0, -1)$:
 
-$$\vec F\cdot(0,0,-1) = -z^2 = -4 \quad\Rightarrow\quad \Phi_{T_2} = -4\cdot\pi\cdot2^2 = -16\pi$$
+$$\vec F\cdot(0,0,-1) = -z^2 = -4 \quad\Rightarrow\quad \Phi_ {T_ 2} = -4\cdot\pi\cdot2^2 = -16\pi$$
 
 **Paso 5 — Despejar.**
 
-$$\Phi_S = -\Phi_{T_1} - \Phi_{T_2} = -\pi + 16\pi = 15\pi$$
+$$\Phi_ S = -\Phi_ {T_ 1} - \Phi_ {T_ 2} = -\pi + 16\pi = 15\pi$$
 
 **¿Cuál conviene?** Acá están casi empatados. El directo es corto porque el cono se parametriza fácil y el integrando queda simple. Gauss evita el producto vectorial y, como la divergencia es 0, sólo hay que calcular dos tapas con integrando constante; el riesgo es orientar mal alguna de ellas. Gauss gana claramente cuando el campo es complicado sobre la superficie pero la divergencia es simple.
 
@@ -444,7 +444,7 @@ Calcular el volumen del sólido ubicado en el primer octante definido por: $z \l
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^2dy\int_{y/2}^{y}(4 - y^2)\thinspace dx = \int_0^2(4 - y^2)\frac y2\thinspace dy = \frac12\left[2y^2 - \frac{y^4}{4}\right]_0^2 = \frac12(8 - 4) = 2$$
+$$V = \int_ 0^2dy\int_ {y/2}^{y}(4 - y^2)\thinspace dx = \int_ 0^2(4 - y^2)\frac y2\thinspace dy = \frac12\left[2y^2 - \frac{y^4}{4}\right]_ 0^2 = \frac12(8 - 4) = 2$$
 
 </details>
 
@@ -464,7 +464,7 @@ Calcular la integral de línea del campo $\vec F(x,y,z) = (2xy;\ 8x^2 + 2xy;\ 2x
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — ¿Conservativo?** $P'_y = 2x$ y $Q'_x = 16x + 2y$: no son iguales ⇒ hay que parametrizar.
+**Paso 1 — ¿Conservativo?** $P'_ y = 2x$ y $Q'_ x = 16x + 2y$: no son iguales ⇒ hay que parametrizar.
 
 **Paso 2 — Parametrización.** $x = t$, $y = 2 - t$, $z = 4 - t^2$, con $t$ de 2 a 0. Diferenciales: $dx = dt$, $dy = -dt$, $dz = -2t\thinspace dt$.
 
@@ -474,7 +474,7 @@ $$2t(2 - t) - \big(8t^2 + 2t(2 - t)\big) + 2t(4 - t^2)(-2t) = -24t^2 + 4t^4$$
 
 **Paso 4 — Integral** (de $t = 2$ a $t = 0$):
 
-$$\int_2^0(-24t^2 + 4t^4)\thinspace dt = -\left[-8t^3 + \frac45t^5\right]_0^2 = -\left(-64 + \frac{128}{5}\right) = \frac{192}{5}$$
+$$\int_ 2^0(-24t^2 + 4t^4)\thinspace dt = -\left[-8t^3 + \frac45t^5\right]_ 0^2 = -\left(-64 + \frac{128}{5}\right) = \frac{192}{5}$$
 
 </details>
 
@@ -496,7 +496,7 @@ Calcular $\int_C\vec G\cdot d\vec s$ donde $\vec G(x,y) = (x - y^2,\ 3x + y)$ a 
 
 > El enunciado dice "porción de curva" pero no indica cuál; se interpreta como la elipse completa (curva cerrada).
 
-**Paso 1 — Green.** $Q'_x - P'_y = 3 + 2y$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = 3 + 2y$.
 
 **Paso 2 — Región.** Elipse de centro $(0,1)$ y semiejes 1 y 2: área $2\pi$ y centroide $\bar y = 1$.
 
@@ -530,7 +530,7 @@ Calcular $\int_C\vec G\cdot d\vec s$ donde $\vec G(x,y) = (x - 2y^2,\ 4x + y)$ a
 
 Se interpreta como la elipse completa.
 
-**Paso 1 — Green.** $Q'_x - P'_y = 4 + 4y$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = 4 + 4y$.
 
 **Paso 2 — Región.** Elipse de centro $(0,-1)$ y semiejes 1 y 3: área $3\pi$ y centroide $\bar y = -1$.
 
@@ -591,7 +591,7 @@ Calcular el volumen del sólido ubicado en el primer octante definido por: $z \l
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^3(9 - y^2)(2y - y)\thinspace dy = \int_0^3(9y - y^3)\thinspace dy = \frac{81}{2} - \frac{81}{4} = \frac{81}{4}$$
+$$V = \int_ 0^3(9 - y^2)(2y - y)\thinspace dy = \int_ 0^3(9y - y^3)\thinspace dy = \frac{81}{2} - \frac{81}{4} = \frac{81}{4}$$
 
 </details>
 
@@ -619,7 +619,7 @@ $$2t(3 - t) - \big(8t^2 + 2t(3 - t)\big) - 4t^2(9 - t^2) = -44t^2 + 4t^4$$
 
 **Paso 3 — Integral.**
 
-$$\int_3^0(-44t^2 + 4t^4)\thinspace dt = -\left[-\frac{44}{3}t^3 + \frac45t^5\right]_0^3 = -\left(-396 + \frac{972}{5}\right) = \frac{1008}{5}$$
+$$\int_ 3^0(-44t^2 + 4t^4)\thinspace dt = -\left[-\frac{44}{3}t^3 + \frac45t^5\right]_ 0^3 = -\left(-396 + \frac{972}{5}\right) = \frac{1008}{5}$$
 
 </details>
 

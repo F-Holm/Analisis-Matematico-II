@@ -24,13 +24,11 @@ Determine si $\vec f(x,y,z) = (yz,\ xz,\ xy + 2z)$ es un campo de gradientes y, 
 
 **Definición:** para $\vec f = (P,Q,R) \in C^1$,
 
-$$\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$$
+$$\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$$
 
-**Demostración.** Con $P = \phi'_x$, $Q = \phi'_y$, $R = \phi'_z$:
+**Demostración.** Con $P = \phi'_ x$, $Q = \phi'_ y$, $R = \phi'_ z$:
 
-```math
-\mathop{\mathrm{rot}}(\nabla\phi) = (\phi''_{zy} - \phi''_{yz},\ \phi''_{xz} - \phi''_{zx},\ \phi''_{yx} - \phi''_{xy}) = \vec 0
-```
+$$\mathop{\mathrm{rot}}(\nabla\phi) = (\phi''_ {zy} - \phi''_ {yz},\ \phi''_ {xz} - \phi''_ {zx},\ \phi''_ {yx} - \phi''_ {xy}) = \vec 0$$
 
 por el teorema de Schwarz ($\phi \in C^2$). $\blacksquare$
 
@@ -41,7 +39,7 @@ por el teorema de Schwarz ($\phi \in C^2$). $\blacksquare$
 *Potencial:*
 
 - $\phi = \int yz\thinspace dx = xyz + D(y,z)$.
-- $\phi'_y = xz + D'_y = xz \Rightarrow D = E(z)$.
+- $\phi'_ y = xz + D'_ y = xz \Rightarrow D = E(z)$.
 - $\phi'_z = xy + E' = xy + 2z \Rightarrow E = z^2$.
 
 *Circulación:* $\phi(2,1,3) - \phi(1,1,1) = (6 + 9) - (1 + 1) = 13$.
@@ -64,9 +62,9 @@ Justifique, mediante el teorema de Green, que el área de una región $D$ cuya f
 <details>
 <summary>Solución paso a paso</summary>
 
-**Justificación.** Con $\vec f = (P,Q) = (0,\ x)$, $C^1$ en $\mathbb{R}^2$, $Q'_x - P'_y = 1$. Por Green:
+**Justificación.** Con $\vec f = (P,Q) = (0,\ x)$, $C^1$ en $\mathbb{R}^2$, $Q'_ x - P'_ y = 1$. Por Green:
 
-$$\oint_C x\thinspace dy = \iint_D 1\thinspace dx\thinspace dy = \text{Área}(D)$$
+$$\oint_ C x\thinspace dy = \iint_ D 1\thinspace dx\thinspace dy = \text{Área}(D)$$
 
 **Paso 1 — El lazo.** $\vec\alpha(-1) = \vec\alpha(1) = (1, 0)$ y la curva no se corta en otros puntos ($t^2$ determina $|t|$ y $t^3 - t$ el signo): es cerrada y simple.
 
@@ -100,7 +98,7 @@ Calcule el volumen del cuerpo limitado por la esfera $x^2 + y^2 + z^2 = 4$ y el 
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/4}\negthinspace\negthinspace\int_0^2\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\left(1 - \frac{\sqrt2}{2}\right)\cdot\frac83 = \frac{8\pi(2 - \sqrt2)}{3}$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/4}\negthinspace\negthinspace\int_ 0^2\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\left(1 - \frac{\sqrt2}{2}\right)\cdot\frac83 = \frac{8\pi(2 - \sqrt2)}{3}$$
 
 </details>
 
@@ -122,11 +120,11 @@ Calcule el área de la porción del paraboloide $z = x^2 + y^2$ que se encuentra
 
 **Paso 1 — Proyección.** $x^2 + y^2 \le 2$: disco de radio $\sqrt2$.
 
-**Paso 2 — Elemento de área.** $d\sigma = \sqrt{1 + (z'_x)^2 + (z'_y)^2}\thinspace dA = \sqrt{1 + 4x^2 + 4y^2}\thinspace dA$.
+**Paso 2 — Elemento de área.** $d\sigma = \sqrt{1 + (z'_ x)^2 + (z'_ y)^2}\thinspace dA = \sqrt{1 + 4x^2 + 4y^2}\thinspace dA$.
 
 **Paso 3 — Polares.**
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\sqrt2}\sqrt{1 + 4r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left[\frac{(1 + 4r^2)^{3/2}}{12}\right]_0^{\sqrt2} = 2\pi\cdot\frac{27 - 1}{12} = \frac{13\pi}{3}$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\sqrt2}\sqrt{1 + 4r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left[\frac{(1 + 4r^2)^{3/2}}{12}\right]_ 0^{\sqrt2} = 2\pi\cdot\frac{27 - 1}{12} = \frac{13\pi}{3}$$
 
 </details>
 
@@ -152,12 +150,12 @@ $$\mathop{\mathrm{div}}\vec f = x^2 + y^2 + z^2$$
 
 **Paso 2 — Cilíndricas.**
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^3\negthinspace\negthinspace\int_0^2(r^2 + z^2)\thinspace r\thinspace dr\thinspace dz\thinspace d\theta$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^3\negthinspace\negthinspace\int_ 0^2(r^2 + z^2)\thinspace r\thinspace dr\thinspace dz\thinspace d\theta$$
 
 **Paso 3 — Calcular.**
 
-- $\displaystyle\int_0^3\negthinspace\int_0^2 r^3\thinspace dr\thinspace dz = 3\cdot4 = 12$.
-- $\displaystyle\int_0^3\negthinspace\int_0^2 z^2r\thinspace dr\thinspace dz = 9\cdot2 = 18$.
+- $\displaystyle\int_ 0^3\negthinspace\int_ 0^2 r^3\thinspace dr\thinspace dz = 3\cdot4 = 12$.
+- $\displaystyle\int_ 0^3\negthinspace\int_ 0^2 z^2r\thinspace dr\thinspace dz = 9\cdot2 = 18$.
 
 $$\Phi = 2\pi(12 + 18) = 60\pi$$
 
@@ -187,7 +185,7 @@ $$\vec f(\vec\alpha)\cdot\vec\alpha' = \mathop{\mathrm{sen}}\nolimits^2t + \cos^
 
 **Paso 3 — Integral.** El segundo término es una derivada exacta de una función periódica: integra $0$ en $[0,2\pi]$.
 
-$$\oint_C\vec f\cdot d\vec s = \int_0^{2\pi}1\thinspace dt = 2\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \int_ 0^{2\pi}1\thinspace dt = 2\pi$$
 
 </details>
 

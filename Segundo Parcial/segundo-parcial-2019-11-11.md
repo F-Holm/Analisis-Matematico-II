@@ -29,7 +29,7 @@ Determine si el campo $\vec f(x,y) = (2xy + \cos(x),\ x^2 + 3y^2)$ es conservati
 - $\vec f$ es **conservativo** (campo de gradientes) en un abierto $D$ si existe $\varphi: D \to \mathbb{R}$ diferenciable con $\nabla\varphi = \vec f$ en $D$.
 - $\varphi$ es una **función potencial** de $\vec f$.
 
-**Paso 1 — Simetría.** $P'_y = 2x$ y $Q'_x = 2x$ ✓. Como el dominio es $\mathbb{R}^2$, simplemente conexo, $\vec f$ es conservativo.
+**Paso 1 — Simetría.** $P'_ y = 2x$ y $Q'_ x = 2x$ ✓. Como el dominio es $\mathbb{R}^2$, simplemente conexo, $\vec f$ es conservativo.
 
 **Paso 2 — Potencial.**
 
@@ -56,13 +56,13 @@ Enuncie el teorema de Green y utilícelo, con un campo vectorial conveniente, pa
 
 **Enunciado:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$, entonces:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**Paso 1 — Campo conveniente.** $\vec f = (0, x)$ ⇒ $Q'_x - P'_y = 1$ ⇒ $\oint_C\vec f\cdot d\vec s = \text{Área}(D)$.
+**Paso 1 — Campo conveniente.** $\vec f = (0, x)$ ⇒ $Q'_ x - P'_ y = 1$ ⇒ $\oint_ C\vec f\cdot d\vec s = \text{Área}(D)$.
 
 **Paso 2 — Integral de línea.** $\vec\alpha'(t) = (3t^2 - 4,\ -4t^3)$:
 
-$$\oint\vec f\cdot d\vec s = \int_{-2}^2(0,\ t^3 - 4t)\cdot(3t^2 - 4,\ -4t^3)\thinspace dt = \int_{-2}^2(-4t^6 + 16t^4)\thinspace dt$$
+$$\oint\vec f\cdot d\vec s = \int_ {-2}^2(0,\ t^3 - 4t)\cdot(3t^2 - 4,\ -4t^3)\thinspace dt = \int_ {-2}^2(-4t^6 + 16t^4)\thinspace dt$$
 
 **Paso 3 — Calcular** (el integrando es par):
 
@@ -90,15 +90,15 @@ Calcule la masa de una chapa con forma de la **superficie** definida por $S: z =
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Parametrización.** $\vec T(u,v) = (u,\ v,\ u^2 + v^2)$, con $D: 1 \le u^2 + v^2 \le 4$ y $\vec T'_u\times\vec T'_v = (-2u, -2v, 1)$, cuya norma es $\sqrt{1 + 4u^2 + 4v^2}$.
+**Paso 1 — Parametrización.** $\vec T(u,v) = (u,\ v,\ u^2 + v^2)$, con $D: 1 \le u^2 + v^2 \le 4$ y $\vec T'_ u\times\vec T'_ v = (-2u, -2v, 1)$, cuya norma es $\sqrt{1 + 4u^2 + 4v^2}$.
 
 **Paso 2 — Integrando.** La raíz de la densidad se cancela con la del elemento de área:
 
-$$M = \iint_D\frac{u^2 + v^2}{\sqrt{1 + 4u^2 + 4v^2}}\sqrt{1 + 4u^2 + 4v^2}\thinspace du\thinspace dv = \iint_D(u^2 + v^2)\thinspace du\thinspace dv$$
+$$M = \iint_ D\frac{u^2 + v^2}{\sqrt{1 + 4u^2 + 4v^2}}\sqrt{1 + 4u^2 + 4v^2}\thinspace du\thinspace dv = \iint_ D(u^2 + v^2)\thinspace du\thinspace dv$$
 
 **Paso 3 — Polares.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_1^2 r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\thinspace\frac{16 - 1}{4} = \frac{15\pi}{2}$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 1^2 r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\thinspace\frac{16 - 1}{4} = \frac{15\pi}{2}$$
 
 </details>
 
@@ -124,17 +124,17 @@ a lo largo de la curva borde de la superficie $S: z = 4 - x^2$, $y \le 5$, $x \g
 
 **Paso 1 — Rotor.**
 
-$$\mathop{\mathrm{rot}}\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (0,\ -1,\ -2y)$$
+$$\mathop{\mathrm{rot}}\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (0,\ -1,\ -2y)$$
 
 Las funciones $g(x)$ y $g(y)$ no aportan.
 
-**Paso 2 — Parametrización.** $\vec T(u,v) = (u,\ v,\ 4 - u^2)$, con $D = [0,2]\times[0,5]$ y $\vec T'_u\times\vec T'_v = (2u, 0, 1)$ (hacia arriba).
+**Paso 2 — Parametrización.** $\vec T(u,v) = (u,\ v,\ 4 - u^2)$, con $D = [0,2]\times[0,5]$ y $\vec T'_ u\times\vec T'_ v = (2u, 0, 1)$ (hacia arriba).
 
-**Paso 3 — Orientación.** En el plano $(u,v)$ el borde se recorre $(2,0)\to(2,5)\to(0,5)\to(0,0)$, en sentido antihorario ⇒ es compatible con $\vec T'_u\times\vec T'_v$.
+**Paso 3 — Orientación.** En el plano $(u,v)$ el borde se recorre $(2,0)\to(2,5)\to(0,5)\to(0,0)$, en sentido antihorario ⇒ es compatible con $\vec T'_ u\times\vec T'_ v$.
 
 **Paso 4 — Stokes.**
 
-$$\oint_{\partial S}\vec f\cdot d\vec s = \iint_D(0, -1, -2v)\cdot(2u, 0, 1)\thinspace du\thinspace dv = \iint_D -2v\thinspace du\thinspace dv = -2\cdot2\cdot\frac{25}{2} = -50$$
+$$\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ D(0, -1, -2v)\cdot(2u, 0, 1)\thinspace du\thinspace dv = \iint_ D -2v\thinspace du\thinspace dv = -2\cdot2\cdot\frac{25}{2} = -50$$
 
 </details>
 
@@ -163,20 +163,20 @@ Sea $g: \mathbb{R} \to \mathbb{R}$ una función $C^2$ y $\vec f(x,y,z) = (g'(x),
 
 *Condiciones:* $\vec f(0,1,1) = (g'(0),\ 4g(0),\ 3) = (4,4,3)$ ⇒ $g'(0) = 4$ y $g(0) = 1$.
 
-*Homogénea:* $\lambda^2 + 4 = 0 \Rightarrow \lambda = \pm2i$ ⇒ $g_H = C_1\cos2x + C_2\mathop{\mathrm{sen}}2x$.
+*Homogénea:* $\lambda^2 + 4 = 0 \Rightarrow \lambda = \pm2i$ ⇒ $g_ H = C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x$.
 
 *Particular:* $g_P = Ax + B$ ⇒ $4Ax + 4B = 4 - 8x$ ⇒ $A = -2$, $B = 1$.
 
 *Constantes:*
 
-- $g(0) = C_1 + 1 = 1 \Rightarrow C_1 = 0$;
-- $g'(0) = 2C_2 - 2 = 4 \Rightarrow C_2 = 3$.
+- $g(0) = C_ 1 + 1 = 1 \Rightarrow C_ 1 = 0$;
+- $g'(0) = 2C_ 2 - 2 = 4 \Rightarrow C_ 2 = 3$.
 
 **b)** *Cerrar con la tapa* $T$: $z = 0$, $x^2+y^2 \le 4$. Divergencia:
 
-$$\iiint_V 4\thinspace dV = 4\int_0^{2\pi}\negthinspace\negthinspace\int_0^2(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = 4\cdot2\pi\cdot4 = 32\pi$$
+$$\iiint_ V 4\thinspace dV = 4\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = 4\cdot2\pi\cdot4 = 32\pi$$
 
-*Tapa* (normal saliente $(0,0,-1)$): $\vec f\cdot\breve n = -(8xz + 3) = -3$ en $z = 0$ ⇒ $\Phi_T = -3\cdot4\pi = -12\pi$.
+*Tapa* (normal saliente $(0,0,-1){}$): $\vec f\cdot\breve n = -(8xz + 3) = -3$ en $z = 0$ ⇒ $\Phi_T = -3\cdot4\pi = -12\pi$.
 
 *Resultado:* $\Phi_S = 32\pi - (-12\pi) = 44\pi$.
 
@@ -193,7 +193,7 @@ $$\iiint_V 4\thinspace dV = 4\int_0^{2\pi}\negthinspace\negthinspace\int_0^2(4 -
 
 ### P4) Circulación sobre un arco
 
-Calcule la circulación de $\vec f(x,y,z) = (-y,\ x,\ z)$ a lo largo de la curva $C$ definida por la intersección de las superficies $S_1: x^2 + z^2 = 9$ y $S_2: x + y = 3$ en el primer octante. Indique claramente la orientación elegida para el cálculo.
+Calcule la circulación de $\vec f(x,y,z) = (-y,\ x,\ z)$ a lo largo de la curva $C$ definida por la intersección de las superficies $S_ 1: x^2 + z^2 = 9$ y $S_ 2: x + y = 3$ en el primer octante. Indique claramente la orientación elegida para el cálculo.
 
 <details>
 <summary><b>Solución</b></summary>

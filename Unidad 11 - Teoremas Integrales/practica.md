@@ -8,12 +8,10 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 >
 > - $\nabla f \equiv \mathop{\mathrm{grad}}(f)$ simboliza al ***gradiente*** del campo escalar $f$.
 > - Dado el campo vectorial $\bar f : D \subset \Re^3 \to \Re^3 \ /\ \bar f(x,y,z) = (P(x,y,z),\ Q(x,y,z),\ R(x,y,z))$:
->   - $\nabla\cdot\bar f \equiv \mathop{\mathrm{div}}(\bar f)$ simboliza a la ***divergencia*** de $\bar f$, $\ \mathop{\mathrm{div}}(\bar f) \doteq P'_x + Q'_y + R'_z$.
+>   - $\nabla\cdot\bar f \equiv \mathop{\mathrm{div}}(\bar f)$ simboliza a la ***divergencia*** de $\bar f$, $\ \mathop{\mathrm{div}}(\bar f) \doteq P'_ x + Q'_ y + R'_ z$.
 >   -
 >
->     ```math
->     \nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \cr P & Q & R \end{vmatrix} \doteq (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)
->     ```
+>     $$\nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial x}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr P\vphantom{P Q R}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial y}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr Q\vphantom{P Q R}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial z}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr R\vphantom{P Q R}}\right| \doteq (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$$
 >
 >     es el ***rotor*** de $\bar f$.
 > - Un campo es:
@@ -27,7 +25,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 ### 01) Área con integrales de línea
 
-Sea $\bar f \in C^1 \ /\ \bar f(x,y) = (P(x,y),\ Q(x,y))$ con $Q'_ x - P'_ y \equiv k \ne 0$ ($k$ constante). Aplicando el teorema de Green demuestre que $\text{Área}(D) = \dfrac1k\displaystyle\oint_{\partial D^+}\bar f\cdot d\bar s$ con $\partial D$ frontera de $D \subset \Re^2$.
+Sea $\bar f \in C^1 \ /\ \bar f(x,y) = (P(x,y),\ Q(x,y))$ con $Q'_ x - P'_ y \equiv k \ne 0$ ($k$ constante). Aplicando el teorema de Green demuestre que $\text{Área}(D) = \dfrac1k\displaystyle\oint_ {\partial D^+}\bar f\cdot d\bar s$ con $\partial D$ frontera de $D \subset \Re^2$.
 
 Proponga alguna fórmula para el cálculo del área de regiones planas mediante integrales de línea y aplíquela para calcular el área de las regiones definidas por:
 
@@ -43,13 +41,13 @@ Proponga alguna fórmula para el cálculo del área de regiones planas mediante 
 
 **Demostración.** Por Green:
 
-$$\oint_{\partial D^+}\bar f\cdot d\bar s = \iint_D(Q'_x - P'_y)\thinspace dA = \iint_D k\thinspace dA = k\thinspace\text{Área}(D)$$
+$$\oint_ {\partial D^+}\bar f\cdot d\bar s = \iint_ D(Q'_ x - P'_ y)\thinspace dA = \iint_ D k\thinspace dA = k\thinspace\text{Área}(D)$$
 
 Despejando, $\text{Área}(D) = \dfrac1k\displaystyle\oint\bar f\cdot d\bar s$. $\blacksquare$
 
 **Fórmulas posibles:** con $\bar f = (0, x)$ es $k = 1$, y con $\bar f = (-y, 0)$ también:
 
-$$\text{Área}(D) = \oint_{\partial D^+}x\thinspace dy = -\oint_{\partial D^+}y\thinspace dx$$
+$$\text{Área}(D) = \oint_ {\partial D^+}x\thinspace dy = -\oint_ {\partial D^+}y\thinspace dx$$
 
 **a)** Parametrizamos la elipse en sentido positivo: $x = a\cos t$, $y = b\mathop{\mathrm{sen}}t$, con $dy = b\cos t\thinspace dt$:
 
@@ -69,7 +67,7 @@ $$A = 2\pi + 0 - \pi = \pi$$
 
 </details>
 
-**Respuesta:** Por ejemplo: $\text{Área}(D) = \displaystyle\oint_{\partial D^+}x\thinspace dy$; también, $\text{Área}(D) = -\displaystyle\oint_{\partial D^+}y\thinspace dx$.
+**Respuesta:** Por ejemplo: $\text{Área}(D) = \displaystyle\oint_ {\partial D^+}x\thinspace dy$; también, $\text{Área}(D) = -\displaystyle\oint_ {\partial D^+}y\thinspace dx$.
 
 - a) $ab\pi$.
 - b) $3\pi$.
@@ -123,7 +121,7 @@ Calcule la circulación de $\bar f(x,y) = (x^2 + y^2,\ 3xy + \ln(y^2 + 1))$ a lo
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Integrando de Green.** $Q'_x - P'_y = 3y - 2y = y$.
+**Paso 1 — Integrando de Green.** $Q'_ x - P'_ y = 3y - 2y = y$.
 
 **Paso 2 — Región.** $\dfrac{x^2}{1/4} + (y - 1)^2 \le 1$ es una elipse de centro $(0,1)$ y semiejes $\frac12$ y $1$, con área $\pi\cdot\frac12\cdot1 = \frac\pi2$.
 
@@ -141,7 +139,7 @@ $$\oint\bar f\cdot d\bar s = 1\cdot\frac\pi2 = \frac\pi2$$
 
 ### 04) Verificación de Green en una región con agujero
 
-Verifique el teorema de Green con $\bar f(x,y) = (x^2y,\ y^2)$, en la región plana $D = D_1 - D_2$ donde $D_1 = [-2,2]\times[-2,2]$ y $D_2 = [-1,1]\times[-1,1]$.
+Verifique el teorema de Green con $\bar f(x,y) = (x^2y,\ y^2)$, en la región plana $D = D_ 1 - D_ 2$ donde $D_ 1 = [-2,2]\times[-2,2]$ y $D_ 2 = [-1,1]\times[-1,1]$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -149,9 +147,9 @@ Verifique el teorema de Green con $\bar f(x,y) = (x^2y,\ y^2)$, en la región pl
 <details>
 <summary>Solución paso a paso</summary>
 
-**Integral doble.** $Q'_x - P'_y = 0 - x^2 = -x^2$.
+**Integral doble.** $Q'_ x - P'_ y = 0 - x^2 = -x^2$.
 
-$$\iint_{D_1}-x^2 = -4\cdot\frac{16}{3} = -\frac{64}{3}, \qquad \iint_{D_2}-x^2 = -2\cdot\frac23 = -\frac43$$
+$$\iint_ {D_ 1}-x^2 = -4\cdot\frac{16}{3} = -\frac{64}{3}, \qquad \iint_ {D_ 2}-x^2 = -2\cdot\frac23 = -\frac43$$
 
 $$\iint_D = -\frac{64}{3} + \frac43 = -20$$
 
@@ -193,17 +191,17 @@ calcule la circulación de $\bar f$ desde $\bar A$ hasta $\bar B$ a lo largo de 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Datos.** De la jacobiana: $P'_y = 3x - 1$ y $Q'_x = 3x + 2$ ⇒ $Q'_x - P'_y = 3$.
+**Paso 1 — Datos.** De la jacobiana: $P'_ y = 3x - 1$ y $Q'_ x = 3x + 2$ ⇒ $Q'_ x - P'_ y = 3$.
 
 $y = x^2 - x^4 = x^2(1 - x^2)$ se anula en $x = \pm1$ ⇒ $A = (-1,0)$ y $B = (1,0)$.
 
-**Paso 2 — Área de $D$.**
+**Paso 2 — Área de** $D$.
 
 $$\int_{-1}^1(x^2 - x^4)\thinspace dx = 2\left(\frac13 - \frac15\right) = \frac{4}{15}$$
 
 **Paso 3 — Green.** La frontera positiva es el segmento de $A$ a $B$ (abajo, hacia la derecha) y luego $C$ de $B$ a $A$ (arriba):
 
-$$\int_{\overline{AB}} + \int_{C:\thinspace B\to A} = 3\cdot\frac{4}{15} = \frac45$$
+$$\int_ {\overline{AB}} + \int_ {C:\thinspace B\to A} = 3\cdot\frac{4}{15} = \frac45$$
 
 **Paso 4 — Despejar.** $\displaystyle\int_{C:\thinspace B\to A} = \frac45 - 17$. El sentido pedido es el opuesto:
 
@@ -232,11 +230,11 @@ Calcule la circulación en sentido positivo de $\bar f \in C^1$ a lo largo de la
 
 **Región:** el triángulo de vértices $(1,0)$, $(2,0)$ y $(0,2)$, entre las rectas $2x + y = 2$ y $x + y = 2$. Su área es $\frac12\cdot1\cdot2 = 1$.
 
-**a)** $Q'_x - P'_y = 5 - 2 = 3$, porque $h(y)$ no depende de $x$ ni $g(x)$ de $y$. Circulación $= 3\cdot1 = 3$.
+**a)** $Q'_ x - P'_ y = 5 - 2 = 3$, porque $h(y)$ no depende de $x$ ni $g(x)$ de $y$. Circulación $= 3\cdot1 = 3$.
 
 **b)** Por la regla de la cadena:
 
-$$Q'_x = 2 - g'(x - y), \qquad P'_y = 2 - g'(x - y) \ \Rightarrow\ Q'_x - P'_y = 0$$
+$$Q'_ x = 2 - g'(x - y), \qquad P'_ y = 2 - g'(x - y) \ \Rightarrow\ Q'_ x - P'_ y = 0$$
 
 Circulación $= 0$.
 
@@ -261,11 +259,11 @@ Calcule $\displaystyle\oint_{\partial D^+}\bar f\cdot d\bar s$, con: $D = [-2,2]
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Integrando.** $Q'_x - P'_y = h'(x) + 1$.
+**Paso 1 — Integrando.** $Q'_ x - P'_ y = h'(x) + 1$.
 
 **Paso 2 — Green.**
 
-$$\iint_D(h'(x) + 1)\thinspace dA = \int_{-3}^3\left[h(2) - h(-2)\right]dy + \text{Área}(D)$$
+$$\iint_ D(h'(x) + 1)\thinspace dA = \int_ {-3}^3\left[h(2) - h(-2)\right]dy + \text{Área}(D)$$
 
 **Paso 3 — Paridad.** $h$ es par ⇒ $h(2) = h(-2)$ ⇒ el primer término es 0. El área es $4\cdot6 = 24$.
 
@@ -279,7 +277,7 @@ $$\iint_D(h'(x) + 1)\thinspace dA = \int_{-3}^3\left[h(2) - h(-2)\right]dy + \te
 
 ### 08) Green entre dos curvas
 
-Sea $\bar f = (P,Q) \in C^1$ en $\Re^2 - \lbrace\bar 0\rbrace$ tal que $Q'_ x - P'_ y \equiv 5$, dadas las curvas $C_1$: $x^2 + 9y^2 = 36$ y $C_2$: $x^2 + y^2 = 4$, calcule $\displaystyle\oint_{C_2^+}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_{C_1^+}\bar f\cdot d\bar s = 7\pi$.
+Sea $\bar f = (P,Q) \in C^1$ en $\Re^2 - \lbrace\bar 0\rbrace$ tal que $Q'_ x - P'_ y \equiv 5$, dadas las curvas $C_ 1$: $x^2 + 9y^2 = 36$ y $C_ 2$: $x^2 + y^2 = 4$, calcule $\displaystyle\oint_ {C_ 2^+}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_ {C_ 1^+}\bar f\cdot d\bar s = 7\pi$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -290,14 +288,14 @@ Sea $\bar f = (P,Q) \in C^1$ en $\Re^2 - \lbrace\bar 0\rbrace$ tal que $Q'_ x - 
 **Paso 1 — Geometría.**
 
 - $C_1$ es la elipse $\frac{x^2}{36} + \frac{y^2}{4} = 1$, de área $\pi\cdot6\cdot2 = 12\pi$.
-- $C_2$ es la circunferencia de radio 2, de área $4\pi$, y está dentro de $C_1$ (la toca en $(0, \pm2)$).
+- $C_ 2$ es la circunferencia de radio 2, de área $4\pi$, y está dentro de $C_ 1$ (la toca en $(0, \pm2){}$).
 - Ambas rodean al origen, donde $\bar f$ no es $C^1$.
 
 **Paso 2 — Green en la región entre ambas curvas** (no contiene al origen):
 
-$$\oint_{C_1^+} - \oint_{C_2^+} = 5\thinspace(12\pi - 4\pi) = 40\pi$$
+$$\oint_ {C_ 1^+} - \oint_ {C_ 2^+} = 5\thinspace(12\pi - 4\pi) = 40\pi$$
 
-**Paso 3 — Despejar.** $\displaystyle\oint_{C_2^+} = 7\pi - 40\pi = -33\pi$.
+**Paso 3 — Despejar.** $\displaystyle\oint_ {C_ 2^+} = 7\pi - 40\pi = -33\pi$.
 
 </details>
 
@@ -309,9 +307,9 @@ $$\oint_{C_1^+} - \oint_{C_2^+} = 5\thinspace(12\pi - 4\pi) = 40\pi$$
 
 ### 09) Green entre una circunferencia y un cuadrado
 
-Dado $\bar f : \Re^2 - \lbrace\bar A\rbrace \to \Re^2 \ /\ \bar f = (P,Q)$; suponga matriz jacobiana continua con $Q'_x - P'_y \equiv 6$.
+Dado $\bar f : \Re^2 - \lbrace\bar A\rbrace \to \Re^2 \ /\ \bar f = (P,Q)$; suponga matriz jacobiana continua con $Q'_ x - P'_ y \equiv 6$.
 
-Calcule $\displaystyle\oint_{C_1^+}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_{C_2^+}\bar f\cdot d\bar s = 12$, $C_1$ es una circunferencia de radio 8, $C_2$ es un cuadrado de lado 5.
+Calcule $\displaystyle\oint_ {C_ 1^+}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_ {C_ 2^+}\bar f\cdot d\bar s = 12$, $C_ 1$ es una circunferencia de radio 8, $C_ 2$ es un cuadrado de lado 5.
 
 ![Circunferencia C₁ que contiene al cuadrado C₂, y el punto A dentro del cuadrado](img/tp11-ej09-curvas.png)
 
@@ -323,9 +321,9 @@ Calcule $\displaystyle\oint_{C_1^+}\bar f\cdot d\bar s$ sabiendo que $\displayst
 
 Aplicamos Green en la región entre la circunferencia y el cuadrado, que no contiene a $\bar A$:
 
-$$\oint_{C_1^+} - \oint_{C_2^+} = 6\thinspace(\pi\cdot8^2 - 5^2) = 384\pi - 150$$
+$$\oint_ {C_ 1^+} - \oint_ {C_ 2^+} = 6\thinspace(\pi\cdot8^2 - 5^2) = 384\pi - 150$$
 
-$$\oint_{C_1^+} = 12 + 384\pi - 150 = 384\pi - 138$$
+$$\oint_ {C_ 1^+} = 12 + 384\pi - 150 = 384\pi - 138$$
 
 </details>
 
@@ -345,13 +343,13 @@ Sea $\bar f : \Re^2 \to \Re^2$ con matriz jacobiana continua y simétrica, demue
 <details>
 <summary>Solución paso a paso</summary>
 
-**Hipótesis para $C$:** curva cerrada, simple y suave a trozos. Si no es simple, se descompone en finitas curvas simples.
+**Hipótesis para** $C$: curva cerrada, simple y suave a trozos. Si no es simple, se descompone en finitas curvas simples.
 
 **Demostración.** $C$ es la frontera de una región acotada $D$. Como $\bar f \in C^1$ en todo $\Re^2$, vale Green en $D$:
 
-$$\oint_C\bar f\cdot d\bar s = \pm\iint_D(Q'_x - P'_y)\thinspace dA = \pm\iint_D 0\thinspace dA = 0$$
+$$\oint_ C\bar f\cdot d\bar s = \pm\iint_ D(Q'_ x - P'_ y)\thinspace dA = \pm\iint_ D 0\thinspace dA = 0$$
 
-La simetría de $D\bar f$ es $P'_y = Q'_x$. $\blacksquare$
+La simetría de $D\bar f$ es $P'_ y = Q'_ x$. $\blacksquare$
 
 </details>
 
@@ -371,7 +369,7 @@ Dado $\bar f(x,y) = (9x^2 + 2y + y^2,\ 2x + 2xy)$, demuestre que $\bar f$ admite
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Simetría.** $P'_y = 2 + 2y = Q'_x$ ✓. Como el dominio es $\Re^2$, simplemente conexo, existe la potencial.
+**Paso 1 — Simetría.** $P'_ y = 2 + 2y = Q'_ x$ ✓. Como el dominio es $\Re^2$, simplemente conexo, existe la potencial.
 
 **Paso 2 — Potencial.**
 
@@ -410,7 +408,7 @@ $$\phi = -\frac19 + \frac23 - \frac13 + 2 = \frac{20}{9}$$
 
 Sea $\bar f$ con $D\bar f$ continua y simétrica en todo el plano salvo en los puntos $\bar A$ y $\bar B$.
 
-Calcule $\displaystyle\oint_{C_3}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_{C_1}\bar f\cdot d\bar s = 12\pi$ y $\displaystyle\oint_{C_2}\bar f\cdot d\bar s = 16\pi$.
+Calcule $\displaystyle\oint_ {C_ 3}\bar f\cdot d\bar s$ sabiendo que $\displaystyle\oint_ {C_ 1}\bar f\cdot d\bar s = 12\pi$ y $\displaystyle\oint_ {C_ 2}\bar f\cdot d\bar s = 16\pi$.
 
 Se entiende que cada circulación se realiza con la orientación indicada en la figura, $C_3$ es la frontera del triángulo.
 
@@ -422,17 +420,17 @@ Se entiende que cada circulación se realiza con la orientación indicada en la 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Idea:** como $Q'_x = P'_y$ fuera de $\bar A$ y $\bar B$, por Green la circulación alrededor de cada punto (una vuelta en sentido antihorario) **no depende de la curva**. Llamamos $c_A$ y $c_B$ a esos valores.
+**Idea:** como $Q'_ x = P'_ y$ fuera de $\bar A$ y $\bar B$, por Green la circulación alrededor de cada punto (una vuelta en sentido antihorario) **no depende de la curva**. Llamamos $c_ A$ y $c_ B$ a esos valores.
 
 **Paso 1 — Leer las orientaciones de la figura.**
 
-- $C_1$, con la flecha abajo hacia la derecha, va en sentido **antihorario** ⇒ $c_A = 12\pi$.
-- $C_2$, con la flecha arriba hacia la derecha, va en sentido **horario** ⇒ $-c_B = 16\pi$ ⇒ $c_B = -16\pi$.
+- $C_ 1$, con la flecha abajo hacia la derecha, va en sentido **antihorario** ⇒ $c_ A = 12\pi$.
+- $C_ 2$, con la flecha arriba hacia la derecha, va en sentido **horario** ⇒ $-c_ B = 16\pi$ ⇒ $c_ B = -16\pi$.
 - $C_3$, con la flecha arriba hacia la izquierda, va en sentido **antihorario**, y el triángulo contiene a $\bar A$ y a $\bar B$.
 
 **Paso 2 — Green en el triángulo menos dos disquitos** alrededor de $\bar A$ y $\bar B$ (donde el integrando es 0):
 
-$$\oint_{C_3} = c_A + c_B = 12\pi - 16\pi = -4\pi$$
+$$\oint_ {C_ 3} = c_ A + c_ B = 12\pi - 16\pi = -4\pi$$
 
 </details>
 
@@ -456,14 +454,14 @@ Sea $\bar f : \Re^2 - \lbrace\bar A\rbrace \to \Re^2$ con $D\bar f$ continua y s
 
 **(⇐)** Sea $C$ una curva cerrada simple cualquiera en $D$.
 
-- **Si no rodea a $\bar A$:** Green en la región que encierra (sin singularidades) da $\displaystyle\oint_C = \iint 0 = 0$.
-- **Si rodea a $\bar A$:** por hipótesis $\oint_C = 0$. Además, Green en la región entre $C$ y otra curva $C_1$ que rodee a $\bar A$ muestra que $\oint_{C^+} = \oint_{C_1^+}$: el valor no depende de la curva.
+- **Si no rodea a** $\bar A$: Green en la región que encierra (sin singularidades) da $\displaystyle\oint_C = \iint 0 = 0$.
+- **Si rodea a** $\bar A$: por hipótesis $\oint_ C = 0$. Además, Green en la región entre $C$ y otra curva $C_ 1$ que rodee a $\bar A$ muestra que $\oint_ {C^+} = \oint_ {C_ 1^+}$: el valor no depende de la curva.
 
 Toda circulación cerrada es 0 ⇒ $\bar f$ es campo de gradientes. $\blacksquare$
 
 </details>
 
-**Respuesta:** Sugerencia: considere otra curva $C_1$ que rodee a $C$ y aplique Green en la región $D$ entre ambas curvas. De esta manera podrá demostrar que $\oint_{C^+}\bar f\cdot d\bar s = \oint_{C_1^+}\bar f\cdot d\bar s$; es decir, el resultado de la circulación rodeando $\bar A$ no depende de la curva. Así, si el cálculo con una $C$ cualquiera resulta 0, todas las circulaciones en camino cerrado serán nulas, entonces $\bar f$ es campo de gradientes. Si $C$ no rodea al punto y $\bar A \notin C$, aplicando Green puede demostrar que la circulación es nula. (Cuando $C$ rodea al punto no se puede aplicar Green, pues $\bar f \notin C^1$ en $\bar A$.)
+**Respuesta:** Sugerencia: considere otra curva $C_ 1$ que rodee a $C$ y aplique Green en la región $D$ entre ambas curvas. De esta manera podrá demostrar que $\oint_ {C^+}\bar f\cdot d\bar s = \oint_ {C_ 1^+}\bar f\cdot d\bar s$; es decir, el resultado de la circulación rodeando $\bar A$ no depende de la curva. Así, si el cálculo con una $C$ cualquiera resulta 0, todas las circulaciones en camino cerrado serán nulas, entonces $\bar f$ es campo de gradientes. Si $C$ no rodea al punto y $\bar A \notin C$, aplicando Green puede demostrar que la circulación es nula. (Cuando $C$ rodea al punto no se puede aplicar Green, pues $\bar f \notin C^1$ en $\bar A$.)
 
 </details>
 
@@ -483,7 +481,7 @@ Analice si $\bar f : \Re^2 - \lbrace\bar 0\rbrace \to \Re^2 \ /\ \bar f(x,y) = (
 
 **Paso 2 — Simetría.** Con $D = 4x^2 + y^2$:
 
-$$P'_y = \frac{D - 2y^2}{D^2} = \frac{4x^2 - y^2}{D^2}, \qquad Q'_x = -\frac{D - 8x^2}{D^2} = \frac{4x^2 - y^2}{D^2} \ ✓$$
+$$P'_ y = \frac{D - 2y^2}{D^2} = \frac{4x^2 - y^2}{D^2}, \qquad Q'_ x = -\frac{D - 8x^2}{D^2} = \frac{4x^2 - y^2}{D^2} \ ✓$$
 
 **Paso 3 — Circulación alrededor del origen** sobre $4x^2 + y^2 = 1$, con $x = \frac{\cos t}{2}$ e $y = \mathop{\mathrm{sen}}t$ (sentido antihorario):
 
@@ -514,9 +512,9 @@ Sea $\bar f : \Re^3 - \lbrace\bar A\rbrace \to \Re^3$ con $D\bar f$ continua y r
 <details>
 <summary>Solución paso a paso</summary>
 
-Sea $C$ una curva cerrada simple, suave a trozos, en $\Re^3 - \lbrace\bar A\rbrace$. Como el dominio es simplemente conexo, existe una superficie $S$ orientable, suave a trozos, con borde $C$, que **no pasa por $\bar A$** (si una superficie pasara por $\bar A$, se la deforma un poco para esquivarlo). Por Stokes:
+Sea $C$ una curva cerrada simple, suave a trozos, en $\Re^3 - \lbrace\bar A\rbrace$. Como el dominio es simplemente conexo, existe una superficie $S$ orientable, suave a trozos, con borde $C$, que **no pasa por** $\bar A$ (si una superficie pasara por $\bar A$, se la deforma un poco para esquivarlo). Por Stokes:
 
-$$\oint_C\bar f\cdot d\bar s = \iint_S\mathop{\mathrm{rot}}\bar f\cdot\breve n\thinspace d\sigma = \iint_S\vec 0\cdot\breve n\thinspace d\sigma = 0$$
+$$\oint_ C\bar f\cdot d\bar s = \iint_ S\mathop{\mathrm{rot}}\bar f\cdot\breve n\thinspace d\sigma = \iint_ S\vec 0\cdot\breve n\thinspace d\sigma = 0$$
 
 Toda circulación cerrada es nula ⇒ $\bar f$ es campo de gradientes. $\blacksquare$
 
@@ -548,7 +546,7 @@ Esta es una nomenclatura que suele figurar en algunos libros de física y de ele
 
 **Paso 1 — Simetría.** $P = \dfrac{kqx}{r^3}$ y $Q = \dfrac{kqy}{r^3}$. Con $(r^{-3})'_y = -3r^{-5}y$:
 
-$$P'_y = -\frac{3kqxy}{r^5} = Q'_x \ ✓$$
+$$P'_ y = -\frac{3kqxy}{r^5} = Q'_ x \ ✓$$
 
 **Paso 2 — Circulación alrededor del origen.** Sobre una circunferencia de radio $R$, $\bar E$ es **radial** y $d\bar s$ es tangente ⇒ $\bar E\cdot d\bar s = 0$ ⇒ circulación $0$. Por el ejercicio 13, admite potencial.
 
@@ -605,12 +603,12 @@ Analice si $\bar f$ admite función potencial en su dominio natural; en "c" y "d
 
 **a)** Con $u = x - 1$: $\bar f = \dfrac{(y,\ -u)}{u^2 + y^2}$, el "vórtice" centrado en $(1,0)$. La jacobiana es simétrica, pero sobre una circunferencia centrada en $(1,0)$ ($u = R\cos t$, $y = R\mathop{\mathrm{sen}}t$) el producto es $\bar f\cdot d\bar X = -1\thinspace dt$ ⇒ circulación $-2\pi \ne 0$ ⇒ **No**.
 
-**b)** La jacobiana es simétrica: $P'_y = Q'_x = \dfrac{-6(4x^2 - 9y^2)}{(4x^2 + 9y^2)^2}$. Sobre $4x^2 + 9y^2 = 1$ ($x = \frac{\cos t}{2}$, $y = \frac{\mathop{\mathrm{sen}}t}{3}$):
+**b)** La jacobiana es simétrica: $P'_ y = Q'_ x = \dfrac{-6(4x^2 - 9y^2)}{(4x^2 + 9y^2)^2}$. Sobre $4x^2 + 9y^2 = 1$ ($x = \frac{\cos t}{2}$, $y = \frac{\mathop{\mathrm{sen}}t}{3}$):
 
 - $\bar f = (-2\mathop{\mathrm{sen}}t,\ 3\cos t)$ y $d\bar X = \left(-\frac{\mathop{\mathrm{sen}}t}{2},\ \frac{\cos t}{3}\right)dt$.
 - El producto es $\mathop{\mathrm{sen}}\nolimits^2t + \cos^2t = 1$ ⇒ circulación $2\pi \ne 0$ ⇒ **No**.
 
-**c)** El dominio es $\Re^3$ menos el **eje $z$**, que **no** es simplemente conexo. Sobre la circunferencia $x^2 + y^2 = 1$, $z = 0$, la circulación es $-2\pi \ne 0$ (como en a) ⇒ **No**.
+**c)** El dominio es $\Re^3$ menos el **eje** $z$, que **no** es simplemente conexo. Sobre la circunferencia $x^2 + y^2 = 1$, $z = 0$, la circulación es $-2\pi \ne 0$ (como en a) ⇒ **No**.
 
 **d)** Se encuentra la potencial explícitamente:
 
@@ -648,33 +646,31 @@ En $\Re^3$, demuestre que:
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** $\mathop{\mathrm{rot}}\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = \bar 0$ equivale a $R'_y = Q'_z$, $P'_z = R'_x$ y $Q'_x = P'_y$, que son exactamente las simetrías de la jacobiana
+**a)** $\mathop{\mathrm{rot}}\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = \bar 0$ equivale a $R'_ y = Q'_ z$, $P'_ z = R'_ x$ y $Q'_ x = P'_ y$, que son exactamente las simetrías de la jacobiana
 
-```math
-\begin{pmatrix} P'_x & P'_y & P'_z \cr Q'_x & Q'_y & Q'_z \cr R'_x & R'_y & R'_z \end{pmatrix}
-```
+$$\left(\matrix{P'_ x\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ x\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ x\vphantom{R'_ x R'_ y R'_ z}}\quad \matrix{P'_ y\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ y\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ y\vphantom{R'_ x R'_ y R'_ z}}\quad \matrix{P'_ z\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ z\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ z\vphantom{R'_ x R'_ y R'_ z}}\right)$$
 
 **b)**
 
-$$\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\bar f) = (R'_y - Q'_z)'_x + (P'_z - R'_x)'_y + (Q'_x - P'_y)'_z = R''_{yx} - Q''_{zx} + P''_{zy} - R''_{xy} + Q''_{xz} - P''_{yz} = 0$$
+$$\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\bar f) = (R'_ y - Q'_ z)'_ x + (P'_ z - R'_ x)'_ y + (Q'_ x - P'_ y)'_ z = R''_ {yx} - Q''_ {zx} + P''_ {zy} - R''_ {xy} + Q''_ {xz} - P''_ {yz} = 0$$
 
 Por Schwarz ($C^2$), los términos se cancelan de a pares.
 
 **c)** $D\bar f$ es el Hessiano de $\phi$. Para que sea simétrico por Schwarz hace falta $\phi \in C^2$, que vale porque $\bar f \in C^1$. Por a), el rotor es nulo.
 
-**d)** La derivación es lineal: $(aP + bP')'_x = aP'_x + bP''_x$, y lo mismo en cada componente de div y de rot.
+**d)** La derivación es lineal: $(aP + bP')'_ x = aP'_ x + bP''_ x$, y lo mismo en cada componente de div y de rot.
 
-**e)** Con $\bar g = (g_1, g_2, g_3)$, por la regla del producto:
+**e)** Con $\bar g = (g_ 1, g_ 2, g_ 3)$, por la regla del producto:
 
-$$\mathop{\mathrm{div}}(f\bar g) = \sum_i(f\thinspace g_i)'_{x_i} = \sum_i(f'_{x_i}g_i + f\thinspace g'_{i,x_i}) = \nabla f\cdot\bar g + f\mathop{\mathrm{div}}\bar g$$
+$$\mathop{\mathrm{div}}(f\bar g) = \sum_ i(f\thinspace g_ i)'_ {x_ i} = \sum_ i(f'_ {x_ i}g_ i + f\thinspace g'_ {i,x_ i}) = \nabla f\cdot\bar g + f\mathop{\mathrm{div}}\bar g$$
 
 Para el rotor, la primera componente es:
 
-$$(fg_3)'_y - (fg_2)'_z = f(g'_{3,y} - g'_{2,z}) + (f'_yg_3 - f'_zg_2)$$
+$$(fg_ 3)'_ y - (fg_ 2)'_ z = f(g'_ {3,y} - g'_ {2,z}) + (f'_ yg_ 3 - f'_ zg_ 2)$$
 
 que es la primera componente de $f\mathop{\mathrm{rot}}\bar g + \nabla f\times\bar g$. Las otras dos son análogas.
 
-**f)** Con $\bar f\times\bar g = (f_2g_3 - f_3g_2,\ f_3g_1 - f_1g_3,\ f_1g_2 - f_2g_1)$, se deriva con la regla del producto y se agrupan los términos:
+**f)** Con $\bar f\times\bar g = (f_ 2g_ 3 - f_ 3g_ 2,\ f_ 3g_ 1 - f_ 1g_ 3,\ f_ 1g_ 2 - f_ 2g_ 1)$, se deriva con la regla del producto y se agrupan los términos:
 
 - los que tienen derivadas de $\bar f$ forman $\mathop{\mathrm{rot}}\bar f\cdot\bar g$;
 - los que tienen derivadas de $\bar g$ forman $-\bar f\cdot\mathop{\mathrm{rot}}\bar g$.
@@ -701,7 +697,7 @@ Calcule la circulación de $\bar f(x,y,z) = (x - y,\ x + y,\ z - x - y)$ a lo la
 
 **Paso 2 — Rotor.**
 
-$$\mathop{\mathrm{rot}}\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (-1 - 0,\ 0 + 1,\ 1 + 1) = (-1,\ 1,\ 2)$$
+$$\mathop{\mathrm{rot}}\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (-1 - 0,\ 0 + 1,\ 1 + 1) = (-1,\ 1,\ 2)$$
 
 **Paso 3 — Superficie y normal.** Elegimos el triángulo plano $z = \dfrac{6 - x - 2y}{3}$. Con ese sentido de recorrido, la regla de la mano derecha da la normal hacia el lado de $(1,2,3)$, que coincide con la normal hacia arriba $\vec N = \left(\frac13, \frac23, 1\right)$.
 
@@ -733,11 +729,11 @@ Calcule la circulación de $\bar f(x,y,z) = (xy,\ y - x,\ yz^2)$ a lo largo de l
 
 **Paso 3 — Rotor.**
 
-$$\mathop{\mathrm{rot}}\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (z^2,\ 0,\ -1 - x)$$
+$$\mathop{\mathrm{rot}}\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (z^2,\ 0,\ -1 - x)$$
 
 **Paso 4 — Flujo a través del disco** $x = 2$, $y^2 + z^2 \le 4$: $\mathop{\mathrm{rot}}\bar f\cdot\breve n = z^2$.
 
-$$\iint z^2\thinspace dA = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2\rho^2\mathop{\mathrm{sen}}\nolimits^2\theta\thinspace\rho\thinspace d\rho\thinspace d\theta = \pi\cdot\frac{16}{4} = 4\pi$$
+$$\iint z^2\thinspace dA = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2\rho^2\mathop{\mathrm{sen}}\nolimits^2\theta\thinspace\rho\thinspace d\rho\thinspace d\theta = \pi\cdot\frac{16}{4} = 4\pi$$
 
 </details>
 
@@ -763,7 +759,7 @@ Siendo $\bar f \in C^1$, $\mathop{\mathrm{rot}}(\bar f(x,y,z)) = (3,\ 1,\ 2y)$, 
 
 **Paso 3 — Stokes.** $\mathop{\mathrm{rot}}\bar f\cdot\breve n = 3$. El área del semidisco es $2\pi$:
 
-$$\int_{\text{arco}} + \int_{\text{segmento}} = 3\cdot2\pi = 6\pi$$
+$$\int_ {\text{arco}} + \int_ {\text{segmento}} = 3\cdot2\pi = 6\pi$$
 
 **Paso 4 — Despejar.**
 
@@ -793,11 +789,11 @@ $$\iiint(x + y + z)\thinspace dV = 6\cdot\frac12 + 6\cdot1 + 6\cdot\frac32 = 3 +
 
 **Flujo cara por cara** (normal saliente):
 
-- $x = 1$: $\bar f\cdot\breve\imath = y$ ⇒ $\int_0^3\negthinspace\int_0^2 y\thinspace dy\thinspace dz = 6$.
+- $x = 1$: $\bar f\cdot\breve\imath = y$ ⇒ $\int_ 0^3\negthinspace\int_ 0^2 y\thinspace dy\thinspace dz = 6$.
 - $x = 0$: $-xy = 0$.
-- $y = 2$: $\bar f\cdot\breve\jmath = 2z$ ⇒ $\int_0^1\negthinspace\int_0^3 2z\thinspace dz\thinspace dx = 9$.
+- $y = 2$: $\bar f\cdot\breve\jmath = 2z$ ⇒ $\int_ 0^1\negthinspace\int_ 0^3 2z\thinspace dz\thinspace dx = 9$.
 - $y = 0$: $0$.
-- $z = 3$: $\bar f\cdot\breve k = 3x$ ⇒ $\int_0^2\negthinspace\int_0^1 3x\thinspace dx\thinspace dy = 3$.
+- $z = 3$: $\bar f\cdot\breve k = 3x$ ⇒ $\int_ 0^2\negthinspace\int_ 0^1 3x\thinspace dx\thinspace dy = 3$.
 - $z = 0$: $0$.
 
 Total: $6 + 9 + 3 = 18$ ✓.
@@ -847,11 +843,11 @@ Calcule el flujo de $\bar f(x,y,z) = (x^2z^2,\ 1 + xyz^2,\ 1 - xz^3)$ a través 
 
 **Paso 2 — Cerrar.** Agregamos la tapa $T$: $y = 4$, $x^2 + z^2 \le 4$. El cuerpo $H$ es $x^2 + z^2 \le y \le 4$. Con normales salientes:
 
-$$\Phi_S^{\text{sal}} + \Phi_T = \iiint_H 0 = 0$$
+$$\Phi_ S^{\text{sal}} + \Phi_ T = \iiint_ H 0 = 0$$
 
 **Paso 3 — Flujo por la tapa.** $\breve n = (0,1,0)$ ⇒ $\bar f\cdot\breve n = 1 + 4xz^2$.
 
-$$\Phi_T = \iint_{x^2+z^2\le4}(1 + 4xz^2)\thinspace dA = 4\pi + 0 = 4\pi$$
+$$\Phi_ T = \iint_ {x^2+z^2\le4}(1 + 4xz^2)\thinspace dA = 4\pi + 0 = 4\pi$$
 
 El término $4xz^2$ es impar en $x$.
 
@@ -905,13 +901,13 @@ Calcule el flujo de $\bar f \in C^1$ a través de la superficie de ecuación $z 
 
 **Paso 1 — Cerrar.** La semiesfera superior más el disco $z = 0$, $x^2+y^2 \le 1$, encierran la semibola $H$.
 
-**Paso 2 — Integral triple.** Usamos $V = \frac{2\pi}{3}$ e $\iiint_H z\thinspace dV = \frac\pi4$ (en esféricas: $\int_0^{2\pi}\negthinspace\int_0^{\pi/2}\negthinspace\int_0^1 r\cos\theta\thinspace r^2\mathop{\mathrm{sen}}\theta\thinspace dr\thinspace d\theta\thinspace d\varphi = 2\pi\cdot\frac12\cdot\frac14$):
+**Paso 2 — Integral triple.** Usamos $V = \frac{2\pi}{3}$ e $\iiint_ H z\thinspace dV = \frac\pi4$ (en esféricas: $\int_ 0^{2\pi}\negthinspace\int_ 0^{\pi/2}\negthinspace\int_ 0^1 r\cos\theta\thinspace r^2\mathop{\mathrm{sen}}\theta\thinspace dr\thinspace d\theta\thinspace d\varphi = 2\pi\cdot\frac12\cdot\frac14$):
 
 $$\iiint_H 2(1 + z)\thinspace dV = 2\left(\frac{2\pi}{3} + \frac\pi4\right) = \frac{11\pi}{6}$$
 
 **Paso 3 — Disco** (normal saliente $(0,0,-1)$, y en $z = 0$ conocemos $\bar f$): $\bar f\cdot\breve n = -x^2$.
 
-$$\Phi_{\text{disco}} = -\iint_{\rho\le1}x^2\thinspace dA = -\frac\pi4$$
+$$\Phi_ {\text{disco}} = -\iint_ {\rho\le1}x^2\thinspace dA = -\frac\pi4$$
 
 **Paso 4 — Semiesfera** (normal saliente, con $\breve n\cdot\breve k > 0$):
 
@@ -935,10 +931,10 @@ Sea $\bar f : \Re^3 - \lbrace\bar A\rbrace \to \Re^3$ con derivadas continuas y 
 <details>
 <summary>Solución paso a paso</summary>
 
-- **Si $S$ no encierra a $\bar A$:** el cuerpo $H$ que limita no contiene la singularidad. Por la divergencia, $\Phi_S = \iiint_H 0 = 0$.
-- **Si $S$ encierra a $\bar A$:** tomamos una esferita $S_\varepsilon$ centrada en $\bar A$, dentro de $S$. El cuerpo $H$ entre $S$ y $S_\varepsilon$ no contiene a $\bar A$, y su frontera es $S$ (normal saliente) más $S_\varepsilon$ con normal **hacia adentro de la esferita**. Entonces:
+- **Si** $S$ **no encierra a** $\bar A$: el cuerpo $H$ que limita no contiene la singularidad. Por la divergencia, $\Phi_ S = \iiint_ H 0 = 0$.
+- **Si** $S$ **encierra a** $\bar A$: tomamos una esferita $S_ \varepsilon$ centrada en $\bar A$, dentro de $S$. El cuerpo $H$ entre $S$ y $S_ \varepsilon$ no contiene a $\bar A$, y su frontera es $S$ (normal saliente) más $S_ \varepsilon$ con normal **hacia adentro de la esferita**. Entonces:
 
-$$\Phi_S - \Phi_{S_\varepsilon}^{\text{sal}} = \iiint_H 0 = 0 \ \Rightarrow\ \Phi_S = \Phi_{S_\varepsilon}^{\text{sal}}$$
+$$\Phi_ S - \Phi_ {S_ \varepsilon}^{\text{sal}} = \iiint_ H 0 = 0 \ \Rightarrow\ \Phi_ S = \Phi_ {S_ \varepsilon}^{\text{sal}}$$
 
 El flujo es el mismo para toda superficie que encierre a $\bar A$. $\blacksquare$
 
@@ -987,7 +983,7 @@ Si $\bar f = \mathop{\mathrm{rot}}(\bar g)$, se dice que $\bar g$ es el ***poten
 
 **Respuesta:** por el ejercicio 19 b), $\mathop{\mathrm{div}}\bar f = \mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\bar g) = 0$ (suponiendo $\bar g \in C^2$). Por el teorema de la divergencia, con $H$ el cuerpo limitado por $S$:
 
-$$\oint\negthinspace\negthinspace\negthinspace\oint_S\bar f\cdot\breve n\thinspace d\sigma = \iiint_H 0\thinspace dV = 0 \quad\blacksquare$$
+$$\oint\negthinspace\negthinspace\negthinspace\oint_ S\bar f\cdot\breve n\thinspace d\sigma = \iiint_ H 0\thinspace dV = 0 \quad\blacksquare$$
 
 </details>
 
@@ -1009,7 +1005,7 @@ $$\mathop{\mathrm{div}}(\varphi\nabla\varphi) = \nabla\varphi\cdot\nabla\varphi 
 
 **Paso 2 — Teorema de la divergencia.**
 
-$$\oint\negthinspace\negthinspace\negthinspace\oint_{\partial H}\bar f\cdot\breve n\thinspace d\sigma = \iiint_H\lVert\nabla\varphi\rVert^2\thinspace dV \ge 0$$
+$$\oint\negthinspace\negthinspace\negthinspace\oint_ {\partial H}\bar f\cdot\breve n\thinspace d\sigma = \iiint_ H\lVert\nabla\varphi\rVert^2\thinspace dV \ge 0$$
 
 El integrando es mayor o igual que 0. $\blacksquare$
 
@@ -1037,7 +1033,7 @@ Calcule el flujo de $\bar f(x,y,z) = (g(y,z),\ h(x,z),\ 3x^2)$ a través de la s
 
 $$\Phi_{\text{tapa}} = \iint -3x^2\thinspace dA = -3\cdot\frac{\pi\cdot2^4}{4} = -12\pi$$
 
-**Paso 3 — Teorema.** $\Phi_\Sigma + \Phi_{\text{tapa}} = 0 \Rightarrow \Phi_\Sigma = 12\pi$, con la normal saliente del cuerpo, que en $\Sigma$ apunta hacia $z^+$.
+**Paso 3 — Teorema.** $\Phi_ \Sigma + \Phi_ {\text{tapa}} = 0 \Rightarrow \Phi_ \Sigma = 12\pi$, con la normal saliente del cuerpo, que en $\Sigma$ apunta hacia $z^+$.
 
 </details>
 
@@ -1059,7 +1055,7 @@ Sea $\bar f(x,y,z) = (x + g(x,y),\ y + g(x,y),\ g(x,y) - 2z)$ calcule el flujo d
 
 **Paso 1 — Divergencia.**
 
-$$\mathop{\mathrm{div}}\bar f = (1 + g'_x) + (1 + g'_y) + (-2) = g'_x + g'_y = (x + y) + (x - y) = 2x$$
+$$\mathop{\mathrm{div}}\bar f = (1 + g'_ x) + (1 + g'_ y) + (-2) = g'_ x + g'_ y = (x + y) + (x - y) = 2x$$
 
 **Paso 2 — Integral.** El cilindro es simétrico respecto del plano $x = 0$ y $2x$ es impar ⇒ $\iiint 2x\thinspace dV = 0$.
 
@@ -1143,13 +1139,13 @@ Dados $\bar f(x,y,z) = (6a^3x,\ 6aby,\ b^2z)$ con $a$, $b$ constantes y la super
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Flujo como función de $(a,b)$.** $\mathop{\mathrm{div}}\bar f = 6a^3 + 6ab + b^2$ es constante, y el volumen del cilindro es $\pi\cdot4\cdot3 = 12\pi$:
+**Paso 1 — Flujo como función de** $(a,b)$. $\mathop{\mathrm{div}}\bar f = 6a^3 + 6ab + b^2$ es constante, y el volumen del cilindro es $\pi\cdot4\cdot3 = 12\pi$:
 
 $$\Phi(a,b) = 12\pi\thinspace(6a^3 + 6ab + b^2)$$
 
 **Paso 2 — Puntos críticos** de $F = 6a^3 + 6ab + b^2$:
 
-$$F'_a = 18a^2 + 6b = 0, \qquad F'_b = 6a + 2b = 0 \Rightarrow b = -3a$$
+$$F'_ a = 18a^2 + 6b = 0, \qquad F'_ b = 6a + 2b = 0 \Rightarrow b = -3a$$
 
 Reemplazando: $18a^2 - 18a = 0 \Rightarrow a = 0$ o $a = 1$. Los puntos son $(0,0)$ y $(1,-3)$.
 

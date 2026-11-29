@@ -22,9 +22,9 @@ Enuncie el teorema de Green y utilícelo para calcular el área de la región en
 
 **Enunciado:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$, entonces:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**Paso 1 — Campo conveniente.** Con $\vec f = \left(-\tfrac{y}{2},\ \tfrac{x}{2}\right)$ resulta $Q'_x - P'_y = 1$, así que:
+**Paso 1 — Campo conveniente.** Con $\vec f = \left(-\tfrac{y}{2},\ \tfrac{x}{2}\right)$ resulta $Q'_ x - P'_ y = 1$, así que:
 
 $$\text{Área}(D) = \frac12\oint_C x\thinspace dy - y\thinspace dx$$
 
@@ -60,7 +60,7 @@ Enuncie el teorema de Stokes. Determine la veracidad de la siguiente afirmación
 
 **Enunciado:** sea $S$ una superficie suave a trozos, orientable, cuyo borde $\partial S$ es una curva cerrada, simple y suave a trozos, orientada en forma compatible con la normal de $S$ (regla de la mano derecha). Si $\vec f \in C^1$ en un abierto que contiene a $S$:
 
-$$\oint_{\partial S}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
+$$\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
 
 **Análisis.** Stokes sólo dice que el **flujo** de $\mathop{\mathrm{rot}}\vec f$ a través del disco es nulo, no que el rotor lo sea.
 
@@ -93,11 +93,11 @@ Calcule la circulación de $\vec f(x,y) = (x^2 - y^3,\ x^3 + y^2)$ a lo largo de
 
 **Paso 1 — Orientación.** La frontera positiva de la corona es la circunferencia exterior en sentido antihorario y la interior en sentido horario (la región queda siempre a la izquierda).
 
-**Paso 2 — Green.** $Q'_x - P'_y = 3x^2 - (-3y^2) = 3(x^2 + y^2)$, polinomio ⇒ $C^1$ en $\mathbb{R}^2$.
+**Paso 2 — Green.** $Q'_ x - P'_ y = 3x^2 - (-3y^2) = 3(x^2 + y^2)$, polinomio ⇒ $C^1$ en $\mathbb{R}^2$.
 
 **Paso 3 — Polares.**
 
-$$\oint_{\partial D}\vec f\cdot d\vec s = \int_0^{2\pi}\negthinspace\negthinspace\int_1^2 3r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac34(16 - 1) = \frac{45\pi}{2}$$
+$$\oint_ {\partial D}\vec f\cdot d\vec s = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 1^2 3r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac34(16 - 1) = \frac{45\pi}{2}$$
 
 </details>
 
@@ -122,14 +122,14 @@ Sea $\vec f(x,y,z) = (axy + z,\ x^2 + bz,\ x + 3y)$.
 
 **a)** El dominio es $\mathbb{R}^3$ (simplemente conexo), así que basta la simetría de la jacobiana:
 
-- $P'_y = ax$ y $Q'_x = 2x$ ⇒ $a = 2$.
-- $Q'_z = b$ y $R'_y = 3$ ⇒ $b = 3$.
-- $P'_z = 1 = R'_x$ ✓.
+- $P'_ y = ax$ y $Q'_ x = 2x$ ⇒ $a = 2$.
+- $Q'_ z = b$ y $R'_ y = 3$ ⇒ $b = 3$.
+- $P'_ z = 1 = R'_ x$ ✓.
 
 *Potencial:*
 
 - $\phi = \int(2xy + z)\thinspace dx = x^2y + xz + D(y,z)$.
-- $\phi'_y = x^2 + D'_y = x^2 + 3z \Rightarrow D = 3yz + E(z)$.
+- $\phi'_ y = x^2 + D'_ y = x^2 + 3z \Rightarrow D = 3yz + E(z)$.
 - $\phi'_z = x + 3y + E' = x + 3y \Rightarrow E = k$.
 
 **b)** La hélice va de $\vec\alpha(0) = (1,0,0)$ a $\vec\alpha(\pi) = (-1,0,\pi)$:
@@ -165,7 +165,7 @@ $$\vec f\cdot\vec N = 2x^2 + 2y^2 + (4 - x^2 - y^2) = x^2 + y^2 + 4$$
 
 **Paso 3 — Polares.**
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(r^2 + 4)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(4 + 8) = 24\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(r^2 + 4)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(4 + 8) = 24\pi$$
 
 *Control con Gauss:* $\mathop{\mathrm{div}}\vec f = 3$ y el volumen bajo el paraboloide es $8\pi$, así que el flujo total saliente es $24\pi$. Sobre la tapa $z = 0$ el flujo es $\iint -z\thinspace dA = 0$, así que todo el flujo pasa por $S$ ✓.
 
@@ -192,22 +192,22 @@ Sea $g: \mathbb{R} \to \mathbb{R}$ una función $C^2$ y $\vec f(x,y) = \left(y\t
 
 **a)**
 
-*Ecuación:* en $\mathbb{R}^2$, $\vec f$ es conservativo si y sólo si $Q'_x = P'_y$:
+*Ecuación:* en $\mathbb{R}^2$, $\vec f$ es conservativo si y sólo si $Q'_ x = P'_ y$:
 
 $$g''(x) = 6x - 4g(x) \iff g'' + 4g = 6x$$
 
 *Condiciones:* $\vec f(0,1) = (-4g(0),\ g'(0)) = \left(0, \tfrac72\right)$ ⇒ $g(0) = 0$ y $g'(0) = \tfrac72$.
 
-*Homogénea:* $r^2 + 4 = 0 \Rightarrow r = \pm2i$ ⇒ $g_H = C_1\cos2x + C_2\mathop{\mathrm{sen}}2x$.
+*Homogénea:* $r^2 + 4 = 0 \Rightarrow r = \pm2i$ ⇒ $g_ H = C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x$.
 
 *Particular:* $g_P = Ax + B$ ⇒ $4Ax + 4B = 6x$ ⇒ $A = \tfrac32$, $B = 0$.
 
 *Constantes:*
 
 - $g(0) = C_1 = 0$.
-- $g'(0) = 2C_2 + \tfrac32 = \tfrac72 \Rightarrow C_2 = 1$.
+- $g'(0) = 2C_ 2 + \tfrac32 = \tfrac72 \Rightarrow C_ 2 = 1$.
 
-**b)** *Potencial:* $\phi'_y = g'(x) \Rightarrow \phi = y\thinspace g'(x) + h(x)$. Entonces $\phi'_x = y\thinspace g''(x) + h'(x) = y(6x - 4g)$, y como $g'' = 6x - 4g$, queda $h' = 0$. Así $\phi = y\thinspace g'(x) = y\left(2\cos2x + \tfrac32\right)$.
+**b)** *Potencial:* $\phi'_ y = g'(x) \Rightarrow \phi = y\thinspace g'(x) + h(x)$. Entonces $\phi'_ x = y\thinspace g''(x) + h'(x) = y(6x - 4g)$, y como $g'' = 6x - 4g$, queda $h' = 0$. Así $\phi = y\thinspace g'(x) = y\left(2\cos2x + \tfrac32\right)$.
 
 *Trabajo:*
 

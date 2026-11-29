@@ -27,9 +27,9 @@ Sea $\vec f(x,y) = (3x^2 + ay,\ bx + 2y)$ con $\vec f(1,1) = (5,\ 4)$.
 
 *Datos:* $\vec f(1,1) = (3 + a,\ b + 2) = (5,\ 4)$ ⇒ $a = 2$, $b = 2$.
 
-*Condición:* si $\vec f = (P,Q) \in C^1$ en un abierto **simplemente conexo** y $Q'_x = P'_y$, entonces $\vec f$ es conservativo.
+*Condición:* si $\vec f = (P,Q) \in C^1$ en un abierto **simplemente conexo** y $Q'_ x = P'_ y$, entonces $\vec f$ es conservativo.
 
-*Verificación:* $P'_y = 2 = Q'_x$ en $\mathbb{R}^2$ ✓.
+*Verificación:* $P'_ y = 2 = Q'_ x$ en $\mathbb{R}^2$ ✓.
 
 *Potencial:* $\phi = \int(3x^2 + 2y)\thinspace dx = x^3 + 2xy + D(y)$; $\phi'_y = 2x + D' = 2x + 2y \Rightarrow D = y^2$.
 
@@ -58,7 +58,7 @@ Enuncie el teorema de Stokes. Sea $\vec f(x,y,z) = (-y + z,\ x + xz,\ e^z)$. Cal
 
 **Enunciado:** sea $S$ una superficie suave a trozos, orientable, cuyo borde $\partial S$ es una curva cerrada, simple y suave a trozos, orientada en forma compatible con la normal de $S$. Si $\vec f \in C^1$ en un abierto que contiene a $S$:
 
-$$\iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint_{\partial S}\vec f\cdot d\vec s$$
+$$\iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint_ {\partial S}\vec f\cdot d\vec s$$
 
 **Paso 1 — Borde.** $x^2 + y^2 = 4$, $z = 0$, en sentido antihorario visto desde arriba: $\vec\alpha(t) = (2\cos t,\ 2\mathop{\mathrm{sen}}t,\ 0)$.
 
@@ -90,7 +90,7 @@ Calcule el volumen del cuerpo limitado por el cono $z = \sqrt{x^2 + y^2}$ y el p
 
 **Paso 2 — Cilíndricas.** $r \le z \le 6 - r^2$, $0 \le r \le 2$:
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(6 - r^2 - r)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(12 - 4 - \frac83\right) = \frac{32\pi}{3}$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(6 - r^2 - r)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(12 - 4 - \frac83\right) = \frac{32\pi}{3}$$
 
 </details>
 
@@ -136,14 +136,14 @@ Resuelva $y'' + 9y = 18$ con $y(0) = 0$ e $y'(0) = 3$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r = \pm3i$ ⇒ $y_H = C_1\cos3x + C_2\mathop{\mathrm{sen}}3x$.
+**Paso 1 — Homogénea.** $r = \pm3i$ ⇒ $y_ H = C_ 1\cos3x + C_ 2\mathop{\mathrm{sen}}3x$.
 
 **Paso 2 — Particular.** $y_P = A$ ⇒ $9A = 18 \Rightarrow A = 2$.
 
 **Paso 3 — Constantes.**
 
-- $y(0) = C_1 + 2 = 0 \Rightarrow C_1 = -2$.
-- $y'(0) = 3C_2 = 3 \Rightarrow C_2 = 1$.
+- $y(0) = C_ 1 + 2 = 0 \Rightarrow C_ 1 = -2$.
+- $y'(0) = 3C_ 2 = 3 \Rightarrow C_ 2 = 1$.
 
 </details>
 

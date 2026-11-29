@@ -24,11 +24,11 @@ Enuncie el teorema de Stokes. Determine la veracidad de la siguiente afirmación
 
 **Enunciado:** sea $S$ una superficie suave a trozos, orientable, cuyo borde $\partial S$ es una curva cerrada, simple y suave a trozos, orientada en forma compatible con la normal de $S$. Si $\vec f \in C^1$ en un abierto que contiene a $S$:
 
-$$\oint_{\partial S}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
+$$\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
 
 **Justificación.** Sea $C$ la curva y $S$ la región plana que encierra en $z = 0$. Su normal es $\breve n = \pm\breve k$ (según el sentido de recorrido). Entonces:
 
-$$\oint_C\vec f\cdot d\vec s = \iint_S(1,1,0)\cdot(0,0,\pm1)\thinspace d\sigma = \iint_S 0\thinspace d\sigma = 0$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ S(1,1,0)\cdot(0,0,\pm1)\thinspace d\sigma = \iint_ S 0\thinspace d\sigma = 0$$
 
 </details>
 
@@ -48,14 +48,14 @@ Resuelva $y'' - 2y' = 4$ con $y(0) = 1$ e $y'(0) = 0$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r^2 - 2r = 0 \Rightarrow r = 0,\ r = 2$ ⇒ $y_H = C_1 + C_2e^{2x}$.
+**Paso 1 — Homogénea.** $r^2 - 2r = 0 \Rightarrow r = 0,\ r = 2$ ⇒ $y_ H = C_ 1 + C_ 2e^{2x}$.
 
 **Paso 2 — Particular.** El término es constante y $0$ es raíz simple ⇒ $y_P = Ax$: $-2A = 4 \Rightarrow A = -2$.
 
-**Paso 3 — Constantes.** $y = C_1 + C_2e^{2x} - 2x$:
+**Paso 3 — Constantes.** $y = C_ 1 + C_ 2e^{2x} - 2x$:
 
-- $y'(0) = 2C_2 - 2 = 0 \Rightarrow C_2 = 1$.
-- $y(0) = C_1 + C_2 = 1 \Rightarrow C_1 = 0$.
+- $y'(0) = 2C_ 2 - 2 = 0 \Rightarrow C_ 2 = 1$.
+- $y(0) = C_ 1 + C_ 2 = 1 \Rightarrow C_ 1 = 0$.
 
 </details>
 
@@ -77,9 +77,9 @@ Calcule la circulación de $\vec f(x,y) = (x - y,\ x + y^2)$ a lo largo de la fr
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $Q'_x - P'_y = 1 - (-1) = 2$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = 1 - (-1) = 2$.
 
-**Paso 2 — Área de $D$.** Un cuarto de la corona: $\dfrac{\pi(4 - 1)}{4} = \dfrac{3\pi}{4}$.
+**Paso 2 — Área de** $D$. Un cuarto de la corona: $\dfrac{\pi(4 - 1)}{4} = \dfrac{3\pi}{4}$.
 
 **Paso 3 — Resultado.** $\oint\vec f\cdot d\vec s = 2\cdot\dfrac{3\pi}{4} = \dfrac{3\pi}{2}$.
 
@@ -109,7 +109,7 @@ Calcule el flujo de $\vec f(x,y,z) = (x^2,\ 0,\ z)$ a través de la superficie $
 
 **Paso 4 — Integral.**
 
-$$\Phi = \int_0^3\negthinspace\int_0^{\pi}2\mathop{\mathrm{sen}}\nolimits^2\theta\cdot2\thinspace d\theta\thinspace dx = 3\cdot4\cdot\frac{\pi}{2} = 6\pi$$
+$$\Phi = \int_ 0^3\negthinspace\int_ 0^{\pi}2\mathop{\mathrm{sen}}\nolimits^2\theta\cdot2\thinspace d\theta\thinspace dx = 3\cdot4\cdot\frac{\pi}{2} = 6\pi$$
 
 </details>
 
@@ -133,7 +133,7 @@ Calcule el volumen del cuerpo limitado por la superficie $z = e^{-(x^2 + y^2)}$,
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2 e^{-r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left[-\frac{e^{-r^2}}{2}\right]_0^2 = \pi\left(1 - e^{-4}\right)$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2 e^{-r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left[-\frac{e^{-r^2}}{2}\right]_ 0^2 = \pi\left(1 - e^{-4}\right)$$
 
 </details>
 
@@ -157,12 +157,12 @@ Calcule la masa de la superficie lateral del cilindro $x^2 + y^2 = 4$, $0 \le z 
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^2\negthinspace\int_0^{2\pi}(z + 4\cos^2\theta)\cdot2\thinspace d\theta\thinspace dz$$
+$$M = \int_ 0^2\negthinspace\int_ 0^{2\pi}(z + 4\cos^2\theta)\cdot2\thinspace d\theta\thinspace dz$$
 
 **Paso 3 — Calcular.**
 
-- $\displaystyle\int_0^2\negthinspace\int_0^{2\pi}z\thinspace d\theta\thinspace dz = 2\pi\cdot2 = 4\pi$.
-- $\displaystyle\int_0^2\negthinspace\int_0^{2\pi}4\cos^2\theta\thinspace d\theta\thinspace dz = 2\cdot4\pi = 8\pi$.
+- $\displaystyle\int_ 0^2\negthinspace\int_ 0^{2\pi}z\thinspace d\theta\thinspace dz = 2\pi\cdot2 = 4\pi$.
+- $\displaystyle\int_ 0^2\negthinspace\int_ 0^{2\pi}4\cos^2\theta\thinspace d\theta\thinspace dz = 2\cdot4\pi = 8\pi$.
 
 $$M = 2(4\pi + 8\pi) = 24\pi$$
 

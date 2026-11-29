@@ -22,15 +22,15 @@ Enuncie el teorema de Stokes. Sea $\vec f(x,y,z) = \left(-y^3,\ x^3,\ e^{xyz}\ri
 
 **Enunciado:** sea $S$ una superficie suave a trozos, orientable, cuyo borde $\partial S$ es una curva cerrada, simple y suave a trozos, orientada en forma compatible con la normal de $S$. Si $\vec f \in C^1$ en un abierto que contiene a $S$:
 
-$$\iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint_{\partial S}\vec f\cdot d\vec s$$
+$$\iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint_ {\partial S}\vec f\cdot d\vec s$$
 
 **Paso 1 — Borde.** El borde de la semiesfera es la circunferencia $x^2 + y^2 = 1$, $z = 0$. Con normal hacia arriba, la orientación compatible es antihoraria vista desde arriba: $\vec\alpha(t) = (\cos t,\ \mathop{\mathrm{sen}}t,\ 0)$.
 
 **Paso 2 — Circulación.** Como $z = 0$, $dz = 0$ y la tercera componente no aporta:
 
-$$\oint\vec f\cdot d\vec s = \int_0^{2\pi}(-\mathop{\mathrm{sen}}\nolimits^3t)(-\mathop{\mathrm{sen}}t) + \cos^3t\cos t\thinspace dt = \int_0^{2\pi}(\mathop{\mathrm{sen}}\nolimits^4t + \cos^4t)\thinspace dt$$
+$$\oint\vec f\cdot d\vec s = \int_ 0^{2\pi}(-\mathop{\mathrm{sen}}\nolimits^3t)(-\mathop{\mathrm{sen}}t) + \cos^3t\cos t\thinspace dt = \int_ 0^{2\pi}(\mathop{\mathrm{sen}}\nolimits^4t + \cos^4t)\thinspace dt$$
 
-**Paso 3 — Calcular.** $\displaystyle\int_0^{2\pi}\mathop{\mathrm{sen}}\nolimits^4t\thinspace dt = \int_0^{2\pi}\cos^4t\thinspace dt = \frac{3\pi}{4}$, así que el flujo vale $\dfrac{3\pi}{2}$.
+**Paso 3 — Calcular.** $\displaystyle\int_ 0^{2\pi}\mathop{\mathrm{sen}}\nolimits^4t\thinspace dt = \int_ 0^{2\pi}\cos^4t\thinspace dt = \frac{3\pi}{4}$, así que el flujo vale $\dfrac{3\pi}{2}$.
 
 </details>
 
@@ -42,7 +42,7 @@ $$\oint\vec f\cdot d\vec s = \int_0^{2\pi}(-\mathop{\mathrm{sen}}\nolimits^3t)(-
 
 ### T2) Ecuación diferencial a partir de su solución general
 
-- a) Halle la ecuación diferencial lineal homogénea de 2.º orden a coeficientes constantes cuya solución general es $y = C_1e^{2x} + C_2xe^{2x}$.
+- a) Halle la ecuación diferencial lineal homogénea de 2.º orden a coeficientes constantes cuya solución general es $y = C_ 1e^{2x} + C_ 2xe^{2x}$.
 - b) Halle la solución particular que cumple $y(0) = 1$ e $y'(0) = 0$.
 
 <details>
@@ -58,7 +58,7 @@ $$(r - 2)^2 = r^2 - 4r + 4 = 0 \Rightarrow y'' - 4y' + 4y = 0$$
 **b)**
 
 - $y(0) = C_1 = 1$.
-- $y' = (2C_1 + C_2 + 2C_2x)e^{2x}$ ⇒ $y'(0) = 2C_1 + C_2 = 0 \Rightarrow C_2 = -2$.
+- $y' = (2C_ 1 + C_ 2 + 2C_ 2x)e^{2x}$ ⇒ $y'(0) = 2C_ 1 + C_ 2 = 0 \Rightarrow C_ 2 = -2$.
 
 </details>
 
@@ -83,13 +83,13 @@ Calcule la circulación de $\vec f(x,y) = (-y^2,\ x^2)$ a lo largo de la fronter
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $\vec f$ es polinómico ⇒ $C^1$. $Q'_x - P'_y = 2x + 2y$.
+**Paso 1 — Green.** $\vec f$ es polinómico ⇒ $C^1$. $Q'_ x - P'_ y = 2x + 2y$.
 
 **Paso 2 — Región.** $D: 0 \le x \le 1$, $0 \le y \le 1 - x$.
 
 **Paso 3 — Integral.**
 
-$$\oint\vec f\cdot d\vec s = \int_0^1\negthinspace\int_0^{1-x}(2x + 2y)\thinspace dy\thinspace dx = \int_0^1\left[2x(1 - x) + (1 - x)^2\right]dx = \frac13 + \frac13 = \frac23$$
+$$\oint\vec f\cdot d\vec s = \int_ 0^1\negthinspace\int_ 0^{1-x}(2x + 2y)\thinspace dy\thinspace dx = \int_ 0^1\left[2x(1 - x) + (1 - x)^2\right]dx = \frac13 + \frac13 = \frac23$$
 
 *Control directo:* sobre el lado $y = 0$ el integrando es $0$; sobre el lado $x + y = 1$, recorrido desde $(1,0)$ hasta $(0,1)$, da $\tfrac23$; sobre $x = 0$, $0$. Total $\tfrac23$ ✓.
 
@@ -119,7 +119,7 @@ $$\vec f\cdot\vec N = y + x + (1 - x - y)^2$$
 
 **Paso 3 — Integral.** Llamando $u = x + y$, el integrando es $u + (1 - u)^2$:
 
-$$\Phi = \int_0^1\negthinspace\int_0^{1-x}\left[(x + y) + (1 - x - y)^2\right]dy\thinspace dx = \frac13 + \frac{1}{12} = \frac{5}{12}$$
+$$\Phi = \int_ 0^1\negthinspace\int_ 0^{1-x}\left[(x + y) + (1 - x - y)^2\right]dy\thinspace dx = \frac13 + \frac{1}{12} = \frac{5}{12}$$
 
 </details>
 

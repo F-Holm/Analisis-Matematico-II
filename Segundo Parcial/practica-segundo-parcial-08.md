@@ -24,11 +24,11 @@ Utilícelo para calcular el flujo de $\vec f(x,y,z) = (y - z,\ z - x,\ x - y + 1
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
-**Demostración.** Sean $S_1$ y $S_2$ con el mismo borde que encierran el sólido $V$, con $\partial V = S_1 \cup S_2$. Orientando $S_1$ con la normal exterior y $S_2$ con la interior (es decir, ambas "del mismo lado" respecto del borde), Gauss da:
+**Demostración.** Sean $S_ 1$ y $S_ 2$ con el mismo borde que encierran el sólido $V$, con $\partial V = S_ 1 \cup S_ 2$. Orientando $S_ 1$ con la normal exterior y $S_ 2$ con la interior (es decir, ambas "del mismo lado" respecto del borde), Gauss da:
 
-$$\Phi_{S_1} - \Phi_{S_2} = \iiint_V 0\thinspace dV = 0 \Rightarrow \Phi_{S_1} = \Phi_{S_2} \quad\blacksquare$$
+$$\Phi_ {S_ 1} - \Phi_ {S_ 2} = \iiint_ V 0\thinspace dV = 0 \Rightarrow \Phi_ {S_ 1} = \Phi_ {S_ 2} \quad\blacksquare$$
 
 **Aplicación.**
 
@@ -52,7 +52,7 @@ $$\Phi = \iint_D(x - y + 1)\thinspace dA = 0 - 0 + 4\pi = 4\pi$$
 
 ### T2) Ecuación a partir de dos soluciones
 
-- a) Sabiendo que $y_1 = e^x$ e $y_2 = e^{-3x}$ son soluciones de $y'' + ay' + by = 0$, halle $a$ y $b$.
+- a) Sabiendo que $y_ 1 = e^x$ e $y_ 2 = e^{-3x}$ son soluciones de $y'' + ay' + by = 0$, halle $a$ y $b$.
 - b) Resuelva $y'' + ay' + by = 6$ con $y(0) = 0$ e $y'(0) = 0$.
 
 <details>
@@ -67,15 +67,15 @@ $$(r - 1)(r + 3) = r^2 + 2r - 3 \Rightarrow a = 2,\ b = -3$$
 
 **b)**
 
-- *Homogénea:* $y_H = C_1e^x + C_2e^{-3x}$.
+- *Homogénea:* $y_ H = C_ 1e^x + C_ 2e^{-3x}$.
 - *Particular:* $y_P = A$ ⇒ $-3A = 6 \Rightarrow A = -2$.
 
-*Condiciones* con $y = C_1e^x + C_2e^{-3x} - 2$:
+*Condiciones* con $y = C_ 1e^x + C_ 2e^{-3x} - 2$:
 
-- $y(0) = C_1 + C_2 - 2 = 0$.
-- $y'(0) = C_1 - 3C_2 = 0$.
+- $y(0) = C_ 1 + C_ 2 - 2 = 0$.
+- $y'(0) = C_ 1 - 3C_ 2 = 0$.
 
-Entonces $C_1 = 3C_2$ y $4C_2 = 2$: $C_2 = \tfrac12$, $C_1 = \tfrac32$.
+Entonces $C_ 1 = 3C_ 2$ y $4C_ 2 = 2$: $C_ 2 = \tfrac12$, $C_ 1 = \tfrac32$.
 
 </details>
 
@@ -104,7 +104,7 @@ Calcule la masa del sólido limitado por el paraboloide $z = 4 - x^2 - y^2$ y el
 
 **Paso 2 — Cilíndricas.** $0 \le z \le 4 - r^2$, $0 \le r \le 2$:
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2\negthinspace\int_0^{4-r^2}z\thinspace r\thinspace dz\thinspace dr\thinspace d\theta = 2\pi\int_0^2\frac{(4 - r^2)^2}{2}\thinspace r\thinspace dr$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2\negthinspace\int_ 0^{4-r^2}z\thinspace r\thinspace dz\thinspace dr\thinspace d\theta = 2\pi\int_ 0^2\frac{(4 - r^2)^2}{2}\thinspace r\thinspace dr$$
 
 **Paso 3 — Sustitución** $u = 4 - r^2$, $du = -2r\thinspace dr$:
 
@@ -162,7 +162,7 @@ La normal compatible con el recorrido es $\vec N = (1,1,1)$, usando $\vec T(x,y)
 
 **Paso 3 — Stokes.**
 
-$$\oint\vec f\cdot d\vec s = \iint_D(2y + 2z + 2x)\thinspace dA = \iint_D 2(x + y + z)\thinspace dA = \iint_D 4\thinspace dA = 4\cdot2 = 8$$
+$$\oint\vec f\cdot d\vec s = \iint_ D(2y + 2z + 2x)\thinspace dA = \iint_ D 2(x + y + z)\thinspace dA = \iint_ D 4\thinspace dA = 4\cdot2 = 8$$
 
 (sobre el plano, $x + y + z = 2$, y el área de $D$ es $2$).
 
@@ -188,7 +188,7 @@ Calcule la masa de la chapa $D: 1 \le x^2 + y^2 \le 4$, $y \ge 0$, si su densida
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^{\pi}\negthinspace\int_1^2\frac{\mathop{\mathrm{sen}}\theta}{r}\thinspace r\thinspace dr\thinspace d\theta = \int_0^{\pi}\mathop{\mathrm{sen}}\theta\thinspace d\theta\cdot\int_1^2 dr = 2\cdot1 = 2$$
+$$M = \int_ 0^{\pi}\negthinspace\int_ 1^2\frac{\mathop{\mathrm{sen}}\theta}{r}\thinspace r\thinspace dr\thinspace d\theta = \int_ 0^{\pi}\mathop{\mathrm{sen}}\theta\thinspace d\theta\cdot\int_ 1^2 dr = 2\cdot1 = 2$$
 
 </details>
 

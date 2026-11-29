@@ -22,9 +22,9 @@ Enuncie el teorema de Green y deduzca una fórmula para el área de una región 
 
 **Enunciado:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**Fórmula del área.** Con $\vec f = \left(-\tfrac{y}{2}, \tfrac{x}{2}\right)$, $Q'_x - P'_y = 1$:
+**Fórmula del área.** Con $\vec f = \left(-\tfrac{y}{2}, \tfrac{x}{2}\right)$, $Q'_ x - P'_ y = 1$:
 
 $$\text{Área}(D) = \frac12\oint_C x\thinspace dy - y\thinspace dx$$
 
@@ -59,13 +59,13 @@ $$(r + 1)^2 = r^2 + 2r + 1 \Rightarrow a = 2,\ b = 1$$
 
 **b)**
 
-- *Homogénea:* $y_H = (C_1 + C_2x)e^{-x}$.
+- *Homogénea:* $y_ H = (C_ 1 + C_ 2x)e^{-x}$.
 - *Particular:* $y_P = A$ ⇒ $A = 3$.
 
-*Condiciones* con $y = (C_1 + C_2x)e^{-x} + 3$:
+*Condiciones* con $y = (C_ 1 + C_ 2x)e^{-x} + 3$:
 
-- $y(0) = C_1 + 3 = 0 \Rightarrow C_1 = -3$.
-- $y'(0) = C_2 - C_1 = 0 \Rightarrow C_2 = -3$.
+- $y(0) = C_ 1 + 3 = 0 \Rightarrow C_ 1 = -3$.
+- $y'(0) = C_ 2 - C_ 1 = 0 \Rightarrow C_ 2 = -3$.
 
 </details>
 
@@ -90,13 +90,13 @@ Calcule la circulación de $\vec f(x,y) = (xy,\ x^2 + y)$ a lo largo de la front
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $Q'_x - P'_y = 2x - x = x$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = 2x - x = x$.
 
 **Paso 2 — Región.** $0 \le x \le 1$, $0 \le y \le x$.
 
 **Paso 3 — Integral.**
 
-$$\oint\vec f\cdot d\vec s = \int_0^1\negthinspace\int_0^x x\thinspace dy\thinspace dx = \int_0^1 x^2\thinspace dx = \frac13$$
+$$\oint\vec f\cdot d\vec s = \int_ 0^1\negthinspace\int_ 0^x x\thinspace dy\thinspace dx = \int_ 0^1 x^2\thinspace dx = \frac13$$
 
 </details>
 
@@ -120,7 +120,7 @@ Calcule el flujo de $\vec f(x,y,z) = (x,\ y,\ z)$ a través del casquete $x^2 + 
 
 **Paso 2 — Área del casquete.** En esféricas, $z = 2\cos\varphi \ge 1 \Rightarrow \varphi \le \pi/3$:
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/3}4\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 8\pi\left(1 - \frac12\right) = 4\pi$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/3}4\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 8\pi\left(1 - \frac12\right) = 4\pi$$
 
 **Paso 3 — Resultado.** $\Phi = 2\cdot4\pi = 8\pi$.
 
@@ -146,7 +146,7 @@ Calcule la masa de la bola $x^2 + y^2 + z^2 \le 1$ si su densidad en cada punto 
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi}\negthinspace\negthinspace\int_0^1\rho^3\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot2\cdot\frac14 = \pi$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi}\negthinspace\negthinspace\int_ 0^1\rho^3\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot2\cdot\frac14 = \pi$$
 
 </details>
 
@@ -170,7 +170,7 @@ Sea $S$ el paraboloide $z = 4 - x^2 - y^2$, $z \ge 0$, orientado hacia arriba. C
 
 **Paso 2 — Stokes.** Con $\vec\alpha(t) = (2\cos t,\ 2\mathop{\mathrm{sen}}t,\ 0)$, $\vec\alpha' = (-2\mathop{\mathrm{sen}}t,\ 2\cos t,\ 0)$ y $\vec f(\vec\alpha) = (2\mathop{\mathrm{sen}}t,\ 0,\ 2\cos t)$:
 
-$$\iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint\vec f\cdot d\vec s = \int_0^{2\pi}-4\mathop{\mathrm{sen}}\nolimits^2t\thinspace dt = -4\pi$$
+$$\iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma = \oint\vec f\cdot d\vec s = \int_ 0^{2\pi}-4\mathop{\mathrm{sen}}\nolimits^2t\thinspace dt = -4\pi$$
 
 *Control:* $\mathop{\mathrm{rot}}\vec f = (-1,-1,-1)$ y sobre el paraboloide $\vec N = (2x, 2y, 1)$: $\iint(-2x - 2y - 1)\thinspace dA = -4\pi$ ✓.
 

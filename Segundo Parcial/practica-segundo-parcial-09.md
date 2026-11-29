@@ -22,9 +22,9 @@ Enuncie el teorema de Green y demuestre que, si $D$ cumple sus hipótesis, $\tex
 
 **Enunciado:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$, entonces:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**Demostración.** Con $P = -\tfrac{y}{2}$ y $Q = \tfrac{x}{2}$ (polinomios, $C^1$): $Q'_x - P'_y = \tfrac12 + \tfrac12 = 1$, así que el miembro derecho es $\iint_D 1\thinspace dA = \text{Área}(D)$. $\blacksquare$
+**Demostración.** Con $P = -\tfrac{y}{2}$ y $Q = \tfrac{x}{2}$ (polinomios, $C^1$): $Q'_ x - P'_ y = \tfrac12 + \tfrac12 = 1$, así que el miembro derecho es $\iint_ D 1\thinspace dA = \text{Área}(D)$. $\blacksquare$
 
 **Aplicación.** $\vec\alpha(t) = (3\cos t,\ 2\mathop{\mathrm{sen}}t)$, $t\in[0,2\pi]$ (antihoraria):
 
@@ -55,7 +55,7 @@ Sea $\vec f(x,y) = \left(\dfrac{x}{x^2 + y^2},\ \dfrac{y}{x^2 + y^2}\right)$ en 
 
 **a)** Se propone $\phi = \tfrac12\ln(x^2 + y^2)$, definida en todo $\mathbb{R}^2 - \lbrace\bar 0\rbrace$:
 
-$$\phi'_x = \frac{x}{x^2 + y^2},\qquad \phi'_y = \frac{y}{x^2 + y^2}$$
+$$\phi'_ x = \frac{x}{x^2 + y^2},\qquad \phi'_ y = \frac{y}{x^2 + y^2}$$
 
 Como el potencial existe en **todo** el dominio, $\vec f$ es conservativo aunque el dominio no sea simplemente conexo.
 
@@ -87,7 +87,7 @@ Calcule el flujo de $\vec f(x,y,z) = (x,\ y,\ 1)$ a través de la superficie có
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Normal.** Con $\vec T(x,y) = (x,\ y,\ \sqrt{x^2 + y^2})$, la normal hacia arriba es $(-z'_x, -z'_y, 1)$. La pedida es la opuesta:
+**Paso 1 — Normal.** Con $\vec T(x,y) = (x,\ y,\ \sqrt{x^2 + y^2})$, la normal hacia arriba es $(-z'_ x, -z'_ y, 1)$. La pedida es la opuesta:
 
 $$\vec N = \left(\frac{x}{r},\ \frac{y}{r},\ -1\right),\qquad r = \sqrt{x^2 + y^2}$$
 
@@ -95,7 +95,7 @@ $$\vec N = \left(\frac{x}{r},\ \frac{y}{r},\ -1\right),\qquad r = \sqrt{x^2 + y^
 
 **Paso 3 — Polares** sobre $D: r \le 2$:
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(r - 1)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(\frac83 - 2\right) = \frac{4\pi}{3}$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(r - 1)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(\frac83 - 2\right) = \frac{4\pi}{3}$$
 
 </details>
 
@@ -115,14 +115,14 @@ Resuelva $y'' + 4y = 8x^2$ con $y(0) = 0$ e $y'(0) = 2$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r^2 + 4 = 0 \Rightarrow r = \pm2i$ ⇒ $y_H = C_1\cos2x + C_2\mathop{\mathrm{sen}}2x$.
+**Paso 1 — Homogénea.** $r^2 + 4 = 0 \Rightarrow r = \pm2i$ ⇒ $y_ H = C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x$.
 
 **Paso 2 — Particular.** $y_P = Ax^2 + Bx + C$: $2A + 4(Ax^2 + Bx + C) = 8x^2$ ⇒ $A = 2$, $B = 0$, $2A + 4C = 0 \Rightarrow C = -1$.
 
-**Paso 3 — Constantes.** $y = C_1\cos2x + C_2\mathop{\mathrm{sen}}2x + 2x^2 - 1$:
+**Paso 3 — Constantes.** $y = C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x + 2x^2 - 1$:
 
-- $y(0) = C_1 - 1 = 0 \Rightarrow C_1 = 1$.
-- $y'(0) = 2C_2 = 2 \Rightarrow C_2 = 1$.
+- $y(0) = C_ 1 - 1 = 0 \Rightarrow C_ 1 = 1$.
+- $y'(0) = 2C_ 2 = 2 \Rightarrow C_ 2 = 1$.
 
 </details>
 
@@ -146,9 +146,9 @@ Calcule el volumen del cuerpo limitado por el paraboloide $z = x^2 + y^2$ y el p
 
 **Paso 2 — Integrando.** $2x - x^2 - y^2 = 1 - (x - 1)^2 - y^2$.
 
-**Paso 3 — Polares centradas en $(1,0)$.** $x - 1 = \rho\cos\theta$, $y = \rho\mathop{\mathrm{sen}}\theta$:
+**Paso 3 — Polares centradas en** $(1,0)$. $x - 1 = \rho\cos\theta$, $y = \rho\mathop{\mathrm{sen}}\theta$:
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1(1 - \rho^2)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi\left(\frac12 - \frac14\right) = \frac{\pi}{2}$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1(1 - \rho^2)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi\left(\frac12 - \frac14\right) = \frac{\pi}{2}$$
 
 </details>
 
@@ -170,7 +170,7 @@ Calcule la circulación de $\vec f(x,y,z) = (y,\ z,\ x)$ a lo largo de la curva 
 
 **Paso 1 — Curva.** Con $z = 1$: $x^2 + y^2 = 3$, circunferencia de radio $\sqrt3$.
 
-**Paso 2 — Rotor.** $\mathop{\mathrm{rot}}\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (-1,\ -1,\ -1)$.
+**Paso 2 — Rotor.** $\mathop{\mathrm{rot}}\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (-1,\ -1,\ -1)$.
 
 **Paso 3 — Stokes** sobre el disco $z = 1$, $x^2 + y^2 \le 3$, normal $\breve k$:
 

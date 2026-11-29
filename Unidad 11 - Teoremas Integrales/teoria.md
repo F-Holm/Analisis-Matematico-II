@@ -16,14 +16,14 @@ Para $\vec f = (P, Q, R)$:
 
 | Operador | Definición | Resultado |
 |---|---|---|
-| Gradiente | $\nabla\phi = (\phi'_x, \phi'_y, \phi'_z)$ | vector |
-| Divergencia | $\mathop{\mathrm{div}}\vec f = \nabla\cdot\vec f = P'_x + Q'_y + R'_z$ | escalar |
-| Rotor | $\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$ | vector |
+| Gradiente | $\nabla\phi = (\phi'_ x, \phi'_ y, \phi'_ z)$ | vector |
+| Divergencia | $\mathop{\mathrm{div}}\vec f = \nabla\cdot\vec f = P'_ x + Q'_ y + R'_ z$ | escalar |
+| Rotor | $\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$ | vector |
 | Laplaciano | $\nabla^2\phi = \mathop{\mathrm{div}}(\nabla\phi) = \phi''_ {xx} + \phi''_ {yy} + \phi''_ {zz}$ | escalar |
 
 El rotor se calcula con el "determinante":
 
-$$\mathop{\mathrm{rot}}\vec f = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \partial_x & \partial_y & \partial_z \cr P & Q & R \end{vmatrix}$$
+$$\mathop{\mathrm{rot}}\vec f = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \partial_ x & \partial_ y & \partial_ z \cr P & Q & R \end{vmatrix}$$
 
 **Clasificación de campos:**
 
@@ -55,7 +55,7 @@ $$\mathop{\mathrm{rot}}\vec f = \begin{vmatrix} \breve\imath & \breve\jmath & \b
 
 **Tesis:**
 
-$$\boxed{\oint_{\partial D^+}P\thinspace dx + Q\thinspace dy = \iint_D\left(Q'_x - P'_y\right)dx\thinspace dy}$$
+$$\boxed{\oint_ {\partial D^+}P\thinspace dx + Q\thinspace dy = \iint_ D\left(Q'_ x - P'_ y\right)dx\thinspace dy}$$
 
 **Orientación positiva:** se recorre la frontera dejando la región **a la izquierda**. La curva exterior va en sentido antihorario y las curvas interiores (los "agujeros"), en sentido horario.
 
@@ -63,29 +63,29 @@ $$\boxed{\oint_{\partial D^+}P\thinspace dx + Q\thinspace dy = \iint_D\left(Q'_x
 
 ### Aplicaciones
 
-- **Área con una integral de línea:** si $Q'_ x - P'_ y = 1$, entonces $A(D) = \oint_{\partial D^+}\vec f\cdot d\vec s$. Por ejemplo:
+- **Área con una integral de línea:** si $Q'_ x - P'_ y = 1$, entonces $A(D) = \oint_ {\partial D^+}\vec f\cdot d\vec s$. Por ejemplo:
 
 $$A = \oint x\thinspace dy = -\oint y\thinspace dx = \frac12\oint(x\thinspace dy - y\thinspace dx)$$
 
-  En general, si $Q'_x - P'_y = k \ne 0$ es constante, $A = \frac1k\oint\vec f\cdot d\vec s$.
-- **Circulación fácil:** si $Q'_x - P'_y$ es simple (constante, o lineal con una región simétrica), Green ahorra parametrizar curvas complicadas.
+  En general, si $Q'_ x - P'_ y = k \ne 0$ es constante, $A = \frac1k\oint\vec f\cdot d\vec s$.
+- **Circulación fácil:** si $Q'_ x - P'_ y$ es simple (constante, o lineal con una región simétrica), Green ahorra parametrizar curvas complicadas.
 - **Curvas no cerradas:** se "cierra" la curva con un segmento, se aplica Green y se resta lo que aporta el segmento.
 
 ### Regiones con "agujeros" (puntos donde $\vec f$ no es $C^1$)
 
 Si $\vec f$ no es $C^1$ en un punto $A$, **no** se puede aplicar Green a una región que lo contenga. Se aplica a la región **entre dos curvas** que rodean a $A$:
 
-$$\oint_{C_1^+}\vec f\cdot d\vec s - \oint_{C_2^+}\vec f\cdot d\vec s = \iint_{\text{entre } C_1 \text{ y } C_2}(Q'_x - P'_y)\thinspace dA$$
+$$\oint_ {C_ 1^+}\vec f\cdot d\vec s - \oint_ {C_ 2^+}\vec f\cdot d\vec s = \iint_ {\text{entre } C_ 1 \text{ y } C_ 2}(Q'_ x - P'_ y)\thinspace dA$$
 
 donde ambas curvas se recorren en sentido antihorario.
 
-**Consecuencia:** si $Q'_x = P'_y$, todas las curvas que rodean a $A$ (una vez y en el mismo sentido) dan la **misma** circulación.
+**Consecuencia:** si $Q'_ x = P'_ y$, todas las curvas que rodean a $A$ (una vez y en el mismo sentido) dan la **misma** circulación.
 
 ---
 
 ## 3. Green y la función potencial en el plano
 
-Sea $\vec f\in C^1$ con $D\vec f$ simétrica ($Q'_x = P'_y$) en su dominio $D$.
+Sea $\vec f\in C^1$ con $D\vec f$ simétrica ($Q'_ x = P'_ y$) en su dominio $D$.
 
 | Dominio | ¿Admite potencial? |
 |---|---|
@@ -105,14 +105,14 @@ Sea $\vec f\in C^1$ con $D\vec f$ simétrica ($Q'_x = P'_y$) en su dominio $D$.
 
 **Tesis:**
 
-$$\boxed{\oint\negthinspace\negthinspace\negthinspace\oint_{\partial H}\vec f\cdot\breve n\thinspace d\sigma = \iiint_H\mathop{\mathrm{div}}\vec f\thinspace dV}$$
+$$\boxed{\oint\negthinspace\negthinspace\negthinspace\oint_ {\partial H}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ H\mathop{\mathrm{div}}\vec f\thinspace dV}$$
 
 ### Usos típicos
 
 - **Flujo a través de una superficie cerrada:** con una sola integral triple, en lugar de una integral por cada cara.
-- **Flujo a través de una superficie abierta $S$** (por ejemplo, un paraboloide): se la **cierra** con una "tapa" $T$ simple, como un disco plano:
+- **Flujo a través de una superficie abierta** $S$ (por ejemplo, un paraboloide): se la **cierra** con una "tapa" $T$ simple, como un disco plano:
 
-$$\Phi_S = \iiint_H\mathop{\mathrm{div}}\vec f\thinspace dV - \Phi_T$$
+$$\Phi_ S = \iiint_ H\mathop{\mathrm{div}}\vec f\thinspace dV - \Phi_ T$$
 
   Hay que cuidar que las normales de $S$ y $T$ sean salientes, y ajustar el signo según la orientación pedida.
 - **Campos solenoidales** ($\mathop{\mathrm{div}} = 0$): el flujo a través de cualquier superficie cerrada es 0, y el flujo a través de superficies con el **mismo borde** es el mismo.
@@ -130,7 +130,7 @@ $$\Phi_S = \iiint_H\mathop{\mathrm{div}}\vec f\thinspace dV - \Phi_T$$
 
 **Tesis:**
 
-$$\boxed{\oint_{\partial S^+}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma}$$
+$$\boxed{\oint_ {\partial S^+}\vec f\cdot d\vec s = \iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma}$$
 
 **Orientaciones compatibles (regla de la mano derecha):** si el pulgar apunta como $\breve n$, los dedos indican el sentido de recorrido de $\partial S$. Equivalentemente, caminando sobre el borde con la cabeza hacia $\breve n$, la superficie queda **a la izquierda**.
 
@@ -139,7 +139,7 @@ $$\boxed{\oint_{\partial S^+}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\
 ### Usos típicos
 
 - **Circulación en el espacio** sobre una curva cerrada complicada (la intersección de dos superficies): se elige la superficie **más simple** cuyo borde sea esa curva (casi siempre un trozo de plano) y se calcula el flujo del rotor.
-- **Green es el caso plano de Stokes:** $\breve n = \breve k$ y $\mathop{\mathrm{rot}}\vec f\cdot\breve k = Q'_x - P'_y$.
+- **Green es el caso plano de Stokes:** $\breve n = \breve k$ y $\mathop{\mathrm{rot}}\vec f\cdot\breve k = Q'_ x - P'_ y$.
 - **Potencial en el espacio:** si $\mathop{\mathrm{rot}}\vec f = \vec 0$ en un dominio **simplemente conexo** (por ejemplo $\mathbb{R}^3$, o $\mathbb{R}^3 - \lbrace A\rbrace$, que sí lo es), toda curva cerrada es borde de una superficie dentro del dominio, por Stokes la circulación es 0 y existe la potencial. $\mathbb{R}^3$ menos una **recta** (por ejemplo el eje $z$) **no** es simplemente conexo.
 
 ---
@@ -156,11 +156,11 @@ $$\boxed{\oint_{\partial S^+}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\
 
 Sea $\vec F = \delta\thinspace\vec v$ ($\delta$ densidad de un fluido, $\vec v$ su velocidad): $\vec F$ mide la masa por unidad de área y de tiempo. En un prisma chico de aristas $\Delta x, \Delta y, \Delta z$ con vértice en $P_0$, en la dirección $\breve\jmath$ la masa que sale por una cara menos la que entra por la opuesta es
 
-$$[F_2(x_0, y_0 + \Delta y, z_0) - F_2(x_0, y_0, z_0)]\thinspace\Delta x\thinspace\Delta z$$
+$$[F_ 2(x_ 0, y_ 0 + \Delta y, z_ 0) - F_ 2(x_ 0, y_ 0, z_ 0)]\thinspace\Delta x\thinspace\Delta z$$
 
 Dividiendo por el volumen y tomando límite se obtiene $\dfrac{\partial F_2}{\partial y}$. Sumando las tres direcciones:
 
-$$\mathop{\mathrm{div}}\vec F(P_0) = \frac{\partial F_1}{\partial x} + \frac{\partial F_2}{\partial y} + \frac{\partial F_3}{\partial z}$$
+$$\mathop{\mathrm{div}}\vec F(P_ 0) = \frac{\partial F_ 1}{\partial x} + \frac{\partial F_ 2}{\partial y} + \frac{\partial F_ 3}{\partial z}$$
 
 es la variación total de masa por unidad de tiempo y de volumen en $P_0$.
 
@@ -173,7 +173,7 @@ es la variación total de masa por unidad de tiempo y de volumen en $P_0$.
 
 En un cuerpo rígido que gira alrededor de un eje con velocidad angular $\vec w$, la velocidad tangencial de cada punto es $\vec v = \vec w\times\vec r$. Si gira alrededor del eje $z$, $\vec w = w\breve k$ y $\vec v = (-wy,\ wx,\ 0)$:
 
-$$\nabla\times\vec v = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \partial_x & \partial_y & \partial_z \cr -wy & wx & 0 \end{vmatrix} = (0,\ 0,\ 2w) = 2\vec w$$
+$$\nabla\times\vec v = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr \partial_ x & \partial_ y & \partial_ z \cr -wy & wx & 0 \end{vmatrix} = (0,\ 0,\ 2w) = 2\vec w$$
 
 **El rotor del campo de velocidades es el doble de la velocidad angular.** Un campo con rotor nulo no produce rotaciones: es **irrotacional** (como los campos de gradientes).
 
@@ -181,15 +181,15 @@ $$\nabla\times\vec v = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \c
 
 ## 7. Complementos: demostración de Green y consecuencias
 
-**Demostración de Green** (para un recinto $R$ tal que toda paralela a los ejes corta a su borde en a lo sumo dos puntos). Se demuestran por separado $\iint_R Q'_x = \oint Q\thinspace dy$ y $-\iint_R P'_y = \oint P\thinspace dx$.
+**Demostración de Green** (para un recinto $R$ tal que toda paralela a los ejes corta a su borde en a lo sumo dos puntos). Se demuestran por separado $\iint_ R Q'_ x = \oint Q\thinspace dy$ y $-\iint_ R P'_ y = \oint P\thinspace dx$.
 
-- Mirando $R$ como tipo I, $y_1(x) \le y \le y_2(x)$:
+- Mirando $R$ como tipo I, $y_ 1(x) \le y \le y_ 2(x)$:
 
-$$-\iint_R\frac{\partial P}{\partial y}\thinspace dx\thinspace dy = -\int_a^b\big[P(x, y_2(x)) - P(x, y_1(x))\big]dx = \int_{\text{abajo}}P\thinspace dx + \int_{\text{arriba}}P\thinspace dx = \oint_C P\thinspace dx$$
+$$-\iint_ R\frac{\partial P}{\partial y}\thinspace dx\thinspace dy = -\int_ a^b\big[P(x, y_ 2(x)) - P(x, y_ 1(x))\big]dx = \int_ {\text{abajo}}P\thinspace dx + \int_ {\text{arriba}}P\thinspace dx = \oint_ C P\thinspace dx$$
 
   (el arco de abajo se recorre de izquierda a derecha y el de arriba al revés, por eso aparecen los signos).
 
-- Mirando $R$ como tipo II, $x_1(y) \le x \le x_2(y)$, del mismo modo $\iint_R\frac{\partial Q}{\partial x} = \oint_C Q\thinspace dy$.
+- Mirando $R$ como tipo II, $x_ 1(y) \le x \le x_ 2(y)$, del mismo modo $\iint_ R\frac{\partial Q}{\partial x} = \oint_ C Q\thinspace dy$.
 
 Sumando se obtiene el teorema. Si el recinto no cumple la condición, se lo divide en finitos recintos que sí la cumplen: las integrales sobre los cortes interiores se recorren dos veces en sentidos opuestos y se cancelan. $\blacksquare$
 
@@ -206,7 +206,7 @@ Sumando se obtiene el teorema. Si el recinto no cumple la condición, se lo divi
 3. **Flujo a través de una superficie cerrada:** usar la divergencia.
 4. **Flujo a través de una superficie abierta "difícil":** cerrarla con una tapa y usar la divergencia.
 5. **¿Admite potencial?**
-   1. ¿$D\vec f$ es simétrica (o el rotor es nulo)? Si no, **no** admite.
+   1. ¿Es $D\vec f$ simétrica (o el rotor es nulo)? Si no, **no** admite.
    2. Si lo es, ¿el dominio es simplemente conexo? Si sí, **sí** admite.
    3. Si no lo es, calcular la circulación alrededor del agujero: si es 0 admite, y si no, no.
 
@@ -216,10 +216,10 @@ Sumando se obtiene el teorema. Si el recinto no cumple la condición, se lo divi
 
 | Teorema | Fórmula |
 |---|---|
-| Green | $\oint_{\partial D^+}\vec f\cdot d\vec s = \iint_D(Q'_x - P'_y)\thinspace dA$ |
+| Green | $\oint_ {\partial D^+}\vec f\cdot d\vec s = \iint_ D(Q'_ x - P'_ y)\thinspace dA$ |
 | Área con Green | $A = \oint x\thinspace dy = -\oint y\thinspace dx = \frac12\oint(x\thinspace dy - y\thinspace dx)$ |
-| Divergencia | $\oint\negthinspace\negthinspace\oint_{\partial H}\vec f\cdot\breve n\thinspace d\sigma = \iiint_H\mathop{\mathrm{div}}\vec f\thinspace dV$ |
-| Rotor (Stokes) | $\oint_{\partial S}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$ |
+| Divergencia | $\oint\negthinspace\negthinspace\oint_ {\partial H}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ H\mathop{\mathrm{div}}\vec f\thinspace dV$ |
+| Rotor (Stokes) | $\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$ |
 | Identidades | $\mathop{\mathrm{rot}}\nabla\phi = \vec 0$, $\ \mathop{\mathrm{div}}\mathop{\mathrm{rot}}\vec g = 0$ |
 | Ley de Gauss | $\oint\negthinspace\negthinspace\oint\frac{kq\thinspace\vec r}{r^3}\cdot\breve n\thinspace d\sigma = 4\pi kq$ (si encierra al origen) |
 

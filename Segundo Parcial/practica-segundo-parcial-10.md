@@ -12,7 +12,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 ### T1) Circulación proporcional al área
 
-Sea $\vec f = (P,Q) \in C^1(\mathbb{R}^2)$ tal que $Q'_x - P'_y = 2$ en todo el plano. Demuestre que la circulación de $\vec f$ a lo largo de cualquier curva cerrada simple $C$, suave a trozos y orientada positivamente, es igual al doble del área que encierra. Enuncie el teorema que utiliza.
+Sea $\vec f = (P,Q) \in C^1(\mathbb{R}^2)$ tal que $Q'_ x - P'_ y = 2$ en todo el plano. Demuestre que la circulación de $\vec f$ a lo largo de cualquier curva cerrada simple $C$, suave a trozos y orientada positivamente, es igual al doble del área que encierra. Enuncie el teorema que utiliza.
 
 Verifíquelo calculando directamente la circulación de $\vec f(x,y) = (-y,\ x)$ sobre la circunferencia $x^2 + y^2 = 9$ en sentido antihorario.
 
@@ -24,11 +24,11 @@ Verifíquelo calculando directamente la circulación de $\vec f(x,y) = (-y,\ x)$
 
 **Teorema de Green:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**Demostración.** Con $Q'_x - P'_y = 2$: $\oint_C\vec f\cdot d\vec s = \iint_D 2\thinspace dA = 2\cdot\text{Área}(D)$. $\blacksquare$
+**Demostración.** Con $Q'_ x - P'_ y = 2$: $\oint_ C\vec f\cdot d\vec s = \iint_ D 2\thinspace dA = 2\cdot\text{Área}(D)$. $\blacksquare$
 
-**Verificación.** Para $\vec f = (-y, x)$, $Q'_x - P'_y = 1 + 1 = 2$ ✓. Con $\vec\alpha(t) = (3\cos t,\ 3\mathop{\mathrm{sen}}t)$:
+**Verificación.** Para $\vec f = (-y, x)$, $Q'_ x - P'_ y = 1 + 1 = 2$ ✓. Con $\vec\alpha(t) = (3\cos t,\ 3\mathop{\mathrm{sen}}t)$:
 
 $$\oint\vec f\cdot d\vec s = \int_0^{2\pi}(9\mathop{\mathrm{sen}}\nolimits^2t + 9\cos^2t)\thinspace dt = 18\pi = 2\cdot9\pi \ \checkmark$$
 
@@ -53,7 +53,7 @@ Para la ecuación $y'' - 4y' + 4y = f(x)$:
 <details>
 <summary>Solución paso a paso</summary>
 
-**Ecuación característica:** $r^2 - 4r + 4 = (r - 2)^2$ ⇒ $r = 2$ doble, $y_H = (C_1 + C_2x)e^{2x}$.
+**Ecuación característica:** $r^2 - 4r + 4 = (r - 2)^2$ ⇒ $r = 2$ doble, $y_ H = (C_ 1 + C_ 2x)e^{2x}$.
 
 **a)**
 
@@ -61,12 +61,12 @@ Para la ecuación $y'' - 4y' + 4y = f(x)$:
 - $f = x$: $0$ no es raíz ⇒ $y_P = Ax + B$.
 - $f = \mathop{\mathrm{sen}}x$: $\pm i$ no son raíces ⇒ $y_P = A\cos x + B\mathop{\mathrm{sen}}x$.
 
-**b)** Con $y_P = Ax^2e^{2x}$: $y_P'' - 4y_P' + 4y_P = 2Ae^{2x}$ (los términos con $x$ y $x^2$ se cancelan) ⇒ $A = \tfrac12$.
+**b)** Con $y_ P = Ax^2e^{2x}$: $y_ P'' - 4y_ P' + 4y_ P = 2Ae^{2x}$ (los términos con $x$ y $x^2$ se cancelan) ⇒ $A = \tfrac12$.
 
-*Condiciones* con $y = (C_1 + C_2x)e^{2x} + \tfrac12x^2e^{2x}$:
+*Condiciones* con $y = (C_ 1 + C_ 2x)e^{2x} + \tfrac12x^2e^{2x}$:
 
 - $y(0) = C_1 = 0$.
-- $y'(0) = 2C_1 + C_2 = 1 \Rightarrow C_2 = 1$.
+- $y'(0) = 2C_ 1 + C_ 2 = 1 \Rightarrow C_ 2 = 1$.
 
 </details>
 
@@ -123,7 +123,7 @@ Calcule el flujo de $\vec f(x,y,z) = (x,\ y,\ z^2)$ a través de $S: z = 1 - x^2
 
 **Paso 2 — Divergencia.** $\mathop{\mathrm{div}}\vec f = 2 + 2z$:
 
-$$\iiint_V(2 + 2z)\thinspace dV = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1\negthinspace\int_0^{1-r^2}(2 + 2z)\thinspace dz\thinspace r\thinspace dr\thinspace d\theta = 2\pi\int_0^1\left[2(1 - r^2) + (1 - r^2)^2\right]r\thinspace dr$$
+$$\iiint_ V(2 + 2z)\thinspace dV = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1\negthinspace\int_ 0^{1-r^2}(2 + 2z)\thinspace dz\thinspace r\thinspace dr\thinspace d\theta = 2\pi\int_ 0^1\left[2(1 - r^2) + (1 - r^2)^2\right]r\thinspace dr$$
 
 $$= 2\pi\left(\frac12 + \frac16\right) = \frac{4\pi}{3}$$
 
@@ -153,7 +153,7 @@ Calcule el área de la porción de la esfera $x^2 + y^2 + z^2 = 9$ que se encuen
 
 **Paso 2 — Integral.**
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\arccos(2/3)}9\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 2\pi\cdot9\left(1 - \frac23\right) = 6\pi$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\arccos(2/3)}9\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 2\pi\cdot9\left(1 - \frac23\right) = 6\pi$$
 
 Coincide con la fórmula de Arquímedes $A = 2\pi Rh$, con $R = 3$ y altura $h = 1$.
 
@@ -179,13 +179,11 @@ Calcule la masa de la chapa $D: |x| + |y| \le 1$ si su densidad es $\delta(x,y) 
 
 **Paso 2 — Jacobiano.**
 
-```math
-\left|\frac{\partial(u,v)}{\partial(x,y)}\right| = \left|\begin{vmatrix} 1 & 1 \cr 1 & -1 \end{vmatrix}\right| = 2 \Rightarrow dx\thinspace dy = \tfrac12\thinspace du\thinspace dv
-```
+$$\left|\frac{\partial(u,v)}{\partial(x,y)}\right| = \left|\left|\matrix{1\vphantom{1 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{1 1} \cr -1\vphantom{1 -1}}\right|\right| = 2 \Rightarrow dx\thinspace dy = \tfrac12\thinspace du\thinspace dv$$
 
 **Paso 3 — Integral.**
 
-$$M = \int_{-1}^1\negthinspace\int_{-1}^1 u^2\cdot\frac12\thinspace du\thinspace dv = \frac12\cdot\frac23\cdot2 = \frac23$$
+$$M = \int_ {-1}^1\negthinspace\int_ {-1}^1 u^2\cdot\frac12\thinspace du\thinspace dv = \frac12\cdot\frac23\cdot2 = \frac23$$
 
 </details>
 

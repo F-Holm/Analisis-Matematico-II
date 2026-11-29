@@ -30,7 +30,7 @@ Va de $\vec\alpha(0) = (0,0,0)$ a $\vec\alpha(\pi) = (0,0,4)$ con $x \le 0$ ✓.
 
 $$\bar f\cdot\vec\alpha' = (5 - 16\mathop{\mathrm{sen}}^2t)\thinspace 2\mathop{\mathrm{sen}}t$$
 
-**Paso 3 — Integrar.** Con $\int_0^\pi\mathop{\mathrm{sen}}t\thinspace dt = 2$ y $\int_0^\pi\mathop{\mathrm{sen}}^3t\thinspace dt = \frac43$:
+**Paso 3 — Integrar.** Con $\int_ 0^\pi\mathop{\mathrm{sen}}t\thinspace dt = 2$ y $\int_ 0^\pi\mathop{\mathrm{sen}}^3t\thinspace dt = \frac43$:
 
 $$W = 10\cdot 2 - 32\cdot\frac43 = 20 - \frac{128}{3} = -\frac{68}{3}$$
 
@@ -54,13 +54,13 @@ Sea S la superficie definida por $z = x^2 + y^2$ con $x^2 + y^2 \le 6$, $2 \le z
 
 **Paso 1 — Región.** $2 \le r^2 \le 6$: corona $\sqrt2 \le r \le \sqrt6$.
 
-**Paso 2 — Normal hacia arriba.** $\vec n = (-z'_x, -z'_y, 1) = (-2x, -2y, 1)$.
+**Paso 2 — Normal hacia arriba.** $\vec n = (-z'_ x, -z'_ y, 1) = (-2x, -2y, 1)$.
 
 **Paso 3 — Producto escalar.** $\bar f\cdot\vec n = -2x^2 - 2xy$.
 
 **Paso 4 — Polares.** El término $-2xy$ se anula al integrar en $\theta$ ($\int_0^{2\pi}\cos\theta\mathop{\mathrm{sen}}\theta\thinspace d\theta = 0$):
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_{\sqrt2}^{\sqrt6}-2r^2\cos^2\theta\cdot r\thinspace dr\thinspace d\theta = -2\pi\cdot\frac{36 - 4}{4} = -16\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ {\sqrt2}^{\sqrt6}-2r^2\cos^2\theta\cdot r\thinspace dr\thinspace d\theta = -2\pi\cdot\frac{36 - 4}{4} = -16\pi$$
 
 </details>
 
@@ -82,17 +82,17 @@ Hallar las soluciones de la ecuación diferencial $y''' + 4y'' + 5y' = 4x$
 
 **Paso 1 — Homogénea.** $r^3 + 4r^2 + 5r = r(r^2 + 4r + 5) = 0 \Rightarrow r = 0$, $r = -2 \pm i$:
 
-$$y_h = C_1 + e^{-2x}(C_2\cos x + C_3\mathop{\mathrm{sen}}x)$$
+$$y_ h = C_ 1 + e^{-2x}(C_ 2\cos x + C_ 3\mathop{\mathrm{sen}}x)$$
 
 **Paso 2 — Particular.** El segundo miembro es un polinomio de grado 1 y $r = 0$ es raíz simple ⇒ $y_p = x(Ax + B) = Ax^2 + Bx$.
 
-$y_p' = 2Ax + B$, $y_p'' = 2A$, $y_p''' = 0$:
+$y_ p' = 2Ax + B$, $y_ p'' = 2A$, $y_ p''' = 0$:
 
 $$8A + 5(2Ax + B) = 4x \Rightarrow 10A = 4,\quad 8A + 5B = 0 \Rightarrow A = \frac25,\ B = -\frac{16}{25}$$
 
 </details>
 
-**Respuesta:** $y = C_1 + e^{-2x}(C_2\cos x + C_3\mathop{\mathrm{sen}}x) + \dfrac25x^2 - \dfrac{16}{25}x$.
+**Respuesta:** $y = C_ 1 + e^{-2x}(C_ 2\cos x + C_ 3\mathop{\mathrm{sen}}x) + \dfrac25x^2 - \dfrac{16}{25}x$.
 
 </details>
 
@@ -110,9 +110,9 @@ Halle $a \in R^+$ tal que el volumen encerrado por las superficies $z = \sqrt{x^
 
 **Paso 1 — Intersección.** $r = ar^2 \Rightarrow r = 0$ o $r = \frac1a$. Para $0 < r < \frac1a$: $ar^2 < r$, el cono está arriba.
 
-**Paso 2 — Volumen en función de $a$.**
+**Paso 2 — Volumen en función de** $a$.
 
-$$V(a) = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{1/a}(r - ar^2)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(\frac{1}{3a^3} - \frac{1}{4a^3}\right) = \frac{\pi}{6a^3}$$
+$$V(a) = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{1/a}(r - ar^2)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(\frac{1}{3a^3} - \frac{1}{4a^3}\right) = \frac{\pi}{6a^3}$$
 
 **Paso 3 — Igualar.** $\frac{\pi}{6a^3} = \frac{\pi}{6} \Rightarrow a^3 = 1 \Rightarrow a = 1$.
 
@@ -140,16 +140,16 @@ b) Calcular el área de la región definida por $x^2 + (y - 1)^2 \le 4$, $x \le 
 
 **a) Enunciado:** si $D \subset \mathbb{R}^2$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q)$ es $C^1$ en un abierto que contiene a $D$, entonces
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
-**b) Paso 1 — Campo conveniente.** $\vec f = (0, x)$: $Q'_x - P'_y = 1$, así que $\text{Área}(D) = \oint_C x\thinspace dy$.
+**b) Paso 1 — Campo conveniente.** $\vec f = (0, x)$: $Q'_ x - P'_ y = 1$, así que $\text{Área}(D) = \oint_ C x\thinspace dy$.
 
 **Paso 2 — Frontera (sentido positivo).** Es el semicírculo izquierdo de centro $(0,1)$ y radio 2:
 
 - $C_1$ (arco): $(2\cos t,\ 1 + 2\mathop{\mathrm{sen}}t)$, $\frac{\pi}{2} \le t \le \frac{3\pi}{2}$.
 - $C_2$ (segmento sobre $x = 0$): de $(0,-1)$ a $(0,3)$.
 
-**Paso 3 — Integrar.** En $C_2$, $x = 0$ ⇒ aporta 0. En $C_1$, $dy = 2\cos t\thinspace dt$:
+**Paso 3 — Integrar.** En $C_ 2$, $x = 0$ ⇒ aporta 0. En $C_ 1$, $dy = 2\cos t\thinspace dt$:
 
 $$\text{Área} = \int_{\pi/2}^{3\pi/2}2\cos t\cdot 2\cos t\thinspace dt = 4\cdot\frac{\pi}{2} = 2\pi$$
 

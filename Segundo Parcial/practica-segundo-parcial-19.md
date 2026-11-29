@@ -22,14 +22,12 @@ Defina divergencia y rotor de un campo vectorial. Demuestre que si $\vec g \in C
 
 **Definiciones:** para $\vec f = (P,Q,R) \in C^1$,
 
-- $\mathop{\mathrm{div}}\vec f = \nabla\cdot\vec f = P'_x + Q'_y + R'_z$;
-- $\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$.
+- $\mathop{\mathrm{div}}\vec f = \nabla\cdot\vec f = P'_ x + Q'_ y + R'_ z$;
+- $\mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$.
 
 **Demostración.** Con $\vec g = (P,Q,R)$:
 
-```math
-\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\vec g) = (R''_{yx} - Q''_{zx}) + (P''_{zy} - R''_{xy}) + (Q''_{xz} - P''_{yz}) = 0
-```
+$$\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\vec g) = (R''_ {yx} - Q''_ {zx}) + (P''_ {zy} - R''_ {xy}) + (Q''_ {xz} - P''_ {yz}) = 0$$
 
 por Schwarz, ya que $\vec g \in C^2$. $\blacksquare$
 
@@ -45,7 +43,7 @@ por Schwarz, ya que $\vec g \in C^2$. $\blacksquare$
 
 ### T2) Ecuación a partir de su solución general
 
-Halle la ecuación diferencial lineal de 2.º orden a coeficientes constantes, de la forma $y'' + ay' + by = f(x)$, cuya solución general es $y = C_1e^x + C_2e^{3x} + x$.
+Halle la ecuación diferencial lineal de 2.º orden a coeficientes constantes, de la forma $y'' + ay' + by = f(x)$, cuya solución general es $y = C_ 1e^x + C_ 2e^{3x} + x$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -55,7 +53,7 @@ Halle la ecuación diferencial lineal de 2.º orden a coeficientes constantes, d
 
 **Paso 1 — Homogénea.** $e^x$ y $e^{3x}$ ⇒ raíces $1$ y $3$: $(r - 1)(r - 3) = r^2 - 4r + 3$ ⇒ $a = -4$, $b = 3$.
 
-**Paso 2 — $f(x)$.** $y_P = x$ debe ser solución: $y_P'' - 4y_P' + 3y_P = 0 - 4 + 3x$.
+**Paso 2 —** $f(x)$. $y_ P = x$ debe ser solución: $y_ P'' - 4y_ P' + 3y_ P = 0 - 4 + 3x$.
 
 </details>
 
@@ -81,7 +79,7 @@ Calcule el área de la porción de la esfera $x^2 + y^2 + z^2 = 4$ con $z \ge 0$
 
 **Paso 2 — Polares** sobre $r \le 1$:
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1\frac{2r}{\sqrt{4 - r^2}}\thinspace dr\thinspace d\theta = 2\pi\left[-2\sqrt{4 - r^2}\right]_0^1 = 2\pi(4 - 2\sqrt3) = 4\pi(2 - \sqrt3)$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1\frac{2r}{\sqrt{4 - r^2}}\thinspace dr\thinspace d\theta = 2\pi\left[-2\sqrt{4 - r^2}\right]_ 0^1 = 2\pi(4 - 2\sqrt3) = 4\pi(2 - \sqrt3)$$
 
 *Control con Arquímedes:* el casquete va de $z = \sqrt3$ a $z = 2$, altura $h = 2 - \sqrt3$: $2\pi\cdot2\cdot h$ ✓.
 
@@ -107,7 +105,7 @@ Calcule el flujo de $\vec f(x,y,z) = (xy^2,\ yz^2,\ zx^2)$ a través de la esfer
 
 **Paso 2 — Esféricas.**
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi}\negthinspace\negthinspace\int_0^2\rho^4\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot2\cdot\frac{32}{5} = \frac{128\pi}{5}$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi}\negthinspace\negthinspace\int_ 0^2\rho^4\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot2\cdot\frac{32}{5} = \frac{128\pi}{5}$$
 
 </details>
 
@@ -135,7 +133,7 @@ $$\vec f\cdot\vec\alpha' = -t\mathop{\mathrm{sen}}t + \cos^2t + \mathop{\mathrm{
 
 **Paso 3 — Integrales.**
 
-- $\displaystyle\int_0^{\pi/2}t\mathop{\mathrm{sen}}t\thinspace dt = \left[-t\cos t + \mathop{\mathrm{sen}}t\right]_0^{\pi/2} = 1$ (por partes).
+- $\displaystyle\int_ 0^{\pi/2}t\mathop{\mathrm{sen}}t\thinspace dt = \left[-t\cos t + \mathop{\mathrm{sen}}t\right]_ 0^{\pi/2} = 1$ (por partes).
 - $\displaystyle\int_0^{\pi/2}\cos^2t\thinspace dt = \frac{\pi}{4}$.
 - $\displaystyle\int_0^{\pi/2}\mathop{\mathrm{sen}}t\thinspace dt = 1$.
 
@@ -163,9 +161,9 @@ Calcule el volumen del cuerpo limitado por el paraboloide $z = 4 - x^2 - y^2$, e
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^{\pi}\negthinspace\int_0^{2\mathop{\mathrm{sen}}\theta}(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = \int_0^{\pi}\left(8\mathop{\mathrm{sen}}\nolimits^2\theta - 4\mathop{\mathrm{sen}}\nolimits^4\theta\right)d\theta$$
+$$V = \int_ 0^{\pi}\negthinspace\int_ 0^{2\mathop{\mathrm{sen}}\theta}(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = \int_ 0^{\pi}\left(8\mathop{\mathrm{sen}}\nolimits^2\theta - 4\mathop{\mathrm{sen}}\nolimits^4\theta\right)d\theta$$
 
-**Paso 3 — Calcular.** $\displaystyle\int_0^{\pi}\mathop{\mathrm{sen}}\nolimits^2\theta\thinspace d\theta = \frac{\pi}{2}$ y $\displaystyle\int_0^{\pi}\mathop{\mathrm{sen}}\nolimits^4\theta\thinspace d\theta = \frac{3\pi}{8}$:
+**Paso 3 — Calcular.** $\displaystyle\int_ 0^{\pi}\mathop{\mathrm{sen}}\nolimits^2\theta\thinspace d\theta = \frac{\pi}{2}$ y $\displaystyle\int_ 0^{\pi}\mathop{\mathrm{sen}}\nolimits^4\theta\thinspace d\theta = \frac{3\pi}{8}$:
 
 $$V = 4\pi - \frac{3\pi}{2} = \frac{5\pi}{2}$$
 

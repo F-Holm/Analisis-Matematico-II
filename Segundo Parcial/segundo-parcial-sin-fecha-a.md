@@ -22,7 +22,7 @@ Calcular el flujo del campo vectorial $\bar f: R^3 \to R^3$ tal que $\bar f(x,y,
 
 **Paso 1 — Parametrización.** $\vec T(x,y) = (x,\ y,\ 4 - x^2)$ con $0 \le y \le 4 - x^2$, que exige $-2 \le x \le 2$.
 
-**Paso 2 — Normal hacia arriba.** $\vec n = (-z'_x, -z'_y, 1) = (2x, 0, 1)$.
+**Paso 2 — Normal hacia arriba.** $\vec n = (-z'_ x, -z'_ y, 1) = (2x, 0, 1)$.
 
 **Paso 3 — Producto escalar.**
 
@@ -30,7 +30,7 @@ $$\bar f\cdot\vec n = (-2x + y)\thinspace 2x + 4x^2 = 2xy$$
 
 **Paso 4 — Integrar.**
 
-$$\Phi = \int_{-2}^2\negthinspace\negthinspace\int_0^{4 - x^2}2xy\thinspace dy\thinspace dx = \int_{-2}^2 x(4 - x^2)^2\thinspace dx = 0$$
+$$\Phi = \int_ {-2}^2\negthinspace\negthinspace\int_ 0^{4 - x^2}2xy\thinspace dy\thinspace dx = \int_ {-2}^2 x(4 - x^2)^2\thinspace dx = 0$$
 
 (integrando impar en un intervalo simétrico).
 
@@ -52,13 +52,13 @@ Calcule la masa del sólido de $R^3$ definido por $x^2 + y^2 \le 9$; $z + y \le 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Límites en $z$.** $y - 3 \le z \le 3 - y$. Como en el disco $y \le 3$, la altura $6 - 2y$ nunca es negativa.
+**Paso 1 — Límites en** $z$. $y - 3 \le z \le 3 - y$. Como en el disco $y \le 3$, la altura $6 - 2y$ nunca es negativa.
 
 **Paso 2 — Densidad.** $\delta = k\sqrt{x^2 + y^2} = k\thinspace r$.
 
 **Paso 3 — Cilíndricas.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^3\negthinspace\negthinspace\int_{r\mathop{\mathrm{sen}}\theta - 3}^{3 - r\mathop{\mathrm{sen}}\theta}k\thinspace r\cdot r\thinspace dz\thinspace dr\thinspace d\theta = k\int_0^{2\pi}\negthinspace\negthinspace\int_0^3 r^2(6 - 2r\mathop{\mathrm{sen}}\theta)\thinspace dr\thinspace d\theta$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^3\negthinspace\negthinspace\int_ {r\mathop{\mathrm{sen}}\theta - 3}^{3 - r\mathop{\mathrm{sen}}\theta}k\thinspace r\cdot r\thinspace dz\thinspace dr\thinspace d\theta = k\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^3 r^2(6 - 2r\mathop{\mathrm{sen}}\theta)\thinspace dr\thinspace d\theta$$
 
 **Paso 4 — Calcular.** El término con $\mathop{\mathrm{sen}}\theta$ se anula:
 
@@ -84,16 +84,16 @@ Sea $\bar f: R^3 \to R^3$ tal que $\bar f(x,y,z) = (2xy^3z + x^2;\ 3y^2zx^2 + \m
 
 **Paso 1 — Rotor.**
 
-- $R'_y - Q'_z = 3x^2y^2 - 3x^2y^2 = 0$.
-- $P'_z - R'_x = 2xy^3 - 2xy^3 = 0$.
-- $Q'_x - P'_y = 6xy^2z - 6xy^2z = 0$.
+- $R'_ y - Q'_ z = 3x^2y^2 - 3x^2y^2 = 0$.
+- $P'_ z - R'_ x = 2xy^3 - 2xy^3 = 0$.
+- $Q'_ x - P'_ y = 6xy^2z - 6xy^2z = 0$.
 
 $\bar f \in C^1(\mathbb{R}^3)$ con rotor nulo ⇒ conservativo.
 
 **Paso 2 — Potencial.**
 
 - $\varphi = \int(2xy^3z + x^2)\thinspace dx = x^2y^3z + \frac{x^3}{3} + D(y,z)$.
-- $\varphi'_y = 3x^2y^2z + D'_y = 3x^2y^2z + \mathop{\mathrm{sen}}y \Rightarrow D = -\cos y + E(z)$.
+- $\varphi'_ y = 3x^2y^2z + D'_ y = 3x^2y^2z + \mathop{\mathrm{sen}}y \Rightarrow D = -\cos y + E(z)$.
 - $\varphi'_z = x^2y^3 + E'(z) = x^2y^3 - 4 \Rightarrow E = -4z$.
 
 $$\varphi = x^2y^3z + \frac{x^3}{3} - \cos y - 4z$$
@@ -124,13 +124,13 @@ $$D = \{(x,y) \in R^2: 1 \le x^2 + y^2 \le 9;\ y \ge 0;\ y \ge x\}$$
 
 **Paso 1 — Green.**
 
-$$Q'_x - P'_y = (2xe^{x^2} + 2x) - 2xe^{x^2} = 2x$$
+$$Q'_ x - P'_ y = (2xe^{x^2} + 2x) - 2xe^{x^2} = 2x$$
 
 **Paso 2 — Región en polares.** $y \ge 0$ e $y \ge x$: $\frac{\pi}{4} \le \theta \le \pi$; $1 \le r \le 3$.
 
 **Paso 3 — Calcular.**
 
-$$\oint = \int_{\pi/4}^{\pi}\negthinspace\negthinspace\int_1^3 2r\cos\theta\cdot r\thinspace dr\thinspace d\theta = 2\cdot\frac{26}{3}\left[\mathop{\mathrm{sen}}\theta\right]_{\pi/4}^{\pi} = \frac{52}{3}\left(0 - \frac{\sqrt2}{2}\right) = -\frac{26\sqrt2}{3}$$
+$$\oint = \int_ {\pi/4}^{\pi}\negthinspace\negthinspace\int_ 1^3 2r\cos\theta\cdot r\thinspace dr\thinspace d\theta = 2\cdot\frac{26}{3}\left[\mathop{\mathrm{sen}}\theta\right]_ {\pi/4}^{\pi} = \frac{52}{3}\left(0 - \frac{\sqrt2}{2}\right) = -\frac{26\sqrt2}{3}$$
 
 </details>
 
@@ -152,7 +152,7 @@ Calcule el flujo del rotor del campo $\bar f(x,y,z) = (x + y,\ y - x + z,\ -2x^2
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Stokes.** $\iint_S(\nabla\times\bar f)\cdot\vec n\thinspace dS = \oint_{\partial S}\bar f\cdot d\bar s$. El borde de $S$ está en $z = 1$: $\sqrt{x^2 + y^2} = 4$, la circunferencia de radio 4.
+**Paso 1 — Stokes.** $\iint_ S(\nabla\times\bar f)\cdot\vec n\thinspace dS = \oint_ {\partial S}\bar f\cdot d\bar s$. El borde de $S$ está en $z = 1$: $\sqrt{x^2 + y^2} = 4$, la circunferencia de radio 4.
 
 **Paso 2 — Orientación.** Con la normal del cono hacia arriba, el borde se recorre en sentido antihorario visto desde arriba: $\vec\alpha(t) = (4\cos t,\ 4\mathop{\mathrm{sen}}t,\ 1)$.
 
@@ -162,7 +162,7 @@ $$\bar f\cdot\vec\alpha' = (4\cos t + 4\mathop{\mathrm{sen}}t)(-4\mathop{\mathrm
 
 $$\oint = \int_0^{2\pi}(-16 + 4\cos t)\thinspace dt = -32\pi$$
 
-**Verificación con el disco** $z = 1$, $r \le 4$, normal $(0,0,1)$: $(\nabla\times\bar f)_z = Q'_x - P'_y = -1 - 1 = -2$ ⇒ $-2\cdot 16\pi = -32\pi$ ✓.
+**Verificación con el disco** $z = 1$, $r \le 4$, normal $(0,0,1)$: $(\nabla\times\bar f)_ z = Q'_ x - P'_ y = -1 - 1 = -2$ ⇒ $-2\cdot 16\pi = -32\pi$ ✓.
 
 </details>
 
