@@ -645,7 +645,7 @@ Halle y grafique la familia de líneas de campo en los siguientes casos, al graf
 
 **a)** *Paramétrico:* $x' = 2y - x$, $y' = x$, con matriz
 
-$$\left(\matrix{-1\vphantom{-1 2} \cr 1\vphantom{1 0}}\quad \matrix{2\vphantom{-1 2} \cr 0\vphantom{1 0}}\right)$$
+$$\left(\matrix{-1 \cr 1}\quad \matrix{2 \cr 0}\right)$$
 
 - Autovalores: $\lambda^2 + \lambda - 2 = 0 \Rightarrow \lambda = 1, -2$.
 - Autovectores: $(1,1)$ y $(2,-1)$.
@@ -803,7 +803,7 @@ $$y = \cos t - x' = 3C_ 1e^{-3t} + C_ 2e^{-t} + \cos t$$
 
 **d)** La matriz es
 
-$$A = \left(\matrix{0\vphantom{0 1 1} \cr 3\vphantom{3 0 1} \cr 3\vphantom{3 1 0}}\quad \matrix{1\vphantom{0 1 1} \cr 0\vphantom{3 0 1} \cr 1\vphantom{3 1 0}}\quad \matrix{1\vphantom{0 1 1} \cr 1\vphantom{3 0 1} \cr 0\vphantom{3 1 0}}\right)$$
+$$A = \left(\matrix{0 \cr 3 \cr 3}\quad \matrix{1 \cr 0 \cr 1}\quad \matrix{1 \cr 1 \cr 0}\right)$$
 
 con polinomio característico $-(\lambda^3 - 7\lambda - 6) = -(\lambda + 1)(\lambda + 2)(\lambda - 3)$:
 

@@ -17,7 +17,7 @@ Analice la existencia de los siguiente límites de funciones escalares de una va
 - c) $\displaystyle\lim_{x\to0} \sqrt{x}$.
 - d) $\displaystyle\lim_{x\to0} f(x)$ si
 
-  $$f(x) = \left\lbrace\matrix{2x - 1\vphantom{2x - 1 \text{si } x \ge 0} \cr x^2\vphantom{x^2 \text{si } x < 0}}\quad \matrix{\text{si } x \ge 0\vphantom{2x - 1 \text{si } x \ge 0} \cr \text{si } x < 0\vphantom{x^2 \text{si } x < 0}}\right.$$
+  $$f(x) = \left\lbrace\matrix{2x - 1 \cr x^2}\quad \matrix{\text{si } x \ge 0 \cr \text{si } x \lt 0}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -132,11 +132,11 @@ Represente el conjunto imagen de las siguientes funciones vectoriales de una var
 - e) $\vec g : D \subset \Re \to \Re^2 \ /\ \vec g(x) = (x,\ x^2)$ con $D = \lbrace x \in \Re \ /\ |x| > 1\rbrace$
 - f)
 
-  $$\vec g(u) = \left\lbrace\matrix{u^2 + 1\vphantom{u^2 + 1 \text{si } u \ge 0} \cr u^2\vphantom{u^2 \text{si } u < 0}}\quad \matrix{\text{si } u \ge 0\vphantom{u^2 + 1 \text{si } u \ge 0} \cr \text{si } u < 0\vphantom{u^2 \text{si } u < 0}}\right.$$
+  $$\vec g(u) = \left\lbrace\matrix{u^2 + 1 \cr u^2}\quad \matrix{\text{si } u \ge 0 \cr \text{si } u \lt 0}\right.$$
 
 > **Fe de erratas (31/07/18):** en el ítem 04-f dice
 >
-> $$\vec g(u) = \left\lbrace\matrix{u^2 + 1\vphantom{u^2 + 1 \text{si } u \ge 0} \cr u^2\vphantom{u^2 \text{si } u < 0}}\quad \matrix{\text{si } u \ge 0\vphantom{u^2 + 1 \text{si } u \ge 0} \cr \text{si } u < 0\vphantom{u^2 \text{si } u < 0}}\right.$$
+\gt  $$\vec g(u) = \left\lbrace\matrix{u^2 + 1 \cr u^2}\quad \matrix{\text{si } u \ge 0 \cr \text{si } u \lt 0}\right.$$
 >
 > **debe decir**
 >
@@ -210,13 +210,13 @@ Analice la existencia de los siguientes límites de campos escalares.
 - n) $\displaystyle\lim_{(x,y)\to(0,0)} (x + y)\mathop{\mathrm{sen}}(1/x)\cos(1/y)$
 - o) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  $$f(x,y) = \left\lbrace\matrix{x^3/(x^2 - y^2)\vphantom{x^3/(x^2 - y^2) \text{si } x^2 - y^2 \ne 0} \cr 0\vphantom{0 \text{si } x^2 - y^2 = 0}}\quad \matrix{\text{si } x^2 - y^2 \ne 0\vphantom{x^3/(x^2 - y^2) \text{si } x^2 - y^2 \ne 0} \cr \text{si } x^2 - y^2 = 0\vphantom{0 \text{si } x^2 - y^2 = 0}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{x^3/(x^2 - y^2) \cr 0}\quad \matrix{\text{si } x^2 - y^2 \ne 0 \cr \text{si } x^2 - y^2 = 0}\right.$$
 - p) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  $$f(x,y) = \left\lbrace\matrix{xy\vphantom{xy \text{si } y \ge x} \cr x\mathop{\mathrm{sen}}(\frac{1}{y})\vphantom{x\mathop{\mathrm{sen}}(\frac{1}{y}) \text{si } y < x}}\quad \matrix{\text{si } y \ge x\vphantom{xy \text{si } y \ge x} \cr \text{si } y < x\vphantom{x\mathop{\mathrm{sen}}(\frac{1}{y}) \text{si } y < x}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{xy \cr x\mathop{\mathrm{sen}}(\frac{1}{y})}\quad \matrix{\text{si } y \ge x \cr \text{si } y \lt x}\right.$$
 - q) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  $$f(x,y) = \left\lbrace\matrix{(x + y)/(x^2 + xy + y^2)\vphantom{(x + y)/(x^2 + xy + y^2) \text{si } (x,y) \ne (0,0)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{(x + y)/(x^2 + xy + y^2) \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{(x + y)/(x^2 + xy + y^2) \cr 0}\quad \matrix{\text{si } (x,y) \ne (0,0) \cr \text{si } (x,y) = (0,0)}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -850,7 +850,7 @@ Indique un ejemplo de campo escalar con una discontinuidad evitable.
 
 **Respuesta:**
 
-$$f(x,y) = \left\lbrace\matrix{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2}\vphantom{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} (x,y)\ne(0,0)} \cr 0\vphantom{0 (x,y) = (0,0)}}\quad \matrix{(x,y)\ne(0,0)\vphantom{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} (x,y)\ne(0,0)} \cr (x,y) = (0,0)\vphantom{0 (x,y) = (0,0)}}\right.$$
+$$f(x,y) = \left\lbrace\matrix{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} \cr 0}\quad \matrix{(x,y)\ne(0,0) \cr (x,y) = (0,0)}\right.$$
 
 El límite en el origen existe y vale 1, pero $f(0,0) = 0 \ne 1$. Redefiniendo $f(0,0) = 1$ queda continua.
 
@@ -867,7 +867,7 @@ Indique un ejemplo de campo escalar con una discontinuidad esencial.
 
 **Respuesta:**
 
-$$f(x,y) = \left\lbrace\matrix{\dfrac{2xy}{x^2+y^2}\vphantom{\dfrac{2xy}{x^2+y^2} (x,y)\ne(0,0)} \cr 0\vphantom{0 (x,y) = (0,0)}}\quad \matrix{(x,y)\ne(0,0)\vphantom{\dfrac{2xy}{x^2+y^2} (x,y)\ne(0,0)} \cr (x,y) = (0,0)\vphantom{0 (x,y) = (0,0)}}\right.$$
+$$f(x,y) = \left\lbrace\matrix{\dfrac{2xy}{x^2+y^2} \cr 0}\quad \matrix{(x,y)\ne(0,0) \cr (x,y) = (0,0)}\right.$$
 
 El límite en el origen no existe: por $y = mx$ da $\dfrac{2m}{1+m^2}$. Ningún valor de $f(0,0)$ la hace continua.
 

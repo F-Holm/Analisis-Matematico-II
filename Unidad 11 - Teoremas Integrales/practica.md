@@ -11,7 +11,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 >   - $\nabla\cdot\bar f \equiv \mathop{\mathrm{div}}(\bar f)$ simboliza a la ***divergencia*** de $\bar f$, $\ \mathop{\mathrm{div}}(\bar f) \doteq P'_ x + Q'_ y + R'_ z$.
 >   -
 >
->     $$\nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial x}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr P\vphantom{P Q R}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial y}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr Q\vphantom{P Q R}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr \frac{\partial}{\partial z}\vphantom{\frac{\partial}{\partial x} \frac{\partial}{\partial y} \frac{\partial}{\partial z}} \cr R\vphantom{P Q R}}\right| \doteq (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$$
+\gt      $$\nabla\times\bar f \equiv \mathop{\mathrm{rot}}(\bar f) = \left|\matrix{\breve\imath \cr \frac{\partial}{\partial x} \cr P}\quad \matrix{\breve\jmath \cr \frac{\partial}{\partial y} \cr Q}\quad \matrix{\breve k \cr \frac{\partial}{\partial z} \cr R}\right| \doteq (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$$
 >
 >     es el ***rotor*** de $\bar f$.
 > - Un campo es:
@@ -648,7 +648,7 @@ En $\Re^3$, demuestre que:
 
 **a)** $\mathop{\mathrm{rot}}\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = \bar 0$ equivale a $R'_ y = Q'_ z$, $P'_ z = R'_ x$ y $Q'_ x = P'_ y$, que son exactamente las simetrías de la jacobiana
 
-$$\left(\matrix{P'_ x\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ x\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ x\vphantom{R'_ x R'_ y R'_ z}}\quad \matrix{P'_ y\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ y\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ y\vphantom{R'_ x R'_ y R'_ z}}\quad \matrix{P'_ z\vphantom{P'_ x P'_ y P'_ z} \cr Q'_ z\vphantom{Q'_ x Q'_ y Q'_ z} \cr R'_ z\vphantom{R'_ x R'_ y R'_ z}}\right)$$
+$$\left(\matrix{P'_ x \cr Q'_ x \cr R'_ x}\quad \matrix{P'_ y \cr Q'_ y \cr R'_ y}\quad \matrix{P'_ z \cr Q'_ z \cr R'_ z}\right)$$
 
 **b)**
 

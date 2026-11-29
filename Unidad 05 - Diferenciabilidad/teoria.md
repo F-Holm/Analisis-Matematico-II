@@ -175,7 +175,7 @@ $$w = x^a y^b \ \Rightarrow\ \varepsilon_ {\text{rel}\thinspace w} = |a|\thinspa
 - De $\mathbb{R}^n$ en $\mathbb{R}$ son $T(\vec x) = \sum a_ ix_ i$, con $a_ i = T(\breve e_ i)$. Son polinomios, así que son **continuas**.
 - Una T.L. queda definida por las imágenes de una base. Su **matriz asociada** (de $m\times n$) tiene por columnas las imágenes de los versores canónicos. Ejemplo: $T(x,y) = (2x,\ 3y,\ x - y)$ tiene $T(1,0) = (2,0,1)$, $T(0,1) = (0,3,-1)$ y matriz
 
-  $$\left(\matrix{2\vphantom{2 0} \cr 0\vphantom{0 3} \cr 1\vphantom{1 -1}}\quad \matrix{0\vphantom{2 0} \cr 3\vphantom{0 3} \cr -1\vphantom{1 -1}}\right)$$
+  $$\left(\matrix{2 \cr 0 \cr 1}\quad \matrix{0 \cr 3 \cr -1}\right)$$
 
 **Diferencial en una variable.** Si $f$ es derivable en $x_0$, el cociente incremental es su límite más un infinitésimo:
 

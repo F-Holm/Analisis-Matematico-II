@@ -280,7 +280,7 @@ Analice por definición la existencia de las derivadas parciales de $f$ en el pu
 - a) $f(x,y) = 3x^2 + 2xy$, $\bar A = (1,2)$.
 - b)
 
-  $$f(x,y) = \left\lbrace\matrix{x^2 + 2y\vphantom{x^2 + 2y \text{si } x \ge 1} \cr 2x - y\vphantom{2x - y \text{si } x < 1}}\quad \matrix{\text{si } x \ge 1\vphantom{x^2 + 2y \text{si } x \ge 1} \cr \text{si } x < 1\vphantom{2x - y \text{si } x < 1}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{x^2 + 2y \cr 2x - y}\quad \matrix{\text{si } x \ge 1 \cr \text{si } x \lt 1}\right.$$
 
   $\bar A = (1,1)$.
 - c) $f(x,y) = \sqrt{x^4 + 2y^2}$, $\bar A = (0,0)$.
@@ -540,12 +540,12 @@ Estudie la derivabilidad en distintas direcciones en el punto $\bar A$ que se in
 
 - a)
 
-  $$f(x,y) = \left\lbrace\matrix{\dfrac{xy - x}{x^2 + (y - 1)^2}\vphantom{\dfrac{xy - x}{x^2 + (y - 1)^2} \text{si } (x,y) \ne (0,1)} \cr 0\vphantom{0 \text{si } (x,y) = (0,1)}}\quad \matrix{\text{si } (x,y) \ne (0,1)\vphantom{\dfrac{xy - x}{x^2 + (y - 1)^2} \text{si } (x,y) \ne (0,1)} \cr \text{si } (x,y) = (0,1)\vphantom{0 \text{si } (x,y) = (0,1)}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{xy - x}{x^2 + (y - 1)^2} \cr 0}\quad \matrix{\text{si } (x,y) \ne (0,1) \cr \text{si } (x,y) = (0,1)}\right.$$
 
   $\quad \bar A = (0,1)$.
 - b)
 
-  $$f(x,y) = \left\lbrace\matrix{\dfrac{y^2}{x}\vphantom{\dfrac{y^2}{x} \text{si } (x,y) \ne (0,y)} \cr 0\vphantom{0 \text{si } (x,y) = (0,y)}}\quad \matrix{\text{si } (x,y) \ne (0,y)\vphantom{\dfrac{y^2}{x} \text{si } (x,y) \ne (0,y)} \cr \text{si } (x,y) = (0,y)\vphantom{0 \text{si } (x,y) = (0,y)}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{y^2}{x} \cr 0}\quad \matrix{\text{si } (x,y) \ne (0,y) \cr \text{si } (x,y) = (0,y)}\right.$$
 
   $\quad \bar A = (0,0)$.
 
@@ -582,7 +582,7 @@ La función es derivable en **todas** las direcciones.
 - a) Sólo es derivable, con resultado 0, según $(0,1)$, $(0,-1)$, $(1,0)$ y $(-1,0)$.
 - b)
 
-  $$f'(\bar 0, (u,v)) = \left\lbrace\matrix{v^2/u\vphantom{v^2/u \text{si } u \ne 0} \cr 0\vphantom{0 \text{si } u = 0}}\quad \matrix{\text{si } u \ne 0\vphantom{v^2/u \text{si } u \ne 0} \cr \text{si } u = 0\vphantom{0 \text{si } u = 0}}\right.$$
+  $$f'(\bar 0, (u,v)) = \left\lbrace\matrix{v^2/u \cr 0}\quad \matrix{\text{si } u \ne 0 \cr \text{si } u = 0}\right.$$
 
   con $u^2 + v^2 = 1$.
 

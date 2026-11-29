@@ -31,7 +31,7 @@ Halle la intersección de la recta tangente a dicha curva en el punto $A$ con el
 
 **Paso 2 — Dirección tangente.**
 
-$$\vec d = \nabla F_ 1\times\nabla F_ 2 = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 2\vphantom{2 1 -1} \cr -1\vphantom{-1 4 1}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{2 1 -1} \cr 4\vphantom{-1 4 1}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr -1\vphantom{2 1 -1} \cr 1\vphantom{-1 4 1}}\right| = (5,\ -1,\ 9)$$
+$$\vec d = \nabla F_ 1\times\nabla F_ 2 = \left|\matrix{\breve\imath \cr 2 \cr -1}\quad \matrix{\breve\jmath \cr 1 \cr 4}\quad \matrix{\breve k \cr -1 \cr 1}\right| = (5,\ -1,\ 9)$$
 
 **Paso 3 — Recta tangente.** $\vec X = (5 + 5t,\ -t,\ 4 + 9t)$.
 
@@ -151,13 +151,13 @@ la matriz jacobiana de $\vec g$. Sabiendo que $\vec g(1,2) = (3,1)$ y que $h = f
 
 **Paso 1 — Jacobiana de** $\vec g$ **en** $(1,2)$.
 
-$$D\vec g(1,2) = \left(\matrix{0\vphantom{0 1} \cr 3\vphantom{3 4}}\quad \matrix{1\vphantom{0 1} \cr 4\vphantom{3 4}}\right)$$
+$$D\vec g(1,2) = \left(\matrix{0 \cr 3}\quad \matrix{1 \cr 4}\right)$$
 
 **Paso 2 — Gradiente de** $f$ **en** $\vec g(1,2) = (3,1)$. $\nabla f = (2uv,\ u^2 + 3v^2) = (6,\ 12)$.
 
 **Paso 3 — Regla de la cadena.**
 
-$$\nabla h(1,2) = (6,\ 12)\left(\matrix{0\vphantom{0 1} \cr 3\vphantom{3 4}}\quad \matrix{1\vphantom{0 1} \cr 4\vphantom{3 4}}\right) = (36,\ 54) = 18\thinspace(2,\ 3)$$
+$$\nabla h(1,2) = (6,\ 12)\left(\matrix{0 \cr 3}\quad \matrix{1 \cr 4}\right) = (36,\ 54) = 18\thinspace(2,\ 3)$$
 
 **Paso 4 — Direcciones y valores.** $\lVert\nabla h\rVert = 18\sqrt{13}$.
 
@@ -265,7 +265,7 @@ $\det = 22\cdot8 - 16 = 160 > 0$ y $g''_{xx} > 0$ ⇒ **mínimo local**. $\black
 
 **Respuesta:** $\nabla g(1,-1) = \vec 0$ y
 
-$$Hg(1,-1) = \left(\matrix{22\vphantom{22 4} \cr 4\vphantom{4 8}}\quad \matrix{4\vphantom{22 4} \cr 8\vphantom{4 8}}\right)$$
+$$Hg(1,-1) = \left(\matrix{22 \cr 4}\quad \matrix{4 \cr 8}\right)$$
 
 es definido positivo ⇒ mínimo local.
 
@@ -333,7 +333,7 @@ Entonces $f'_ u = \dfrac24 = \dfrac12$ y $f'_ v = -\dfrac34$.
 
 **Paso 3 — Regla de la cadena.**
 
-$$\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\left(\matrix{1\vphantom{1 3} \cr 2\vphantom{2 4}}\quad \matrix{3\vphantom{1 3} \cr 4\vphantom{2 4}}\right) = \left(-1,\ -\tfrac32\right)$$
+$$\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\left(\matrix{1 \cr 2}\quad \matrix{3 \cr 4}\right) = \left(-1,\ -\tfrac32\right)$$
 
 **Paso 4 — Aproximación.**
 

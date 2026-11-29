@@ -105,22 +105,22 @@ Son polinomios ⇒ $W = \Re^2$.
 - b) $Df(x,y) = \left(\dfrac{y^3 - x^2y}{(x^2+y^2)^2}\ \ \dfrac{x^3 - xy^2}{(x^2+y^2)^2}\right)$, $\ W = \Re^2 - \lbrace\bar 0\rbrace$.
 - c)
 
-  $$D\vec f(x,y,z) = \left(\matrix{2x\vphantom{2x 1 0} \cr \dfrac{2xz}{x^2+z^2}\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\quad \matrix{1\vphantom{2x 1 0} \cr 0\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\quad \matrix{0\vphantom{2x 1 0} \cr \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\right)$$
+  $$D\vec f(x,y,z) = \left(\matrix{2x \cr \dfrac{2xz}{x^2+z^2}}\quad \matrix{1 \cr 0}\quad \matrix{0 \cr \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}\right)$$
 
   $\ W = \lbrace(x,y,z) \in \Re^3 / x^2 + z^2 \ne 0\rbrace$.
 - d)
 
-  $$D\vec f(x,y,z) = \left(\matrix{kr^{-3}(1 - 3x^2/r^2)\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr -3kxy/r^5\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr -3kxz/r^5\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\quad \matrix{-3kxy/r^5\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr kr^{-3}(1 - 3y^2/r^2)\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr -3kyz/r^5\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\quad \matrix{-3kxz/r^5\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr -3kyz/r^5\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr kr^{-3}(1 - 3z^2/r^2)\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\right)$$
+  $$D\vec f(x,y,z) = \left(\matrix{kr^{-3}(1 - 3x^2/r^2) \cr -3kxy/r^5 \cr -3kxz/r^5}\quad \matrix{-3kxy/r^5 \cr kr^{-3}(1 - 3y^2/r^2) \cr -3kyz/r^5}\quad \matrix{-3kxz/r^5 \cr -3kyz/r^5 \cr kr^{-3}(1 - 3z^2/r^2)}\right)$$
 
   $\ W = \Re^3 - \lbrace\bar 0\rbrace$.
 - e)
 
-  $$Df(x,y) = \left\lbrace\matrix{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right)\vphantom{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) \text{si } (x,y) \ne (0,0)} \cr (0\ \ 0)\vphantom{(0\ \ 0) \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{(0\ \ 0) \text{si } (x,y) = (0,0)}}\right.$$
+  $$Df(x,y) = \left\lbrace\matrix{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) \cr (0\ \ 0)}\quad \matrix{\text{si } (x,y) \ne (0,0) \cr \text{si } (x,y) = (0,0)}\right.$$
 
   $\ W = \Re^2 - \lbrace\bar 0\rbrace$ (acercándose por rectas es sencillo probar que $f'_y$ no es continua en el origen).
 - f)
 
-  $$D\vec f(x,y) = \left(\matrix{2xy^3\vphantom{2xy^3 3x^2y^2} \cr 2(x - y)\vphantom{2(x - y) 2(y - x)}}\quad \matrix{3x^2y^2\vphantom{2xy^3 3x^2y^2} \cr 2(y - x)\vphantom{2(x - y) 2(y - x)}}\right)$$
+  $$D\vec f(x,y) = \left(\matrix{2xy^3 \cr 2(x - y)}\quad \matrix{3x^2y^2 \cr 2(y - x)}\right)$$
 
   $\ W = \Re^2$.
 
@@ -190,7 +190,7 @@ También se ve con el gradiente: $\nabla f(0,0) = (0, 0)$ (las direccionales seg
 
 **Respuesta:**
 
-$$f'(\bar 0, (u,v)) = \left\lbrace\matrix{u^2/v\vphantom{u^2/v \text{si } v \ne 0} \cr 0\vphantom{0 \text{si } v = 0}}\quad \matrix{\text{si } v \ne 0\vphantom{u^2/v \text{si } v \ne 0} \cr \text{si } v = 0\vphantom{0 \text{si } v = 0}}\right.$$
+$$f'(\bar 0, (u,v)) = \left\lbrace\matrix{u^2/v \cr 0}\quad \matrix{\text{si } v \ne 0 \cr \text{si } v = 0}\right.$$
 
 con $u^2 + v^2 = 1$; no es continua en $\bar 0$ ⇒ no es diferenciable en $\bar 0$.
 
@@ -204,12 +204,12 @@ En los siguientes casos analice la derivabilidad en distintas direcciones y la d
 
 - a)
 
-  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^4}{x + y}\vphantom{\dfrac{x^4}{x + y} \text{si } x + y \ne 0} \cr 0\vphantom{0 \text{si } x + y = 0}}\quad \matrix{\text{si } x + y \ne 0\vphantom{\dfrac{x^4}{x + y} \text{si } x + y \ne 0} \cr \text{si } x + y = 0\vphantom{0 \text{si } x + y = 0}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^4}{x + y} \cr 0}\quad \matrix{\text{si } x + y \ne 0 \cr \text{si } x + y = 0}\right.$$
 
   observe que $f$ no es continua en $(0,0)$.
 - b)
 
-  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^2y}{x^2 + y^2}\vphantom{\dfrac{x^2y}{x^2 + y^2} \text{si } (x,y) \ne (0,0)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{\dfrac{x^2y}{x^2 + y^2} \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^2y}{x^2 + y^2} \cr 0}\quad \matrix{\text{si } (x,y) \ne (0,0) \cr \text{si } (x,y) = (0,0)}\right.$$
 
   . Verifique que en $(0,0)$ la función tiene dos direcciones de derivada direccional máxima y cuatro direcciones para las cuales la derivada resulta nula (cada dirección se especifica mediante el versor correspondiente).
 
@@ -467,7 +467,7 @@ $$\bar X'_ u = \left(1,\ -\frac{v^2}{u^2},\ \frac1v\right) \to (1,\ -1,\ \tfrac1
 
 **Paso 3 — Vector normal** $\vec n = \bar X'_ u \times \bar X'_ v$:
 
-$$\vec n = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{1 -1 \tfrac12} \cr -4\vphantom{-4 2 -\tfrac12}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr -1\vphantom{1 -1 \tfrac12} \cr 2\vphantom{-4 2 -\tfrac12}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr \tfrac12\vphantom{1 -1 \tfrac12} \cr -\tfrac12\vphantom{-4 2 -\tfrac12}}\right| = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)$$
+$$\vec n = \left|\matrix{\breve\imath \cr 1 \cr -4}\quad \matrix{\breve\jmath \cr -1 \cr 2}\quad \matrix{\breve k \cr \tfrac12 \cr -\tfrac12}\right| = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)$$
 
 Es $\ne \vec 0$ y las derivadas son continuas cerca de $(2,2)$ ⇒ $\bar A$ **es regular**. Multiplicando por $-2$ se obtiene un normal más cómodo: $(1, 3, 4)$.
 
@@ -1006,7 +1006,7 @@ Además, sobre $x = y^{3/2}$ con $y \ge 0$ el límite da $1/3$. En ningún caso 
 
 **Respuesta:** Verifique que la $f$ propuesta cumple con la definición de diferenciabilidad en $(0,0)$. Por otra parte,
 
-$$f'_ x(x,y) = \left\lbrace\matrix{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}}\vphantom{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} \text{si } (x,y) \ne (0,y)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,y)\vphantom{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} \text{si } (x,y) \ne (0,y)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
+$$f'_ x(x,y) = \left\lbrace\matrix{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} \cr 0}\quad \matrix{\text{si } (x,y) \ne (0,y) \cr \text{si } (x,y) = (0,0)}\right.$$
 
 con lo cual $f'_ x$ no es continua en $(0,0)$. Esto puede demostrarse analizando límites por curvas: por ejemplo, acercándose por $x = y^2$, $\lim\limits_ {y\to0} f'_ x(y^2, y) = \infty$. También puede analizarse por $x = y^{3/2}$ con $y \ge 0$, que resulta $\lim\limits_ {y\to0^+} f'_ x(y^{3/2}, y) = 1/3$.
 

@@ -69,7 +69,7 @@ Sea $C$ la curva definida por la intersección de las superficies $S_ 1$: $3xy +
 
 **Paso 3 — Dirección tangente.**
 
-$$\vec v_ t = \nabla f_ 1\times\nabla f_ 2 = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 7\vphantom{7 6 0} \cr 5\vphantom{5 1 -1}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr 6\vphantom{7 6 0} \cr 1\vphantom{5 1 -1}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr 0\vphantom{7 6 0} \cr -1\vphantom{5 1 -1}}\right| = (-6,\ 7,\ -23)$$
+$$\vec v_ t = \nabla f_ 1\times\nabla f_ 2 = \left|\matrix{\breve\imath \cr 7 \cr 5}\quad \matrix{\breve\jmath \cr 6 \cr 1}\quad \matrix{\breve k \cr 0 \cr -1}\right| = (-6,\ 7,\ -23)$$
 
 **Paso 4 — Recta tangente.** $\vec X = (1, 2, 3) + \alpha(-6, 7, -23)$.
 
@@ -109,11 +109,11 @@ Dado el campo $z = f(x,y)$ tal que la ecuación del plano tangente al gráfico d
 
 **Paso 3 — Jacobiana de** $\vec g = (u^2v,\ u + v)$:
 
-$$D\vec g = \left(\matrix{2uv\vphantom{2uv u^2} \cr 1\vphantom{1 1}}\quad \matrix{u^2\vphantom{2uv u^2} \cr 1\vphantom{1 1}}\right) \ \Rightarrow\ D\vec g(-1,1) = \left(\matrix{-2\vphantom{-2 1} \cr 1\vphantom{1 1}}\quad \matrix{1\vphantom{-2 1} \cr 1\vphantom{1 1}}\right)$$
+$$D\vec g = \left(\matrix{2uv \cr 1}\quad \matrix{u^2 \cr 1}\right) \ \Rightarrow\ D\vec g(-1,1) = \left(\matrix{-2 \cr 1}\quad \matrix{1 \cr 1}\right)$$
 
 **Paso 4 — Regla de la cadena.**
 
-$$\nabla h(-1,1) = \left(3,\ -\tfrac32\right)\left(\matrix{-2\vphantom{-2 1} \cr 1\vphantom{1 1}}\quad \matrix{1\vphantom{-2 1} \cr 1\vphantom{1 1}}\right) = \left(-6 - \tfrac32,\ 3 - \tfrac32\right) = \left(-\tfrac{15}{2},\ \tfrac32\right)$$
+$$\nabla h(-1,1) = \left(3,\ -\tfrac32\right)\left(\matrix{-2 \cr 1}\quad \matrix{1 \cr 1}\right) = \left(-6 - \tfrac32,\ 3 - \tfrac32\right) = \left(-\tfrac{15}{2},\ \tfrac32\right)$$
 
 **Paso 5 — Aproximación** con incremento $(0{,}02;\ 0{,}02)$:
 
@@ -148,7 +148,7 @@ Los puntos son $(0,1)$, $(0,-1)$, $(2,0)$ y $(-2,0)$.
 
 **Paso 2 — Hessiano.**
 
-$$Hf = \left(\matrix{2y\vphantom{2y 2x} \cr 2x\vphantom{2x 8y}}\quad \matrix{2x\vphantom{2y 2x} \cr 8y\vphantom{2x 8y}}\right)$$
+$$Hf = \left(\matrix{2y \cr 2x}\quad \matrix{2x \cr 8y}\right)$$
 
 | Punto | $\det H$ | $f''_{xx}$ | Clasificación | $f$ |
 |---|---|---|---|---|
