@@ -111,12 +111,17 @@ $$A = 3\sqrt3 + \frac{4\pi}{3} \approx 9{,}38494$$
 
 **Respuesta:**
 
-- a) $125/24$.
-- b) $\dfrac13 + \dfrac\pi2$.
-- c) $8/3$.
-- d) $0.5$.
-- e) $20\arcsin(1/\sqrt5) \cong 9.27295$.
-- f) $3\sqrt3 + 4\pi/3 \cong 9.38494$.
+**a)** $\displaystyleA = \int_ {-3/2}^{1}dx\int_ {2x^2+1}^{4-x}dy = \frac{125}{24}$.
+
+**b)** $\displaystyleA = \int_ {-1}^{1}dx\int_ {x^2}^{\sqrt{2-x^2}}dy = \frac13 + \frac\pi2$.
+
+**c)** $\displaystyleA = \int_ 0^{4/3}dx\int_ {2-x}^{-x^2+2x+2}dy + \int_ {4/3}^{2}dx\int_ {2x-2}^{-x^2+2x+2}dy = \frac83$.
+
+**d)** $\displaystyleA = \int_ {-1}^{0}dx\int_ {x}^{x^3}dy + \int_ 0^1dx\int_ {x^3}^{x}dy = \frac12$.
+
+**e)** $\displaystyleA = \int_ {-2}^{2}dx\int_ {2|x|}^{\sqrt{20-x^2}}dy = 20\arcsin(1/\sqrt5) \cong 9.27295$.
+
+**f)** $\displaystyleA = \int_ {-\sqrt3}^{\sqrt3}dy\int_ {-\sqrt{4-y^2}}^{2-y^2}dx = 3\sqrt3 + \frac{4\pi}{3} \cong 9.38494$.
 
 </details>
 
@@ -206,12 +211,21 @@ $$\int_ 1^2\left(y^{-1/2} - y^{-1}\right)dy + \int_ 2^4\left(y^{-1/2} - \tfrac12
 
 **Respuesta:**
 
-- a) $2$.
-- b) $0$.
-- c) $2$.
-- d) $1$.
-- e) $9.5$.
-- f) $1 - \ln(2)$.
+**a)** $\displaystyle\int_ 0^\pi dx\int_ 0^{\mathop{\mathrm{sen}}x}dy = \int_ 0^1dy\int_ {\arcsin y}^{\pi - \arcsin y}dx = 2$.
+
+**b)** $\displaystyle\int_ {-1}^1dx\int_ {-1}^1x\thinspace dy = \int_ {-1}^1dy\int_ {-1}^1x\thinspace dx = 0$.
+
+**c)** $\displaystyle\int_ {-1}^1dx\int_ {-1}^1|x|\thinspace dy = \int_ {-1}^1dy\int_ {-1}^1|x|\thinspace dx = 2$.
+
+**d)** Orden $dy\thinspace dx$: $\displaystyle\int_ {-1}^0dx\int_ {x^2-1}^{1-x^2}(-2x)\thinspace dy + \int_ 0^1dx\int_ {x^2-1}^{1-x^2}xy\thinspace dy = 1$.
+
+Orden $dx\thinspace dy$: $\displaystyle\int_ {-1}^1dy\left[\int_ {-\sqrt{1-|y|}}^0(-2x)\thinspace dx + \int_ 0^{\sqrt{1-|y|}}xy\thinspace dx\right] = 1$.
+
+**e)** $\displaystyle\int_ 0^1dx\int_ 0^x(x + y)\thinspace dy + \int_ 1^4dx\int_ 0^1(x + y)\thinspace dy = \int_ 0^1dy\int_ y^4(x + y)\thinspace dx = 9.5$.
+
+**f)** Orden $dy\thinspace dx$: $\displaystyle\int_ 0^{\ln2}dx\int_ {e^x}^{e^{2x}}e^{-x}\thinspace dy = 1 - \ln2$.
+
+Orden $dx\thinspace dy$: $\displaystyle\int_ 1^2dy\int_ {\ln(y)/2}^{\ln y}e^{-x}\thinspace dx + \int_ 2^4dy\int_ {\ln(y)/2}^{\ln2}e^{-x}\thinspace dx = 1 - \ln2$.
 
 </details>
 
@@ -242,7 +256,7 @@ Resultado: $G = (0, 0)$.
 
 </details>
 
-**Respuesta:** Llamando $r$ al radio y $k$ a la constante de proporcionalidad: masa $= \dfrac{4kr^3}{3}$; $G = (0,0)$.
+**Respuesta:** Llamando $r$ al radio y $k$ a la constante de proporcionalidad, en polares: $\displaystyleM = \int_ 0^{2\pi}d\varphi\int_ 0^r k\rho|\mathop{\mathrm{sen}}\varphi|\cdot\rho\thinspace d\rho = \frac{4kr^3}{3}$. El centro de masa es $G = (0,0)$ por simetría.
 
 </details>
 
@@ -320,9 +334,11 @@ $$\int_ {-2}^3dx\int_ {x^2-4}^{x+2}dy = \int_ {-2}^3(-x^2 + x + 6)\thinspace dx 
 
 **Respuesta:**
 
-- a) $\dfrac13$.
-- b) $\dfrac{e - 1}{2}$.
-- c) $\dfrac{125}{6}$.
+**a)** $\displaystyle\int_ 0^1dx\int_ 0^{\sqrt{1-x^2}}x\thinspace dy = \frac13$.
+
+**b)** $\displaystyle\int_ 0^1dx\int_ 0^x e^{x^2}\thinspace dy = \frac{e - 1}{2}$, invirtiendo el orden.
+
+**c)** $\displaystyle\int_ {-2}^3dx\int_ {x^2-4}^{x+2}dy = \frac{125}{6}$, integrando primero en $y$.
 
 </details>
 
@@ -423,11 +439,15 @@ $$\int_ {\pi/4}^{3\pi/4}d\varphi\int_ {2/\mathop{\mathrm{sen}}\varphi}^{5/\matho
 
 **Respuesta:**
 
-- a) $2$.
-- b) $3\pi ab$.
-- c) $1638.4$.
-- d) $6$.
-- e) $3\pi/2$.
+**a)** $\displaystyle\int_ {-2}^2du\int_ {(u-2)/2}^{2}\frac{1}{6 - u}\thinspace dv = 2$, con $x = v$, $y = u - v$, $|J| = 1$.
+
+**b)** $\displaystyleA = \int_ 0^{2\pi}d\varphi\int_ 1^2ab\thinspace\rho\thinspace d\rho = 3\pi ab$, con $x = a\rho\cos\varphi$, $y = b\rho\mathop{\mathrm{sen}}\varphi$, $|J| = ab\rho$.
+
+**c)** $\displaystyle\int_ {-4}^4dv\int_ {-4}^4u^4\cdot\frac12\thinspace du = 1638.4$, con $u = x - y$, $v = x + y$, $|J| = 1/2$.
+
+**d)** $\displaystyle\int_ 0^1du\int_ {3u-3}^0 4(u - 1)^2\cdot2\thinspace dv = 6$, con $x = u + v$, $y = u - v$, $|J| = 2$.
+
+**e)** $\displaystyle\int_ {\pi/4}^{3\pi/4}d\varphi\int_ {2/\mathop{\mathrm{sen}}\varphi}^{5/\mathop{\mathrm{sen}}\varphi}\frac{\rho\mathop{\mathrm{sen}}\varphi}{\rho^2}\thinspace\rho\thinspace d\rho = \frac{3\pi}{2}$, en polares.
 
 </details>
 
@@ -460,8 +480,9 @@ $$\int_ {-\pi/4}^{\pi/4}d\varphi\int_ 0^2e^{\rho^2}\frac{\rho}{\sqrt2}\thinspace
 
 **Respuesta:**
 
-- a) $2\sqrt2\thinspace\pi$.
-- b) $\sqrt2\thinspace\pi\thinspace(e^4 - 1)/8 \cong 29.7663$.
+**a)** $\displaystyleA = \int_ 0^{2\pi}d\varphi\int_ 2^{2\sqrt2}\frac{\rho}{\sqrt2}\thinspace d\rho = 2\sqrt2\thinspace\pi$, con $x = \rho\cos\varphi$, $y = \rho\mathop{\mathrm{sen}}\varphi/\sqrt2$, $|J| = \rho/\sqrt2$.
+
+**b)** $\displaystyle\int_ {-\pi/4}^{\pi/4}d\varphi\int_ 0^2e^{\rho^2}\frac{\rho}{\sqrt2}\thinspace d\rho = \frac{\sqrt2\thinspace\pi\thinspace(e^4 - 1)}{8} \cong 29.7663$, con el mismo cambio.
 
 </details>
 
@@ -503,7 +524,7 @@ $$\int_ {-\infty}^\infty\frac{e^{-z^2/2}}{\sqrt{2\pi}}\thinspace dz = \frac{\sqr
 
 **Respuesta:**
 
-- a) $\pi$.
+- a) $\displaystyle\int_ 0^{2\pi}d\varphi\int_ 0^\infty e^{-\rho^2}\rho\thinspace d\rho = \pi$.
 - b) Se demuestra separando la integral; resulta $\int_{-\infty}^{\infty}e^{-u^2}du = \sqrt\pi$.
 - c) Se demuestra con el cambio $u = z/\sqrt2$.
 
@@ -540,7 +561,7 @@ $$\int_ 0^{\pi/4}\frac{\cos\varphi + 4\mathop{\mathrm{sen}}\varphi}{\cos^2\varph
 
 </details>
 
-**Respuesta:** $4$.
+**Respuesta:** $\displaystyle\int_ 0^{\pi/4}d\varphi\int_ 0^{4/(\cos\varphi + 4\mathop{\mathrm{sen}}\varphi)}\frac{\rho(\cos\varphi + 4\mathop{\mathrm{sen}}\varphi)}{\rho^2\cos^2\varphi}\thinspace\rho\thinspace d\rho = 4$
 
 </details>
 
@@ -600,8 +621,9 @@ $$\int_0^{\sqrt3}x\left(\sqrt3 + \frac{1}{\sqrt3}\right)x\thinspace dx = \frac{4
 
 **Respuesta:**
 
-- a) $3\pi/4$; planteo en cartesianas: $\displaystyle\int_ 0^2dx\int_ 0^{\sqrt{2x - x^2}}(x^2 + y^2)\thinspace dy$.
-- b) $4$; planteo en cartesianas: $\displaystyle\int_ 0^{\sqrt3}x\thinspace dx\int_ {-x/\sqrt3}^{\sqrt3x}dy$.
+**a)** $\displaystyle\int_ 0^2dx\int_ 0^{\sqrt{2x - x^2}}(x^2 + y^2)\thinspace dy = \frac{3\pi}{4}$.
+
+**b)** $\displaystyle\int_ 0^{\sqrt3}dx\int_ {-x/\sqrt3}^{\sqrt3x}x\thinspace dy = 4$.
 
 </details>
 
@@ -636,7 +658,7 @@ $$\frac\pi2\int_0^2\rho^2(4 - \rho^2)\thinspace d\rho = \frac\pi2\left(\frac{32}
 
 </details>
 
-**Respuesta:** $\dfrac{32}{15}\pi$; planteo en cartesianas: $\displaystyle\int_ 0^2dx\int_ 0^{\sqrt{4-x^2}}dy\int_ 0^{4-x^2-y^2}\sqrt{x^2+y^2}\thinspace dz$.
+**Respuesta:** $\displaystyle\int_ 0^2dx\int_ 0^{\sqrt{4-x^2}}dy\int_ 0^{4-x^2-y^2}\sqrt{x^2+y^2}\thinspace dz = \frac{32}{15}\pi$ (planteo en cartesianas).
 
 </details>
 
@@ -729,14 +751,21 @@ $$V = \iint(32 - 2x^2 - 2y^2)\thinspace dA = \int_ 0^{2\pi}\negthinspace\negthin
 
 **Respuesta:**
 
-- a) $\dfrac{68}{5}$.
-- b) $9$.
-- c) $\dfrac{16}{9}a^3(3\pi - 4)$.
-- d) $\dfrac43\pi a^3(\sqrt2 - 1)$.
-- e) $\dfrac{3}{10}$.
-- f) $36\pi$.
-- g) $\dfrac23\sqrt2 - \dfrac{7}{12}$.
-- h) $256\pi$.
+**a)** $\displaystyleV = \int_ 0^2dx\int_ {x^2/2}^{4-x}dy\int_ 0^{2y-x^2}dz = \frac{68}{5}$.
+
+**b)** $\displaystyleV = \int_ 0^3dx\int_ 0^{3-x}dy\int_ {x+y}^{6-x-y}dz = 9$.
+
+**c)** $\displaystyleV = \int_ {-\pi/2}^{\pi/2}d\theta\int_ 0^{2a\cos\theta}\rho\thinspace d\rho\int_ {-\sqrt{4a^2-\rho^2}}^{\sqrt{4a^2-\rho^2}}dy = \frac{16}{9}a^3(3\pi - 4)$, polares en el plano $xz$: $x = \rho\cos\theta$, $z = \rho\mathop{\mathrm{sen}}\theta$.
+
+**d)** $\displaystyleV = \int_ 0^{2\pi}d\varphi\int_ 0^{\pi/4}d\theta\int_ 0^{\sqrt2a}r^2\mathop{\mathrm{sen}}\theta\thinspace dr = \frac43\pi a^3(\sqrt2 - 1)$, en esféricas.
+
+**e)** $\displaystyleV = \int_ 0^1dx\int_ {x^2}^{\sqrt x}dz\int_ {-x}^{x}dy = \frac{3}{10}$.
+
+**f)** $\displaystyleV = \int_ 0^{2\pi}d\theta\int_ 0^3\rho\thinspace d\rho\int_ {2\rho\cos\theta}^{2\rho\cos\theta+4}dy = 36\pi$, polares en el plano $xz$: $x = \rho\cos\theta$, $z = \rho\mathop{\mathrm{sen}}\theta$.
+
+**g)** $\displaystyleV = \int_ 0^1dx\int_ {x^2}^{\sqrt{2-x^2}}dy\int_ 0^x dz = \frac23\sqrt2 - \frac{7}{12}$.
+
+**h)** $\displaystyleV = \iint_ {x^2+y^2\le16}dA\int_ {x^2}^{32-x^2-2y^2}dz = \int_ 0^{2\pi}d\varphi\int_ 0^4(32 - 2\rho^2)\thinspace\rho\thinspace d\rho = 256\pi$, proyectando sobre $xy$ y pasando a polares.
 
 </details>
 
@@ -780,7 +809,11 @@ $$x_ G = \frac{11{,}4}{7{,}5} = \frac{38}{25}, \qquad y_ G = \frac{15{,}6}{7{,}5
 
 </details>
 
-**Respuesta:** $G = (38/25,\ 52/25,\ 6/5)$.
+**Respuesta:** Con $\delta = kx$, la masa es
+
+$$M = \int_ 0^2dx\int_ x^{2x}dy\int_ 0^{6-x-y}kx\thinspace dz + \int_ 2^3dx\int_ x^{6-x}dy\int_ 0^{6-x-y}kx\thinspace dz = \frac{15}{2}k$$
+
+y, con los mismos límites, $x_ G = \frac{1}{M}\iiint_ H x\cdot kx\thinspace dV$ (y análogo para $y_ G$ y $z_ G$). Resulta $G = (38/25,\ 52/25,\ 6/5)$.
 
 </details>
 
@@ -806,7 +839,7 @@ $$I_x = \frac{16384}{30}k = \frac{8192}{15}k$$
 
 </details>
 
-**Respuesta:** $k\thinspace8192/15$.
+**Respuesta:** En cilíndricas de eje $x$ ($y = \rho\cos\theta$, $z = \rho\mathop{\mathrm{sen}}\theta$): $\displaystyleI_ x = \int_ 0^4dx\int_ 0^{2\pi}d\theta\int_ 0^x\rho^2\cdot k\rho|\cos\theta|\cdot\rho\thinspace d\rho = \frac{8192}{15}k$
 
 </details>
 
@@ -834,7 +867,7 @@ Coincide con $\frac13\pi R^2h$, con $R = h\tan\omega$.
 
 </details>
 
-**Respuesta:** $\dfrac{\pi h^3}{3}[\mathop{\mathrm{tg}}(\omega)]^2$.
+**Respuesta:** En cilíndricas, con el vértice en el origen: $\displaystyleV = \int_ 0^{2\pi}d\varphi\int_ 0^hdz\int_ 0^{z\tan\omega}\rho\thinspace d\rho = \frac{\pi h^3}{3}\tan^2\omega$
 
 </details>
 
@@ -891,9 +924,11 @@ $$M = \int_ 0^2dz\int_ 0^{2\pi}d\varphi\int_ 0^3k\rho|\mathop{\mathrm{sen}}\varp
 
 **Respuesta:**
 
-- a) $k\dfrac{128}{15}\pi$.
-- b) $k\pi\sqrt2/8$.
-- c) $72k$.
+**a)** $\displaystyleM = \int_ 0^{2\pi}d\varphi\int_ 0^2d\rho\int_ {4-\rho^2}^{8-2\rho^2}k\rho\cdot\rho\thinspace dz = \frac{128}{15}\pi k$, en cilíndricas.
+
+**b)** $\displaystyleM = \int_ {-1}^1dx\int_ {\pi/4}^{3\pi/4}d\theta\int_ 0^{\sqrt{1-x^2}}k\rho\mathop{\mathrm{sen}}\theta\cdot\rho\thinspace d\rho = \frac{\sqrt2\thinspace\pi k}{8}$, cilíndricas de eje $x$: $y = \rho\cos\theta$, $z = \rho\mathop{\mathrm{sen}}\theta$.
+
+**c)** $\displaystyleM = \int_ 0^2dz\int_ 0^{2\pi}d\varphi\int_ 0^3k\rho|\mathop{\mathrm{sen}}\varphi|\cdot\rho\thinspace d\rho = 72k$, en cilíndricas.
 
 </details>
 
@@ -932,7 +967,7 @@ $$V = 2\pi\left[8\rho^2 - 2\rho^4 + \frac{\rho^6}{6}\right]_0^2 = 2\pi\left(32 -
 
 </details>
 
-**Respuesta:** $64\pi/3$ (cm³).
+**Respuesta:** En cilíndricas: $\displaystyleV = \int_ 0^{2\pi}d\varphi\int_ 0^2\rho\thinspace d\rho\int_ {8\rho^2-\rho^4}^{16}dz = \frac{64\pi}{3}$ cm³.
 
 </details>
 
