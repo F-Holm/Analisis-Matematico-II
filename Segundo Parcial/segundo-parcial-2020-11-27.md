@@ -22,11 +22,11 @@ Sea $\bar f(x,y) = (yg''(x) + x^2 - x;\ \cos(y) + g(x) + x)$, con $g \in C^1$. H
 
 > Para que aparezca $g''$ en el campo hace falta $g \in C^2$ (y $C^3$ para que $P \in C^1$); se supone así.
 
-**Paso 1 — Condición de simetría.** En $\mathbb{R}^2$ (simplemente conexo) $\bar f$ es conservativo si y solo si $P'_y = Q'_x$:
+**Paso 1 — Condición de simetría.** En $\mathbb{R}^2$ (simplemente conexo) $\bar f$ es conservativo si y solo si $P'_ y = Q'_ x$:
 
-$$P'_y = g''(x), \qquad Q'_x = g'(x) + 1 \quad\Longrightarrow\quad g'' - g' = 1$$
+$$P'_ y = g''(x), \qquad Q'_ x = g'(x) + 1 \quad\Longrightarrow\quad g'' - g' = 1$$
 
-**Paso 2 — Resolver para $g'$.** Llamando $u = g'$: $u' - u = 1 \Rightarrow u = Ce^x - 1$. Con $g'(0) = 0$: $C = 1$, así que $g'(x) = e^x - 1$.
+**Paso 2 — Resolver para** $g'$. Llamando $u = g'$: $u' - u = 1 \Rightarrow u = Ce^x - 1$. Con $g'(0) = 0$: $C = 1$, así que $g'(x) = e^x - 1$.
 
 **Paso 3 — Integrar.** $g(x) = e^x - x + D$, y $g(0) = 1 \Rightarrow D = 0$:
 
@@ -71,7 +71,7 @@ b) Sea h: R → R una función $C^1$, calcule el flujo de $\bar f(x,y,z) = (-3x^
 
 **Paso 2 — Volumen.**
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^4(20 - r^2 - r)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(10\cdot16 - \frac{256}{4} - \frac{64}{3}\right) = 2\pi\cdot\frac{224}{3} = \frac{448\pi}{3}$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^4(20 - r^2 - r)\thinspace r\thinspace dr\thinspace d\theta = 2\pi\left(10\cdot16 - \frac{256}{4} - \frac{64}{3}\right) = 2\pi\cdot\frac{224}{3} = \frac{448\pi}{3}$$
 
 **b) Paso 1 — Divergencia.**
 
@@ -109,11 +109,11 @@ Calcule la circulación de $\bar f(x,y,z) = (x^3 - 5 + z,\ xy + \mathop{\mathrm{
 
 **Paso 2 — Rotor.**
 
-$$\nabla\times\bar f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (0 - 0,\ 1 - 0,\ y - 0) = (0, 1, y)$$
+$$\nabla\times\bar f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (0 - 0,\ 1 - 0,\ y - 0) = (0, 1, y)$$
 
 **Paso 3 — Stokes con otra superficie.** Como el resultado solo depende del borde, se usa el disco $S_1$: $z = 3$, $x^2 + y^2 \le 4$, con normal $(0,0,1)$ (la misma orientación que el paraboloide con normal hacia arriba, que induce el recorrido antihorario visto desde arriba):
 
-$$\oint\bar f\cdot d\bar s = \iint_{S_1}(0,1,y)\cdot(0,0,1)\thinspace dA = \iint_{x^2 + y^2 \le 4} y\thinspace dA = 0$$
+$$\oint\bar f\cdot d\bar s = \iint_ {S_ 1}(0,1,y)\cdot(0,0,1)\thinspace dA = \iint_ {x^2 + y^2 \le 4} y\thinspace dA = 0$$
 
 por simetría del disco respecto del eje $x$.
 
@@ -141,7 +141,7 @@ Calcule el área de la porción de superficie descripta por $6 - x^2 - y^2 = z$,
 
 **Paso 3 — Calcular** (sustitución $u = 1 + 4r^2$, $du = 8r\thinspace dr$):
 
-$$A = \frac{\pi}{2}\int_1^2\sqrt{1 + 4r^2}\thinspace r\thinspace dr = \frac{\pi}{2}\cdot\frac{1}{12}\left[(1 + 4r^2)^{3/2}\right]_1^2 = \frac{\pi}{24}\left(17\sqrt{17} - 5\sqrt5\right)$$
+$$A = \frac{\pi}{2}\int_ 1^2\sqrt{1 + 4r^2}\thinspace r\thinspace dr = \frac{\pi}{2}\cdot\frac{1}{12}\left[(1 + 4r^2)^{3/2}\right]_ 1^2 = \frac{\pi}{24}\left(17\sqrt{17} - 5\sqrt5\right)$$
 
 </details>
 

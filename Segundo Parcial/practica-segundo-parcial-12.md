@@ -27,7 +27,7 @@ Justifique por qué en un caso se puede aplicar el teorema de Green y en el otro
 
 **Integrando de Green.** Fuera del origen:
 
-$$Q'_x = \frac{y^2 - x^2}{(x^2 + y^2)^2} = P'_y \Rightarrow Q'_x - P'_y = 0$$
+$$Q'_ x = \frac{y^2 - x^2}{(x^2 + y^2)^2} = P'_ y \Rightarrow Q'_ x - P'_ y = 0$$
 
 **a)** El disco $(x - 3)^2 + y^2 \le 1$ no contiene al origen, así que $\vec f \in C^1$ en un abierto que contiene al disco. Por Green:
 
@@ -60,12 +60,12 @@ Halle la solución de $y'' - 2y' + 5y = 0$ que cumple $y(0) = 1$ e $y'(0) = 3$.
 
 **Paso 1 — Ecuación característica.** $r^2 - 2r + 5 = 0 \Rightarrow r = 1 \pm 2i$.
 
-**Paso 2 — S.G.** $y = e^x(C_1\cos2x + C_2\mathop{\mathrm{sen}}2x)$.
+**Paso 2 — S.G.** $y = e^x(C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x)$.
 
 **Paso 3 — Constantes.**
 
 - $y(0) = C_1 = 1$.
-- $y' = e^x\left[(C_1 + 2C_2)\cos2x + (C_2 - 2C_1)\mathop{\mathrm{sen}}2x\right]$ ⇒ $y'(0) = C_1 + 2C_2 = 3 \Rightarrow C_2 = 1$.
+- $y' = e^x\left[(C_ 1 + 2C_ 2)\cos2x + (C_ 2 - 2C_ 1)\mathop{\mathrm{sen}}2x\right]$ ⇒ $y'(0) = C_ 1 + 2C_ 2 = 3 \Rightarrow C_ 2 = 1$.
 
 </details>
 
@@ -91,7 +91,7 @@ Calcule el flujo de $\vec f(x,y,z) = (xz,\ yz,\ z^2)$ a través de la semiesfera
 
 **Paso 2 — Divergencia.** $\mathop{\mathrm{div}}\vec f = z + z + 2z = 4z$. En esféricas:
 
-$$\iiint_V 4z\thinspace dV = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/2}\negthinspace\negthinspace\int_0^2 4\rho\cos\varphi\cdot\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot4\cdot\frac{16}{4}\cdot\frac12 = 16\pi$$
+$$\iiint_ V 4z\thinspace dV = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/2}\negthinspace\negthinspace\int_ 0^2 4\rho\cos\varphi\cdot\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot4\cdot\frac{16}{4}\cdot\frac12 = 16\pi$$
 
 **Paso 3 — Resultado.** $\Phi_S = 16\pi - 0 = 16\pi$.
 
@@ -113,13 +113,13 @@ Calcule la circulación de $\vec f(x,y) = (-y^2,\ xy)$ a lo largo de la frontera
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $Q'_x - P'_y = y - (-2y) = 3y$.
+**Paso 1 — Green.** $Q'_ x - P'_ y = y - (-2y) = 3y$.
 
 **Paso 2 — Región.** $-1 \le x \le 1$, $x^2 \le y \le 1$.
 
 **Paso 3 — Integral.**
 
-$$\oint\vec f\cdot d\vec s = \int_{-1}^1\negthinspace\int_{x^2}^1 3y\thinspace dy\thinspace dx = \int_{-1}^1\frac32(1 - x^4)\thinspace dx = \frac32\left(2 - \frac25\right) = \frac{12}{5}$$
+$$\oint\vec f\cdot d\vec s = \int_ {-1}^1\negthinspace\int_ {x^2}^1 3y\thinspace dy\thinspace dx = \int_ {-1}^1\frac32(1 - x^4)\thinspace dx = \frac32\left(2 - \frac25\right) = \frac{12}{5}$$
 
 </details>
 
@@ -145,7 +145,7 @@ Calcule la masa del trozo del plano $x + y + z = 2$ ubicado en el primer octante
 
 **Paso 3 — Integral.**
 
-$$M = \sqrt3\int_0^2\negthinspace\int_0^{2-x}x\thinspace dy\thinspace dx = \sqrt3\int_0^2 x(2 - x)\thinspace dx = \sqrt3\left(4 - \frac83\right) = \frac{4\sqrt3}{3}$$
+$$M = \sqrt3\int_ 0^2\negthinspace\int_ 0^{2-x}x\thinspace dy\thinspace dx = \sqrt3\int_ 0^2 x(2 - x)\thinspace dx = \sqrt3\left(4 - \frac83\right) = \frac{4\sqrt3}{3}$$
 
 </details>
 

@@ -26,7 +26,7 @@ Calcular el área de la porción de superficie $z = 5 - x^2 - y^2$ con $z \ge 2 
 
 **Paso 3 — Calcular** ($u = 1 + 4r^2$):
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2\sqrt{1 + 4r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{1}{12}\left[(1 + 4r^2)^{3/2}\right]_0^2 = \frac{\pi}{6}\left(17\sqrt{17} - 1\right)$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2\sqrt{1 + 4r^2}\thinspace r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{1}{12}\left[(1 + 4r^2)^{3/2}\right]_ 0^2 = \frac{\pi}{6}\left(17\sqrt{17} - 1\right)$$
 
 </details>
 
@@ -50,11 +50,11 @@ Calcule la circulación de $\bar f(x,y) = (2xe^y - 1;\ x^2e^y + yx)$ a lo largo 
 
 **Paso 2 — Green.**
 
-$$Q'_x - P'_y = (2xe^y + y) - 2xe^y = y$$
+$$Q'_ x - P'_ y = (2xe^y + y) - 2xe^y = y$$
 
 **Paso 3 — Calcular.**
 
-$$\oint_C\bar f\cdot d\bar s = \int_0^4\negthinspace\negthinspace\int_{4 - y}^{8 - 2y}y\thinspace dx\thinspace dy = \int_0^4 y(4 - y)\thinspace dy = 32 - \frac{64}{3} = \frac{32}{3}$$
+$$\oint_ C\bar f\cdot d\bar s = \int_ 0^4\negthinspace\negthinspace\int_ {4 - y}^{8 - 2y}y\thinspace dx\thinspace dy = \int_ 0^4 y(4 - y)\thinspace dy = 32 - \frac{64}{3} = \frac{32}{3}$$
 
 </details>
 
@@ -74,7 +74,7 @@ Sea $\bar f(x,y) = (-3x^2\cos(y) + 2x;\ x^3\mathop{\mathrm{sen}}(y) - 4)$, calcu
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Simetría.** $P'_y = 3x^2\mathop{\mathrm{sen}}y = Q'_x$ en $\mathbb{R}^2$ ⇒ conservativo.
+**Paso 1 — Simetría.** $P'_ y = 3x^2\mathop{\mathrm{sen}}y = Q'_ x$ en $\mathbb{R}^2$ ⇒ conservativo.
 
 **Paso 2 — Potencial.**
 
@@ -111,7 +111,7 @@ $$\mathop{\mathrm{div}}\bar f = 0 + 1 + 0 = 1$$
 
 **Paso 3 — Región.** $0 \le y \le x$ es el sector $0 \le \theta \le \frac{\pi}{4}$. En cilíndricas: $r \le z \le 4$, $0 \le r \le 4$.
 
-$$V = \int_0^{\pi/4}\negthinspace\negthinspace\int_0^4(4 - r)\thinspace r\thinspace dr\thinspace d\theta = \frac{\pi}{4}\left(32 - \frac{64}{3}\right) = \frac{8\pi}{3}$$
+$$V = \int_ 0^{\pi/4}\negthinspace\negthinspace\int_ 0^4(4 - r)\thinspace r\thinspace dr\thinspace d\theta = \frac{\pi}{4}\left(32 - \frac{64}{3}\right) = \frac{8\pi}{3}$$
 
 </details>
 
@@ -137,7 +137,7 @@ Defina coordenadas polares. Calcule $\iint_D\frac{x + 2y}{x^2 + y^2}\thinspace d
 
 $$x = r\cos\theta, \quad y = r\mathop{\mathrm{sen}}\theta, \qquad \left|\frac{\partial(x,y)}{\partial(r,\theta)}\right| = r$$
 
-y $\iint_D f(x,y)\thinspace dx\thinspace dy = \iint_{D'} f(r\cos\theta, r\mathop{\mathrm{sen}}\theta)\thinspace r\thinspace dr\thinspace d\theta$.
+y $\iint_ D f(x,y)\thinspace dx\thinspace dy = \iint_ {D'} f(r\cos\theta, r\mathop{\mathrm{sen}}\theta)\thinspace r\thinspace dr\thinspace d\theta$.
 
 **Paso 1 — Región.** $y \ge |x| \iff \frac{\pi}{4} \le \theta \le \frac{3\pi}{4}$. La recta $x + 2y = 4$ es $r(\cos\theta + 2\mathop{\mathrm{sen}}\theta) = 4$, así que $0 \le r \le \dfrac{4}{\cos\theta + 2\mathop{\mathrm{sen}}\theta}$ (el denominador es positivo en ese rango).
 
@@ -147,7 +147,7 @@ $$\frac{x + 2y}{x^2 + y^2}\cdot r = \frac{r(\cos\theta + 2\mathop{\mathrm{sen}}\
 
 **Paso 3 — Calcular.**
 
-$$\int_{\pi/4}^{3\pi/4}\negthinspace\negthinspace\int_0^{4/(\cos\theta + 2\mathop{\mathrm{sen}}\theta)}(\cos\theta + 2\mathop{\mathrm{sen}}\theta)\thinspace dr\thinspace d\theta = \int_{\pi/4}^{3\pi/4}4\thinspace d\theta = 2\pi$$
+$$\int_ {\pi/4}^{3\pi/4}\negthinspace\negthinspace\int_ 0^{4/(\cos\theta + 2\mathop{\mathrm{sen}}\theta)}(\cos\theta + 2\mathop{\mathrm{sen}}\theta)\thinspace dr\thinspace d\theta = \int_ {\pi/4}^{3\pi/4}4\thinspace d\theta = 2\pi$$
 
 </details>
 
@@ -159,7 +159,7 @@ $$\int_{\pi/4}^{3\pi/4}\negthinspace\negthinspace\int_0^{4/(\cos\theta + 2\matho
 
 ### T2) EDO desde sus soluciones y recta tangente
 
-a. Halle la ecuación diferencial homogénea $y^{(n)} + a_{n-1}y^{(n-1)} + \dots + a_1y' + a_0y = 0$ de menor orden posible que tenga como soluciones a $e^x$; $x$; $e^{-x}$
+a. Halle la ecuación diferencial homogénea $y^{(n)} + a_ {n-1}y^{(n-1)} + \dots + a_ 1y' + a_ 0y = 0$ de menor orden posible que tenga como soluciones a $e^x$; $x$; $e^{-x}$
 
 b. Halle la solución de $y'' - y' = xe^x$ que en (0,2) posee recta tangente de ecuación $y = x + 2$
 
@@ -177,18 +177,18 @@ $$(r - 1)(r + 1)\thinspace r^2 = r^4 - r^2$$
 
 Orden mínimo 4: $y^{(4)} - y'' = 0$.
 
-**b) Paso 1 — Homogénea.** $r^2 - r = 0 \Rightarrow r = 0, 1$: $y_h = C_1 + C_2e^x$.
+**b) Paso 1 — Homogénea.** $r^2 - r = 0 \Rightarrow r = 0, 1$: $y_ h = C_ 1 + C_ 2e^x$.
 
 **Paso 2 — Particular.** $r = 1$ es raíz simple ⇒ $y_p = x(Ax + B)e^x = (Ax^2 + Bx)e^x$.
 
 - $y_p' = (Ax^2 + (2A + B)x + B)e^x$.
 - $y_p'' = (Ax^2 + (4A + B)x + 2A + 2B)e^x$.
-- $y_p'' - y_p' = (2Ax + 2A + B)e^x = xe^x \Rightarrow A = \frac12$, $B = -1$.
+- $y_ p'' - y_ p' = (2Ax + 2A + B)e^x = xe^x \Rightarrow A = \frac12$, $B = -1$.
 
 **Paso 3 — Condiciones.** $y(0) = 2$, $y'(0) = 1$ (pendiente de la tangente).
 
-- $y = C_1 + C_2e^x + \left(\frac{x^2}{2} - x\right)e^x \Rightarrow y(0) = C_1 + C_2 = 2$.
-- $y' = C_2e^x + \left(\frac{x^2}{2} - 1\right)e^x \Rightarrow y'(0) = C_2 - 1 = 1 \Rightarrow C_2 = 2$, $C_1 = 0$.
+- $y = C_ 1 + C_ 2e^x + \left(\frac{x^2}{2} - x\right)e^x \Rightarrow y(0) = C_ 1 + C_ 2 = 2$.
+- $y' = C_ 2e^x + \left(\frac{x^2}{2} - 1\right)e^x \Rightarrow y'(0) = C_ 2 - 1 = 1 \Rightarrow C_ 2 = 2$, $C_ 1 = 0$.
 
 </details>
 

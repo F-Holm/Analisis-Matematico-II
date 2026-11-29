@@ -24,20 +24,18 @@ Halle la intersección de la recta tangente a dicha curva en el punto $A$ con el
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Gradientes en $A$** (allí $x - z = 1$ y $e^{yz} = 1$):
+**Paso 1 — Gradientes en** $A$ (allí $x - z = 1$ y $e^{yz} = 1$):
 
-- $F_1 = \ln(x - z) + y + x - 5$: $\nabla F_1 = \left(\dfrac{1}{x-z} + 1,\ 1,\ -\dfrac{1}{x-z}\right) = (2,\ 1,\ -1)$.
-- $F_2 = e^{yz} + z - x$: $\nabla F_2 = (-1,\ z\thinspace e^{yz},\ y\thinspace e^{yz} + 1) = (-1,\ 4,\ 1)$.
+- $F_ 1 = \ln(x - z) + y + x - 5$: $\nabla F_ 1 = \left(\dfrac{1}{x-z} + 1,\ 1,\ -\dfrac{1}{x-z}\right) = (2,\ 1,\ -1)$.
+- $F_ 2 = e^{yz} + z - x$: $\nabla F_ 2 = (-1,\ z\thinspace e^{yz},\ y\thinspace e^{yz} + 1) = (-1,\ 4,\ 1)$.
 
 **Paso 2 — Dirección tangente.**
 
-```math
-\vec d = \nabla F_1\times\nabla F_2 = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & -1 \cr -1 & 4 & 1 \end{vmatrix} = (5,\ -1,\ 9)
-```
+$$\vec d = \nabla F_ 1\times\nabla F_ 2 = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 2\vphantom{2 1 -1} \cr -1\vphantom{-1 4 1}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{2 1 -1} \cr 4\vphantom{-1 4 1}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr -1\vphantom{2 1 -1} \cr 1\vphantom{-1 4 1}}\right| = (5,\ -1,\ 9)$$
 
 **Paso 3 — Recta tangente.** $\vec X = (5 + 5t,\ -t,\ 4 + 9t)$.
 
-**Paso 4 — Intersección con $x + z = 10$.** $9 + 14t = 10 \Rightarrow t = \frac{1}{14}$.
+**Paso 4 — Intersección con** $x + z = 10$. $9 + 14t = 10 \Rightarrow t = \frac{1}{14}$.
 
 </details>
 
@@ -91,11 +89,11 @@ $$f(x,y) = \begin{cases} \dfrac{x^3 - x\thinspace(y + 1)^2}{x^2 + (y + 1)^2} & \
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Fuera de $(0,-1)$** $f$ es un cociente de polinomios con denominador no nulo ⇒ continua.
+**Paso 1 — Fuera de** $(0,-1)$ $f$ es un cociente de polinomios con denominador no nulo ⇒ continua.
 
-**Paso 2 — Límite en $(0,-1)$.** Con $w = y + 1$:
+**Paso 2 — Límite en** $(0,-1)$. Con $w = y + 1$:
 
-$$f = \underbrace{x}_{\to0}\cdot\underbrace{\frac{x^2 - w^2}{x^2 + w^2}}_{|\cdot|\le1} \to 0$$
+$$f = \underbrace{x}_ {\to0}\cdot\underbrace{\frac{x^2 - w^2}{x^2 + w^2}}_ {|\cdot|\le1} \to 0$$
 
 **Paso 3 — Continuidad.** Hace falta $k = \lim f = 0$.
 
@@ -151,19 +149,15 @@ la matriz jacobiana de $\vec g$. Sabiendo que $\vec g(1,2) = (3,1)$ y que $h = f
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Jacobiana de $\vec g$ en $(1,2)$.**
+**Paso 1 — Jacobiana de** $\vec g$ **en** $(1,2)$.
 
-```math
-D\vec g(1,2) = \begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix}
-```
+$$D\vec g(1,2) = \left(\matrix{0\vphantom{0 1} \cr 3\vphantom{3 4}}\quad \matrix{1\vphantom{0 1} \cr 4\vphantom{3 4}}\right)$$
 
-**Paso 2 — Gradiente de $f$ en $\vec g(1,2) = (3,1)$.** $\nabla f = (2uv,\ u^2 + 3v^2) = (6,\ 12)$.
+**Paso 2 — Gradiente de** $f$ **en** $\vec g(1,2) = (3,1)$. $\nabla f = (2uv,\ u^2 + 3v^2) = (6,\ 12)$.
 
 **Paso 3 — Regla de la cadena.**
 
-```math
-\nabla h(1,2) = (6,\ 12)\begin{pmatrix} 0 & 1 \cr 3 & 4 \end{pmatrix} = (36,\ 54) = 18\thinspace(2,\ 3)
-```
+$$\nabla h(1,2) = (6,\ 12)\left(\matrix{0\vphantom{0 1} \cr 3\vphantom{3 4}}\quad \matrix{1\vphantom{0 1} \cr 4\vphantom{3 4}}\right) = (36,\ 54) = 18\thinspace(2,\ 3)$$
 
 **Paso 4 — Direcciones y valores.** $\lVert\nabla h\rVert = 18\sqrt{13}$.
 
@@ -191,11 +185,11 @@ Dadas: $\Sigma$ la gráfica de $f$ con $f(x,y) = x^2 + \ln(x) - 2x\cos(x + y - 1
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Observación clave.** Como $p$ es el plano tangente, $h(1,0) = 0$ y $\nabla h(1,0) = \vec 0$. Además $p$ es lineal, así que **el Hessiano de $h$ es el de $f$**.
+**Paso 1 — Observación clave.** Como $p$ es el plano tangente, $h(1,0) = 0$ y $\nabla h(1,0) = \vec 0$. Además $p$ es lineal, así que **el Hessiano de** $h$ **es el de** $f$.
 
-**Paso 2 — Derivadas segundas de $f$** con $u = x + y - 1$, que vale 0 en $(1,0)$:
+**Paso 2 — Derivadas segundas de** $f$ con $u = x + y - 1$, que vale 0 en $(1,0)$:
 
-- $f'_x = 2x + \dfrac1x - 2\cos u + 2x\mathop{\mathrm{sen}}u$ y $f'_y = 2x\mathop{\mathrm{sen}}u$.
+- $f'_ x = 2x + \dfrac1x - 2\cos u + 2x\mathop{\mathrm{sen}}u$ y $f'_ y = 2x\mathop{\mathrm{sen}}u$.
 - $f''_{xx} = 2 - \dfrac{1}{x^2} + 4\mathop{\mathrm{sen}}u + 2x\cos u \to 2 - 1 + 0 + 2 = 3$.
 - $f''_{xy} = 2\mathop{\mathrm{sen}}u + 2x\cos u \to 2$.
 - $f''_{yy} = 2x\cos u \to 2$.
@@ -246,20 +240,20 @@ Sabiendo que $f: \mathbb{R}^2 \to \mathbb{R}$ es una función de clase $C^2$, cu
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Datos de $f$ en $(1,-1)$** (iguales a los de $p$):
+**Paso 1 — Datos de** $f$ **en** $(1,-1)$ (iguales a los de $p$):
 
 - $f = 4 - 1 + 1 - 1 - 1 = 2$;
-- $f'_x = -2x + y = -3$ y $f'_y = 2y + x + 1 = 0$;
+- $f'_ x = -2x + y = -3$ y $f'_ y = 2y + x + 1 = 0$;
 - $f''_ {xx} = -2$, $f''_ {xy} = 1$ y $f''_ {yy} = 2$.
 
-**Paso 2 — Gradiente de $g$.**
+**Paso 2 — Gradiente de** $g$.
 
-- $g'_x = 2f\thinspace f'_x + 12x = 2\cdot2\cdot(-3) + 12 = 0$.
-- $g'_y = 2f\thinspace f'_y = 0$.
+- $g'_ x = 2f\thinspace f'_ x + 12x = 2\cdot2\cdot(-3) + 12 = 0$.
+- $g'_ y = 2f\thinspace f'_ y = 0$.
 
 Es un punto crítico.
 
-**Paso 3 — Hessiano de $g$.**
+**Paso 3 — Hessiano de** $g$.
 
 - $g''_ {xx} = 2(f'_ x)^2 + 2f\thinspace f''_ {xx} + 12 = 18 - 8 + 12 = 22$.
 - $g''_ {xy} = 2f'_ xf'_ y + 2f\thinspace f''_ {xy} = 0 + 4 = 4$.
@@ -271,9 +265,7 @@ $\det = 22\cdot8 - 16 = 160 > 0$ y $g''_{xx} > 0$ ⇒ **mínimo local**. $\black
 
 **Respuesta:** $\nabla g(1,-1) = \vec 0$ y
 
-```math
-Hg(1,-1) = \begin{pmatrix} 22 & 4 \cr 4 & 8 \end{pmatrix}
-```
+$$Hg(1,-1) = \left(\matrix{22\vphantom{22 4} \cr 4\vphantom{4 8}}\quad \matrix{4\vphantom{22 4} \cr 8\vphantom{4 8}}\right)$$
 
 es definido positivo ⇒ mínimo local.
 
@@ -329,21 +321,19 @@ $\vec g(1,2) = (3,4)$, estando $f(u,v)$ definida implícitamente por la ecuació
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — $w_0$.** $w + 3\ln(w - 5) - 6 = 0$. Con $w_0 = 6$: $6 + 0 - 6 = 0$ ✓. Entonces $h(1,2) = f(3,4) = 6$.
+**Paso 1 —** $w_ 0$. $w + 3\ln(w - 5) - 6 = 0$. Con $w_ 0 = 6$: $6 + 0 - 6 = 0$ ✓. Entonces $h(1,2) = f(3,4) = 6$.
 
-**Paso 2 — Derivadas de $F$** en $(3,4,6)$, donde $w + v - 9 = 1$:
+**Paso 2 — Derivadas de** $F$ en $(3,4,6)$, donde $w + v - 9 = 1$:
 
 - $F'_u = \ln(w + v - 9) - 2 = -2$.
 - $F'_v = \dfrac{u}{w + v - 9} = 3$.
 - $F'_w = 1 + \dfrac{u}{w + v - 9} = 4$.
 
-Entonces $f'_u = \dfrac24 = \dfrac12$ y $f'_v = -\dfrac34$.
+Entonces $f'_ u = \dfrac24 = \dfrac12$ y $f'_ v = -\dfrac34$.
 
 **Paso 3 — Regla de la cadena.**
 
-```math
-\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\begin{pmatrix} 1 & 3 \cr 2 & 4 \end{pmatrix} = \left(-1,\ -\tfrac32\right)
-```
+$$\nabla h(1,2) = \left(\tfrac12,\ -\tfrac34\right)\left(\matrix{1\vphantom{1 3} \cr 2\vphantom{2 4}}\quad \matrix{3\vphantom{1 3} \cr 4\vphantom{2 4}}\right) = \left(-1,\ -\tfrac32\right)$$
 
 **Paso 4 — Aproximación.**
 
@@ -367,11 +357,11 @@ Siendo $h(x,y) = f(x^2 - y,\ xy^2)$, **calcule** aproximadamente $h(2.01,\ 0.99)
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Datos de $f$.** $z_0 = 3 + 4 - 5 = 2$ y $\nabla f(3,2) = (1,\ 2)$, de $z = u + 2v - 5$.
+**Paso 1 — Datos de** $f$. $z_0 = 3 + 4 - 5 = 2$ y $\nabla f(3,2) = (1,\ 2)$, de $z = u + 2v - 5$.
 
 **Paso 2 — Punto.** $(x,y) = (2,1)$ ⇒ $(u,v) = (4 - 1,\ 2) = (3,2)$ ✓. Entonces $h(2,1) = 2$.
 
-**Paso 3 — Derivadas de $u = x^2 - y$, $v = xy^2$** en $(2,1)$: $u'_x = 4$, $u'_y = -1$, $v'_x = y^2 = 1$ y $v'_y = 2xy = 4$.
+**Paso 3 — Derivadas de** $u = x^2 - y$, $v = xy^2$ en $(2,1)$: $u'_ x = 4$, $u'_ y = -1$, $v'_ x = y^2 = 1$ y $v'_ y = 2xy = 4$.
 
 **Paso 4 — Regla de la cadena.**
 
@@ -392,7 +382,7 @@ $$h(2{,}01;\ 0{,}99) \approx 2 + 6(0{,}01) + 7(-0{,}01) = 1{,}99$$
 
 ### R12) Distancia a lo largo de una recta tangente
 
-Sea **C** la curva definida como intersección de las superficies de ecuaciones $y = x^2$ y $e^{xz-1} - xy + \ln(yz) = 0$. Si $L_0$ es la recta tangente a **C** en $A = (1,1,1)$, calcule la distancia desde $A$ hasta el punto en que $L_0$ interseca al plano de ecuación $x + y = 8$.
+Sea **C** la curva definida como intersección de las superficies de ecuaciones $y = x^2$ y $e^{xz-1} - xy + \ln(yz) = 0$. Si $L_ 0$ es la recta tangente a **C** en $A = (1,1,1)$, calcule la distancia desde $A$ hasta el punto en que $L_ 0$ interseca al plano de ecuación $x + y = 8$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -400,10 +390,10 @@ Sea **C** la curva definida como intersección de las superficies de ecuaciones 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Gradientes en $A$.**
+**Paso 1 — Gradientes en** $A$.
 
-- $F_1 = y - x^2$: $\nabla F_1 = (-2x,\ 1,\ 0) = (-2,\ 1,\ 0)$.
-- $F_2 = e^{xz-1} - xy + \ln(yz)$: $\nabla F_2 = \left(z\thinspace e^{xz-1} - y,\ -x + \dfrac1y,\ x\thinspace e^{xz-1} + \dfrac1z\right) = (0,\ 0,\ 2)$.
+- $F_ 1 = y - x^2$: $\nabla F_ 1 = (-2x,\ 1,\ 0) = (-2,\ 1,\ 0)$.
+- $F_ 2 = e^{xz-1} - xy + \ln(yz)$: $\nabla F_ 2 = \left(z\thinspace e^{xz-1} - y,\ -x + \dfrac1y,\ x\thinspace e^{xz-1} + \dfrac1z\right) = (0,\ 0,\ 2)$.
 
 **Paso 2 — Dirección.** $\vec d = (-2,1,0)\times(0,0,2) = (2,\ 4,\ 0)$.
 
@@ -439,13 +429,13 @@ analizar continuidad, existencia de derivadas direccionales y diferenciabilidad 
 
 **Derivadas direccionales.** Con $\breve r = (a,b)$:
 
-$$\lim_{h\to0}\frac{h^2b^2\cos\negthinspace\left(\frac{1}{h^2}\right)}{h} = \lim_{h\to0}\underbrace{h\thinspace b^2}_{\to0}\cdot\underbrace{\cos(1/h^2)}_{\text{acot.}} = 0$$
+$$\lim_ {h\to0}\frac{h^2b^2\cos\negthinspace\left(\frac{1}{h^2}\right)}{h} = \lim_ {h\to0}\underbrace{h\thinspace b^2}_ {\to0}\cdot\underbrace{\cos(1/h^2)}_ {\text{acot.}} = 0$$
 
 Todas valen 0, así que $\nabla f(\vec 0) = (0,0)$.
 
 **Diferenciabilidad.** Hay que ver si
 
-$$\lim_{(h,k)\to\vec 0}\frac{f(h,k) - 0 - 0}{\sqrt{h^2 + k^2}} = \lim\underbrace{\frac{k}{\sqrt{h^2 + k^2}}}_{\text{acot.}}\cdot\underbrace{k}_{\to0}\cdot\underbrace{\cos\negthinspace\left(\frac{1}{h^2+k^2}\right)}_{\text{acot.}} = 0$$
+$$\lim_ {(h,k)\to\vec 0}\frac{f(h,k) - 0 - 0}{\sqrt{h^2 + k^2}} = \lim\underbrace{\frac{k}{\sqrt{h^2 + k^2}}}_ {\text{acot.}}\cdot\underbrace{k}_ {\to0}\cdot\underbrace{\cos\negthinspace\left(\frac{1}{h^2+k^2}\right)}_ {\text{acot.}} = 0$$
 
 Vale 0 ⇒ **es diferenciable**.
 

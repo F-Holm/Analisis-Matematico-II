@@ -6,7 +6,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 > **Nomenclatura y consideraciones básicas:**
 >
-> - Dada $f : \Re^n \to \Re^m \ /\ f(X) = (f_1(x), \cdots, f_m(x))$, cuando $f$ es derivable<sup>(\*)</sup> en $A$, queda definida la matriz jacobiana de $f$ en $A$ que denotamos como $Df(A)$:
+> - Dada $f : \Re^n \to \Re^m \ /\ f(X) = (f_ 1(x), \cdots, f_ m(x))$, cuando $f$ es derivable<sup>(\*)</sup> en $A$, queda definida la matriz jacobiana de $f$ en $A$ que denotamos como $Df(A)$:
 >
 > ```math
 > Df(A) = \begin{pmatrix} \frac{\partial f_1}{\partial x_1}(A) & \cdots & \frac{\partial f_1}{\partial x_n}(A) \cr \vdots & & \vdots \cr \frac{\partial f_m}{\partial x_1}(A) & \cdots & \frac{\partial f_m}{\partial x_n}(A) \end{pmatrix}.
@@ -14,7 +14,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 >
 > - Siendo $f$ un campo escalar derivable en $\bar A$, el vector cuyas componentes son los elementos de $Df(\bar A)$ se denomina gradiente de $f$ en $\bar A$ y lo denotamos $\nabla f(\bar A) \equiv \mathop{\mathrm{grad}} f(\bar A)$:
 >
-> $$\nabla f(\bar A) = \left(\frac{\partial f}{\partial x_1}(\bar A), \cdots, \frac{\partial f}{\partial x_n}(\bar A)\right).$$
+> $$\nabla f(\bar A) = \left(\frac{\partial f}{\partial x_ 1}(\bar A), \cdots, \frac{\partial f}{\partial x_ n}(\bar A)\right).$$
 >
 > - Decir que $f$ tiene matriz jacobiana continua en $W$ es equivalente a decir que $f \in C^1(W)$. Para funciones de una variable significa que la función $f'$ es continua en $W$; para las de varias variables significa que todas las derivadas parciales de 1° orden son funciones continuas en $W$.
 >
@@ -31,9 +31,7 @@ Exprese $Df(X)$ y halle el conjunto $W$ tal que $Df$ sea continua en $W$.
 - c) $\vec f(x,y,z) = (x^2 + y,\ z\ln(x^2 + z^2))$
 - d) $\vec f(\bar X) = \dfrac{k\thinspace\breve r}{r^2}$ con
 
-  ```math
-  \begin{cases} \bar r = \bar X = (x,y,z) \cr r = \Vert\bar r\Vert \end{cases}
-  ```
+  $$\left\lbrace\matrix{\bar r = \bar X = (x,y,z) \cr r = \Vert\bar r\Vert}\right.$$
 
   $k =$ cte.
 - e) $f(x,y) = \dfrac{xy^2}{x^2 + y^4}$ si $(x,y) \ne (0,0)$, $f(0,0) = 0$.
@@ -50,7 +48,7 @@ Exprese $Df(X)$ y halle el conjunto $W$ tal que $Df$ sea continua en $W$.
 **a)** Una variable ($t$) y tres componentes ⇒ matriz $3\times1$ (columna). El dominio es $t \ne -1$ y $t \ne \pi/2$.
 
 - $f_1' = 3t^2$.
-- $f_2 = \dfrac{(t-1)(t+1)}{t+1} = t - 1$ (para $t \ne -1$) ⇒ $f_2' = 1$.
+- $f_ 2 = \dfrac{(t-1)(t+1)}{t+1} = t - 1$ (para $t \ne -1$) ⇒ $f_ 2' = 1$.
 - $f_3 = \dfrac{\cos t}{2t - \pi}$, por la regla del cociente:
 
 $$f_3' = \frac{-\mathop{\mathrm{sen}}t\thinspace(2t - \pi) - 2\cos t}{(2t - \pi)^2} = -\frac{2\cos t}{(2t-\pi)^2} - \frac{\mathop{\mathrm{sen}}t}{2t - \pi}$$
@@ -59,7 +57,7 @@ Todas son continuas donde están definidas ⇒ $W = \lbrace t \ne -1 \wedge t \n
 
 **b)** Por la regla del cociente:
 
-$$f'_x = \frac{y(x^2+y^2) - xy\cdot 2x}{(x^2+y^2)^2} = \frac{y^3 - x^2y}{(x^2+y^2)^2}, \qquad f'_y = \frac{x^3 - xy^2}{(x^2+y^2)^2}$$
+$$f'_ x = \frac{y(x^2+y^2) - xy\cdot 2x}{(x^2+y^2)^2} = \frac{y^3 - x^2y}{(x^2+y^2)^2}, \qquad f'_ y = \frac{x^3 - xy^2}{(x^2+y^2)^2}$$
 
 Como la función no está definida en el origen: $W = \Re^2 - \lbrace\bar 0\rbrace$.
 
@@ -78,11 +76,11 @@ Las demás entradas son análogas (la matriz es simétrica). $W = \Re^3 - \lbrac
 
 **e)** **Fuera del origen**, por la regla del cociente:
 
-$$f'_x = \frac{y^2(x^2+y^4) - xy^2\cdot 2x}{(x^2+y^4)^2} = \frac{y^6 - x^2y^2}{(x^2+y^4)^2}, \qquad f'_y = \frac{2xy(x^2+y^4) - xy^2\cdot 4y^3}{(x^2+y^4)^2} = \frac{2x^3y - 2xy^5}{(x^2+y^4)^2}$$
+$$f'_ x = \frac{y^2(x^2+y^4) - xy^2\cdot 2x}{(x^2+y^4)^2} = \frac{y^6 - x^2y^2}{(x^2+y^4)^2}, \qquad f'_ y = \frac{2xy(x^2+y^4) - xy^2\cdot 4y^3}{(x^2+y^4)^2} = \frac{2x^3y - 2xy^5}{(x^2+y^4)^2}$$
 
 **En el origen** (por definición): $f(h,0) = 0$ y $f(0,k) = 0$ ⇒ $Df(0,0) = (0\ \ 0)$.
 
-**Continuidad de $f'_y$ en el origen:** sobre $y = mx$,
+**Continuidad de** $f'_y$ **en el origen:** sobre $y = mx$,
 
 $$f'_y(x, mx) = \frac{2mx^4(1 - m^4x^2)}{x^4(1 + m^4x^2)^2} \to 2m$$
 
@@ -101,38 +99,28 @@ Son polinomios ⇒ $W = \Re^2$.
 
 - a)
 
-  ```math
-  D\vec f(t) = \begin{pmatrix} 3t^2 \cr 1 \cr -\dfrac{2\cos(t)}{(2t-\pi)^2} - \dfrac{\mathop{\mathrm{sen}}(t)}{2t - \pi} \end{pmatrix}
-  ```
+  $$D\vec f(t) = \left(\matrix{3t^2 \cr 1 \cr -\dfrac{2\cos(t)}{(2t-\pi)^2} - \dfrac{\mathop{\mathrm{sen}}(t)}{2t - \pi}}\right)$$
 
   $\ W = \lbrace t \in \Re / t \ne -1 \wedge t \ne \pi/2\rbrace$.
 - b) $Df(x,y) = \left(\dfrac{y^3 - x^2y}{(x^2+y^2)^2}\ \ \dfrac{x^3 - xy^2}{(x^2+y^2)^2}\right)$, $\ W = \Re^2 - \lbrace\bar 0\rbrace$.
 - c)
 
-  ```math
-  D\vec f(x,y,z) = \begin{pmatrix} 2x & 1 & 0 \cr \dfrac{2xz}{x^2+z^2} & 0 & \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2) \end{pmatrix}
-  ```
+  $$D\vec f(x,y,z) = \left(\matrix{2x\vphantom{2x 1 0} \cr \dfrac{2xz}{x^2+z^2}\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\quad \matrix{1\vphantom{2x 1 0} \cr 0\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\quad \matrix{0\vphantom{2x 1 0} \cr \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)\vphantom{\dfrac{2xz}{x^2+z^2} 0 \dfrac{2z^2}{x^2+z^2} + \ln(x^2+z^2)}}\right)$$
 
   $\ W = \lbrace(x,y,z) \in \Re^3 / x^2 + z^2 \ne 0\rbrace$.
 - d)
 
-  ```math
-  D\vec f(x,y,z) = \begin{pmatrix} kr^{-3}(1 - 3x^2/r^2) & -3kxy/r^5 & -3kxz/r^5 \cr -3kxy/r^5 & kr^{-3}(1 - 3y^2/r^2) & -3kyz/r^5 \cr -3kxz/r^5 & -3kyz/r^5 & kr^{-3}(1 - 3z^2/r^2) \end{pmatrix}
-  ```
+  $$D\vec f(x,y,z) = \left(\matrix{kr^{-3}(1 - 3x^2/r^2)\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr -3kxy/r^5\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr -3kxz/r^5\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\quad \matrix{-3kxy/r^5\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr kr^{-3}(1 - 3y^2/r^2)\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr -3kyz/r^5\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\quad \matrix{-3kxz/r^5\vphantom{kr^{-3}(1 - 3x^2/r^2) -3kxy/r^5 -3kxz/r^5} \cr -3kyz/r^5\vphantom{-3kxy/r^5 kr^{-3}(1 - 3y^2/r^2) -3kyz/r^5} \cr kr^{-3}(1 - 3z^2/r^2)\vphantom{-3kxz/r^5 -3kyz/r^5 kr^{-3}(1 - 3z^2/r^2)}}\right)$$
 
   $\ W = \Re^3 - \lbrace\bar 0\rbrace$.
 - e)
 
-  ```math
-  Df(x,y) = \begin{cases} \left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) & \text{si } (x,y) \ne (0,0) \cr (0\ \ 0) & \text{si } (x,y) = (0,0) \end{cases}
-  ```
+  $$Df(x,y) = \left\lbrace\matrix{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right)\vphantom{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) \text{si } (x,y) \ne (0,0)} \cr (0\ \ 0)\vphantom{(0\ \ 0) \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{\left(\dfrac{y^6 - x^2y^2}{(x^2+y^4)^2}\ \ \dfrac{2x^3y - 2xy^5}{(x^2+y^4)^2}\right) \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{(0\ \ 0) \text{si } (x,y) = (0,0)}}\right.$$
 
   $\ W = \Re^2 - \lbrace\bar 0\rbrace$ (acercándose por rectas es sencillo probar que $f'_y$ no es continua en el origen).
 - f)
 
-  ```math
-  D\vec f(x,y) = \begin{pmatrix} 2xy^3 & 3x^2y^2 \cr 2(x - y) & 2(y - x) \end{pmatrix}
-  ```
+  $$D\vec f(x,y) = \left(\matrix{2xy^3\vphantom{2xy^3 3x^2y^2} \cr 2(x - y)\vphantom{2(x - y) 2(y - x)}}\quad \matrix{3x^2y^2\vphantom{2xy^3 3x^2y^2} \cr 2(y - x)\vphantom{2(x - y) 2(y - x)}}\right)$$
 
   $\ W = \Re^2$.
 
@@ -150,7 +138,7 @@ Siendo $f(x,y) = \sqrt{xy}$ si $xy \ge 0$ y $f(x,y) = x$ si $xy < 0$, calcule $f
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Definición** (derivada respecto del vector $\vec r = (2, -1)$):
+**Paso 1 — Definición** (derivada respecto del vector $\vec r = (2, -1){}$):
 
 $$f'((0,0), (2,-1)) = \lim_{h\to0}\frac{f(2h, -h) - f(0,0)}{h}$$
 
@@ -185,12 +173,12 @@ Sea $f(x,y) = x^2/y$ si $(x,y) \ne (x,0)$ con $f(x,0) = 0$. Demuestre que $f$ es
 
 **Paso 1 — Direccionales.** Sea $\breve r = (u, v)$, con $u^2 + v^2 = 1$.
 
-- **Si $v \ne 0$:** el punto $(hu, hv)$ no está en el eje $x$, así que:
+- **Si** $v \ne 0$: el punto $(hu, hv)$ no está en el eje $x$, así que:
 
 $$\frac{f(hu, hv) - 0}{h} = \frac{1}{h}\cdot\frac{h^2u^2}{hv} = \frac{u^2}{v}$$
 
   Es constante ⇒ el límite vale $u^2/v$.
-- **Si $v = 0$:** $f(hu, 0) = 0$ ⇒ la derivada vale 0.
+- **Si** $v = 0$: $f(hu, 0) = 0$ ⇒ la derivada vale 0.
 
 Existe en **toda** dirección.
 
@@ -202,9 +190,7 @@ También se ve con el gradiente: $\nabla f(0,0) = (0, 0)$ (las direccionales seg
 
 **Respuesta:**
 
-```math
-f'(\bar 0, (u,v)) = \begin{cases} u^2/v & \text{si } v \ne 0 \cr 0 & \text{si } v = 0 \end{cases}
-```
+$$f'(\bar 0, (u,v)) = \left\lbrace\matrix{u^2/v\vphantom{u^2/v \text{si } v \ne 0} \cr 0\vphantom{0 \text{si } v = 0}}\quad \matrix{\text{si } v \ne 0\vphantom{u^2/v \text{si } v \ne 0} \cr \text{si } v = 0\vphantom{0 \text{si } v = 0}}\right.$$
 
 con $u^2 + v^2 = 1$; no es continua en $\bar 0$ ⇒ no es diferenciable en $\bar 0$.
 
@@ -218,16 +204,12 @@ En los siguientes casos analice la derivabilidad en distintas direcciones y la d
 
 - a)
 
-  ```math
-  f(x,y) = \begin{cases} \dfrac{x^4}{x + y} & \text{si } x + y \ne 0 \cr 0 & \text{si } x + y = 0 \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^4}{x + y}\vphantom{\dfrac{x^4}{x + y} \text{si } x + y \ne 0} \cr 0\vphantom{0 \text{si } x + y = 0}}\quad \matrix{\text{si } x + y \ne 0\vphantom{\dfrac{x^4}{x + y} \text{si } x + y \ne 0} \cr \text{si } x + y = 0\vphantom{0 \text{si } x + y = 0}}\right.$$
 
   observe que $f$ no es continua en $(0,0)$.
 - b)
 
-  ```math
-  f(x,y) = \begin{cases} \dfrac{x^2y}{x^2 + y^2} & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{\dfrac{x^2y}{x^2 + y^2}\vphantom{\dfrac{x^2y}{x^2 + y^2} \text{si } (x,y) \ne (0,0)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{\dfrac{x^2y}{x^2 + y^2} \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
 
   . Verifique que en $(0,0)$ la función tiene dos direcciones de derivada direccional máxima y cuatro direcciones para las cuales la derivada resulta nula (cada dirección se especifica mediante el versor correspondiente).
 
@@ -299,7 +281,7 @@ $$f(y^2, y) = \frac{y^4}{y^4 + y^4} = \frac12 \ne 0$$
 
 ⇒ no es continua en $(0,0)$.
 
-**Paso 2 — Conclusión.** No continua ⇒ no diferenciable ⇒ la gráfica **no admite plano tangente** en $(0,0,0)$. Esto pasa aunque existan $f'_x(0,0) = f'_y(0,0) = 0$: el "candidato" sería el plano $z = 0$, pero no es un plano tangente.
+**Paso 2 — Conclusión.** No continua ⇒ no diferenciable ⇒ la gráfica **no admite plano tangente** en $(0,0,0)$. Esto pasa aunque existan $f'_ x(0,0) = f'_ y(0,0) = 0$: el "candidato" sería el plano $z = 0$, pero no es un plano tangente.
 
 </details>
 
@@ -319,11 +301,11 @@ Dada la superficie de ecuación $z = e^{(x-1)^2 + y^2}$, determine en qué punto
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Condición.** El plano tangente $z = z_0 + f'_x(x - x_0) + f'_y(y - y_0)$ es horizontal si y sólo si $f'_x = f'_y = 0$. La función es $C^1$, así que el plano tangente existe en todo punto.
+**Paso 1 — Condición.** El plano tangente $z = z_ 0 + f'_ x(x - x_ 0) + f'_ y(y - y_ 0)$ es horizontal si y sólo si $f'_ x = f'_ y = 0$. La función es $C^1$, así que el plano tangente existe en todo punto.
 
 **Paso 2 — Derivadas.**
 
-$$f'_x = 2(x - 1)\thinspace e^{(x-1)^2+y^2}, \qquad f'_y = 2y\thinspace e^{(x-1)^2+y^2}$$
+$$f'_ x = 2(x - 1)\thinspace e^{(x-1)^2+y^2}, \qquad f'_ y = 2y\thinspace e^{(x-1)^2+y^2}$$
 
 La exponencial nunca se anula ⇒ $x = 1$, $y = 0$.
 
@@ -349,7 +331,7 @@ La exponencial nunca se anula ⇒ $x = 1$, $y = 0$.
 
 **Continuidad.** Separamos la fracción en dos términos de la forma infinitésimo × acotada:
 
-$$\frac{x^3 - xy^2}{x^2+y^2} = \underbrace{x}_{\to0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_{\in[0,1]} - \underbrace{x}_{\to0}\cdot\underbrace{\frac{y^2}{x^2+y^2}}_{\in[0,1]} \to 0 = f(0,0) \ ✓$$
+$$\frac{x^3 - xy^2}{x^2+y^2} = \underbrace{x}_ {\to0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_ {\in[0,1]} - \underbrace{x}_ {\to0}\cdot\underbrace{\frac{y^2}{x^2+y^2}}_ {\in[0,1]} \to 0 = f(0,0) \ ✓$$
 
 **Direccionales.** Con $\vec r = (u, v)$:
 
@@ -359,7 +341,7 @@ Para un versor ($u^2 + v^2 = 1$) queda $u^3 - uv^2$. Existe en toda dirección �
 
 **No diferenciable.**
 
-- $f'_x(0,0)$: con $(u,v) = (1,0)$ vale $1$. $f'_y(0,0)$: con $(0,1)$ vale $0$. Entonces $\nabla f(0,0) = (1, 0)$.
+- $f'_ x(0,0)$: con $(u,v) = (1,0)$ vale $1$. $f'_ y(0,0)$: con $(0,1)$ vale $0$. Entonces $\nabla f(0,0) = (1, 0)$.
 - Si fuera diferenciable, sería $f'(\bar 0, (u,v)) = \nabla f\cdot(u,v) = u$.
 - Pero, por ejemplo, con $\breve r = \left(\frac{1}{\sqrt2}, \frac{1}{\sqrt2}\right)$: $u^3 - uv^2 = 0$, mientras que $\nabla f\cdot\breve r = \frac{1}{\sqrt2}$.
 
@@ -398,9 +380,9 @@ Calcule mediante aproximación lineal y compare el resultado con el obtenido con
 
 *Fórmulas:*
 
-$$f(2,1) = \sqrt{25 - 8 - 1} = 4, \qquad f'_x = \frac{-2x}{\sqrt{25 - 2x^2 - y^2}}, \qquad f'_y = \frac{-y}{\sqrt{25 - 2x^2 - y^2}}$$
+$$f(2,1) = \sqrt{25 - 8 - 1} = 4, \qquad f'_ x = \frac{-2x}{\sqrt{25 - 2x^2 - y^2}}, \qquad f'_ y = \frac{-y}{\sqrt{25 - 2x^2 - y^2}}$$
 
-*Gradiente en $\vec A$:* $f'_x = -\frac44 = -1$ y $f'_y = -\frac14$.
+*Gradiente en* $\vec A$: $f'_ x = -\frac44 = -1$ y $f'_ y = -\frac14$.
 
 *Cálculo:*
 
@@ -414,9 +396,9 @@ $$f(1{,}96;\ 0{,}96) \approx 4 + (-1)(-0{,}04) + \left(-\tfrac14\right)(-0{,}04)
 
 *Derivadas:* llamamos $u = 2x - y + 3z - 3$ y $g = \mathop{\mathrm{sen}}(e^u - 1)$, con $g'_u = \cos(e^u - 1)\thinspace e^u$, que en $\vec A$ vale 1.
 
-- $f'_x = y + 2\thinspace g'_u \to 2 + 2 = 4$.
-- $f'_y = x - g'_u \to 1 - 1 = 0$.
-- $f'_z = 3\thinspace g'_u \to 3$.
+- $f'_ x = y + 2\thinspace g'_ u \to 2 + 2 = 4$.
+- $f'_ y = x - g'_ u \to 1 - 1 = 0$.
+- $f'_ z = 3\thinspace g'_ u \to 3$.
 
 *Cálculo:*
 
@@ -451,7 +433,7 @@ Demuestre que en un entorno del origen $e^{x/(y+1)} + \ln(y + 1) \cong x + y + 1
 
 **Paso 3 — Gradiente.**
 
-$$f'_x = \frac{e^{x/(y+1)}}{y + 1} \to 1, \qquad f'_y = e^{x/(y+1)}\cdot\left(-\frac{x}{(y+1)^2}\right) + \frac{1}{y+1} \to 0 + 1 = 1$$
+$$f'_ x = \frac{e^{x/(y+1)}}{y + 1} \to 1, \qquad f'_ y = e^{x/(y+1)}\cdot\left(-\frac{x}{(y+1)^2}\right) + \frac{1}{y+1} \to 0 + 1 = 1$$
 
 **Paso 4 — Aproximación.** $f(x,y) \approx 1 + 1\cdot x + 1\cdot y = x + y + 1$ ✓.
 
@@ -481,15 +463,13 @@ Sea $S$ la superficie de ecuación $\bar X = (u - v^2,\ v^2/u,\ u/v)$ con $(u,v)
 
 **Paso 2 — Derivadas parciales del vector posición.**
 
-$$\bar X'_u = \left(1,\ -\frac{v^2}{u^2},\ \frac1v\right) \to (1,\ -1,\ \tfrac12), \qquad \bar X'_v = \left(-2v,\ \frac{2v}{u},\ -\frac{u}{v^2}\right) \to (-4,\ 2,\ -\tfrac12)$$
+$$\bar X'_ u = \left(1,\ -\frac{v^2}{u^2},\ \frac1v\right) \to (1,\ -1,\ \tfrac12), \qquad \bar X'_ v = \left(-2v,\ \frac{2v}{u},\ -\frac{u}{v^2}\right) \to (-4,\ 2,\ -\tfrac12)$$
 
-**Paso 3 — Vector normal** $\vec n = \bar X'_u \times \bar X'_v$:
+**Paso 3 — Vector normal** $\vec n = \bar X'_ u \times \bar X'_ v$:
 
-```math
-\vec n = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 1 & -1 & \tfrac12 \cr -4 & 2 & -\tfrac12 \end{vmatrix} = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)
-```
+$$\vec n = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{1 -1 \tfrac12} \cr -4\vphantom{-4 2 -\tfrac12}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr -1\vphantom{1 -1 \tfrac12} \cr 2\vphantom{-4 2 -\tfrac12}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr \tfrac12\vphantom{1 -1 \tfrac12} \cr -\tfrac12\vphantom{-4 2 -\tfrac12}}\right| = \left(\tfrac12 - 1,\ -\left(-\tfrac12 + 2\right),\ 2 - 4\right) = \left(-\tfrac12,\ -\tfrac32,\ -2\right)$$
 
-Es $\ne \vec 0$ y las derivadas son continuas cerca de $(2,2)$ ⇒ **$\bar A$ es regular**. Multiplicando por $-2$ se obtiene un normal más cómodo: $(1, 3, 4)$.
+Es $\ne \vec 0$ y las derivadas son continuas cerca de $(2,2)$ ⇒ $\bar A$ **es regular**. Multiplicando por $-2$ se obtiene un normal más cómodo: $(1, 3, 4)$.
 
 **Paso 4 — Plano tangente.**
 
@@ -504,9 +484,7 @@ $$1(x + 2) + 3(y - 2) + 4(z - 1) = 0 \ \Rightarrow\ x + 3y + 4z = 8$$
 
 **Respuesta:** Plano tangente: $x + 3y + 4z = 8$. Recta normal:
 
-```math
-r_0 = \begin{cases} y - 3x = 8 \cr z - 4x = 9 \end{cases}
-```
+$$r_ 0 = \left\lbrace\matrix{y - 3x = 8 \cr z - 4x = 9}\right.$$
 
 </details>
 
@@ -528,11 +506,9 @@ $$\nabla F = (2x - y^3 + 1,\ -3xy^2,\ -1)$$
 
 La tercera componente es $-1 \ne 0$ ⇒ $\nabla F \ne \vec 0$ en todo punto, y $F$ es $C^1$ ⇒ **todos los puntos son regulares**.
 
-**Plano horizontal.** La normal tiene que ser paralela a $\breve k$, o sea $z'_x = z'_y = 0$:
+**Plano horizontal.** La normal tiene que ser paralela a $\breve k$, o sea $z'_ x = z'_ y = 0$:
 
-```math
-\begin{cases} 2x - y^3 + 1 = 0 \cr -3xy^2 = 0 \end{cases}
-```
+$$\left\lbrace\matrix{2x - y^3 + 1 = 0 \cr -3xy^2 = 0}\right.$$
 
 De la segunda, $x = 0$ o $y = 0$:
 
@@ -549,7 +525,7 @@ De la segunda, $x = 0$ o $y = 0$:
 
 ### 12) Recta normal a una semiesfera
 
-Sea $r_0$ la recta normal a la superficie de ecuación $z = \sqrt{9 - x^2 - y^2}$ en $(1, 2, z_0)$, analice si existe algún punto en el que $r_0$ interseca a la superficie cilíndrica de ecuación $z = x^2$.
+Sea $r_ 0$ la recta normal a la superficie de ecuación $z = \sqrt{9 - x^2 - y^2}$ en $(1, 2, z_ 0)$, analice si existe algún punto en el que $r_ 0$ interseca a la superficie cilíndrica de ecuación $z = x^2$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -563,7 +539,7 @@ Sea $r_0$ la recta normal a la superficie de ecuación $z = \sqrt{9 - x^2 - y^2}
 
 **Paso 3 — Recta normal.** $r_0: \vec X = (1,2,2) + t(1,2,2) = s\thinspace(1, 2, 2)$, con $s = 1 + t$. Pasa por el origen.
 
-**Paso 4 — Intersección con $z = x^2$.** $2s = s^2 \Rightarrow s(s - 2) = 0 \Rightarrow s = 0$ o $s = 2$:
+**Paso 4 — Intersección con** $z = x^2$. $2s = s^2 \Rightarrow s(s - 2) = 0 \Rightarrow s = 0$ o $s = 2$:
 
 - $s = 0$: $(0, 0, 0)$.
 - $s = 2$: $(2, 4, 4)$.
@@ -611,8 +587,8 @@ Halle las direcciones de derivada direccional máxima, mínima y nula de las sig
 
 **Respuesta:**
 
-- a) $\breve r_{\text{máx}} = (-7/\sqrt{85},\ -6/\sqrt{85})$, $\breve r_{\text{mín}} = (7/\sqrt{85},\ 6/\sqrt{85})$, $\breve r_{\text{nula}_ 1} = (-6/\sqrt{85},\ 7/\sqrt{85})$, $\breve r_{\text{nula}_ 2} = (6/\sqrt{85},\ -7/\sqrt{85})$.
-- b) $\breve r_{\text{máx}} = (1,0,0)$, $\breve r_{\text{mín}} = (-1,0,0)$, $\breve r_{\text{nula}} = (0,u,v)\ \forall(u,v) \in \Re^2 / u^2 + v^2 = 1$.
+- a) $\breve r_ {\text{máx}} = (-7/\sqrt{85},\ -6/\sqrt{85})$, $\breve r_ {\text{mín}} = (7/\sqrt{85},\ 6/\sqrt{85})$, $\breve r_ {\text{nula}_ 1} = (-6/\sqrt{85},\ 7/\sqrt{85})$, $\breve r_ {\text{nula}_ 2} = (6/\sqrt{85},\ -7/\sqrt{85})$.
+- b) $\breve r_ {\text{máx}} = (1,0,0)$, $\breve r_ {\text{mín}} = (-1,0,0)$, $\breve r_ {\text{nula}} = (0,u,v)\ \forall(u,v) \in \Re^2 / u^2 + v^2 = 1$.
 
 </details>
 
@@ -658,13 +634,13 @@ Sea $f(x,y) = ax^2y^3 + bx^4 + 4xy$, determine $a$ y $b$ de manera que la deriva
 
 **Paso 1 — Condición.** La derivada máxima está en la dirección del gradiente. Para que sea paralela al eje $y$, el gradiente debe ser **no nulo** y de la forma $(0, c)$:
 
-$$f'_x(1,-2) = 0, \qquad f'_y(1,-2) \ne 0$$
+$$f'_ x(1,-2) = 0, \qquad f'_ y(1,-2) \ne 0$$
 
 **Paso 2 — Derivadas parciales.**
 
-$$f'_x = 2axy^3 + 4bx^3 + 4y, \qquad f'_y = 3ax^2y^2 + 4x$$
+$$f'_ x = 2axy^3 + 4bx^3 + 4y, \qquad f'_ y = 3ax^2y^2 + 4x$$
 
-**Paso 3 — Evaluar en $(1,-2)$.**
+**Paso 3 — Evaluar en** $(1,-2)$.
 
 - $f'_x(1,-2) = 2a(-8) + 4b - 8 = -16a + 4b - 8$.
 - $f'_y(1,-2) = 3a\cdot4 + 4 = 12a + 4$.
@@ -722,9 +698,7 @@ Sea $f \in C^1$, si $f'(\bar A,(3,4)) = 4$ y $f'(\bar A,(2,7)) = -6$.
 
 **Paso 1 — Planteo.** Como $f \in C^1$, es diferenciable y $f'(\bar A, \vec r) = \nabla f(\bar A)\cdot\vec r$ para **cualquier** vector $\vec r$. Llamamos $\nabla f(\bar A) = (a, b)$:
 
-```math
-\begin{cases} 3a + 4b = 4 \cr 2a + 7b = -6 \end{cases}
-```
+$$\left\lbrace\matrix{3a + 4b = 4 \cr 2a + 7b = -6}\right.$$
 
 **Paso 2 — Resolver.** Multiplicamos la primera por 2 y la segunda por 3, y restamos:
 
@@ -762,9 +736,9 @@ La recta determinada por la intersección de las superficies de ecuaciones $y^2 
 
 **Paso 1 — La recta.** Con $z = x$: $y^2 = x^2 - x^2 = 0 \Rightarrow y = 0$. La intersección es la recta $(t, 0, t)$, de dirección $(1, 0, 1)$, que pasa por $(1,0,1)$ ✓.
 
-**Paso 2 — Normal a la gráfica.** Para $z = f(x,y)$, un vector normal es $(f'_x, f'_y, -1)$. Tiene que ser paralelo a $(1, 0, 1)$:
+**Paso 2 — Normal a la gráfica.** Para $z = f(x,y)$, un vector normal es $(f'_ x, f'_ y, -1)$. Tiene que ser paralelo a $(1, 0, 1)$:
 
-$$(f'_x, f'_y, -1) = \lambda(1, 0, 1) \ \Rightarrow\ \lambda = -1 \ \Rightarrow\ f'_x(1,0) = -1, \quad f'_y(1,0) = 0$$
+$$(f'_ x, f'_ y, -1) = \lambda(1, 0, 1) \ \Rightarrow\ \lambda = -1 \ \Rightarrow\ f'_ x(1,0) = -1, \quad f'_ y(1,0) = 0$$
 
 **Paso 3 — Aproximación.** $f(1,0) = 1$ (el punto está en la superficie) y $\vec h = (-0{,}02;\ 0{,}01)$:
 
@@ -780,7 +754,7 @@ $$f(0{,}98;\ 0{,}01) \approx 1 + (-1)(-0{,}02) + 0\cdot(0{,}01) = 1{,}02$$
 
 ### 19) Plano tangente a una superficie implícita
 
-Dada la superficie $\Sigma$ de ecuación $z\thinspace e^{y - 2x} - 5 = 0$, halle una ecuación cartesiana para el plano tangente a $\Sigma$ en $(1,2,z_0)$; con esta última calcule aproximadamente $z_1$ sabiendo que $(1.01,\ 1.97,\ z_1) \in \Sigma$.
+Dada la superficie $\Sigma$ de ecuación $z\thinspace e^{y - 2x} - 5 = 0$, halle una ecuación cartesiana para el plano tangente a $\Sigma$ en $(1,2,z_ 0)$; con esta última calcule aproximadamente $z_ 1$ sabiendo que $(1.01,\ 1.97,\ z_ 1) \in \Sigma$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -788,19 +762,19 @@ Dada la superficie $\Sigma$ de ecuación $z\thinspace e^{y - 2x} - 5 = 0$, halle
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — $z_0$.** $z_0\thinspace e^{2 - 2} - 5 = 0 \Rightarrow z_0 = 5$.
+**Paso 1 —** $z_ 0$. $z_ 0\thinspace e^{2 - 2} - 5 = 0 \Rightarrow z_ 0 = 5$.
 
-**Paso 2 — Despejar $z$.** $z = 5\thinspace e^{2x - y}$, una función $C^1$.
+**Paso 2 — Despejar** $z$. $z = 5\thinspace e^{2x - y}$, una función $C^1$.
 
-**Paso 3 — Derivadas en $(1,2)$.**
+**Paso 3 — Derivadas en** $(1,2)$.
 
-$$z'_x = 10\thinspace e^{2x-y} \to 10, \qquad z'_y = -5\thinspace e^{2x-y} \to -5$$
+$$z'_ x = 10\thinspace e^{2x-y} \to 10, \qquad z'_ y = -5\thinspace e^{2x-y} \to -5$$
 
 **Paso 4 — Plano tangente.**
 
 $$z = 5 + 10(x - 1) - 5(y - 2) = 10x - 5y + 5$$
 
-**Paso 5 — Aproximar $z_1$** usando el plano:
+**Paso 5 — Aproximar** $z_1$ usando el plano:
 
 $$z_1 \approx 10(1{,}01) - 5(1{,}97) + 5 = 10{,}1 - 9{,}85 + 5 = 5{,}25$$
 
@@ -828,7 +802,7 @@ Se sabe que el plano tangente a la superficie de ecuación $z = f(x,y)$ en el pu
 
 **Paso 2 — Gradiente a partir del plano.** Despejamos $z$: $z = \dfrac14 - \dfrac12x - \dfrac34y$. Los coeficientes de $x$ e $y$ son las derivadas parciales:
 
-$$f'_x(1,2) = -\frac12, \qquad f'_y(1,2) = -\frac34$$
+$$f'_ x(1,2) = -\frac12, \qquad f'_ y(1,2) = -\frac34$$
 
 **Paso 3 — Versor.** Desde $(1,2)$ hacia $(3,4)$: $\vec v = (2, 2)$ ⇒ $\breve r = \left(\frac{1}{\sqrt2}, \frac{1}{\sqrt2}\right)$.
 
@@ -846,14 +820,14 @@ $$f'((1,2), \breve r) = \left(-\frac12 - \frac34\right)\frac{1}{\sqrt2} = -\frac
 
 ### 21) Propagación de errores
 
-El resultado de la medición de una magnitud escalar $w$ es del tipo $w_0 \pm \varepsilon_w$, donde $w_0$ es el valor medido y $\varepsilon_w = |\Delta w|_{\text{máx}}$ es la ***cota de error absoluto*** de la medición. Cuando $w = f(x_1, \cdots, x_n)$ y se miden los $x_i$ para calcular $w$ a través de $f$, una forma acostumbrada de evaluar $\varepsilon_w$ es:
+El resultado de la medición de una magnitud escalar $w$ es del tipo $w_ 0 \pm \varepsilon_ w$, donde $w_ 0$ es el valor medido y $\varepsilon_ w = |\Delta w|_ {\text{máx}}$ es la ***cota de error absoluto*** de la medición. Cuando $w = f(x_ 1, \cdots, x_ n)$ y se miden los $x_ i$ para calcular $w$ a través de $f$, una forma acostumbrada de evaluar $\varepsilon_ w$ es:
 
-$$\varepsilon_w = \sum_{i=1}^n |f'_{x_i}(A)|\thinspace\varepsilon_{x_i}, \quad \text{donde } A = (a_1, \cdots, a_n), \ a_i \text{ es el valor medido para cada } x_i.$$
+$$\varepsilon_ w = \sum_ {i=1}^n |f'_ {x_ i}(A)|\thinspace\varepsilon_ {x_ i}, \quad \text{donde } A = (a_ 1, \cdots, a_ n), \ a_ i \text{ es el valor medido para cada } x_ i.$$
 
 - a) Sea $I = 0.50$ mA la intensidad de corriente eléctrica a través de un resistor y $V = 0.44$ Volt la diferencia de potencial entre sus terminales. Sabiendo que $R = V / I$ es la resistencia eléctrica del resistor, determine $R \pm \varepsilon_R$ considerando que Volt/mA = kΩ<sup>(\*)</sup> y que ambos instrumentos tienen un error máximo de $\pm1$ en el dígito menos significativo (típico en instrumentos digitales).
 - b) Un recipiente tiene forma de cilindro circular recto, sus dimensiones internas son: diámetro $3.1 \pm 0.05$ cm y altura $5.2 \pm 0.05$ cm. Calcule su capacidad $V \pm \varepsilon_V$.
-- c) Determine la cota de error relativo de $z$ en función de los errores relativos de $x$ e $y$ en los siguientes casos: $z = xy$, $z = x/y$, $z = x^2y^3$. Nota: para $w \ne 0$, $\varepsilon_{\text{rel}_w} \doteq \varepsilon_w / |w|$.
-- d) Dados dos resistores con resistencia nominal $R_1 = R_2 = 39$ kΩ al 5% ($\varepsilon_{\text{relativo}}$ en % o *tolerancia*), calcule $R_{EQ} = \dfrac{R_1R_2}{R_1 + R_2}$ (resistencia equivalente de dos resistores en paralelo); no olvide indicar la cota de error relativo de $R_{EQ}$ en %.
+- c) Determine la cota de error relativo de $z$ en función de los errores relativos de $x$ e $y$ en los siguientes casos: $z = xy$, $z = x/y$, $z = x^2y^3$. Nota: para $w \ne 0$, $\varepsilon_ {\text{rel}_ w} \doteq \varepsilon_ w / |w|$.
+- d) Dados dos resistores con resistencia nominal $R_ 1 = R_ 2 = 39$ kΩ al 5% ($\varepsilon_ {\text{relativo}}$ en % o *tolerancia*), calcule $R_ {EQ} = \dfrac{R_ 1R_ 2}{R_ 1 + R_ 2}$ (resistencia equivalente de dos resistores en paralelo); no olvide indicar la cota de error relativo de $R_ {EQ}$ en %.
 
 <sup>(\*)</sup> kΩ "se lee" kiloOhm, 1 kΩ = 1000 Ω. mA "se lee" miliAmpere, 1 mA = 0.001 Ampere.
 
@@ -865,11 +839,11 @@ $$\varepsilon_w = \sum_{i=1}^n |f'_{x_i}(A)|\thinspace\varepsilon_{x_i}, \quad \
 
 **a)**
 
-*Fórmula:* $R = \dfrac{V}{I}$, $R'_V = \dfrac1I$, $R'_I = -\dfrac{V}{I^2}$:
+*Fórmula:* $R = \dfrac{V}{I}$, $R'_ V = \dfrac1I$, $R'_ I = -\dfrac{V}{I^2}$:
 
-$$\varepsilon_R = \frac{1}{I}\thinspace\varepsilon_V + \frac{V}{I^2}\thinspace\varepsilon_I$$
+$$\varepsilon_ R = \frac{1}{I}\thinspace\varepsilon_ V + \frac{V}{I^2}\thinspace\varepsilon_ I$$
 
-*Datos:* $V = 0{,}44$ V e $I = 0{,}50$ mA. Un error de $\pm1$ en el último dígito da $\varepsilon_V = 0{,}01$ V y $\varepsilon_I = 0{,}01$ mA.
+*Datos:* $V = 0{,}44$ V e $I = 0{,}50$ mA. Un error de $\pm1$ en el último dígito da $\varepsilon_ V = 0{,}01$ V y $\varepsilon_ I = 0{,}01$ mA.
 
 *Cálculo:*
 
@@ -878,33 +852,33 @@ $$\varepsilon_R = \frac{1}{I}\thinspace\varepsilon_V + \frac{V}{I^2}\thinspace\v
 
 **b)**
 
-*Fórmula:* $V = \pi\left(\dfrac d2\right)^2h = \dfrac{\pi d^2h}{4}$, con $V'_d = \dfrac{\pi dh}{2}$ y $V'_h = \dfrac{\pi d^2}{4}$:
+*Fórmula:* $V = \pi\left(\dfrac d2\right)^2h = \dfrac{\pi d^2h}{4}$, con $V'_ d = \dfrac{\pi dh}{2}$ y $V'_ h = \dfrac{\pi d^2}{4}$:
 
-$$\varepsilon_V = \frac{\pi d h}{2}\thinspace\varepsilon_d + \frac{\pi d^2}{4}\thinspace\varepsilon_h$$
+$$\varepsilon_ V = \frac{\pi d h}{2}\thinspace\varepsilon_ d + \frac{\pi d^2}{4}\thinspace\varepsilon_ h$$
 
-*Cálculo* con $d = 3{,}1$, $h = 5{,}2$ y $\varepsilon_d = \varepsilon_h = 0{,}05$:
+*Cálculo* con $d = 3{,}1$, $h = 5{,}2$ y $\varepsilon_ d = \varepsilon_ h = 0{,}05$:
 
 - $V = \dfrac{\pi\cdot 9{,}61\cdot 5{,}2}{4} \approx 39{,}25$ cm³.
 - $\varepsilon_V = \dfrac{\pi\cdot3{,}1\cdot5{,}2}{2}(0{,}05) + \dfrac{\pi\cdot9{,}61}{4}(0{,}05) \approx 1{,}266 + 0{,}377 \approx 1{,}6$ cm³.
 
 **c)** Se divide $\varepsilon_z$ por $|z|$ en cada caso.
 
-- **$z = xy$:** $\varepsilon_z = |y|\varepsilon_x + |x|\varepsilon_y$ ⇒ $\dfrac{\varepsilon_z}{|xy|} = \dfrac{\varepsilon_x}{|x|} + \dfrac{\varepsilon_y}{|y|}$.
-- **$z = x/y$:** $\varepsilon_z = \dfrac{\varepsilon_x}{|y|} + \dfrac{|x|}{y^2}\varepsilon_y$ ⇒ dividiendo por $\dfrac{|x|}{|y|}$: $\dfrac{\varepsilon_x}{|x|} + \dfrac{\varepsilon_y}{|y|}$.
-- **$z = x^2y^3$:** $\varepsilon_z = 2|xy^3|\varepsilon_x + 3|x^2y^2|\varepsilon_y$ ⇒ dividiendo por $|x^2y^3|$: $2\dfrac{\varepsilon_x}{|x|} + 3\dfrac{\varepsilon_y}{|y|}$.
+- $z = xy$: $\varepsilon_ z = |y|\varepsilon_ x + |x|\varepsilon_ y$ ⇒ $\dfrac{\varepsilon_ z}{|xy|} = \dfrac{\varepsilon_ x}{|x|} + \dfrac{\varepsilon_ y}{|y|}$.
+- $z = x/y$: $\varepsilon_ z = \dfrac{\varepsilon_ x}{|y|} + \dfrac{|x|}{y^2}\varepsilon_ y$ ⇒ dividiendo por $\dfrac{|x|}{|y|}$: $\dfrac{\varepsilon_ x}{|x|} + \dfrac{\varepsilon_ y}{|y|}$.
+- $z = x^2y^3$: $\varepsilon_ z = 2|xy^3|\varepsilon_ x + 3|x^2y^2|\varepsilon_ y$ ⇒ dividiendo por $|x^2y^3|$: $2\dfrac{\varepsilon_ x}{|x|} + 3\dfrac{\varepsilon_ y}{|y|}$.
 
 **d)**
 
 *Fórmula:*
 
-$$\frac{\partial R_{EQ}}{\partial R_1} = \frac{R_2(R_1 + R_2) - R_1R_2}{(R_1+R_2)^2} = \frac{R_2^2}{(R_1+R_2)^2}, \qquad \frac{\partial R_{EQ}}{\partial R_2} = \frac{R_1^2}{(R_1+R_2)^2}$$
+$$\frac{\partial R_ {EQ}}{\partial R_ 1} = \frac{R_ 2(R_ 1 + R_ 2) - R_ 1R_ 2}{(R_ 1+R_ 2)^2} = \frac{R_ 2^2}{(R_ 1+R_ 2)^2}, \qquad \frac{\partial R_ {EQ}}{\partial R_ 2} = \frac{R_ 1^2}{(R_ 1+R_ 2)^2}$$
 
-*Cálculo* con $R_1 = R_2 = 39$:
+*Cálculo* con $R_ 1 = R_ 2 = 39$:
 
 - $R_{EQ} = \dfrac{39\cdot39}{78} = 19{,}5$ kΩ.
 - Ambas derivadas valen $\dfrac{39^2}{78^2} = \dfrac14$.
-- $\varepsilon_{R_1} = \varepsilon_{R_2} = 0{,}05\cdot39 = 1{,}95$ kΩ (5 % de 39).
-- $\varepsilon_{R_{EQ}} = \dfrac14(1{,}95) + \dfrac14(1{,}95) = 0{,}975$ kΩ.
+- $\varepsilon_ {R_ 1} = \varepsilon_ {R_ 2} = 0{,}05\cdot39 = 1{,}95$ kΩ (5 % de 39).
+- $\varepsilon_ {R_ {EQ}} = \dfrac14(1{,}95) + \dfrac14(1{,}95) = 0{,}975$ kΩ.
 - Error relativo: $\dfrac{0{,}975}{19{,}5} = 0{,}05$, es decir 5 %.
 
 </details>
@@ -913,7 +887,7 @@ $$\frac{\partial R_{EQ}}{\partial R_1} = \frac{R_2(R_1 + R_2) - R_1R_2}{(R_1+R_2
 
 - a) $0.88 \pm 0.04$ kΩ.
 - b) $39.2 \pm 1.6$ cm³.
-- c) Para $z = xy$ y $z = x/y$: $\varepsilon_{\text{rel}_ z} = \varepsilon_{\text{rel}_ x} + \varepsilon_{\text{rel}_ y}$. Para $z = x^2y^3$: $\varepsilon_{\text{rel}_ z} = 2\varepsilon_{\text{rel}_ x} + 3\varepsilon_{\text{rel}_ y}$.
+- c) Para $z = xy$ y $z = x/y$: $\varepsilon_ {\text{rel}_ z} = \varepsilon_ {\text{rel}_ x} + \varepsilon_ {\text{rel}_ y}$. Para $z = x^2y^3$: $\varepsilon_ {\text{rel}_ z} = 2\varepsilon_ {\text{rel}_ x} + 3\varepsilon_ {\text{rel}_ y}$.
 - d) $19.5 \pm 0.975$ kΩ. Es decir, 19.5 kΩ al 5%.
 
 </details>
@@ -959,7 +933,7 @@ Demuestre que $Df(A)$ es la matriz asociada a la transformación lineal que figu
 
 **Respuesta:** por el ítem a), $f'(A, \vec r) = T(\vec r)$. En particular, con los versores canónicos:
 
-$$T(\breve e_j) = f'(A, \breve e_j) = \frac{\partial f}{\partial x_j}(A)$$
+$$T(\breve e_ j) = f'(A, \breve e_ j) = \frac{\partial f}{\partial x_ j}(A)$$
 
 La columna $j$ de la matriz asociada a $T$ es justamente $T(\breve e_j)$. Entonces esa matriz tiene por columnas las derivadas parciales, que es la definición de $Df(A)$. Para un campo vectorial se aplica lo mismo a cada componente (cada fila). $\blacksquare$
 
@@ -1016,7 +990,7 @@ $$\lim_{(x,y)\to\bar0}\frac{f(x,y) - 0 - 0}{\sqrt{x^2+y^2}} = \lim x^{1/3} = 0 \
 
 ⇒ $f$ es diferenciable en $(0,0)$.
 
-**Paso 3 — $f'_x$ fuera del eje $y$.** Para $x \ne 0$, por la regla del producto:
+**Paso 3 —** $f'_x$ **fuera del eje** $y$. Para $x \ne 0$, por la regla del producto:
 
 $$f'_x = \frac13x^{-2/3}\sqrt{x^2+y^2} + x^{1/3}\frac{x}{\sqrt{x^2+y^2}} = \frac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}}$$
 
@@ -1024,7 +998,7 @@ $$f'_x = \frac13x^{-2/3}\sqrt{x^2+y^2} + x^{1/3}\frac{x}{\sqrt{x^2+y^2}} = \frac
 
 $$f'_x(y^2, y) = \frac{4y^4 + y^2}{3y^{4/3}\sqrt{y^4 + y^2}} \approx \frac{y^2}{3y^{4/3}|y|} = \frac{1}{3|y|^{1/3}} \to \infty$$
 
-Además, sobre $x = y^{3/2}$ con $y \ge 0$ el límite da $1/3$. En ningún caso da $0 = f'_x(0,0)$ ⇒ $f'_x$ **no es continua** en el origen.
+Además, sobre $x = y^{3/2}$ con $y \ge 0$ el límite da $1/3$. En ningún caso da $0 = f'_ x(0,0)$ ⇒ $f'_ x$ **no es continua** en el origen.
 
 **Conclusión:** la condición $C^1$ es suficiente pero **no necesaria** para la diferenciabilidad.
 
@@ -1032,11 +1006,9 @@ Además, sobre $x = y^{3/2}$ con $y \ge 0$ el límite da $1/3$. En ningún caso 
 
 **Respuesta:** Verifique que la $f$ propuesta cumple con la definición de diferenciabilidad en $(0,0)$. Por otra parte,
 
-```math
-f'_x(x,y) = \begin{cases} \dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} & \text{si } (x,y) \ne (0,y) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
-```
+$$f'_ x(x,y) = \left\lbrace\matrix{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}}\vphantom{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} \text{si } (x,y) \ne (0,y)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,y)\vphantom{\dfrac{4x^2 + y^2}{3x^{2/3}\sqrt{x^2+y^2}} \text{si } (x,y) \ne (0,y)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
 
-con lo cual $f'_ x$ no es continua en $(0,0)$. Esto puede demostrarse analizando límites por curvas: por ejemplo, acercándose por $x = y^2$, $\lim\limits_{y\to0} f'_ x(y^2, y) = \infty$. También puede analizarse por $x = y^{3/2}$ con $y \ge 0$, que resulta $\lim\limits_{y\to0^+} f'_ x(y^{3/2}, y) = 1/3$.
+con lo cual $f'_ x$ no es continua en $(0,0)$. Esto puede demostrarse analizando límites por curvas: por ejemplo, acercándose por $x = y^2$, $\lim\limits_ {y\to0} f'_ x(y^2, y) = \infty$. También puede analizarse por $x = y^{3/2}$ con $y \ge 0$, que resulta $\lim\limits_ {y\to0^+} f'_ x(y^{3/2}, y) = 1/3$.
 
 </details>
 

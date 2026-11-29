@@ -26,7 +26,7 @@ Una **trayectoria** es una función continua $\vec g: [a,b] \to \mathbb{R}^n$. S
 |---|---|
 | Gráfico $y = f(x)$, $x\in[a,b]$ | $(t,\ f(t))$ |
 | Segmento de $A$ a $B$ | $A + t\thinspace(B - A)$, $\ t\in[0,1]$ |
-| Circunferencia de centro $(x_0,y_0)$ y radio $R$ (antihoraria) | $(x_0 + R\cos t,\ y_0 + R\mathop{\mathrm{sen}}t)$, $\ t\in[0,2\pi]$ |
+| Circunferencia de centro $(x_ 0,y_ 0)$ y radio $R$ (antihoraria) | $(x_ 0 + R\cos t,\ y_ 0 + R\mathop{\mathrm{sen}}t)$, $\ t\in[0,2\pi]$ |
 | Elipse $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ | $(a\cos t,\ b\mathop{\mathrm{sen}}t)$ |
 | Hélice | $(R\cos t,\ R\mathop{\mathrm{sen}}t,\ ct)$ |
 
@@ -64,7 +64,7 @@ $$\int\sqrt{1 + u^2}\thinspace du = \frac{u\sqrt{1+u^2}}{2} + \frac{\mathop{\mat
 
 ### Abscisa curvilínea, triedro de Frenet y curvaturas
 
-- **Abscisa curvilínea:** $s = \lambda(t) = \int_{t_0}^t \lVert\vec g'(u)\rVert\thinspace du$. Despejando $t = \lambda^{-1}(s)$ se obtiene la **ecuación normal** $\vec X = \vec G(s)$, que recorre la curva con velocidad 1.
+- **Abscisa curvilínea:** $s = \lambda(t) = \int_ {t_ 0}^t \lVert\vec g'(u)\rVert\thinspace du$. Despejando $t = \lambda^{-1}(s)$ se obtiene la **ecuación normal** $\vec X = \vec G(s)$, que recorre la curva con velocidad 1.
 - **Versor tangente:** $T = \dfrac{\vec g'}{\lVert\vec g'\rVert}$.
 - **Versor binormal:** $B = \dfrac{\vec g'\times\vec g''}{\lVert\vec g'\times\vec g''\rVert}$.
 - **Versor normal principal:** $N = B\times T$.
@@ -84,7 +84,7 @@ $$cf = \frac{\lVert\vec g'\times\vec g''\rVert}{\lVert\vec g'\rVert^3}, \qquad c
 
 ## 3. Integral de línea de un campo escalar
 
-$$\int_C f\thinspace ds = \int_a^b f(\vec g(t))\thinspace\lVert\vec g\thinspace'(t)\rVert\thinspace dt$$
+$$\int_ C f\thinspace ds = \int_ a^b f(\vec g(t))\thinspace\lVert\vec g\thinspace'(t)\rVert\thinspace dt$$
 
 - **No depende** de la parametrización ni de la orientación.
 - Con $f = 1$ da la longitud.
@@ -94,7 +94,7 @@ $$\int_C f\thinspace ds = \int_a^b f(\vec g(t))\thinspace\lVert\vec g\thinspace'
 | Magnitud | Fórmula |
 |---|---|
 | Masa | $M = \int_C \delta\thinspace ds$ |
-| Centro de masa | $x_{CM} = \dfrac{1}{M}\int_C x\thinspace\delta\thinspace ds$ (ídem $y$, $z$) |
+| Centro de masa | $x_ {CM} = \dfrac{1}{M}\int_ C x\thinspace\delta\thinspace ds$ (ídem $y$, $z$) |
 | Momento de inercia respecto de un eje | $I = \int_C d^2\thinspace\delta\thinspace ds$ ($d$ = distancia al eje) |
 | Resistencia de un hilo (resistividad lineal $\rho$) | $R = \int_C \rho\thinspace ds$ |
 
@@ -104,7 +104,7 @@ $$\int_C f\thinspace ds = \int_a^b f(\vec g(t))\thinspace\lVert\vec g\thinspace'
 
 ## 4. Integral de línea de un campo vectorial (trabajo, circulación)
 
-$$\int_C \vec f\cdot d\vec s = \int_a^b \vec f(\vec g(t))\cdot\vec g\thinspace'(t)\thinspace dt = \int_C P\thinspace dx + Q\thinspace dy\ (+\thinspace R\thinspace dz)$$
+$$\int_ C \vec f\cdot d\vec s = \int_ a^b \vec f(\vec g(t))\cdot\vec g\thinspace'(t)\thinspace dt = \int_ C P\thinspace dx + Q\thinspace dy\ (+\thinspace R\thinspace dz)$$
 
 - Sólo cuenta la **componente tangencial** del campo: $\vec f\cdot d\vec s = (\vec f\cdot T)\thinspace ds$.
 - **Cambia de signo** si se invierte la orientación.
@@ -115,7 +115,7 @@ $$\int_C \vec f\cdot d\vec s = \int_a^b \vec f(\vec g(t))\cdot\vec g\thinspace'(
 **Casos útiles:**
 
 - **Campo constante sobre un segmento:** $\int_{\overline{AB}}\vec F\cdot d\vec s = \vec F\cdot(B - A)$ (trabajo = fuerza · desplazamiento).
-- **Campo tangente de módulo constante $H$:** $\int_C \vec H\cdot d\vec s = H\cdot L(C)$.
+- **Campo tangente de módulo constante** $H$: $\int_C \vec H\cdot d\vec s = H\cdot L(C)$.
 - **Fuerza proporcional a la velocidad** ($\vec F = k\vec v$): su circulación sobre una trayectoria cerrada es $k\int\lVert\vec v\rVert^2dt \ne 0$ ⇒ no es conservativa.
 
 ---
@@ -132,14 +132,14 @@ Es como la regla de Barrow: **sólo importan los extremos**.
 
 **Equivalencias** (para $\vec f$ continuo en un abierto conexo):
 
-$$\vec f = \nabla\phi \iff \oint_C\vec f\cdot d\vec s = 0 \ \ \forall C \text{ cerrada} \iff \int_C\vec f\cdot d\vec s \text{ no depende del camino}$$
+$$\vec f = \nabla\phi \iff \oint_ C\vec f\cdot d\vec s = 0 \ \ \forall C \text{ cerrada} \iff \int_ C\vec f\cdot d\vec s \text{ no depende del camino}$$
 
 ### Condición necesaria: matriz jacobiana simétrica
 
 Si $\vec f = \nabla\phi$ con $\phi \in C^2$, por Schwarz $D\vec f$ (el Hessiano de $\phi$) es **simétrica**:
 
-- en $\mathbb{R}^2$: $P'_y = Q'_x$;
-- en $\mathbb{R}^3$: $P'_y = Q'_x$, $\ P'_z = R'_x$, $\ Q'_z = R'_y$.
+- en $\mathbb{R}^2$: $P'_ y = Q'_ x$;
+- en $\mathbb{R}^3$: $P'_ y = Q'_ x$, $\ P'_ z = R'_ x$, $\ Q'_ z = R'_ y$.
 
 **Si no es simétrica ⇒ NO admite potencial.**
 
@@ -162,20 +162,20 @@ Si $\vec f = \nabla\phi$ con $\phi \in C^2$, por Schwarz $D\vec f$ (el Hessiano 
 
 ## 6. Complementos: curvas rectificables y reparametrización
 
-**Curva rectificable.** Sea $\vec f: [a,b] \to \mathbb{R}^m$ continua e inyectiva. Una partición $a = t_0 < t_1 < \dots < t_n = b$ determina una **poligonal inscripta** en la curva, de longitud $S_P = \sum\lvert P_{i-1}P_i\rvert$. La curva es **rectificable** si el conjunto de los $S_P$ está acotado superiormente, y su **longitud** es el supremo de ese conjunto.
+**Curva rectificable.** Sea $\vec f: [a,b] \to \mathbb{R}^m$ continua e inyectiva. Una partición $a = t_ 0 < t_ 1 < \dots < t_ n = b$ determina una **poligonal inscripta** en la curva, de longitud $S_ P = \sum\lvert P_ {i-1}P_ i\rvert$. La curva es **rectificable** si el conjunto de los $S_ P$ está acotado superiormente, y su **longitud** es el supremo de ese conjunto.
 
 **De la poligonal a la integral.** Si $\vec f = (x(t), y(t), z(t))$ tiene derivadas continuas, por el TVM en cada componente:
 
-$$\lvert P_{i-1}P_i\rvert = \sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2} = \sqrt{x'^2(\alpha_i) + y'^2(\beta_i) + z'^2(\gamma_i)}\ \Delta t$$
+$$\lvert P_ {i-1}P_ i\rvert = \sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2} = \sqrt{x'^2(\alpha_ i) + y'^2(\beta_ i) + z'^2(\gamma_ i)}\ \Delta t$$
 
 y en el límite:
 
 $$s = \int_a^b\sqrt{x'^2 + y'^2 + z'^2}\thinspace dt, \qquad s'(t) = \lVert\vec f\thinspace'(t)\rVert, \qquad ds = \lVert\vec f\thinspace'(t)\rVert\thinspace dt$$
 
-**Reparametrización.** Si $h: [a,b] \to [a_1, b_1]$ es biyectiva y $C^1$, $\vec g = \vec f\circ h$ es una **reparametrización** de $\vec f$. Lleva extremos en extremos:
+**Reparametrización.** Si $h: [a,b] \to [a_ 1, b_ 1]$ es biyectiva y $C^1$, $\vec g = \vec f\circ h$ es una **reparametrización** de $\vec f$. Lleva extremos en extremos:
 
-- si $h(a) = a_1$ y $h(b) = b_1$, **preserva** la orientación;
-- si $h(a) = b_1$ y $h(b) = a_1$, la **invierte**.
+- si $h(a) = a_ 1$ y $h(b) = b_ 1$, **preserva** la orientación;
+- si $h(a) = b_ 1$ y $h(b) = a_ 1$, la **invierte**.
 
 **La longitud no depende de la parametrización.** Con $\vec g(u) = \vec f(h(u))$, $\lVert\vec g\thinspace'(u)\rVert = \lVert\vec f\thinspace'(h(u))\rVert\thinspace\lvert h'(u)\rvert$. Con el cambio $t = h(u)$:
 
@@ -188,21 +188,21 @@ $$s = \int_a^b\sqrt{x'^2 + y'^2 + z'^2}\thinspace dt, \qquad s'(t) = \lVert\vec 
 
 **Integral de un campo escalar** como límite de sumas de Riemann:
 
-$$\int_C F\thinspace ds = \lim_{n\to\infty}\sum F(\vec r(\alpha_i))\thinspace\lVert\vec r\thinspace'(\alpha_i)\rVert\thinspace\Delta t_i = \int_a^b F(\vec r(t))\thinspace\lVert\vec r\thinspace'(t)\rVert\thinspace dt$$
+$$\int_ C F\thinspace ds = \lim_ {n\to\infty}\sum F(\vec r(\alpha_ i))\thinspace\lVert\vec r\thinspace'(\alpha_ i)\rVert\thinspace\Delta t_ i = \int_ a^b F(\vec r(t))\thinspace\lVert\vec r\thinspace'(t)\rVert\thinspace dt$$
 
 con $C$ de clase $C^1$ a trozos (derivada continua salvo en finitos puntos).
 
 **Propiedades:**
 
 1. Con $F = 1$ da la longitud.
-2. **Linealidad:** $\int_C(F + G)\thinspace ds = \int_C F\thinspace ds + \int_C G\thinspace ds$.
-3. **Aditividad respecto de los arcos:** $\int_{C_1\cup C_2} = \int_{C_1} + \int_{C_2}$.
+2. **Linealidad:** $\int_ C(F + G)\thinspace ds = \int_ C F\thinspace ds + \int_ C G\thinspace ds$.
+3. **Aditividad respecto de los arcos:** $\int_ {C_ 1\cup C_ 2} = \int_ {C_ 1} + \int_ {C_ 2}$.
 
 **Interpretación geométrica:** si $F \ge 0$ y $C$ es una curva plana, $\int_C F\thinspace ds$ es el **área lateral de la "pared"** que tiene a $C$ como base y altura $F(x,y)$.
 
 **Campo vectorial: por qué es el trabajo.** En un intervalo chico, la partícula pasa de $\vec r(t)$ a $\vec r(t + \Delta t)$, y por el TVM $\Delta\vec r \approx \vec r\thinspace'(t)\Delta t$. El trabajo de ese tramo es aproximadamente $\vec F(\vec r(t))\cdot\vec r\thinspace'(t)\thinspace\Delta t$ (fuerza · desplazamiento), y sumando y tomando límite:
 
-$$W = \int_a^b\vec F(\vec r(t))\cdot\vec r\thinspace'(t)\thinspace dt = \int_a^b(F_1x' + F_2y' + F_3z')\thinspace dt$$
+$$W = \int_ a^b\vec F(\vec r(t))\cdot\vec r\thinspace'(t)\thinspace dt = \int_ a^b(F_ 1x' + F_ 2y' + F_ 3z')\thinspace dt$$
 
 Si $\vec g$ es una reparametrización de $\vec r$: $\int\vec F\cdot d\vec g = \pm\int\vec F\cdot d\vec r$, según conserve o invierta la orientación.
 
@@ -216,13 +216,13 @@ Si $\vec g$ es una reparametrización de $\vec r$: $\int\vec F\cdot d\vec g = \p
 
 $$\int_C\nabla F\cdot d\vec r = F(\vec r(b)) - F(\vec r(a))$$
 
-*Demostración.* Sea $G = F\circ\vec r$. Por la regla de la cadena, $G'(t) = \nabla F(\vec r(t))\cdot\vec r\thinspace'(t)$. Entonces $\int_a^b\nabla F\cdot\vec r\thinspace'\thinspace dt = \int_a^b G'(t)\thinspace dt = G(b) - G(a)$. $\blacksquare$
+*Demostración.* Sea $G = F\circ\vec r$. Por la regla de la cadena, $G'(t) = \nabla F(\vec r(t))\cdot\vec r\thinspace'(t)$. Entonces $\int_ a^b\nabla F\cdot\vec r\thinspace'\thinspace dt = \int_ a^b G'(t)\thinspace dt = G(b) - G(a)$. $\blacksquare$
 
 Si la curva es cerrada, la integral es 0. Un campo es **conservativo** si su integral sobre toda curva cerrada es 0.
 
 **Condición necesaria (demostración).** Si $\vec F = (P, Q) = \nabla U$, con $P, Q, P'_ y, Q'_ x$ continuas en un abierto conexo, entonces $U''_ {xy} = P'_ y$ y $U''_ {yx} = Q'_ x$; por Schwarz son iguales: $P'_ y = Q'_ x$. **No es suficiente**: $\left(\frac{-y}{x^2+y^2}, \frac{x}{x^2+y^2}\right)$ la cumple y tiene circulación $2\pi$ sobre la circunferencia unitaria. No es conservativo en $\mathbb{R}^2 - \lbrace\vec 0\rbrace$, pero sí en cualquier subconjunto simplemente conexo que no contenga al origen.
 
-**Condición necesaria y suficiente (dominios convexos).** Si $P, Q, P'_y, Q'_x$ son continuas en un abierto **convexo**, $\vec F$ es conservativo si y sólo si $P'_y = Q'_x$ en todo el conjunto. Para $n$ variables, en un abierto convexo: conservativo $\iff \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i}$ para todo $i, j$. En $\mathbb{R}^3$ eso equivale a $\nabla\times\vec F = \vec 0$: un campo de $\mathbb{R}^3$ en $\mathbb{R}^3$ es conservativo si y sólo si es **irrotacional**.
+**Condición necesaria y suficiente (dominios convexos).** Si $P, Q, P'_ y, Q'_ x$ son continuas en un abierto **convexo**, $\vec F$ es conservativo si y sólo si $P'_ y = Q'_ x$ en todo el conjunto. Para $n$ variables, en un abierto convexo: conservativo $\iff \frac{\partial F_ i}{\partial x_ j} = \frac{\partial F_ j}{\partial x_ i}$ para todo $i, j$. En $\mathbb{R}^3$ eso equivale a $\nabla\times\vec F = \vec 0$: un campo de $\mathbb{R}^3$ en $\mathbb{R}^3$ es conservativo si y sólo si es **irrotacional**.
 
 **Fórmula general de la función potencial** (en $\mathbb{R}^2$):
 

@@ -50,11 +50,11 @@ Enuncie el teorema de la divergencia. Demuestre que si $V$ cumple sus hipótesis
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
 **Demostración.** $\vec f = (x,y,z)$ es $C^1$ y $\mathop{\mathrm{div}}\vec f = 1 + 1 + 1 = 3$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V 3\thinspace dV = 3\cdot\text{Vol}(V) \quad\blacksquare$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V 3\thinspace dV = 3\cdot\text{Vol}(V) \quad\blacksquare$$
 
 **Aplicación.** $\text{Vol}([0,2]^3) = 8$ ⇒ flujo $= 24$.
 
@@ -82,11 +82,11 @@ Calcule la circulación de $\vec f(x,y,z) = (z,\ x,\ y)$ a lo largo de la curva 
 
 **Paso 1 — Rotor.** $\mathop{\mathrm{rot}}\vec f = (1,\ 1,\ 1)$.
 
-**Paso 2 — Superficie.** El trozo de plano $z = 5 - x$ sobre $D: x^2 + y^2 \le 9$, con $\vec N = (-z'_x,\ -z'_y,\ 1) = (1,\ 0,\ 1)$, hacia arriba ✓.
+**Paso 2 — Superficie.** El trozo de plano $z = 5 - x$ sobre $D: x^2 + y^2 \le 9$, con $\vec N = (-z'_ x,\ -z'_ y,\ 1) = (1,\ 0,\ 1)$, hacia arriba ✓.
 
 **Paso 3 — Stokes.**
 
-$$\oint_C\vec f\cdot d\vec s = \iint_D(1,1,1)\cdot(1,0,1)\thinspace dA = 2\cdot9\pi = 18\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ D(1,1,1)\cdot(1,0,1)\thinspace dA = 2\cdot9\pi = 18\pi$$
 
 </details>
 
@@ -115,13 +115,13 @@ Sea $g: \mathbb{R} \to \mathbb{R}$ una función $C^2$ y $\vec f(x,y,z) = \left(g
 
 *Condiciones:* $\vec f(0,1,0) = (g'(0),\ g(0),\ 2) = (1, 0, 2)$ ⇒ $g'(0) = 1$, $g(0) = 0$.
 
-*Homogénea:* $r = \pm i$ ⇒ $g_H = C_1\cos x + C_2\mathop{\mathrm{sen}}x$. *Particular:* $g_P = -1$.
+*Homogénea:* $r = \pm i$ ⇒ $g_ H = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x$. *Particular:* $g_ P = -1$.
 
-*Constantes:* $g(0) = C_1 - 1 = 0 \Rightarrow C_1 = 1$; $g'(0) = C_2 = 1$.
+*Constantes:* $g(0) = C_ 1 - 1 = 0 \Rightarrow C_ 1 = 1$; $g'(0) = C_ 2 = 1$.
 
 **b)** *Cerrar con la tapa* $T$: $z = 0$, $x^2 + y^2 \le 1$, normal saliente $(0,0,-1)$. Como $\mathop{\mathrm{div}}\vec f = 0$, por Gauss:
 
-$$\Phi_S + \Phi_T = 0$$
+$$\Phi_ S + \Phi_ T = 0$$
 
 *Tapa:* $\vec f\cdot(0,0,-1) = -(z + 2) = -2$ en $z = 0$ ⇒ $\Phi_T = -2\pi$.
 
@@ -152,13 +152,11 @@ Calcule el área de la región del primer cuadrante limitada por las curvas $xy 
 
 **Paso 2 — Jacobiano.**
 
-```math
-\frac{\partial(u,v)}{\partial(x,y)} = \begin{vmatrix} y & x \cr -\frac{y}{x^2} & \frac1x \end{vmatrix} = \frac{y}{x} + \frac{y}{x} = 2v \Rightarrow \left|\frac{\partial(x,y)}{\partial(u,v)}\right| = \frac{1}{2v}
-```
+$$\frac{\partial(u,v)}{\partial(x,y)} = \left|\matrix{y\vphantom{y x} \cr -\frac{y}{x^2}\vphantom{-\frac{y}{x^2} \frac1x}}\quad \matrix{x\vphantom{y x} \cr \frac1x\vphantom{-\frac{y}{x^2} \frac1x}}\right| = \frac{y}{x} + \frac{y}{x} = 2v \Rightarrow \left|\frac{\partial(x,y)}{\partial(u,v)}\right| = \frac{1}{2v}$$
 
 **Paso 3 — Integral.**
 
-$$A = \int_1^4\negthinspace\int_1^4\frac{1}{2v}\thinspace du\thinspace dv = 3\cdot\frac{\ln4}{2} = 3\ln2$$
+$$A = \int_ 1^4\negthinspace\int_ 1^4\frac{1}{2v}\thinspace du\thinspace dv = 3\cdot\frac{\ln4}{2} = 3\ln2$$
 
 </details>
 
@@ -184,7 +182,7 @@ Calcule la masa del casquete $S: x^2 + y^2 + z^2 = 4$, $z \ge 1$, si su densidad
 
 **Paso 3 — Integral.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/3}2\cos\varphi\cdot4\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 2\pi\cdot4\left[\mathop{\mathrm{sen}}\nolimits^2\varphi\right]_0^{\pi/3} = 8\pi\cdot\frac34 = 6\pi$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/3}2\cos\varphi\cdot4\mathop{\mathrm{sen}}\varphi\thinspace d\varphi\thinspace d\theta = 2\pi\cdot4\left[\mathop{\mathrm{sen}}\nolimits^2\varphi\right]_ 0^{\pi/3} = 8\pi\cdot\frac34 = 6\pi$$
 
 </details>
 

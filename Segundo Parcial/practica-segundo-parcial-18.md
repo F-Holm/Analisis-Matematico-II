@@ -20,9 +20,9 @@ Enuncie una condición suficiente para que un campo $\vec f = (P,Q) \in C^1$ sea
 <details>
 <summary>Solución paso a paso</summary>
 
-**Condición suficiente:** si $\vec f = (P,Q) \in C^1$ en un abierto **simplemente conexo** $D$ y $Q'_x = P'_y$ en $D$, entonces $\vec f$ es conservativo en $D$.
+**Condición suficiente:** si $\vec f = (P,Q) \in C^1$ en un abierto **simplemente conexo** $D$ y $Q'_ x = P'_ y$ en $D$, entonces $\vec f$ es conservativo en $D$.
 
-**Verificación.** $D = \mathbb{R}^2$ (simplemente conexo), $P'_y = -2x\mathop{\mathrm{sen}}y = Q'_x$ ✓.
+**Verificación.** $D = \mathbb{R}^2$ (simplemente conexo), $P'_ y = -2x\mathop{\mathrm{sen}}y = Q'_ x$ ✓.
 
 **Potencial.** $\phi = \int 2x\cos y\thinspace dx = x^2\cos y + D(y)$; $\phi'_y = -x^2\mathop{\mathrm{sen}}y + D' = -x^2\mathop{\mathrm{sen}}y \Rightarrow D = k$.
 
@@ -48,7 +48,7 @@ Enuncie el teorema de la divergencia. Sabiendo que $\vec f \in C^1(\mathbb{R}^3)
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
 **Aplicación.** La frontera de la caja es cerrada y suave a trozos:
 
@@ -106,7 +106,7 @@ Calcule la masa del cilindro $x^2 + y^2 \le 4$, $0 \le z \le 3$, si su densidad 
 
 **Paso 2 — Cilíndricas.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^3\negthinspace\negthinspace\int_0^2 r^2\cdot r\thinspace dr\thinspace dz\thinspace d\theta = 2\pi\cdot3\cdot4 = 24\pi$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^3\negthinspace\negthinspace\int_ 0^2 r^2\cdot r\thinspace dr\thinspace dz\thinspace d\theta = 2\pi\cdot3\cdot4 = 24\pi$$
 
 </details>
 
@@ -132,7 +132,7 @@ Calcule el flujo de $\vec f(x,y,z) = (0,\ 0,\ z^2)$ a través de la superficie c
 
 **Paso 3 — Polares** sobre la corona $1 \le r \le 2$:
 
-$$\Phi = -\int_0^{2\pi}\negthinspace\negthinspace\int_1^2 r^2\cdot r\thinspace dr\thinspace d\theta = -2\pi\cdot\frac{16 - 1}{4} = -\frac{15\pi}{2}$$
+$$\Phi = -\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 1^2 r^2\cdot r\thinspace dr\thinspace d\theta = -2\pi\cdot\frac{16 - 1}{4} = -\frac{15\pi}{2}$$
 
 </details>
 
@@ -152,14 +152,14 @@ Resuelva $y'' + 2y' + 2y = 4x$ con $y(0) = 0$ e $y'(0) = 1$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r^2 + 2r + 2 = 0 \Rightarrow r = -1 \pm i$ ⇒ $y_H = e^{-x}(C_1\cos x + C_2\mathop{\mathrm{sen}}x)$.
+**Paso 1 — Homogénea.** $r^2 + 2r + 2 = 0 \Rightarrow r = -1 \pm i$ ⇒ $y_ H = e^{-x}(C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x)$.
 
 **Paso 2 — Particular.** $y_P = Ax + B$: $2A + 2Ax + 2B = 4x$ ⇒ $A = 2$, $B = -2$.
 
 **Paso 3 — Constantes.**
 
-- $y(0) = C_1 - 2 = 0 \Rightarrow C_1 = 2$.
-- $y'(0) = -C_1 + C_2 + 2 = 1 \Rightarrow C_2 = 1$.
+- $y(0) = C_ 1 - 2 = 0 \Rightarrow C_ 1 = 2$.
+- $y'(0) = -C_ 1 + C_ 2 + 2 = 1 \Rightarrow C_ 2 = 1$.
 
 </details>
 

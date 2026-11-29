@@ -24,7 +24,7 @@ Calcular el flujo del campo vectorial $\bar f: R^3 \to R^3$ tal que $\bar f(x,y,
 
 **Paso 2 — Volumen.** En el primer octante, para cada $y \in [0,2]$: $0 \le x \le 2 - y$ y $0 \le z \le 4 - 2y$:
 
-$$V = \int_0^2(2 - y)(4 - 2y)\thinspace dy = 2\int_0^2(2 - y)^2\thinspace dy = 2\cdot\frac83 = \frac{16}{3}$$
+$$V = \int_ 0^2(2 - y)(4 - 2y)\thinspace dy = 2\int_ 0^2(2 - y)^2\thinspace dy = 2\cdot\frac83 = \frac{16}{3}$$
 
 **Paso 3 — Gauss** (normal exterior): $\Phi = 6V = 32$.
 
@@ -50,11 +50,11 @@ Calcular la circulación del campo vectorial $\bar f: R^3 \to R^3$ tal que $\bar
 
 **Paso 2 — Superficie.** Se toma la porción del plano $z = 2 - x$ encerrada por la curva. Reemplazando en el elipsoide: $x^2 + (2 - x)^2 + 2y^2 = 4(2 - x) \iff 2x^2 + 2y^2 = 4 \iff x^2 + y^2 = 2$. La proyección sobre $xy$ es el disco $D$ de radio $\sqrt2$.
 
-**Paso 3 — Normal.** $\vec T(x,y) = (x,\ y,\ 2 - x)$: $\vec T'_x\times\vec T'_y = (1,0,-1)\times(0,1,0) = (1, 0, 1)$ (hacia arriba).
+**Paso 3 — Normal.** $\vec T(x,y) = (x,\ y,\ 2 - x)$: $\vec T'_ x\times\vec T'_ y = (1,0,-1)\times(0,1,0) = (1, 0, 1)$ (hacia arriba).
 
 **Paso 4 — Stokes.**
 
-$$\oint_C\bar f\cdot d\bar s = \iint_D(0,0,1)\cdot(1,0,1)\thinspace dx\thinspace dy = \text{Área}(D) = 2\pi$$
+$$\oint_ C\bar f\cdot d\bar s = \iint_ D(0,0,1)\cdot(1,0,1)\thinspace dx\thinspace dy = \text{Área}(D) = 2\pi$$
 
 **Paso 5 — Sentido.** La normal $(1,0,1)$ induce el recorrido antihorario visto desde arriba ($z > 0$), por ejemplo $\vec\alpha(t) = (\sqrt2\cos t,\ \sqrt2\mathop{\mathrm{sen}}t,\ 2 - \sqrt2\cos t)$, $0 \le t \le 2\pi$.
 
@@ -78,13 +78,13 @@ Calcular el trabajo del campo vectorial $\bar f: R^2 \to R^2$ tal que $\bar f(x,
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Familia de líneas de campo de $\vec g = (x - 2, 2y)$.**
+**Paso 1 — Familia de líneas de campo de** $\vec g = (x - 2, 2y)$.
 
 $$\frac{dy}{dx} = \frac{2y}{x - 2} \Rightarrow \ln|y| = 2\ln|x - 2| + c \Rightarrow y = C(x - 2)^2$$
 
 Por $(0,2)$: $C = \frac12$. Por $(0,4)$ y $(3,1)$: $C = 1$.
 
-**Paso 2 — El campo del trabajo no es conservativo.** $Q'_x - P'_y = 1 + 2 = 3 \ne 0$, así que hay que integrar sobre la curva.
+**Paso 2 — El campo del trabajo no es conservativo.** $Q'_ x - P'_ y = 1 + 2 = 3 \ne 0$, así que hay que integrar sobre la curva.
 
 **Paso 3 — Parametrización.** $\vec\alpha(x) = (x,\ C(x - 2)^2)$, $0 \le x \le 3$, $\vec\alpha' = (1,\ 2C(x - 2))$:
 
@@ -131,7 +131,7 @@ $$A_{seg} = \alpha - d\sqrt{1 - d^2} = \frac{\pi}{4} - \frac12$$
 
 $$A = \pi - \left(\frac{\pi}{4} - \frac12\right) = \frac{3\pi}{4} + \frac12$$
 
-**Con integral doble:** $A = \displaystyle\int_0^2\negthinspace\negthinspace\int_{-\sqrt{1 - (x - 1)^2}}^{\min\left(x,\ \sqrt{1 - (x - 1)^2}\right)}dy\thinspace dx$ da el mismo valor.
+**Con integral doble:** $A = \displaystyle\int_ 0^2\negthinspace\negthinspace\int_ {-\sqrt{1 - (x - 1)^2}}^{\min\left(x,\ \sqrt{1 - (x - 1)^2}\right)}dy\thinspace dx$ da el mismo valor.
 
 </details>
 
@@ -155,17 +155,17 @@ b) Calcular el área de la región definida por $x^2 + (y - 1)^2 \le 4, x \le 0$
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** Por el teorema de Green, si $D$ es una región acotada con frontera $C$ cerrada, simple, suave a trozos y orientada positivamente, y $(P,Q) \in C^1$ cumple $Q'_x - P'_y = 1$, entonces
+**a)** Por el teorema de Green, si $D$ es una región acotada con frontera $C$ cerrada, simple, suave a trozos y orientada positivamente, y $(P,Q) \in C^1$ cumple $Q'_ x - P'_ y = 1$, entonces
 
-$$\text{Área}(D) = \iint_D 1\thinspace dA = \oint_C P\thinspace dx + Q\thinspace dy$$
+$$\text{Área}(D) = \iint_ D 1\thinspace dA = \oint_ C P\thinspace dx + Q\thinspace dy$$
 
 Campos usuales: $(0, x)$, $(-y, 0)$ o $\frac12(-y, x)$:
 
-$$\text{Área}(D) = \oint_C x\thinspace dy = -\oint_C y\thinspace dx = \frac12\oint_C(x\thinspace dy - y\thinspace dx)$$
+$$\text{Área}(D) = \oint_ C x\thinspace dy = -\oint_ C y\thinspace dx = \frac12\oint_ C(x\thinspace dy - y\thinspace dx)$$
 
-**b) Paso 1 — Frontera positiva.** Arco $C_1$: $(2\cos t,\ 1 + 2\mathop{\mathrm{sen}}t)$, $\frac{\pi}{2} \le t \le \frac{3\pi}{2}$; segmento $C_2$ sobre $x = 0$ de $(0,-1)$ a $(0,3)$.
+**b) Paso 1 — Frontera positiva.** Arco $C_ 1$: $(2\cos t,\ 1 + 2\mathop{\mathrm{sen}}t)$, $\frac{\pi}{2} \le t \le \frac{3\pi}{2}$; segmento $C_ 2$ sobre $x = 0$ de $(0,-1)$ a $(0,3)$.
 
-**Paso 2 — Con $\oint x\thinspace dy$.** En $C_2$, $x = 0$: no aporta. En $C_1$:
+**Paso 2 — Con** $\oint x\thinspace dy$. En $C_ 2$, $x = 0$: no aporta. En $C_ 1$:
 
 $$\int_{\pi/2}^{3\pi/2}2\cos t\cdot 2\cos t\thinspace dt = 4\cdot\frac{\pi}{2} = 2\pi$$
 

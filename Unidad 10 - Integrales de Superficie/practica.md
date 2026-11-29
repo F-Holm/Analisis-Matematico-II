@@ -6,15 +6,15 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 > **Nomenclatura y consideraciones básicas:**
 >
-> - Una superficie $S$ de ecuación $\bar X = \bar F(u,v)$ con $(u,v) \in D$ es ***suave*** según esta representación, si $\bar F \in C^1(D)$ y el producto vectorial $\bar F'_u \times \bar F'_v \ne \bar 0\ \ \forall(u,v) \in D$.
+> - Una superficie $S$ de ecuación $\bar X = \bar F(u,v)$ con $(u,v) \in D$ es ***suave*** según esta representación, si $\bar F \in C^1(D)$ y el producto vectorial $\bar F'_ u \times \bar F'_ v \ne \bar 0\ \ \forall(u,v) \in D$.
 >
->   En este caso queda definido el versor normal $\breve n \doteq \dfrac{\bar F'_u \times \bar F'_v}{\Vert\bar F'_u \times \bar F'_v\Vert}$ que varía con continuidad sobre $S$; a su vez, si la superficie es orientable queda orientada mediante este versor.
+>   En este caso queda definido el versor normal $\breve n \doteq \dfrac{\bar F'_ u \times \bar F'_ v}{\Vert\bar F'_ u \times \bar F'_ v\Vert}$ que varía con continuidad sobre $S$; a su vez, si la superficie es orientable queda orientada mediante este versor.
 >
->   La superficie es ***suave a trozos*** cuando $D$ puede ser dividido en cantidad finita de partes en cada una de las cuales (o en abierto que las contenga) $\bar F \in C^1$ y $\bar F'_u \times \bar F'_v \ne \bar 0$.
-> - $\iint_S f\thinspace d\sigma$ simboliza la integral de superficie del campo escalar $f$ sobre $S$, donde $d\sigma = \Vert\bar F'_u \times \bar F'_v\Vert\thinspace du\thinspace dv$ es el ***diferencial de área de superficie***.
-> - $\iint_S\bar f\cdot d\bar\sigma \equiv \iint_S\bar f\cdot\breve n\thinspace d\sigma$ simboliza el ***flujo*** o integral de superficie del campo vectorial $\bar f$ a través de $S$, donde $d\bar\sigma \doteq \breve n\thinspace d\sigma$.
+>   La superficie es ***suave a trozos*** cuando $D$ puede ser dividido en cantidad finita de partes en cada una de las cuales (o en abierto que las contenga) $\bar F \in C^1$ y $\bar F'_ u \times \bar F'_ v \ne \bar 0$.
+> - $\iint_ S f\thinspace d\sigma$ simboliza la integral de superficie del campo escalar $f$ sobre $S$, donde $d\sigma = \Vert\bar F'_ u \times \bar F'_ v\Vert\thinspace du\thinspace dv$ es el ***diferencial de área de superficie***.
+> - $\iint_ S\bar f\cdot d\bar\sigma \equiv \iint_ S\bar f\cdot\breve n\thinspace d\sigma$ simboliza el ***flujo*** o integral de superficie del campo vectorial $\bar f$ a través de $S$, donde $d\bar\sigma \doteq \breve n\thinspace d\sigma$.
 >
-> **Observación**: Si $S$ es suave y simple según dos representaciones $\bar F_1$ y $\bar F_2$, la $\iint_S f\thinspace d\sigma$ tiene el mismo resultado usando cualquiera de ellas; mientras que se observará un cambio de signo en el resultado de $\iint_S\bar f\cdot\breve n\thinspace d\sigma$ cuando $\bar F_1$ y $\bar F_2$ orienten a $S$ en sentidos opuestos.
+> **Observación**: Si $S$ es suave y simple según dos representaciones $\bar F_ 1$ y $\bar F_ 2$, la $\iint_ S f\thinspace d\sigma$ tiene el mismo resultado usando cualquiera de ellas; mientras que se observará un cambio de signo en el resultado de $\iint_ S\bar f\cdot\breve n\thinspace d\sigma$ cuando $\bar F_ 1$ y $\bar F_ 2$ orienten a $S$ en sentidos opuestos.
 
 ---
 
@@ -143,8 +143,8 @@ Parametrice las siguientes superficies:
 
 Sea $S$ una superficie uniforme respecto del plano $xy$, definida implícitamente mediante la ecuación $G(x,y,z) = 0$. Imponga hipótesis para $G$ de manera que $S$ sea suave; en ese caso, si la ecuación en forma explícita fuera $z = g(x,y)$ con $(x,y) \in D_{xy}$, demuestre que:
 
-- Para campo escalar: $\displaystyle\iint_S f\thinspace d\sigma = \iint_{D_{xy}}\left[f\thinspace\frac{\Vert\nabla G\Vert}{|G'_ z|}\right]_ {z = g(x,y)}dx\thinspace dy$.
-- Para campo vectorial: $\displaystyle\iint_S\bar f\cdot d\bar\sigma = \iint_{D_{xy}}\left[\frac{\bar f\cdot\nabla G}{|G'_ z|}\right]_ {z = g(x,y)}dx\thinspace dy$.
+- Para campo escalar: $\displaystyle\iint_ S f\thinspace d\sigma = \iint_ {D_ {xy}}\left[f\thinspace\frac{\Vert\nabla G\Vert}{|G'_ z|}\right]_ {z = g(x,y)}dx\thinspace dy$.
+- Para campo vectorial: $\displaystyle\iint_ S\bar f\cdot d\bar\sigma = \iint_ {D_ {xy}}\left[\frac{\bar f\cdot\nabla G}{|G'_ z|}\right]_ {z = g(x,y)}dx\thinspace dy$.
 
 Donde, en ambos casos, $D_{xy}$ se obtiene proyectando $S$ sobre el plano $xy$.
 
@@ -158,19 +158,19 @@ Donde, en ambos casos, $D_{xy}$ se obtiene proyectando $S$ sobre el plano $xy$.
 
 **Paso 1 — Parametrizar.** $\bar F(x,y) = (x,\ y,\ g(x,y))$, de modo que:
 
-$$\bar F'_x\times\bar F'_y = (-g'_x,\ -g'_y,\ 1)$$
+$$\bar F'_ x\times\bar F'_ y = (-g'_ x,\ -g'_ y,\ 1)$$
 
-**Paso 2 — Derivadas implícitas.** $g'_x = -\dfrac{G'_x}{G'_z}$ y $g'_y = -\dfrac{G'_y}{G'_z}$. Entonces:
+**Paso 2 — Derivadas implícitas.** $g'_ x = -\dfrac{G'_ x}{G'_ z}$ y $g'_ y = -\dfrac{G'_ y}{G'_ z}$. Entonces:
 
-$$\bar F'_x\times\bar F'_y = \left(\frac{G'_x}{G'_z},\ \frac{G'_y}{G'_z},\ 1\right) = \frac{\nabla G}{G'_z}$$
+$$\bar F'_ x\times\bar F'_ y = \left(\frac{G'_ x}{G'_ z},\ \frac{G'_ y}{G'_ z},\ 1\right) = \frac{\nabla G}{G'_ z}$$
 
-**Paso 3 — Escalar.** $d\sigma = \left\lVert\dfrac{\nabla G}{G'_z}\right\rVert dx\thinspace dy = \dfrac{\lVert\nabla G\rVert}{|G'_z|}dx\thinspace dy$, y queda la primera fórmula.
+**Paso 3 — Escalar.** $d\sigma = \left\lVert\dfrac{\nabla G}{G'_ z}\right\rVert dx\thinspace dy = \dfrac{\lVert\nabla G\rVert}{|G'_ z|}dx\thinspace dy$, y queda la primera fórmula.
 
-**Paso 4 — Vectorial.** $\bar f\cdot\breve n\thinspace d\sigma = \pm\thinspace\bar f\cdot\dfrac{\nabla G}{G'_z}\thinspace dx\thinspace dy$. Orientando $S$ según $\nabla G$ (el signo se elige para que el factor sea $|G'_z|$), queda $\dfrac{\bar f\cdot\nabla G}{|G'_z|}\thinspace dx\thinspace dy$. $\blacksquare$
+**Paso 4 — Vectorial.** $\bar f\cdot\breve n\thinspace d\sigma = \pm\thinspace\bar f\cdot\dfrac{\nabla G}{G'_ z}\thinspace dx\thinspace dy$. Orientando $S$ según $\nabla G$ (el signo se elige para que el factor sea $|G'_ z|$), queda $\dfrac{\bar f\cdot\nabla G}{|G'_ z|}\thinspace dx\thinspace dy$. $\blacksquare$
 
 </details>
 
-**Respuesta:** Hipótesis: $G \in C^1$ y $G'_z \ne 0$ sobre $S$. La demostración usa que la normal del gráfico es $(-g'_x, -g'_y, 1) = \nabla G/G'_z$.
+**Respuesta:** Hipótesis: $G \in C^1$ y $G'_ z \ne 0$ sobre $S$. La demostración usa que la normal del gráfico es $(-g'_ x, -g'_ y, 1) = \nabla G/G'_ z$.
 
 </details>
 
@@ -195,13 +195,13 @@ Calcule el área de las siguientes superficies:
 <details>
 <summary>Solución paso a paso</summary>
 
-**Fórmula:** $A = \displaystyle\iint_D\lVert\vec N\rVert\thinspace du\thinspace dv$. Para un gráfico $z = f(x,y)$: $\lVert\vec N\rVert = \sqrt{1 + f_x'^2 + f_y'^2}$.
+**Fórmula:** $A = \displaystyle\iint_ D\lVert\vec N\rVert\thinspace du\thinspace dv$. Para un gráfico $z = f(x,y)$: $\lVert\vec N\rVert = \sqrt{1 + f_ x'^2 + f_ y'^2}$.
 
 **a)** Gráfico $z = 2x^2$ ⇒ $\lVert\vec N\rVert = \sqrt{1 + 16x^2}$.
 
 - Región: $0 \le y \le x$ y $2x^2 \le 6 \Rightarrow x \le \sqrt3$.
 
-$$A = \int_0^{\sqrt3}dx\int_0^x\sqrt{1 + 16x^2}\thinspace dy = \int_0^{\sqrt3}x\sqrt{1 + 16x^2}\thinspace dx = \left[\frac{(1 + 16x^2)^{3/2}}{48}\right]_0^{\sqrt3} = \frac{343 - 1}{48} = \frac{57}{8}$$
+$$A = \int_ 0^{\sqrt3}dx\int_ 0^x\sqrt{1 + 16x^2}\thinspace dy = \int_ 0^{\sqrt3}x\sqrt{1 + 16x^2}\thinspace dx = \left[\frac{(1 + 16x^2)^{3/2}}{48}\right]_ 0^{\sqrt3} = \frac{343 - 1}{48} = \frac{57}{8}$$
 
 **b)** Cono $z = \sqrt2\thinspace\rho$ ⇒ $\lVert\vec N\rVert = \sqrt{1 + 2} = \sqrt3$ (por unidad de área proyectada).
 
@@ -214,16 +214,16 @@ $$A = \sqrt3\cdot\pi\thinspace(4\sqrt3)^2 = 48\sqrt3\thinspace\pi$$
 - $z \ge 0 \Rightarrow \theta\in[0, \pi]$.
 - $-x \le y \le x$ exige $x \ge 0 \Rightarrow \theta\in[0, \pi/2]$, e $y\in[-2\cos\theta,\ 2\cos\theta]$.
 
-$$A = \int_0^{\pi/2}\negthinspace\negthinspace\int_{-2\cos\theta}^{2\cos\theta}2\thinspace dy\thinspace d\theta = \int_0^{\pi/2}8\cos\theta\thinspace d\theta = 8$$
+$$A = \int_ 0^{\pi/2}\negthinspace\negthinspace\int_ {-2\cos\theta}^{2\cos\theta}2\thinspace dy\thinspace d\theta = \int_ 0^{\pi/2}8\cos\theta\thinspace d\theta = 8$$
 
-**d)** $\lVert\vec N\rVert = R^2\mathop{\mathrm{sen}}\theta$ ⇒ $A = \displaystyle\int_0^{2\pi}\negthinspace\negthinspace\int_0^\pi R^2\mathop{\mathrm{sen}}\theta\thinspace d\theta\thinspace d\varphi = 4\pi R^2$.
+**d)** $\lVert\vec N\rVert = R^2\mathop{\mathrm{sen}}\theta$ ⇒ $A = \displaystyle\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^\pi R^2\mathop{\mathrm{sen}}\theta\thinspace d\theta\thinspace d\varphi = 4\pi R^2$.
 
 **e)** Cilindro de centro $(1,0)$ y radio 1: $(1 + \cos t,\ \mathop{\mathrm{sen}}t,\ z)$ ⇒ $\lVert\vec N\rVert = 1$.
 
 - 1.er octante: $y \ge 0 \Rightarrow t\in[0,\pi]$, y $z \ge 0$.
 - Esfera: $z \le \sqrt{4 - (x^2 + y^2)} = \sqrt{4 - 2x} = \sqrt{2 - 2\cos t} = 2\mathop{\mathrm{sen}}(t/2)$.
 
-$$A = \int_0^\pi2\mathop{\mathrm{sen}}\frac t2\thinspace dt = \left[-4\cos\frac t2\right]_0^\pi = 4$$
+$$A = \int_ 0^\pi2\mathop{\mathrm{sen}}\frac t2\thinspace dt = \left[-4\cos\frac t2\right]_ 0^\pi = 4$$
 
 **f)** La frontera tiene tres caras:
 
@@ -237,12 +237,12 @@ $A = \pi(3 + \sqrt2)$.
 
 - Región: $0 < x < 1$, $-x < y < x$ (ancho $2x$).
 
-$$A = \int_0^1 2x\sqrt{2 + 4x^2}\thinspace dx = \left[\frac{(2 + 4x^2)^{3/2}}{6}\right]_0^1 = \frac{6\sqrt6 - 2\sqrt2}{6} = \sqrt6 - \frac{\sqrt2}{3}$$
+$$A = \int_ 0^1 2x\sqrt{2 + 4x^2}\thinspace dx = \left[\frac{(2 + 4x^2)^{3/2}}{6}\right]_ 0^1 = \frac{6\sqrt6 - 2\sqrt2}{6} = \sqrt6 - \frac{\sqrt2}{3}$$
 
 **h)**
 
 - Punto: $z_0 = 1 + \ln1 = 1$.
-- Derivadas: $z'_x = 1 + \frac1x \to 2$ y $z'_y = \frac1y \to 1$. Plano tangente: $z = 1 + 2(x - 1) + (y - 1)$.
+- Derivadas: $z'_ x = 1 + \frac1x \to 2$ y $z'_ y = \frac1y \to 1$. Plano tangente: $z = 1 + 2(x - 1) + (y - 1)$.
 - Es un plano con $\lVert\vec N\rVert = \sqrt{1 + 4 + 1} = \sqrt6$, sobre el disco de área $9\pi$.
 
 $A = 9\sqrt6\thinspace\pi$.
@@ -274,14 +274,14 @@ Calcule el momento de inercia respecto del eje $z$ de una chapa con forma de par
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Integrando.** $I_z = \iint_S(x^2 + y^2)\thinspace\delta\thinspace d\sigma = \iint_S k\thinspace d\sigma = k\cdot A(S)$: la distancia al cuadrado se cancela con la densidad.
+**Paso 1 — Integrando.** $I_ z = \iint_ S(x^2 + y^2)\thinspace\delta\thinspace d\sigma = \iint_ S k\thinspace d\sigma = k\cdot A(S)$: la distancia al cuadrado se cancela con la densidad.
 
 **Paso 2 — Área.** Parametrizamos $(\rho\cos\varphi,\ \rho\mathop{\mathrm{sen}}\varphi,\ \rho^2)$, con $\lVert\vec N\rVert = \rho\sqrt{1 + 4\rho^2}$.
 
 - $1 \le z \le 4 \Rightarrow 1 \le \rho \le 2$.
 - $x \ge 0 \Rightarrow \varphi\in[-\pi/2, \pi/2]$.
 
-$$A = \int_{-\pi/2}^{\pi/2}\negthinspace\negthinspace\int_1^2\rho\sqrt{1 + 4\rho^2}\thinspace d\rho\thinspace d\varphi = \pi\left[\frac{(1 + 4\rho^2)^{3/2}}{12}\right]_1^2 = \frac{\pi}{12}\left(17^{3/2} - 5^{3/2}\right)$$
+$$A = \int_ {-\pi/2}^{\pi/2}\negthinspace\negthinspace\int_ 1^2\rho\sqrt{1 + 4\rho^2}\thinspace d\rho\thinspace d\varphi = \pi\left[\frac{(1 + 4\rho^2)^{3/2}}{12}\right]_ 1^2 = \frac{\pi}{12}\left(17^{3/2} - 5^{3/2}\right)$$
 
 **Paso 3 — Resultado.** $I_z = \dfrac{k\pi}{12}\left(17^{3/2} - 5^{3/2}\right) \approx 13{,}47\thinspace k$.
 
@@ -304,7 +304,7 @@ Sea $\bar F = k\thinspace\breve n$ con $k > 0$ constante, demuestre que $\displa
 
 **Respuesta:** $\bar F\cdot\breve n = k\thinspace\breve n\cdot\breve n = k$, y además $F = \lVert k\breve n\rVert = k$. Entonces:
 
-$$\iint_S\bar F\cdot\breve n\thinspace d\sigma = k\iint_S d\sigma = F\cdot\text{área}(S) \quad\blacksquare$$
+$$\iint_ S\bar F\cdot\breve n\thinspace d\sigma = k\iint_ S d\sigma = F\cdot\text{área}(S) \quad\blacksquare$$
 
 Observe que en este caso $\bar F\cdot\breve n$ resulta constante.
 
@@ -321,7 +321,7 @@ Demuestre que el flujo de $\bar F$ constante a través de $S$ plana con normal $
 
 **Respuesta:** como $S$ es plana, $\breve n$ es constante; como $\bar F$ también lo es, el producto $\bar F\cdot\breve n$ es una constante que sale de la integral:
 
-$$\iint_S\bar F\cdot\breve n\thinspace d\sigma = (\bar F\cdot\breve n)\iint_S d\sigma = \bar F\cdot\breve n\ \text{área}(S) \quad\blacksquare$$
+$$\iint_ S\bar F\cdot\breve n\thinspace d\sigma = (\bar F\cdot\breve n)\iint_ S d\sigma = \bar F\cdot\breve n\ \text{área}(S) \quad\blacksquare$$
 
 </details>
 
@@ -371,19 +371,19 @@ Calcule el flujo de $\bar f$ a través de $S$, indicando gráficamente la orient
 <details>
 <summary>Solución paso a paso</summary>
 
-**Recordatorio:** flujo $= \iint_D\bar f\cdot\vec N\thinspace du\thinspace dv$, con $\vec N$ en el sentido pedido. Para gráficos $z = g$, $\vec N_{\uparrow} = (-g'_x, -g'_y, 1)$.
+**Recordatorio:** flujo $= \iint_ D\bar f\cdot\vec N\thinspace du\thinspace dv$, con $\vec N$ en el sentido pedido. Para gráficos $z = g$, $\vec N_ {\uparrow} = (-g'_ x, -g'_ y, 1)$.
 
 **a)** El cuerpo está entre el disco $z = 1$ (piso) y el paraboloide $z = 5 - \rho^2$ (techo). Se cortan en $\rho = 2$. Normales salientes:
 
-*Techo* ($z = 5 - x^2 - y^2$, normal hacia arriba $\vec N = (2x, 2y, 1)$):
+*Techo* ($z = 5 - x^2 - y^2$, normal hacia arriba $\vec N = (2x, 2y, 1){}$):
 
 $$\bar f\cdot\vec N = 2x(x^2 + yz) + 2y\cdot xz + 2z^2 - 2xz = 2x^3 + 4xyz - 2xz + 2z^2$$
 
 Sobre el disco $\rho \le 2$, los términos impares en $x$ se anulan por simetría. Queda:
 
-$$\iint 2(5 - \rho^2)^2\thinspace dA = 2\cdot2\pi\int_0^2(5 - \rho^2)^2\rho\thinspace d\rho = 2\pi\int_0^4(5 - w)^2dw = 2\pi\thinspace\frac{125 - 1}{3} = \frac{248\pi}{3}$$
+$$\iint 2(5 - \rho^2)^2\thinspace dA = 2\cdot2\pi\int_ 0^2(5 - \rho^2)^2\rho\thinspace d\rho = 2\pi\int_ 0^4(5 - w)^2dw = 2\pi\thinspace\frac{125 - 1}{3} = \frac{248\pi}{3}$$
 
-*Piso* ($z = 1$, normal $(0,0,-1)$): $\bar f\cdot\breve n = -(2 - 2x)$ ⇒ $\displaystyle\iint_{\rho\le2}(-2 + 2x)\thinspace dA = -2\cdot4\pi + 0 = -8\pi$.
+*Piso* ($z = 1$, normal $(0,0,-1){}$): $\bar f\cdot\breve n = -(2 - 2x)$ ⇒ $\displaystyle\iint_{\rho\le2}(-2 + 2x)\thinspace dA = -2\cdot4\pi + 0 = -8\pi$.
 
 *Total:*
 
@@ -399,13 +399,13 @@ Es constante ⇒ $\Phi = 2\cdot A = 2\cdot4\pi\cdot4 = 32\pi$.
 
 **c)**
 
-*Parametrización:* $(x,\ x^3,\ z)$, con $\vec N = \bar X'_x\times\bar X'_z = (1, 3x^2, 0)\times(0,0,1) = (3x^2,\ -1,\ 0)$. Su componente $y$ es negativa: apunta **desde $S$ hacia el plano $xz$**, que es la orientación de la respuesta.
+*Parametrización:* $(x,\ x^3,\ z)$, con $\vec N = \bar X'_ x\times\bar X'_ z = (1, 3x^2, 0)\times(0,0,1) = (3x^2,\ -1,\ 0)$. Su componente $y$ es negativa: apunta **desde** $S$ **hacia el plano** $xz$, que es la orientación de la respuesta.
 
 *Región:* $0 \le z \le x + x^3$, lo que exige $x \ge 0$, y $x + x^3 \le 10 \Rightarrow x \le 2$.
 
 *Integrando:* $\bar f\cdot\vec N = xy\cdot3x^2 - zx = 3x^6 - xz$.
 
-$$\Phi = \int_0^2dx\int_0^{x+x^3}(3x^6 - xz)\thinspace dz = \int_0^2\left[3x^6(x + x^3) - \frac{x(x + x^3)^2}{2}\right]dx = \int_0^2\left(\frac52x^7 + 3x^9 - \frac12x^3 - x^5\right)dx$$
+$$\Phi = \int_ 0^2dx\int_ 0^{x+x^3}(3x^6 - xz)\thinspace dz = \int_ 0^2\left[3x^6(x + x^3) - \frac{x(x + x^3)^2}{2}\right]dx = \int_ 0^2\left(\frac52x^7 + 3x^9 - \frac12x^3 - x^5\right)dx$$
 
 $$= 80 + \frac{1536}{5} - 2 - \frac{32}{3} = \frac{5618}{15} \approx 374{,}53$$
 
@@ -415,7 +415,7 @@ $$= 80 + \frac{1536}{5} - 2 - \frac{32}{3} = \frac{5618}{15} \approx 374{,}53$$
 
 $$\bar f = (y, x, y)\times(x, z, y) = (xy - yz,\ xy - y^2,\ yz - x^2)$$
 
-*Plano tangente* a $z = x^2 - yx^3$ en $(1,2,-1)$: $z'_x = 2x - 3yx^2 = -4$ y $z'_y = -x^3 = -1$, así que:
+*Plano tangente* a $z = x^2 - yx^3$ en $(1,2,-1)$: $z'_ x = 2x - 3yx^2 = -4$ y $z'_ y = -x^3 = -1$, así que:
 
 $$z = -1 - 4(x - 1) - (y - 2) = 5 - 4x - y$$
 
@@ -425,7 +425,7 @@ $$z = -1 - 4(x - 1) - (y - 2) = 5 - 4x - y$$
 
 $$\bar f\cdot\vec N = 4(xy - yz) + (xy - y^2) + (yz - x^2) = 5xy - 3yz - y^2 - x^2 = 17xy - 15y + 2y^2 - x^2$$
 
-*Integral sobre $[0,2]\times[1,3]$* (con $\int_0^2x = 2$, $\int_1^3y = 4$, $\int_1^3y^2 = \frac{26}{3}$ y $\int_0^2x^2 = \frac83$):
+*Integral sobre* $[0,2]\times[1,3]$ (con $\int_ 0^2x = 2$, $\int_ 1^3y = 4$, $\int_ 1^3y^2 = \frac{26}{3}$ y $\int_ 0^2x^2 = \frac83$):
 
 $$\Phi = 17\cdot2\cdot4 - 15\cdot2\cdot4 + 2\cdot2\cdot\frac{26}{3} - \frac83\cdot2 = 136 - 120 + \frac{104}{3} - \frac{16}{3} = \frac{136}{3}$$
 
@@ -475,19 +475,19 @@ Sea $\bar f$ continuo tal que $\bar f(x,y,z) = (x - y,\ x - z,\ g(x,y,z))$, calc
 
 **Paso 1 — Parametrización.** $(y^2,\ y,\ z)$, con:
 
-$$\vec N = \bar X'_y\times\bar X'_z = (2y, 1, 0)\times(0, 0, 1) = (1,\ -2y,\ 0)$$
+$$\vec N = \bar X'_ y\times\bar X'_ z = (2y, 1, 0)\times(0, 0, 1) = (1,\ -2y,\ 0)$$
 
 Su componente $y$ es negativa: apunta desde $S$ hacia el plano $xz$.
 
 **Paso 2 — Región.** Sobre la superficie, $0 \le y \le 2 - x^2 = 2 - y^4 \Rightarrow y^4 + y - 2 \le 0 \Rightarrow y \le 1$. Además $z\in[0,4]$.
 
-**Paso 3 — Integrando.** $\vec N$ tiene tercera componente nula ⇒ **$g$ no interviene**:
+**Paso 3 — Integrando.** $\vec N$ tiene tercera componente nula ⇒ $g$ **no interviene**:
 
 $$\bar f\cdot\vec N = (x - y) - 2y(x - z) = y^2 - y - 2y^3 + 2yz$$
 
 **Paso 4 — Integral.**
 
-$$\int_0^4dz\int_0^1(y^2 - y - 2y^3 + 2yz)\thinspace dy = \int_0^4\left(\frac13 - \frac12 - \frac12 + z\right)dz = 4\left(-\frac23\right) + 8 = \frac{16}{3}$$
+$$\int_ 0^4dz\int_ 0^1(y^2 - y - 2y^3 + 2yz)\thinspace dy = \int_ 0^4\left(\frac13 - \frac12 - \frac12 + z\right)dz = 4\left(-\frac23\right) + 8 = \frac{16}{3}$$
 
 </details>
 
@@ -541,7 +541,7 @@ Sea $S$ un trozo de superficie de ecuación $z = y^2 - x^2$ cuya proyección sob
 
 **Paso 1 — Gradiente.** $\nabla g = \big(y\thinspace h'(xy),\ x\thinspace h'(xy),\ 1\big)$.
 
-**Paso 2 — Normal** (hacia arriba) de $z = y^2 - x^2$: $\vec N = (-z'_x, -z'_y, 1) = (2x,\ -2y,\ 1)$.
+**Paso 2 — Normal** (hacia arriba) de $z = y^2 - x^2$: $\vec N = (-z'_ x, -z'_ y, 1) = (2x,\ -2y,\ 1)$.
 
 **Paso 3 — Producto.**
 
@@ -599,7 +599,7 @@ Dado $\bar f(x,y,z) = (x,\ 2y,\ z)$, calcule el flujo de $\bar f$ a través del 
 
 **Paso 1 — Plano.** Por los cortes con los ejes: $\frac x2 + \frac y2 + z = 1$, es decir $z = \dfrac{2 - x - y}{2}$.
 
-**Paso 2 — Orientación hacia $z^+$:** $\vec N = (-z'_x, -z'_y, 1) = \left(\frac12, \frac12, 1\right)$.
+**Paso 2 — Orientación hacia** $z^+$: $\vec N = (-z'_ x, -z'_ y, 1) = \left(\frac12, \frac12, 1\right)$.
 
 **Paso 3 — Integrando.** Reemplazando $z$:
 
@@ -629,11 +629,11 @@ Dado $\bar f(x,y,z) = (x^2z,\ z^3,\ x^2z)$, calcule el flujo de $\bar f$ a trav�
 
 **Paso 1 — Región.** Con $z = 2$: $x^2 + y^2 \le 1$, el disco unitario.
 
-**Paso 2 — Orientación hacia $z^+$.** $\breve n = (0,0,1)$ ⇒ $\bar f\cdot\breve n = x^2z = 2x^2$.
+**Paso 2 — Orientación hacia** $z^+$. $\breve n = (0,0,1)$ ⇒ $\bar f\cdot\breve n = x^2z = 2x^2$.
 
 **Paso 3 — Integral** en polares:
 
-$$\Phi = \iint_{\rho\le1}2x^2\thinspace dA = 2\int_0^{2\pi}\cos^2\varphi\thinspace d\varphi\int_0^1\rho^3\thinspace d\rho = 2\cdot\pi\cdot\frac14 = \frac\pi2$$
+$$\Phi = \iint_ {\rho\le1}2x^2\thinspace dA = 2\int_ 0^{2\pi}\cos^2\varphi\thinspace d\varphi\int_ 0^1\rho^3\thinspace d\rho = 2\cdot\pi\cdot\frac14 = \frac\pi2$$
 
 </details>
 
@@ -655,7 +655,7 @@ Sea $\partial D$ la superficie frontera del cuerpo $D$ definido por: $1 \le z \l
 
 **Paso 1 — Descomponer.** $\partial D$ = techo (paraboloide) + piso (disco $z = 1$, $\rho \le 2$). Con normal saliente, el techo apunta hacia $z^+$ (como se pide) y el piso hacia $z^-$:
 
-$$0 = \Phi_{\text{techo}} + \Phi_{\text{piso}} \ \Rightarrow\ \Phi_{\text{techo}} = -\Phi_{\text{piso}}$$
+$$0 = \Phi_ {\text{techo}} + \Phi_ {\text{piso}} \ \Rightarrow\ \Phi_ {\text{techo}} = -\Phi_ {\text{piso}}$$
 
 **Paso 2 — Flujo por el piso.** $\breve n = (0,0,-1)$ ⇒ $\bar f\cdot\breve n = -3z = -3$ en $z = 1$. El disco tiene área $4\pi$:
 
@@ -714,7 +714,7 @@ $\bar F(x,y,z) = z\thinspace i + x\thinspace j + y\thinspace k$, a través de la
 - Parametrización: $(\cos t, \mathop{\mathrm{sen}}t, z)$, con normal saliente $\breve n = (\cos t, \mathop{\mathrm{sen}}t, 0)$ y $d\sigma = dt\thinspace dz$.
 - $\bar F\cdot\breve n = z\cos t + \cos t\mathop{\mathrm{sen}}t$.
 
-$$\Phi = \int_0^2\negthinspace\negthinspace\int_0^{2\pi}(z\cos t + \cos t\mathop{\mathrm{sen}}t)\thinspace dt\thinspace dz = 0$$
+$$\Phi = \int_ 0^2\negthinspace\negthinspace\int_ 0^{2\pi}(z\cos t + \cos t\mathop{\mathrm{sen}}t)\thinspace dt\thinspace dz = 0$$
 
 Las integrales de $\cos t$ y de $\cos t\mathop{\mathrm{sen}}t$ en un período son 0.
 
@@ -740,7 +740,7 @@ $F(x,y,z) = x\thinspace i + y\thinspace j + z\thinspace k$, a través de la porc
 - $\bar F\cdot\vec N = 2x^2 + 2y^2 + z = 2\rho^2 + 4 - \rho^2 = \rho^2 + 4$.
 - $z \ge 0 \Rightarrow \rho \le 2$.
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(\rho^2 + 4)\rho\thinspace d\rho\thinspace d\varphi = 2\pi(4 + 8) = 24\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(\rho^2 + 4)\rho\thinspace d\rho\thinspace d\varphi = 2\pi(4 + 8) = 24\pi$$
 
 </details>
 
@@ -760,10 +760,10 @@ $\bar F(x,y,z) = x\thinspace i + y\thinspace j - z\thinspace k$, a través de la
 <details>
 <summary>Solución paso a paso</summary>
 
-- Cono $z = \rho$, con normal hacia $z^-$: $\vec N = (z'_x, z'_y, -1) = \left(\frac x\rho, \frac y\rho, -1\right)$.
+- Cono $z = \rho$, con normal hacia $z^-$: $\vec N = (z'_ x, z'_ y, -1) = \left(\frac x\rho, \frac y\rho, -1\right)$.
 - $\bar F\cdot\vec N = \dfrac{x^2 + y^2}{\rho} + z = \rho + \rho = 2\rho$.
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2 2\rho\cdot\rho\thinspace d\rho\thinspace d\varphi = 2\pi\cdot\frac{16}{3} = \frac{32\pi}{3}$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2 2\rho\cdot\rho\thinspace d\rho\thinspace d\varphi = 2\pi\cdot\frac{16}{3} = \frac{32\pi}{3}$$
 
 </details>
 
@@ -783,7 +783,7 @@ $\bar F(x,y,z) = y\thinspace i + x\thinspace j + 2z\thinspace k$, a través de l
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Normal.** Con la parametrización $(x, x^2, z)$: $\bar X'_x\times\bar X'_z = (2x, -1, 0)$. Su componente $y$ es negativa, así que para la orientación pedida usamos $\vec N = (-2x,\ 1,\ 0)$.
+**Paso 1 — Normal.** Con la parametrización $(x, x^2, z)$: $\bar X'_ x\times\bar X'_ z = (2x, -1, 0)$. Su componente $y$ es negativa, así que para la orientación pedida usamos $\vec N = (-2x,\ 1,\ 0)$.
 
 **Paso 2 — Integrando.** $\bar F\cdot\vec N = -2x\thinspace y + x = x - 2x^3$.
 
@@ -791,7 +791,7 @@ $\bar F(x,y,z) = y\thinspace i + x\thinspace j + 2z\thinspace k$, a través de l
 
 **Paso 4 — Integral.**
 
-$$\Phi = \int_0^1(x - 2x^3)(2 - x - x^2)\thinspace dx = \int_0^1(2x - x^2 - 5x^3 + 2x^4 + 2x^5)\thinspace dx = 1 - \frac13 - \frac54 + \frac25 + \frac13 = \frac{3}{20}$$
+$$\Phi = \int_ 0^1(x - 2x^3)(2 - x - x^2)\thinspace dx = \int_ 0^1(2x - x^2 - 5x^3 + 2x^4 + 2x^5)\thinspace dx = 1 - \frac13 - \frac54 + \frac25 + \frac13 = \frac{3}{20}$$
 
 </details>
 

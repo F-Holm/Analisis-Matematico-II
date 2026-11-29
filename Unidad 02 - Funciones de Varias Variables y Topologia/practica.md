@@ -12,7 +12,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 Sea $f : D \subset \Re \to \Re \ /\ f(x) = \dfrac{\sqrt{x\thinspace(x + 2)^4}}{x - 1}$ donde $D$ es el dominio natural de $f$.
 
-En el siguiente gráfico se indican los puntos $P_1, P_2, P_3 \in D$ y $P_4, P_5 \notin D$. Para cada uno de esos puntos indique si es punto interior, exterior o frontera de $D$; también indique si es punto aislado de $D$ y si es punto de acumulación de $D$.
+En el siguiente gráfico se indican los puntos $P_ 1, P_ 2, P_ 3 \in D$ y $P_ 4, P_ 5 \notin D$. Para cada uno de esos puntos indique si es punto interior, exterior o frontera de $D$; también indique si es punto aislado de $D$ y si es punto de acumulación de $D$.
 
 ![Recta real con P5 = −3, P1 = −2, P2 = 0, P4 = 1, P3 = 2; el dominio está dibujado con línea llena en [0,1) y (1,+∞) y el punto −2 aislado](img/tp02-ej01-recta.png)
 
@@ -30,13 +30,13 @@ Nota: Observe que $D = \lbrace x \in \Re \ /\ x = -2 \ \vee\ 0 \le x < 1 \ \vee\
 - El denominador exige $x \ne 1$.
 - Resultado: $D = \lbrace-2\rbrace \cup [0, 1) \cup (1, +\infty)$.
 
-**Paso 2 — Analizar cada punto con entornos $(a - r, a + r)$.**
+**Paso 2 — Analizar cada punto con entornos** $(a - r, a + r)$.
 
-- **$P_5 = -3$:** con $r = 0{,}5$, el entorno $(-3{,}5;\ -2{,}5)$ no tiene puntos de $D$ ⇒ **exterior**. No es aislado (no pertenece a $D$) ni de acumulación.
-- **$P_1 = -2$:** pertenece a $D$, pero el entorno $(-2{,}5;\ -1{,}5)$ sólo contiene a $-2$ de $D$ ⇒ **aislado**. Todo entorno contiene un punto de $D$ (él mismo) y puntos fuera de $D$ ⇒ **frontera**. No es de acumulación, porque el entorno reducido no tiene puntos de $D$.
-- **$P_2 = 0$:** todo entorno $(-r, r)$ contiene puntos de $D$ (los $x \in [0, r)$) y puntos fuera de $D$ (los negativos) ⇒ **frontera**. Además el entorno reducido contiene infinitos puntos de $D$ ⇒ **de acumulación**.
-- **$P_4 = 1$:** no pertenece a $D$, pero todo entorno de $1$ contiene puntos de $D$ (a ambos lados) y a $1 \notin D$ ⇒ **frontera** y **de acumulación**.
-- **$P_3 = 2$:** el entorno $(1{,}5;\ 2{,}5) \subset D$ ⇒ **interior**, y por lo tanto también **de acumulación**.
+- $P_5 = -3$: con $r = 0{,}5$, el entorno $(-3{,}5;\ -2{,}5)$ no tiene puntos de $D$ ⇒ **exterior**. No es aislado (no pertenece a $D$) ni de acumulación.
+- $P_1 = -2$: pertenece a $D$, pero el entorno $(-2{,}5;\ -1{,}5)$ sólo contiene a $-2$ de $D$ ⇒ **aislado**. Todo entorno contiene un punto de $D$ (él mismo) y puntos fuera de $D$ ⇒ **frontera**. No es de acumulación, porque el entorno reducido no tiene puntos de $D$.
+- $P_2 = 0$: todo entorno $(-r, r)$ contiene puntos de $D$ (los $x \in [0, r){}$) y puntos fuera de $D$ (los negativos) ⇒ **frontera**. Además el entorno reducido contiene infinitos puntos de $D$ ⇒ **de acumulación**.
+- $P_4 = 1$: no pertenece a $D$, pero todo entorno de $1$ contiene puntos de $D$ (a ambos lados) y a $1 \notin D$ ⇒ **frontera** y **de acumulación**.
+- $P_3 = 2$: el entorno $(1{,}5;\ 2{,}5) \subset D$ ⇒ **interior**, y por lo tanto también **de acumulación**.
 
 </details>
 
@@ -72,7 +72,7 @@ Sea $S = \lbrace(x, y) \in \Re^2 \ /\ 0 < x^2 + y^2 < 4 \ \vee\ (x - 2)^2 + (y -
 <details>
 <summary>Solución paso a paso</summary>
 
-**Descripción:** $S$ es el disco abierto de radio 2 **sin el centro** (la condición $(x-2)^2 + (y-2)^2 = 0$ sólo se cumple en $(2,2)$), más el punto $A = (2,2)$.
+**Descripción:** $S$ es el disco abierto de radio 2 **sin el centro** (la condición $(x-2)^2 + (y-2)^2 = 0$ sólo se cumple en $(2,2){}$), más el punto $A = (2,2)$.
 
 **a) Frontera.** Buscamos los puntos donde todo entorno toca a $S$ y a su complemento:
 
@@ -206,7 +206,7 @@ Verifique que $S = \lbrace(x, y) \in \Re^2 \ /\ x\thinspace y \le 4\rbrace$ es c
 
 ![Conjunto xy ≤ 4: todo el plano salvo las dos regiones "más allá" de las ramas de la hipérbola xy = 4](img/tp02-ej04.svg)
 
-**Cerrado.** El complemento es $S^c = \lbrace xy > 4\rbrace$. Si $(x_0, y_0)$ cumple $x_0y_0 > 4$, como $g(x,y) = xy$ es continua, sigue siendo $xy > 4$ en un disquito alrededor del punto. Entonces $S^c$ es abierto y $S$ es cerrado. Además $S$ contiene a su frontera, la hipérbola $xy = 4$.
+**Cerrado.** El complemento es $S^c = \lbrace xy > 4\rbrace$. Si $(x_ 0, y_ 0)$ cumple $x_ 0y_ 0 > 4$, como $g(x,y) = xy$ es continua, sigue siendo $xy > 4$ en un disquito alrededor del punto. Entonces $S^c$ es abierto y $S$ es cerrado. Además $S$ contiene a su frontera, la hipérbola $xy = 4$.
 
 **Conexo.** Mostramos que cualquier punto de $S$ se une con el origen por un segmento contenido en $S$. Si $(x, y) \in S$, los puntos del segmento son $t\thinspace(x, y)$ con $t \in [0,1]$, y cumplen $(tx)(ty) = t^2\thinspace xy$:
 
@@ -248,7 +248,7 @@ En los siguientes casos, determine y grafique el dominio natural $D$ de la funci
 <details>
 <summary>Solución paso a paso</summary>
 
-**Método:** escribir **todas** las restricciones (log ⇒ argumento $> 0$; raíz par ⇒ radicando $\ge 0$; denominador $\ne 0$; arcsen ⇒ argumento en $[-1, 1]$) y, si hay varias componentes, intersecar.
+**Método:** escribir **todas** las restricciones (log ⇒ argumento $> 0$; raíz par ⇒ radicando $\ge 0$; denominador $\ne 0$; arcsen ⇒ argumento en $[-1, 1]{}$) y, si hay varias componentes, intersecar.
 
 **a)** Necesitamos $(x + 1)(y - 2x) > 0$: el producto es positivo si ambos factores tienen el mismo signo.
 
@@ -276,7 +276,7 @@ Intersección: $-1 < x \le 1$ e $y > x$.
 - El logaritmo exige $z - x - y > 0$.
 - La raíz exige $\ln(z - x - y) \ge 0 \iff z - x - y \ge 1$.
 
-La segunda implica la primera, así que $D = \lbrace z \ge x + y + 1\rbrace$: el semiespacio por encima del plano $z = x + y + 1$, **incluyendo** al plano, porque ahí $\sqrt{\ln 1} = 0$ está definido. La respuesta oficial usa $>$; con $\ge$ se incluye además el plano, donde la función vale 0.
+La segunda implica la primera, así que $D = \lbrace z \ge x + y + 1\rbrace$: el semiespacio por encima del plano $z = x + y + 1$, **incluyendo** al plano, porque ahí $\sqrt{\ln 1} = 0$ está definido. La respuesta oficial usa $\gt$; con $\ge$ se incluye además el plano, donde la función vale 0.
 
 **e)** Hay dos condiciones:
 
@@ -304,8 +304,8 @@ Resultado: el semiplano $y \ge 0$ sin la recta $y = -x$ y sin el eje $y$.
 
 Casos:
 
-- **Numerador $\ge 0$ y denominador $> 0$:** $x \le x^2 + y^2 < 2x$ ✓.
-- **Numerador $\le 0$ y denominador $< 0$:** sería $x^2 + y^2 \le x$ y $x^2 + y^2 > 2x$. Entonces $2x < x$, o sea $x < 0$, pero $x^2 + y^2 \le x < 0$ es imposible. No aporta puntos.
+- **Numerador** $\ge 0$ **y denominador** $> 0$: $x \le x^2 + y^2 < 2x$ ✓.
+- **Numerador** $\le 0$ **y denominador** $< 0$: sería $x^2 + y^2 \le x$ y $x^2 + y^2 > 2x$. Entonces $2x < x$, o sea $x < 0$, pero $x^2 + y^2 \le x < 0$ es imposible. No aporta puntos.
 
 Resultado: $D = \lbrace x \le x^2 + y^2 < 2x\rbrace$, la "medialuna" entre las dos circunferencias, con el borde chico incluido y el grande excluido. El origen queda afuera porque da $0 < 0$.
 
@@ -315,11 +315,11 @@ Resultado: $D = \lbrace x \le x^2 + y^2 < 2x\rbrace$, la "medialuna" entre las d
 
 **j)** Hace falta $x + y \ne 0$ y $-1 \le \dfrac{x}{x+y} \le 1$. Separamos según el signo de $s = x + y$, porque al multiplicar por $s$ la desigualdad se invierte si $s < 0$.
 
-- **Si $x + y > 0$:** $-(x + y) \le x \le x + y$.
+- **Si** $x + y > 0$: $-(x + y) \le x \le x + y$.
   - La desigualdad derecha da $0 \le y$.
   - La izquierda da $-2x \le y$.
   - Queda $y \ge 0$ e $y \ge -2x$, y en esos puntos $x + y > 0$ salvo en el origen.
-- **Si $x + y < 0$:** $-(x+y) \ge x \ge x + y$, que da $y \le 0$ e $y \le -2x$.
+- **Si** $x + y < 0$: $-(x+y) \ge x \ge x + y$, que da $y \le 0$ e $y \le -2x$.
 
 ![Dominio 05 j](img/tp02-ej05j.svg)
 
@@ -354,9 +354,7 @@ Represente geométricamente los conjuntos de nivel de los siguientes campos esca
 - f) $f(x, y) = x / (x^2 + y^2)$.
 - g)
 
-  ```math
-  f(x, y, z) = \begin{cases} \dfrac{|z|}{x^2 + y^2} & \text{si } (x, y, z) \neq (0, 0, z) \cr 0 & \text{si } (x, y, z) = (0, 0, 0) \end{cases}
-  ```
+  $$f(x, y, z) = \left\lbrace\matrix{\dfrac{|z|}{x^2 + y^2}\vphantom{\dfrac{|z|}{x^2 + y^2} \text{si } (x, y, z) \neq (0, 0, z)} \cr 0\vphantom{0 \text{si } (x, y, z) = (0, 0, 0)}}\quad \matrix{\text{si } (x, y, z) \neq (0, 0, z)\vphantom{\dfrac{|z|}{x^2 + y^2} \text{si } (x, y, z) \neq (0, 0, z)} \cr \text{si } (x, y, z) = (0, 0, 0)\vphantom{0 \text{si } (x, y, z) = (0, 0, 0)}}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -390,8 +388,8 @@ Es como el ítem a), con $k + 2$ reemplazado por $\ln k$.
 
 **f)** $\dfrac{x}{x^2+y^2} = k$, con dominio $\Re^2 - \lbrace(0,0)\rbrace$.
 
-- **$k = 0$:** $x = 0$, el eje $y$ sin el origen.
-- **$k \ne 0$:** $x^2 + y^2 = \dfrac{x}{k}$. Completando cuadrados:
+- $k = 0$: $x = 0$, el eje $y$ sin el origen.
+- $k \ne 0$: $x^2 + y^2 = \dfrac{x}{k}$. Completando cuadrados:
 
 $$\left(x - \frac{1}{2k}\right)^2 + y^2 = \frac{1}{4k^2}$$
 
@@ -401,8 +399,8 @@ Son circunferencias de centro $\left(\frac{1}{2k}, 0\right)$ y radio $\frac{1}{2
 
 **g)** El dominio es $\Re^3$ sin el eje $z$, salvo el origen, que sí está porque ahí se define $f = 0$. Como $f \ge 0$, debe ser $k \ge 0$.
 
-- **$k = 0$:** $|z| = 0 \Rightarrow z = 0$, que da el plano $xy$ (el origen también tiene $f = 0$).
-- **$k > 0$:** $|z| = k\thinspace(x^2 + y^2)$, es decir, $z = k(x^2+y^2)$ o $z = -k(x^2+y^2)$. Son **dos paraboloides** de revolución, uno hacia arriba y otro hacia abajo, **sin** el punto $(0,0,0)$.
+- $k = 0$: $|z| = 0 \Rightarrow z = 0$, que da el plano $xy$ (el origen también tiene $f = 0$).
+- $k > 0$: $|z| = k\thinspace(x^2 + y^2)$, es decir, $z = k(x^2+y^2)$ o $z = -k(x^2+y^2)$. Son **dos paraboloides** de revolución, uno hacia arriba y otro hacia abajo, **sin** el punto $(0,0,0)$.
 
 </details>
 
@@ -447,29 +445,29 @@ Para cada uno de los siguientes campos escalares definidos en su dominio natural
 - **Positividad:** $\lbrace f > 0\rbrace$, un subconjunto del dominio.
 - **Trazas:** reemplazar $z = 0$, $y = 0$ y $x = 0$ en $z = f(x,y)$.
 
-**a) $z = x^2 + y^2$** — paraboloide circular con vértice en el origen.
+**a)** $z = x^2 + y^2$ — paraboloide circular con vértice en el origen.
 
 - $x^2 + y^2 \ge 0$ y toma cualquier valor $\ge 0$ ⇒ imagen $[0, +\infty)$.
 - $f > 0$ salvo en el origen ⇒ positividad $\Re^2 - \lbrace(0,0)\rbrace$.
 - Trazas: $z = 0$ da el punto $(0,0)$; $y = 0$ da la parábola $z = x^2$; $x = 0$ da la parábola $z = y^2$.
 
-**b) $z = \sqrt{x^2+y^2}$** — semicono superior.
+**b)** $z = \sqrt{x^2+y^2}$ — semicono superior.
 
 - Imagen $[0, +\infty)$; positividad $\Re^2 - \lbrace(0,0)\rbrace$.
 - Trazas: $z=0$ da $(0,0)$; $y = 0$ da $z = \sqrt{x^2} = |x|$ (dos semirrectas); $x = 0$ da $z = |y|$.
 
-**c) $z = \sqrt{9 - x^2 - y^2}$** — semiesfera superior de radio 3, porque $z \ge 0$ y $x^2 + y^2 + z^2 = 9$.
+**c)** $z = \sqrt{9 - x^2 - y^2}$ — semiesfera superior de radio 3, porque $z \ge 0$ y $x^2 + y^2 + z^2 = 9$.
 
 - Dominio $x^2 + y^2 \le 9$. El radicando va de 0 a 9 ⇒ imagen $[0, 3]$.
 - Positividad: $x^2 + y^2 < 9$.
 - Trazas: $z = 0$ da la circunferencia $x^2+y^2 = 9$; $y = 0$ da la semicircunferencia $z = \sqrt{9 - x^2}$; $x = 0$ da $z = \sqrt{9 - y^2}$.
 
-**d) $z = 2 - x - y$** — plano $x + y + z = 2$.
+**d)** $z = 2 - x - y$ — plano $x + y + z = 2$.
 
 - Imagen $\Re$; positividad $x + y < 2$.
 - Trazas: rectas $x + y = 2$ (en $z = 0$), $x + z = 2$ (en $y = 0$) e $y + z = 2$ (en $x = 0$).
 
-**e) $z = 2 - x^2$** — cilindro parabólico: falta la $y$, así que la parábola $z = 2 - x^2$ se "extiende" paralela al eje $y$.
+**e)** $z = 2 - x^2$ — cilindro parabólico: falta la $y$, así que la parábola $z = 2 - x^2$ se "extiende" paralela al eje $y$.
 
 - $x^2 \ge 0 \Rightarrow z \le 2$ ⇒ imagen $(-\infty, 2]$.
 - Positividad: $x^2 < 2 \iff -\sqrt2 < x < \sqrt2$, una franja vertical.
@@ -479,7 +477,7 @@ Para cada uno de los siguientes campos escalares definidos en su dominio natural
 
 $$y = (x - 1)^2 + z^2 - 1$$
 
-Es un **paraboloide circular de eje paralelo al eje $y$**, con vértice $(1, -1, 0)$.
+Es un **paraboloide circular de eje paralelo al eje** $y$, con vértice $(1, -1, 0)$.
 
 - Imagen $[-1, +\infty)$.
 - Positividad: $(x-1)^2 + z^2 > 1$, el exterior del círculo de centro $(1,0)$ y radio 1 en el plano $xz$.
@@ -567,7 +565,7 @@ Dibuje los siguientes conjuntos de puntos e indique si tienen algún nombre en e
 
 **Método:** comparar con las formas canónicas de las cuádricas (ver la tabla en la teoría) y estudiar trazas.
 
-**a) $z = x^2 - 2y^2$.**
+**a)** $z = x^2 - 2y^2$.
 
 - Traza $y = 0$: $z = x^2$, parábola hacia arriba.
 - Traza $x = 0$: $z = -2y^2$, parábola hacia abajo.
@@ -575,20 +573,20 @@ Dibuje los siguientes conjuntos de puntos e indique si tienen algún nombre en e
 
 Es un **paraboloide hiperbólico** ("silla de montar").
 
-**b) $z^2 - x^2 - 4y^2 = 1$.**
+**b)** $z^2 - x^2 - 4y^2 = 1$.
 
 - Como $z^2 = 1 + x^2 + 4y^2 \ge 1$, no hay puntos con $|z| < 1$: la superficie tiene **dos piezas**, una con $z \ge 1$ y otra con $z \le -1$.
 - Las secciones $z = k$ con $|k| > 1$ son elipses $x^2 + 4y^2 = k^2 - 1$.
 
 Es un **hiperboloide de dos hojas**.
 
-**c) $\dfrac{x^2}{4} + y^2 + \dfrac{z^2}{9} = 1$.** Es un **elipsoide** de semiejes 2 (en $x$), 1 (en $y$) y 3 (en $z$).
+**c)** $\dfrac{x^2}{4} + y^2 + \dfrac{z^2}{9} = 1$. Es un **elipsoide** de semiejes 2 (en $x$), 1 (en $y$) y 3 (en $z$).
 
-**d) $z = |x|$.** No depende de $y$: la "V" $z = |x|$ del plano $xz$ se extiende paralela al eje $y$. Son **dos semiplanos** que forman un diedro (una "canaleta"). No tiene un nombre especial; se puede ver como una superficie cilíndrica de directriz $z = |x|$.
+**d)** $z = |x|$. No depende de $y$: la "V" $z = |x|$ del plano $xz$ se extiende paralela al eje $y$. Son **dos semiplanos** que forman un diedro (una "canaleta"). No tiene un nombre especial; se puede ver como una superficie cilíndrica de directriz $z = |x|$.
 
-**e) $x + y = 4$.** Es un **plano** vertical, paralelo al eje $z$, que corta al plano $xy$ en la recta $x + y = 4$.
+**e)** $x + y = 4$. Es un **plano** vertical, paralelo al eje $z$, que corta al plano $xy$ en la recta $x + y = 4$.
 
-**f) $z = \mathop{\mathrm{sen}}(y)$.** No depende de $x$: la sinusoide del plano $yz$ se extiende paralela al eje $x$, como una "chapa ondulada". No tiene nombre especial (superficie cilíndrica).
+**f)** $z = \mathop{\mathrm{sen}}(y)$. No depende de $x$: la sinusoide del plano $yz$ se extiende paralela al eje $x$, como una "chapa ondulada". No tiene nombre especial (superficie cilíndrica).
 
 </details>
 
@@ -667,9 +665,9 @@ $$\vec X(u) = (2\cos u,\ 2\mathop{\mathrm{sen}}u,\ 2\cos u), \quad 0 \le u \le \
 
 **c) Proyecciones.** Proyectar sobre un plano coordenado es "anular" la coordenada que falta.
 
-- **Sobre $xy$ ($z = 0$):** $\vec X = (2\cos u,\ 2\mathop{\mathrm{sen}}u,\ 0)$. Cartesianas: $x^2 + y^2 = 4$, $z = 0$, con $x \ge 0$, $y \ge 0$. Es un cuarto de circunferencia.
-- **Sobre $xz$ ($y = 0$):** $\vec X = (2\cos u,\ 0,\ 2\cos u)$. Como $x = z = 2\cos u \in [0, 2]$, se puede reparametrizar con $u' = 2\cos u$: $\vec X = (u', 0, u')$, $u' \in [0, 2]$. Cartesianas: $z = x$, $y = 0$, con $0 \le x \le 2$. Es un **segmento**.
-- **Sobre $yz$ ($x = 0$):** $\vec X = (0,\ 2\mathop{\mathrm{sen}}u,\ 2\cos u)$. Cartesianas: $y^2 + z^2 = 4$, $x = 0$, con $y \ge 0$, $z \ge 0$. Es un cuarto de circunferencia.
+- **Sobre** $xy$ ($z = 0$): $\vec X = (2\cos u,\ 2\mathop{\mathrm{sen}}u,\ 0)$. Cartesianas: $x^2 + y^2 = 4$, $z = 0$, con $x \ge 0$, $y \ge 0$. Es un cuarto de circunferencia.
+- **Sobre** $xz$ ($y = 0$): $\vec X = (2\cos u,\ 0,\ 2\cos u)$. Como $x = z = 2\cos u \in [0, 2]$, se puede reparametrizar con $u' = 2\cos u$: $\vec X = (u', 0, u')$, $u' \in [0, 2]$. Cartesianas: $z = x$, $y = 0$, con $0 \le x \le 2$. Es un **segmento**.
+- **Sobre** $yz$ ($x = 0$): $\vec X = (0,\ 2\mathop{\mathrm{sen}}u,\ 2\cos u)$. Cartesianas: $y^2 + z^2 = 4$, $x = 0$, con $y \ge 0$, $z \ge 0$. Es un cuarto de circunferencia.
 
 </details>
 
@@ -678,25 +676,19 @@ $$\vec X(u) = (2\cos u,\ 2\mathop{\mathrm{sen}}u,\ 2\cos u), \quad 0 \le u \le \
 - b) $\vec X = (2\cos(u),\ 2\mathop{\mathrm{sen}}(u),\ 2\cos(u))$ con $0 \le u \le \pi/2$.
 - c) Sobre $xy$: $\vec X = (2\cos(u),\ 2\mathop{\mathrm{sen}}(u),\ 0) \wedge u \in [0, \pi/2]$;
 
-  ```math
-  \ \begin{cases} x^2 + y^2 = 4 \cr z = 0 \end{cases}
-  ```
+  $$\ \left\lbrace\matrix{x^2 + y^2 = 4 \cr z = 0}\right.$$
 
   con $x \ge 0 \wedge y \ge 0$.
 
   Sobre $xz$: $\vec X = (u, 0, u) \wedge u \in [0, 2]$;
 
-  ```math
-  \ \begin{cases} z = x \cr y = 0 \end{cases}
-  ```
+  $$\ \left\lbrace\matrix{z = x \cr y = 0}\right.$$
 
   con $0 \le x \le 2$.
 
   Sobre $yz$: $\vec X = (0,\ 2\mathop{\mathrm{sen}}(u),\ 2\cos(u)) \wedge u \in [0, \pi/2]$;
 
-  ```math
-  \ \begin{cases} y^2 + z^2 = 4 \cr x = 0 \end{cases}
-  ```
+  $$\ \left\lbrace\matrix{y^2 + z^2 = 4 \cr x = 0}\right.$$
 
   con $y \ge 0 \wedge z \ge 0$.
 
@@ -766,7 +758,7 @@ Defina campo escalar y campo vectorial.
 **Respuesta:**
 
 - **Campo escalar:** función $f: D \subseteq \Re^n \to \Re$ que asigna de manera unívoca un número real a cada punto $\vec x \in D$.
-- **Campo vectorial:** función $\vec F: D \subseteq \Re^n \to \Re^m$, con $m \ge 2$, que asigna de manera unívoca un vector $(F_1(\vec x), \dots, F_m(\vec x))$ a cada punto $\vec x \in D$.
+- **Campo vectorial:** función $\vec F: D \subseteq \Re^n \to \Re^m$, con $m \ge 2$, que asigna de manera unívoca un vector $(F_ 1(\vec x), \dots, F_ m(\vec x))$ a cada punto $\vec x \in D$.
 
 </details>
 
@@ -782,7 +774,7 @@ Defina gráfica y conjunto de nivel.
 **Respuesta:**
 
 - **Gráfica** de $f: D \subseteq \Re^n \to \Re$: $G(f) = \lbrace(\vec x, z) \in \Re^{n+1} : \vec x \in D,\ z = f(\vec x)\rbrace$.
-- **Conjunto de nivel $k$:** $C_k = \lbrace\vec x \in D : f(\vec x) = k\rbrace$, para $k$ en la imagen de $f$. Es un subconjunto del dominio.
+- **Conjunto de nivel** $k$: $C_k = \lbrace\vec x \in D : f(\vec x) = k\rbrace$, para $k$ en la imagen de $f$. Es un subconjunto del dominio.
 
 </details>
 
@@ -798,10 +790,10 @@ Calcule la longitud de la poligonal de vértices en (1,2,3), (2,4,6), (3,6,7), e
 <details>
 <summary>Solución paso a paso</summary>
 
-La longitud de una poligonal es la suma de las longitudes de sus segmentos: $L = \Vert P_2 - P_1\Vert + \Vert P_3 - P_2\Vert$.
+La longitud de una poligonal es la suma de las longitudes de sus segmentos: $L = \Vert P_ 2 - P_ 1\Vert + \Vert P_ 3 - P_ 2\Vert$.
 
-- $P_2 - P_1 = (1, 2, 3)$ ⇒ $\Vert P_2 - P_1\Vert = \sqrt{1 + 4 + 9} = \sqrt{14}$.
-- $P_3 - P_2 = (1, 2, 1)$ ⇒ $\Vert P_3 - P_2\Vert = \sqrt{1 + 4 + 1} = \sqrt{6}$.
+- $P_ 2 - P_ 1 = (1, 2, 3)$ ⇒ $\Vert P_ 2 - P_ 1\Vert = \sqrt{1 + 4 + 9} = \sqrt{14}$.
+- $P_ 3 - P_ 2 = (1, 2, 1)$ ⇒ $\Vert P_ 3 - P_ 2\Vert = \sqrt{1 + 4 + 1} = \sqrt{6}$.
 
 $$L = \sqrt{14} + \sqrt{6} \approx 3{,}742 + 2{,}449 = 6{,}191$$
 

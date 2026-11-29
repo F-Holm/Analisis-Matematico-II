@@ -24,7 +24,7 @@ Sea $\bar f: R^3 \to R^3$ tal que $\bar f(x,y,z) = (3x^2y^2z + x^2z;\ 2yx^3z + y
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Curva.** En coordenadas con eje $y$ ($x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$): $r = 8 - r^2 \Rightarrow r_0 = \frac{-1 + \sqrt{33}}{2}$. La curva es la circunferencia $x^2 + z^2 = r_0^2$ en el plano $y = r_0$ (con un 6 sería $r_0 = 2$, $y = 2$).
+**Paso 1 — Curva.** En coordenadas con eje $y$ ($x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$): $r = 8 - r^2 \Rightarrow r_ 0 = \frac{-1 + \sqrt{33}}{2}$. La curva es la circunferencia $x^2 + z^2 = r_ 0^2$ en el plano $y = r_ 0$ (con un 6 sería $r_ 0 = 2$, $y = 2$).
 
 **Paso 2 — Separar una parte conservativa.** $3x^2y^2z$, $2yx^3z$ y $x^3y^2$ son las derivadas de $x^3y^2z$. Entonces
 
@@ -36,9 +36,9 @@ La parte gradiente tiene circulación 0 sobre una curva cerrada.
 
 $$\nabla\times\vec g = (0 - 0,\ x^2 - z^2,\ 0 - 0) = (0,\ x^2 - z^2,\ 0)$$
 
-**Paso 4 — Stokes con el disco plano.** La curva borde el disco $S$: $y = r_0$, $x^2 + z^2 \le r_0^2$, de normal $\pm(0,1,0)$:
+**Paso 4 — Stokes con el disco plano.** La curva borde el disco $S$: $y = r_ 0$, $x^2 + z^2 \le r_ 0^2$, de normal $\pm(0,1,0)$:
 
-$$\oint\vec g\cdot d\bar s = \pm\iint_{x^2 + z^2 \le r_0^2}(x^2 - z^2)\thinspace dx\thinspace dz = \pm\int_0^{2\pi}\negthinspace\negthinspace\int_0^{r_0} r^2(\cos^2\theta - \mathop{\mathrm{sen}}^2\theta)\thinspace r\thinspace dr\thinspace d\theta = 0$$
+$$\oint\vec g\cdot d\bar s = \pm\iint_ {x^2 + z^2 \le r_ 0^2}(x^2 - z^2)\thinspace dx\thinspace dz = \pm\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{r_ 0} r^2(\cos^2\theta - \mathop{\mathrm{sen}}^2\theta)\thinspace r\thinspace dr\thinspace d\theta = 0$$
 
 porque $\int_0^{2\pi}\cos 2\theta\thinspace d\theta = 0$.
 
@@ -62,7 +62,7 @@ Plantear las integrales que permiten calcular la masa del sólido de $R^3$ defin
 
 **Paso 1 — Geometría.** $y = \sqrt{x^2 + z^2} - 2$ es un cono de eje $y$ con vértice en $(0,-2,0)$ (un punto de la esfera) que se abre hacia $y > 0$. El sólido es la parte de la bola que queda dentro del cono (por encima en $y$).
 
-**Paso 2 — Cilíndricas con eje $y$.** $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, jacobiano $r$. Cono: $y = r - 2$; esfera: $y = \pm\sqrt{4 - r^2}$.
+**Paso 2 — Cilíndricas con eje** $y$. $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, jacobiano $r$. Cono: $y = r - 2$; esfera: $y = \pm\sqrt{4 - r^2}$.
 
 Intersección: $r^2 + (r - 2)^2 = 4 \Rightarrow 2r^2 - 4r = 0 \Rightarrow r = 0$ (vértice) o $r = 2$ (en $y = 0$).
 
@@ -72,15 +72,15 @@ Para $0 \le r \le 2$: $r - 2 \le y \le \sqrt{4 - r^2}$.
 
 **Paso 4 — Planteo.**
 
-$$M = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2\negthinspace\negthinspace\int_{r - 2}^{\sqrt{4 - r^2}} k\thinspace r\cdot r\thinspace dy\thinspace dr\thinspace d\theta$$
+$$M = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2\negthinspace\negthinspace\int_ {r - 2}^{\sqrt{4 - r^2}} k\thinspace r\cdot r\thinspace dy\thinspace dr\thinspace d\theta$$
 
-**Paso 5 — (Opcional) Calcular.** $\int_0^2 r^2\sqrt{4 - r^2}\thinspace dr = \pi$ (sustitución $r = 2\mathop{\mathrm{sen}}u$) y $\int_0^2 r^2(2 - r)\thinspace dr = \frac43$:
+**Paso 5 — (Opcional) Calcular.** $\int_ 0^2 r^2\sqrt{4 - r^2}\thinspace dr = \pi$ (sustitución $r = 2\mathop{\mathrm{sen}}u$) y $\int_ 0^2 r^2(2 - r)\thinspace dr = \frac43$:
 
 $$M = 2\pi k\left(\pi + \frac43\right)$$
 
 </details>
 
-**Respuesta:** $M = \displaystyle\int_0^{2\pi}\negthinspace\negthinspace\int_0^2\negthinspace\negthinspace\int_{r - 2}^{\sqrt{4 - r^2}} k\thinspace r^2\thinspace dy\thinspace dr\thinspace d\theta = 2\pi k\left(\pi + \frac43\right)$.
+**Respuesta:** $M = \displaystyle\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2\negthinspace\negthinspace\int_ {r - 2}^{\sqrt{4 - r^2}} k\thinspace r^2\thinspace dy\thinspace dr\thinspace d\theta = 2\pi k\left(\pi + \frac43\right)$.
 
 </details>
 
@@ -106,15 +106,15 @@ $$\Vert\vec\alpha'\Vert^2 = 8\mathop{\mathrm{sen}}^2t + 4\cos^2t + 4\cos^2t = 8 
 
 **Paso 3 — Longitud.** $L = \int_0^{2\pi}2\sqrt2\thinspace dt = 4\sqrt2\thinspace\pi$. (La curva es una circunferencia de radio $2\sqrt2$.)
 
-**b) Paso 1 — Homogénea.** $r^2 + 3r = 0 \Rightarrow r = 0,\ r = -3$: $y_h = C_1 + C_2e^{-3x}$.
+**b) Paso 1 — Homogénea.** $r^2 + 3r = 0 \Rightarrow r = 0,\ r = -3$: $y_ h = C_ 1 + C_ 2e^{-3x}$.
 
 **Paso 2 — Particular.** El segundo miembro es un polinomio de grado 1 y $r = 0$ es raíz simple ⇒ $y_p = x(Ax + B) = Ax^2 + Bx$.
 
-$y_p'' + 3y_p' = 2A + 6Ax + 3B = x \Rightarrow A = \frac16$, $B = -\frac{2A}{3} = -\frac19$.
+$y_ p'' + 3y_ p' = 2A + 6Ax + 3B = x \Rightarrow A = \frac16$, $B = -\frac{2A}{3} = -\frac19$.
 
 </details>
 
-**Respuesta:** a) $L = 4\sqrt2\thinspace\pi$. b) $y = C_1 + C_2e^{-3x} + \dfrac{x^2}{6} - \dfrac{x}{9}$.
+**Respuesta:** a) $L = 4\sqrt2\thinspace\pi$. b) $y = C_ 1 + C_ 2e^{-3x} + \dfrac{x^2}{6} - \dfrac{x}{9}$.
 
 </details>
 
@@ -132,7 +132,7 @@ Calcular el flujo del campo $\bar f: R^3 \to R^3$ tal que $\bar f(x,y,z) = (x + 
 
 **Paso 1 — Parametrización.** $\vec T(x,z) = (x,\ x^2,\ z)$ con $0 \le z \le 4 - x^2$, que exige $-2 \le x \le 2$.
 
-**Paso 2 — Normal.** $\vec T'_x\times\vec T'_z = (1, 2x, 0)\times(0,0,1) = (2x,\ -1,\ 0)$.
+**Paso 2 — Normal.** $\vec T'_ x\times\vec T'_ z = (1, 2x, 0)\times(0,0,1) = (2x,\ -1,\ 0)$.
 
 **Paso 3 — Producto escalar.**
 
@@ -140,7 +140,7 @@ $$\bar f\cdot\vec n = (x + x^2)\thinspace 2x + 2x^2\cdot(-1) = 2x^3$$
 
 **Paso 4 — Integrar.**
 
-$$\Phi = \int_{-2}^2\negthinspace\negthinspace\int_0^{4 - x^2}2x^3\thinspace dz\thinspace dx = \int_{-2}^2 2x^3(4 - x^2)\thinspace dx = 0$$
+$$\Phi = \int_ {-2}^2\negthinspace\negthinspace\int_ 0^{4 - x^2}2x^3\thinspace dz\thinspace dx = \int_ {-2}^2 2x^3(4 - x^2)\thinspace dx = 0$$
 
 por ser impar el integrando en un intervalo simétrico.
 
@@ -168,11 +168,11 @@ Sean el campo vectorial $\bar g(x,y) = (2xy + y^2;\ x^2 + 4)$ y el campo escalar
 
 **Paso 1 — Parte gradiente.** $h \in C^2$ ⇒ $\nabla h$ es conservativo en $\mathbb{R}^2$: su circulación sobre la curva cerrada $C$ es 0.
 
-**Paso 2 — Green para $\bar g$.** Región: $(x - 1)^2 + y^2 \le 1$, con $C$ en sentido positivo:
+**Paso 2 — Green para** $\bar g$. Región: $(x - 1)^2 + y^2 \le 1$, con $C$ en sentido positivo:
 
-$$Q'_x - P'_y = 2x - (2x + 2y) = -2y$$
+$$Q'_ x - P'_ y = 2x - (2x + 2y) = -2y$$
 
-$$\oint_C\bar g\cdot d\bar s = \iint_D -2y\thinspace dA = -2\thinspace\bar y\cdot\text{Área} = 0$$
+$$\oint_ C\bar g\cdot d\bar s = \iint_ D -2y\thinspace dA = -2\thinspace\bar y\cdot\text{Área} = 0$$
 
 porque el centroide del disco es $(1, 0)$.
 
@@ -200,7 +200,7 @@ Dado el campo $\bar f(x,y) = \left(-\dfrac{4y}{x^2 + y^2};\ \dfrac{4x}{x^2 + y^2
 
 **Paso 2 — Condición necesaria.**
 
-$$P'_y = -4\thinspace\frac{x^2 + y^2 - 2y^2}{(x^2 + y^2)^2} = \frac{4(y^2 - x^2)}{(x^2 + y^2)^2}, \qquad Q'_x = 4\thinspace\frac{x^2 + y^2 - 2x^2}{(x^2 + y^2)^2} = \frac{4(y^2 - x^2)}{(x^2 + y^2)^2}$$
+$$P'_ y = -4\thinspace\frac{x^2 + y^2 - 2y^2}{(x^2 + y^2)^2} = \frac{4(y^2 - x^2)}{(x^2 + y^2)^2}, \qquad Q'_ x = 4\thinspace\frac{x^2 + y^2 - 2x^2}{(x^2 + y^2)^2} = \frac{4(y^2 - x^2)}{(x^2 + y^2)^2}$$
 
 Se cumple, pero no alcanza porque $D$ tiene un "agujero".
 

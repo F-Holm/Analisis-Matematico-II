@@ -26,11 +26,11 @@ es igual al área encerrada por $C$, y calcúlela para la circunferencia $(x - 2
 
 **Enunciado:** si $D$ es una región acotada cuya frontera $C$ es una curva cerrada, simple, suave a trozos y orientada positivamente, y $\vec f = (P,Q) \in C^1$ en un abierto que contiene a $D$:
 
-$$\oint_C P\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ C P\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
 **Paso 1 — Hipótesis.** $P = x^2y$ y $Q = \tfrac{x^3}{3} + x$ son polinomios ⇒ $C^1$ en $\mathbb{R}^2$.
 
-**Paso 2 — Integrando.** $Q'_x - P'_y = (x^2 + 1) - x^2 = 1$ ⇒ la integral vale $\iint_D 1\thinspace dA = \text{Área}(D)$.
+**Paso 2 — Integrando.** $Q'_ x - P'_ y = (x^2 + 1) - x^2 = 1$ ⇒ la integral vale $\iint_ D 1\thinspace dA = \text{Área}(D)$.
 
 **Paso 3 — Aplicación.** La circunferencia tiene radio 1 ⇒ área $\pi$.
 
@@ -54,7 +54,7 @@ Enuncie el teorema de la divergencia. Sea $\vec f \in C^1(\mathbb{R}^3)$ con $\m
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
 **Aplicación.** Para la bola de radio $R$:
 
@@ -85,14 +85,14 @@ Sea $\vec f(x,y,z) = \left(y\cos(xy),\ x\cos(xy) + az,\ 2y + z\right)$.
 
 **a)** Dominio $\mathbb{R}^3$, simplemente conexo:
 
-- $P'_y = \cos(xy) - xy\mathop{\mathrm{sen}}(xy) = Q'_x$ ✓ (para cualquier $a$).
-- $P'_z = 0 = R'_x$ ✓.
-- $Q'_z = a$ y $R'_y = 2$ ⇒ $a = 2$.
+- $P'_ y = \cos(xy) - xy\mathop{\mathrm{sen}}(xy) = Q'_ x$ ✓ (para cualquier $a$).
+- $P'_ z = 0 = R'_ x$ ✓.
+- $Q'_ z = a$ y $R'_ y = 2$ ⇒ $a = 2$.
 
 *Potencial:*
 
 - $\phi = \int y\cos(xy)\thinspace dx = \mathop{\mathrm{sen}}(xy) + D(y,z)$.
-- $\phi'_y = x\cos(xy) + D'_y = x\cos(xy) + 2z \Rightarrow D = 2yz + E(z)$.
+- $\phi'_ y = x\cos(xy) + D'_ y = x\cos(xy) + 2z \Rightarrow D = 2yz + E(z)$.
 - $\phi'_z = 2y + E' = 2y + z \Rightarrow E = \tfrac{z^2}{2}$.
 
 **b)**
@@ -150,7 +150,7 @@ Calcule el volumen del cuerpo limitado por $z = 4 - y^2$, $z = 0$, $x = 0$ y $x 
 
 **Paso 2 — Integral.**
 
-$$V = \int_0^3\negthinspace\int_{-2}^2(4 - y^2)\thinspace dy\thinspace dx = 3\left(16 - \frac{16}{3}\right) = 3\cdot\frac{32}{3} = 32$$
+$$V = \int_ 0^3\negthinspace\int_ {-2}^2(4 - y^2)\thinspace dy\thinspace dx = 3\left(16 - \frac{16}{3}\right) = 3\cdot\frac{32}{3} = 32$$
 
 </details>
 
@@ -175,15 +175,15 @@ Sea $g: \mathbb{R} \to \mathbb{R}$ una función $C^2$ y $\vec f(x,y) = \left(y\t
 
 **a)**
 
-*Ecuación:* en $\mathbb{R}^2$ la circulación es nula sobre toda curva cerrada si y sólo si $Q'_x = P'_y$:
+*Ecuación:* en $\mathbb{R}^2$ la circulación es nula sobre toda curva cerrada si y sólo si $Q'_ x = P'_ y$:
 
 $$g''(x) = x - g(x) \iff g'' + g = x$$
 
-*Homogénea:* $g_H = C_1\cos x + C_2\mathop{\mathrm{sen}}x$. *Particular:* $g_P = x$.
+*Homogénea:* $g_ H = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x$. *Particular:* $g_ P = x$.
 
-*Constantes:* $g(0) = C_1 = 1$; $g'(0) = C_2 + 1 = 2 \Rightarrow C_2 = 1$.
+*Constantes:* $g(0) = C_ 1 = 1$; $g'(0) = C_ 2 + 1 = 2 \Rightarrow C_ 2 = 1$.
 
-**b)** *Potencial:* $\phi'_y = g'(x) \Rightarrow \phi = y\thinspace g'(x) + h(x)$; $\phi'_x = y\thinspace g'' + h' = y(x - g)$ ⇒ $h' = 0$. Entonces $\phi = y\thinspace g'(x) = y(\cos x - \mathop{\mathrm{sen}}x + 1)$.
+**b)** *Potencial:* $\phi'_ y = g'(x) \Rightarrow \phi = y\thinspace g'(x) + h(x)$; $\phi'_ x = y\thinspace g'' + h' = y(x - g)$ ⇒ $h' = 0$. Entonces $\phi = y\thinspace g'(x) = y(\cos x - \mathop{\mathrm{sen}}x + 1)$.
 
 *Trabajo:*
 

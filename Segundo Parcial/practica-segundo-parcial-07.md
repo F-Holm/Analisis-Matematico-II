@@ -32,7 +32,7 @@ porque la curva es cerrada: $\vec\alpha(b) = \vec\alpha(a)$. Si es suave a trozo
 
 **Aplicación.**
 
-*Simetría:* $P'_y = e^y = Q'_x$ en $\mathbb{R}^2$ ⇒ conservativo.
+*Simetría:* $P'_ y = e^y = Q'_ x$ en $\mathbb{R}^2$ ⇒ conservativo.
 
 *Potencial:* $\phi = \int e^y\thinspace dx = xe^y + D(y)$; $\phi'_y = xe^y + D' = xe^y + 2y \Rightarrow D = y^2$.
 
@@ -50,7 +50,7 @@ porque la curva es cerrada: $\vec\alpha(b) = \vec\alpha(a)$. Si es suave a trozo
 
 Determine la veracidad de la siguiente afirmación y justifique:
 
-> Si $S_1$ y $S_2$ son dos superficies con el mismo borde, orientadas en forma compatible con el mismo sentido de recorrido del borde, entonces el flujo de cualquier campo $\vec f \in C^1(\mathbb{R}^3)$ a través de $S_1$ es igual al flujo a través de $S_2$.
+> Si $S_ 1$ y $S_ 2$ son dos superficies con el mismo borde, orientadas en forma compatible con el mismo sentido de recorrido del borde, entonces el flujo de cualquier campo $\vec f \in C^1(\mathbb{R}^3)$ a través de $S_ 1$ es igual al flujo a través de $S_ 2$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -62,8 +62,8 @@ Determine la veracidad de la siguiente afirmación y justifique:
 
 **Contraejemplo.** $\vec f = (0,0,z)$, borde: la circunferencia $x^2 + y^2 = 1$, $z = 0$, recorrida en sentido antihorario visto desde arriba.
 
-- $S_1$: el disco $z = 0$, normal $\breve k$. Allí $\vec f = \vec 0$ ⇒ $\Phi_1 = 0$.
-- $S_2$: la semiesfera superior, normal hacia arriba. Con Gauss sobre la media bola ($\mathop{\mathrm{div}}\vec f = 1$): $\Phi_2 - \Phi_1 = \text{Vol} = \tfrac{2\pi}{3}$ ⇒ $\Phi_2 = \tfrac{2\pi}{3}$.
+- $S_ 1$: el disco $z = 0$, normal $\breve k$. Allí $\vec f = \vec 0$ ⇒ $\Phi_ 1 = 0$.
+- $S_ 2$: la semiesfera superior, normal hacia arriba. Con Gauss sobre la media bola ($\mathop{\mathrm{div}}\vec f = 1$): $\Phi_ 2 - \Phi_ 1 = \text{Vol} = \tfrac{2\pi}{3}$ ⇒ $\Phi_ 2 = \tfrac{2\pi}{3}$.
 
 Los flujos son distintos.
 
@@ -87,11 +87,11 @@ Calcule la circulación de $\vec f(x,y) = (x - y^3,\ x^3 + y)$ a lo largo de la 
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Green.** $\vec f$ es polinómico ⇒ $C^1$. $Q'_x - P'_y = 3x^2 + 3y^2$.
+**Paso 1 — Green.** $\vec f$ es polinómico ⇒ $C^1$. $Q'_ x - P'_ y = 3x^2 + 3y^2$.
 
 **Paso 2 — Polares.**
 
-$$\oint_C\vec f\cdot d\vec s = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2 3r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{3\cdot16}{4} = 24\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2 3r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{3\cdot16}{4} = 24\pi$$
 
 </details>
 
@@ -115,7 +115,7 @@ Calcule el flujo saliente de $\vec f(x,y,z) = (x,\ y,\ 2z)$ a través de la fron
 
 **Paso 2 — Volumen.** En cilíndricas, $r^2 \le z \le 4$ con $r\in[0,2]$:
 
-$$\text{Vol} = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(8 - 4) = 8\pi$$
+$$\text{Vol} = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(4 - r^2)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(8 - 4) = 8\pi$$
 
 **Paso 3 — Resultado.** $\Phi = 32\pi$.
 
@@ -137,16 +137,16 @@ Resuelva $y'' - y' - 2y = 4x$ con $y(0) = 0$ e $y'(0) = 1$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r^2 - r - 2 = 0 \Rightarrow r = 2,\ r = -1$ ⇒ $y_H = C_1e^{2x} + C_2e^{-x}$.
+**Paso 1 — Homogénea.** $r^2 - r - 2 = 0 \Rightarrow r = 2,\ r = -1$ ⇒ $y_ H = C_ 1e^{2x} + C_ 2e^{-x}$.
 
-**Paso 2 — Particular.** $y_P = Ax + B$: $-A - 2(Ax + B) = 4x$ ⇒ $A = -2$ y $-A - 2B = 0 \Rightarrow B = 1$. Así $y_P = 1 - 2x$.
+**Paso 2 — Particular.** $y_ P = Ax + B$: $-A - 2(Ax + B) = 4x$ ⇒ $A = -2$ y $-A - 2B = 0 \Rightarrow B = 1$. Así $y_ P = 1 - 2x$.
 
-**Paso 3 — Constantes.** $y = C_1e^{2x} + C_2e^{-x} + 1 - 2x$:
+**Paso 3 — Constantes.** $y = C_ 1e^{2x} + C_ 2e^{-x} + 1 - 2x$:
 
-- $y(0) = C_1 + C_2 + 1 = 0$.
-- $y'(0) = 2C_1 - C_2 - 2 = 1$.
+- $y(0) = C_ 1 + C_ 2 + 1 = 0$.
+- $y'(0) = 2C_ 1 - C_ 2 - 2 = 1$.
 
-Sumando: $3C_1 - 1 = 1 \Rightarrow C_1 = \tfrac23$, y $C_2 = -\tfrac53$.
+Sumando: $3C_ 1 - 1 = 1 \Rightarrow C_ 1 = \tfrac23$, y $C_ 2 = -\tfrac53$.
 
 </details>
 

@@ -51,7 +51,7 @@ Los ejemplos salen de parciales reales, recuperatorios y del repaso de la cáted
   - [Tipo 9: Volumen entre dos superficies de revolución](#tipo-9-volumen-entre-dos-superficies-de-revolución)
   - [Tipo 10: Volumen sobre un disco corrido](#tipo-10-volumen-sobre-un-disco-corrido)
   - [Tipo 11: Volumen con planos y cilindros, en cartesianas](#tipo-11-volumen-con-planos-y-cilindros-en-cartesianas)
-  - [Tipo 12: Masa de un sólido con eje de simetría distinto de $z$](#tipo-12-masa-de-un-sólido-con-eje-de-simetría-distinto-de-z)
+  - [Tipo 12: Masa de un sólido con eje de simetría distinto de z](#tipo-12-masa-de-un-sólido-con-eje-de-simetría-distinto-de-z)
   - [Tipo 13: Volumen en esféricas](#tipo-13-volumen-en-esféricas)
 - **[Unidad 10: Superficies, área, masa y flujo](#unidad-10-superficies-área-masa-y-flujo)**
   - [Tipo 14: Área de un gráfico](#tipo-14-área-de-un-gráfico)
@@ -63,7 +63,7 @@ Los ejemplos salen de parciales reales, recuperatorios y del repaso de la cáted
   - [Tipo 19: Green sobre una curva cerrada](#tipo-19-green-sobre-una-curva-cerrada)
   - [Tipo 20: Green sobre un arco plano](#tipo-20-green-sobre-un-arco-plano)
   - [Tipo 21: Área con integrales de línea](#tipo-21-área-con-integrales-de-línea)
-  - [Tipo 22: "La circulación vale $k$ veces el área"](#tipo-22-la-circulación-vale-k-veces-el-área)
+  - [Tipo 22: "La circulación vale k veces el área"](#tipo-22-la-circulación-vale-k-veces-el-área)
   - [Tipo 23: Campo conservativo más otro campo](#tipo-23-campo-conservativo-más-otro-campo)
   - [Tipo 24: Campo con una singularidad](#tipo-24-campo-con-una-singularidad)
   - [Tipo 25: Campo con varias singularidades](#tipo-25-campo-con-varias-singularidades)
@@ -103,13 +103,13 @@ Teoría completa de la unidad: [Unidad 08 - Curvas e Integrales de Linea/teoria.
 | Cilindro $x^2 + y^2 = R^2$ cortado por $z = h(x,y)$ | $(R\cos t,\ R\mathop{\mathrm{sen}} t,\ h(R\cos t, R\mathop{\mathrm{sen}} t))$ |
 | Plano cortando una cuádrica | Reemplazar el plano en la cuádrica para hallar la proyección y despejar la coordenada restante |
 
-El sentido de recorrido es el de $t$ creciente. Si se pide el otro, se integra de $t_1$ a $t_0$.
+El sentido de recorrido es el de $t$ creciente. Si se pide el otro, se integra de $t_ 1$ a $t_ 0$.
 
 | Qué | Fórmula |
 |---|---|
 | Longitud | $L = \int_a^b\Vert\vec g'(t)\Vert\thinspace dt$ |
-| Campo escalar (masa de un alambre) | $\int_C f\thinspace ds = \int_a^b f(\vec g(t))\thinspace \Vert\vec g'(t)\Vert\thinspace dt$ |
-| Campo vectorial (trabajo, circulación) | $\int_C\vec f\cdot d\vec s = \int_a^b\vec f(\vec g(t))\cdot\vec g'(t)\thinspace dt$ |
+| Campo escalar (masa de un alambre) | $\int_ C f\thinspace ds = \int_ a^b f(\vec g(t))\thinspace \Vert\vec g'(t)\Vert\thinspace dt$ |
+| Campo vectorial (trabajo, circulación) | $\int_ C\vec f\cdot d\vec s = \int_ a^b\vec f(\vec g(t))\cdot\vec g'(t)\thinspace dt$ |
 
 La integral de un campo escalar **no** depende del sentido. La de un campo vectorial **cambia de signo** al invertirlo.
 
@@ -128,7 +128,7 @@ La integral de un campo escalar **no** depende del sentido. La de un campo vecto
 
 > Calcule la integral de línea de $\vec F = (2xy;\ 8x^2 + 2xy;\ 2xz)$ sobre la curva del primer octante $x + y = 2$, $z = 4 - x^2$, orientada de $(2,0,0)$ a $(0,2,4)$.
 
-*Paso 1 — ¿Conservativo?* $P'_y = 2x$ y $Q'_x = 16x + 2y$ son distintas. No lo es.
+*Paso 1 — ¿Conservativo?* $P'_ y = 2x$ y $Q'_ x = 16x + 2y$ son distintas. No lo es.
 
 *Paso 2 — Parametrizar.* Las dos ecuaciones permiten despejar todo en función de $x$: con $x = t$, $\vec g(t) = (t,\ 2 - t,\ 4 - t^2)$ y $\vec g' = (1,\ -1,\ -2t)$.
 
@@ -140,7 +140,7 @@ $$\vec F\cdot\vec g' = 2t(2 - t) - 8t^2 - 2t(2 - t) - 4t^2(4 - t^2) = 4t^4 - 24t
 
 *Paso 5 — Integrar.*
 
-$$\int_2^0(4t^4 - 24t^2)\thinspace dt = -\left[\frac{4t^5}{5} - 8t^3\right]_0^2 = -\frac{128}{5} + 64$$
+$$\int_ 2^0(4t^4 - 24t^2)\thinspace dt = -\left[\frac{4t^5}{5} - 8t^3\right]_ 0^2 = -\frac{128}{5} + 64$$
 
 **Resultado:** $\dfrac{192}{5}$.
 
@@ -185,7 +185,7 @@ $\vec f$ es **conservativo** (campo de gradientes) en un abierto $D$ si existe $
 
 En ese caso, $\int_C\vec f\cdot d\vec s = \varphi(B) - \varphi(A)$ (**teorema fundamental de las integrales de línea**).
 
-**Condición necesaria:** si $\vec f \in C^1$ es conservativo, su **jacobiana es simétrica**: en $\mathbb{R}^2$, $P'_y = Q'_x$; en $\mathbb{R}^3$, $\nabla\times\vec f = \vec 0$.
+**Condición necesaria:** si $\vec f \in C^1$ es conservativo, su **jacobiana es simétrica**: en $\mathbb{R}^2$, $P'_ y = Q'_ x$; en $\mathbb{R}^3$, $\nabla\times\vec f = \vec 0$.
 
 **Condición suficiente:** jacobiana simétrica **en un dominio simplemente conexo** implica conservativo.
 
@@ -209,11 +209,11 @@ Las definiciones son las de arriba.
 
 *Paso 1 — Dominio.* $\mathbb{R}^2$, simplemente conexo, y $\vec f \in C^1$.
 
-*Paso 2 — Simetría.* $P'_y = 2x = Q'_x$. Por lo tanto es conservativo.
+*Paso 2 — Simetría.* $P'_ y = 2x = Q'_ x$. Por lo tanto es conservativo.
 
-*Paso 3 — Integrar $P$.* $\varphi = x^2y + \mathop{\mathrm{sen}} x + D(y)$.
+*Paso 3 — Integrar* $P$. $\varphi = x^2y + \mathop{\mathrm{sen}} x + D(y)$.
 
-*Paso 4 — Comparar con $Q$.* $\varphi'_y = x^2 + D'(y) = x^2 + 3y^2$, entonces $D = y^3 + k$.
+*Paso 4 — Comparar con* $Q$. $\varphi'_y = x^2 + D'(y) = x^2 + 3y^2$, entonces $D = y^3 + k$.
 
 **Resultado:** $\varphi = x^2y + \mathop{\mathrm{sen}} x + y^3 + k$.
 
@@ -231,7 +231,7 @@ Las definiciones son las de arriba.
 
 > Sea $\vec f(x,y) = (-3x^2\cos y + 2x;\ x^3\mathop{\mathrm{sen}} y - 4)$. Calcule la circulación a lo largo de $\vec\gamma(t) = (t\mathop{\mathrm{sen}}(\pi t);\ 1 - 2t^2)$, $0 \le t \le 1$.
 
-*Paso 1 — Simetría.* $P'_y = 3x^2\mathop{\mathrm{sen}} y = Q'_x$, en $\mathbb{R}^2$.
+*Paso 1 — Simetría.* $P'_ y = 3x^2\mathop{\mathrm{sen}} y = Q'_ x$, en $\mathbb{R}^2$.
 
 *Paso 2 — Potencial.* $\varphi = -x^3\cos y + x^2 + D(y)$. Derivando: $x^3\mathop{\mathrm{sen}} y + D' = x^3\mathop{\mathrm{sen}} y - 4$, así que $D = -4y$.
 
@@ -253,11 +253,11 @@ Las definiciones son las de arriba.
 
 > Sea $\vec f(x,y) = (yg''(x) + x^2 - x;\ \cos y + g(x) + x)$. Halle $g$ tal que $g(0) = 1$, $g'(0) = 0$ y $\vec f$ sea conservativo. Calcule la circulación a lo largo de $\vec\alpha(t) = (t\cos t - \pi;\ t^3\mathop{\mathrm{sen}}(2t))$, $t\in[0, 2\pi]$.
 
-*Paso 1 — Simetría.* $P'_y = g''$ y $Q'_x = g' + 1$, así que $g'' - g' = 1$.
+*Paso 1 — Simetría.* $P'_ y = g''$ y $Q'_ x = g' + 1$, así que $g'' - g' = 1$.
 
-*Paso 2 — EDO.* Característica: $r^2 - r = 0$, con raíces 0 y 1: $g_h = C_1 + C_2e^x$. El 0 es raíz, por lo que un término constante daría resonancia: se propone $g_p = Ax$. Entonces $-A = 1$.
+*Paso 2 — EDO.* Característica: $r^2 - r = 0$, con raíces 0 y 1: $g_ h = C_ 1 + C_ 2e^x$. El 0 es raíz, por lo que un término constante daría resonancia: se propone $g_ p = Ax$. Entonces $-A = 1$.
 
-*Paso 3 — Condiciones.* $g = C_1 + C_2e^x - x$. $g'(0) = C_2 - 1 = 0$ da $C_2 = 1$, y $g(0) = C_1 + C_2 = 1$ da $C_1 = 0$. Entonces $g = e^x - x$.
+*Paso 3 — Condiciones.* $g = C_ 1 + C_ 2e^x - x$. $g'(0) = C_ 2 - 1 = 0$ da $C_ 2 = 1$, y $g(0) = C_ 1 + C_ 2 = 1$ da $C_ 1 = 0$. Entonces $g = e^x - x$.
 
 *Paso 4 — Potencial.* Ahora $P = ye^x + x^2 - x$ y $Q = \cos y + e^x$. Integrando $P$: $\varphi = ye^x + \dfrac{x^3}{3} - \dfrac{x^2}{2} + D(y)$. Comparando con $Q$: $D = \mathop{\mathrm{sen}} y$.
 
@@ -277,23 +277,23 @@ Teoría completa de la unidad: [Unidad 09 - Integrales Multiples/teoria.md](../U
 
 ### Teoría
 
-**Fubini:** en una región elemental, $\iint_Df\thinspace dA = \int_a^b\int_{\varphi_1(x)}^{\varphi_2(x)}f\thinspace dy\thinspace dx$, o en el otro orden.
+**Fubini:** en una región elemental, $\iint_ Df\thinspace dA = \int_ a^b\int_ {\varphi_ 1(x)}^{\varphi_ 2(x)}f\thinspace dy\thinspace dx$, o en el otro orden.
 
-**Cambio de variables:** si $\vec T: D^* \to D$, $(u,v) \mapsto (x,y)$, es $C^1$, biyectiva salvo en un conjunto de área nula y con jacobiano no nulo,
+**Cambio de variables:** si $\vec T: D^{\ast} \to D$, $(u,v) \mapsto (x,y)$, es $C^1$, biyectiva salvo en un conjunto de área nula y con jacobiano no nulo,
 
-$$\iint_Df(x,y)\thinspace dx\thinspace dy = \iint_{D^*}f(\vec T(u,v))\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\thinspace dv$$
+$$\iint_ Df(x,y)\thinspace dx\thinspace dy = \iint_ {D^{\ast}}f(\vec T(u,v))\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\thinspace dv$$
 
 | Coordenadas | Transformación | $\lvert J\rvert$ |
 |---|---|---|
 | Polares | $x = r\cos\theta$, $y = r\mathop{\mathrm{sen}}\theta$ | $r$ |
-| Polares desplazadas (centro $(a,b)$) | $x = a + r\cos\theta$, $y = b + r\mathop{\mathrm{sen}}\theta$ | $r$ |
+| Polares desplazadas (centro $(a,b){}$) | $x = a + r\cos\theta$, $y = b + r\mathop{\mathrm{sen}}\theta$ | $r$ |
 | Polares elípticas | $x = a\thinspace r\cos\theta$, $y = b\thinspace r\mathop{\mathrm{sen}}\theta$ | $ab\thinspace r$ |
 | Cilíndricas | $(r\cos\theta,\ r\mathop{\mathrm{sen}}\theta,\ z)$ | $r$ |
 | Cilíndricas con eje $y$ | $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, $y = y$ | $r$ |
 | Esféricas | $x = \rho\mathop{\mathrm{sen}}\varphi\cos\theta$, $y = \rho\mathop{\mathrm{sen}}\varphi\mathop{\mathrm{sen}}\theta$, $z = \rho\cos\varphi$ | $\rho^2\mathop{\mathrm{sen}}\varphi$ |
 | Lineal $u = ax + by$, $v = cx + dy$ | | $\dfrac{1}{\lvert ad - bc\rvert}$ |
 
-**Aplicaciones:** área $\iint_DdA$; volumen $\iiint_HdV$ o $\iint_D(z_{sup} - z_{inf})\thinspace dA$; masa $\iiint\delta\thinspace dV$; centro de masa $\bar x = \frac1M\iiint x\delta\thinspace dV$; momento de inercia respecto de un eje $\iiint d^2\delta\thinspace dV$.
+**Aplicaciones:** área $\iint_ DdA$; volumen $\iiint_ HdV$ o $\iint_ D(z_ {sup} - z_ {inf})\thinspace dA$; masa $\iiint\delta\thinspace dV$; centro de masa $\bar x = \frac1M\iiint x\delta\thinspace dV$; momento de inercia respecto de un eje $\iiint d^2\delta\thinspace dV$.
 
 **"Densidad proporcional a la distancia a…":** al eje $z$, $k\sqrt{x^2 + y^2}$; al eje $y$, $k\sqrt{x^2 + z^2}$; al origen, $k\sqrt{x^2 + y^2 + z^2}$; al plano $xy$, $k|z|$.
 
@@ -307,7 +307,7 @@ $$\iint_Df(x,y)\thinspace dx\thinspace dy = \iint_{D^*}f(\vec T(u,v))\left|\frac
 
 1. Dibujar la región.
 2. Ángulo: rectas por el origen. Radio: desde dónde hasta dónde, a ángulo fijo.
-3. Reemplazar, **multiplicando por $r$**.
+3. Reemplazar, **multiplicando por** $r$.
 
 **Ejemplo** ([2.º Parcial 15/11/2022, T1](segundo-parcial-2022-11-15.md)).
 
@@ -319,9 +319,9 @@ $$\iint_Df(x,y)\thinspace dx\thinspace dy = \iint_{D^*}f(\vec T(u,v))\left|\frac
 
 *Paso 3 — Integrando.* $\dfrac{r(\cos\theta + 2\mathop{\mathrm{sen}}\theta)}{r^2}\cdot r = \cos\theta + 2\mathop{\mathrm{sen}}\theta$. La $r$ se fue.
 
-*Paso 4 — Integrar en $r$.* Queda $(\cos\theta + 2\mathop{\mathrm{sen}}\theta)\cdot\dfrac{4}{\cos\theta + 2\mathop{\mathrm{sen}}\theta} = 4$.
+*Paso 4 — Integrar en* $r$. Queda $(\cos\theta + 2\mathop{\mathrm{sen}}\theta)\cdot\dfrac{4}{\cos\theta + 2\mathop{\mathrm{sen}}\theta} = 4$.
 
-*Paso 5 — Integrar en $\theta$.* $\displaystyle\int_{\pi/4}^{3\pi/4}4\thinspace d\theta$.
+*Paso 5 — Integrar en* $\theta$. $\displaystyle\int_{\pi/4}^{3\pi/4}4\thinspace d\theta$.
 
 **Resultado:** $2\pi$.
 
@@ -347,7 +347,7 @@ $$\iint_Df(x,y)\thinspace dx\thinspace dy = \iint_{D^*}f(\vec T(u,v))\left|\frac
 
 $$\frac{\partial(u,v)}{\partial(x,y)} = \begin{vmatrix} y & x \cr -\frac{y}{x^2} & \frac1x \end{vmatrix} = \frac yx + \frac yx = 2v \ \Rightarrow\ \left|\frac{\partial(x,y)}{\partial(u,v)}\right| = \frac{1}{2v}$$
 
-*Paso 3 — Integrar.* $A = \displaystyle\int_1^4\int_1^4\frac{1}{2v}\thinspace du\thinspace dv = 3\cdot\frac{\ln4}{2}$.
+*Paso 3 — Integrar.* $A = \displaystyle\int_ 1^4\int_ 1^4\frac{1}{2v}\thinspace du\thinspace dv = 3\cdot\frac{\ln4}{2}$.
 
 **Resultado:** $A = 3\ln2$.
 
@@ -363,7 +363,7 @@ $$\frac{\partial(u,v)}{\partial(x,y)} = \begin{vmatrix} y & x \cr -\frac{y}{x^2}
 
 $e^{y^2}$ no se puede integrar en $y$, así que se integra primero en $x$:
 
-$$M = \int_0^1\int_0^ye^{y^2}\thinspace dx\thinspace dy = \int_0^1ye^{y^2}\thinspace dy = \left[\frac{e^{y^2}}{2}\right]_0^1$$
+$$M = \int_ 0^1\int_ 0^ye^{y^2}\thinspace dx\thinspace dy = \int_ 0^1ye^{y^2}\thinspace dy = \left[\frac{e^{y^2}}{2}\right]_ 0^1$$
 
 **Resultado:** $M = \dfrac{e - 1}{2}$.
 
@@ -374,7 +374,7 @@ $$M = \int_0^1\int_0^ye^{y^2}\thinspace dx\thinspace dy = \int_0^1ye^{y^2}\thins
 1. Identificar las superficies: $z = \sqrt{x^2 + y^2}$ cono, $z = a - x^2 - y^2$ paraboloide, $x^2 + y^2 + z^2 = R^2$ esfera.
 2. Igualarlas para encontrar la intersección: da el radio de la proyección.
 3. Decidir cuál está arriba, probando un punto.
-4. Integrar en cilíndricas: $V = \iint(z_{sup} - z_{inf})\thinspace r\thinspace dr\thinspace d\theta$.
+4. Integrar en cilíndricas: $V = \iint(z_ {sup} - z_ {inf})\thinspace r\thinspace dr\thinspace d\theta$.
 
 **Ejemplo** ([2.º Parcial 01/12/2012, P1](segundo-parcial-2012-12-01.md)).
 
@@ -386,7 +386,7 @@ $$M = \int_0^1\int_0^ye^{y^2}\thinspace dx\thinspace dy = \int_0^1ye^{y^2}\thins
 
 *Paso 3 — Integral.*
 
-$$V = \int_0^{2\pi}\int_0^2\int_r^{6 - r^2}r\thinspace dz\thinspace dr\thinspace d\theta = 2\pi\left[3r^2 - \frac{r^4}{4} - \frac{r^3}{3}\right]_0^2 = 2\pi\left(12 - 4 - \frac83\right)$$
+$$V = \int_ 0^{2\pi}\int_ 0^2\int_ r^{6 - r^2}r\thinspace dz\thinspace dr\thinspace d\theta = 2\pi\left[3r^2 - \frac{r^4}{4} - \frac{r^3}{3}\right]_ 0^2 = 2\pi\left(12 - 4 - \frac83\right)$$
 
 **Resultado:** $V = \dfrac{32\pi}{3}$.
 
@@ -402,7 +402,7 @@ $$V = \int_0^{2\pi}\int_0^2\int_r^{6 - r^2}r\thinspace dz\thinspace dr\thinspace
 
 *Paso 1 — Proyección.* $x^2 + (y - 2)^2 \le 4$: disco de centro $(0,2)$ y radio 2.
 
-*Paso 2 — Integrar la altura.* $V = \iint_D(4 - y)\thinspace dA = 4\cdot\text{Área} - \iint_Dy\thinspace dA$.
+*Paso 2 — Integrar la altura.* $V = \iint_ D(4 - y)\thinspace dA = 4\cdot\text{Área} - \iint_ Dy\thinspace dA$.
 
 *Paso 3 — Centroide.* Área $= 4\pi$ y $\bar y = 2$, entonces $\iint_Dy\thinspace dA = 8\pi$.
 
@@ -428,11 +428,11 @@ $$V = \int_0^{2\pi}\int_0^2\int_r^{6 - r^2}r\thinspace dz\thinspace dr\thinspace
 
 *Paso 3 — Integrar.*
 
-$$V = \int_0^2\int_{y/2}^y(4 - y^2)\thinspace dx\thinspace dy = \int_0^2\frac y2(4 - y^2)\thinspace dy = \left[y^2 - \frac{y^4}{8}\right]_0^2 = 4 - 2$$
+$$V = \int_ 0^2\int_ {y/2}^y(4 - y^2)\thinspace dx\thinspace dy = \int_ 0^2\frac y2(4 - y^2)\thinspace dy = \left[y^2 - \frac{y^4}{8}\right]_ 0^2 = 4 - 2$$
 
 **Resultado:** $V = 2$.
 
-### Tipo 12: Masa de un sólido con eje de simetría distinto de $z$
+### Tipo 12: Masa de un sólido con eje de simetría distinto de z
 
 **Método.** Tomar el eje de simetría como eje de las cilíndricas. Si la simetría es alrededor de $y$: $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, $|J| = r$.
 
@@ -446,7 +446,7 @@ $$V = \int_0^2\int_{y/2}^y(4 - y^2)\thinspace dx\thinspace dy = \int_0^2\frac y2
 
 *Paso 3 — Integrar.*
 
-$$M = \int_0^\pi\int_0^3\int_r^3r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = \pi\int_0^3r^3(3 - r)\thinspace dr = \pi\left(\frac{243}{4} - \frac{243}{5}\right)$$
+$$M = \int_ 0^\pi\int_ 0^3\int_ r^3r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = \pi\int_ 0^3r^3(3 - r)\thinspace dr = \pi\left(\frac{243}{4} - \frac{243}{5}\right)$$
 
 **Resultado:** $M = \dfrac{243\pi}{20}$.
 
@@ -466,7 +466,7 @@ $$M = \int_0^\pi\int_0^3\int_r^3r^2\cdot r\thinspace dy\thinspace dr\thinspace d
 
 *Paso 3 — Integrar.*
 
-$$V = \int_0^{2\pi}\int_0^{\pi/4}\int_0^{4\cos\varphi}\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\frac{64}{3}\cdot\frac14\left(1 - \frac14\right)$$
+$$V = \int_ 0^{2\pi}\int_ 0^{\pi/4}\int_ 0^{4\cos\varphi}\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\frac{64}{3}\cdot\frac14\left(1 - \frac14\right)$$
 
 **Resultado:** $V = 8\pi$.
 
@@ -478,12 +478,12 @@ Teoría completa de la unidad: [Unidad 10 - Integrales de Superficie/teoria.md](
 
 ### Teoría
 
-**Superficie paramétrica:** $\vec\Sigma: D \subset \mathbb{R}^2 \to \mathbb{R}^3$, con vector normal $\vec n = \vec\Sigma'_u\times\vec\Sigma'_v$. Es **suave** si $\vec n \ne \vec 0$ y **orientable** si se puede elegir una normal unitaria que varíe con continuidad.
+**Superficie paramétrica:** $\vec\Sigma: D \subset \mathbb{R}^2 \to \mathbb{R}^3$, con vector normal $\vec n = \vec\Sigma'_ u\times\vec\Sigma'_ v$. Es **suave** si $\vec n \ne \vec 0$ y **orientable** si se puede elegir una normal unitaria que varíe con continuidad.
 
 | Superficie | Parametrización | Normal |
 |---|---|---|
-| Gráfico $z = f(x,y)$ | $(x,\ y,\ f(x,y))$ | $(-f'_x,\ -f'_y,\ 1)$ (hacia arriba) |
-| Gráfico $y = f(x,z)$ | $(x,\ f(x,z),\ z)$ | $\pm(-f'_x,\ 1,\ -f'_z)$ |
+| Gráfico $z = f(x,y)$ | $(x,\ y,\ f(x,y))$ | $(-f'_ x,\ -f'_ y,\ 1)$ (hacia arriba) |
+| Gráfico $y = f(x,z)$ | $(x,\ f(x,z),\ z)$ | $\pm(-f'_ x,\ 1,\ -f'_ z)$ |
 | Cono $z = \sqrt{x^2 + y^2}$ | $(x,\ y,\ \sqrt{x^2 + y^2})$ | $\Vert\vec n\Vert = \sqrt2$ |
 | Cilindro $x^2 + y^2 = R^2$ | $(R\cos\theta,\ R\mathop{\mathrm{sen}}\theta,\ z)$ | $(R\cos\theta,\ R\mathop{\mathrm{sen}}\theta,\ 0)$ (exterior) |
 | Esfera de radio $R$ | $(R\mathop{\mathrm{sen}}\varphi\cos\theta,\ R\mathop{\mathrm{sen}}\varphi\mathop{\mathrm{sen}}\theta,\ R\cos\varphi)$ | $\Vert\vec n\Vert = R^2\mathop{\mathrm{sen}}\varphi$ (exterior) |
@@ -491,9 +491,9 @@ Teoría completa de la unidad: [Unidad 10 - Integrales de Superficie/teoria.md](
 
 | Qué | Fórmula |
 |---|---|
-| Área | $A = \iint_D\Vert\vec n\Vert\thinspace du\thinspace dv$; para $z = f(x,y)$: $\iint_D\sqrt{1 + f'^2_x + f'^2_y}\thinspace dx\thinspace dy$ |
+| Área | $A = \iint_ D\Vert\vec n\Vert\thinspace du\thinspace dv$; para $z = f(x,y)$: $\iint_ D\sqrt{1 + f'^2_ x + f'^2_ y}\thinspace dx\thinspace dy$ |
 | Masa de una chapa | $M = \iint_D\delta(\vec\Sigma)\thinspace \Vert\vec n\Vert\thinspace du\thinspace dv$ |
-| Flujo | $\Phi = \iint_S\vec f\cdot\breve n\thinspace dS = \iint_D\vec f(\vec\Sigma)\cdot\vec n\thinspace du\thinspace dv$ |
+| Flujo | $\Phi = \iint_ S\vec f\cdot\breve n\thinspace dS = \iint_ D\vec f(\vec\Sigma)\cdot\vec n\thinspace du\thinspace dv$ |
 
 **La diferencia que más errores causa:** en el área y la masa va $\Vert\vec n\Vert$. En el flujo va el **vector** $\vec n$, sin dividir por su norma.
 
@@ -517,7 +517,7 @@ Teoría completa de la unidad: [Unidad 10 - Integrales de Superficie/teoria.md](
 
 *Paso 3 — Integrar.*
 
-$$A = \frac\pi2\int_1^2r\sqrt{1 + 4r^2}\thinspace dr = \frac\pi2\left[\frac{(1 + 4r^2)^{3/2}}{12}\right]_1^2$$
+$$A = \frac\pi2\int_ 1^2r\sqrt{1 + 4r^2}\thinspace dr = \frac\pi2\left[\frac{(1 + 4r^2)^{3/2}}{12}\right]_ 1^2$$
 
 **Resultado:** $A = \dfrac{\pi}{24}\left(17\sqrt{17} - 5\sqrt5\right)$.
 
@@ -525,7 +525,7 @@ $$A = \frac\pi2\int_1^2r\sqrt{1 + 4r^2}\thinspace dr = \frac\pi2\left[\frac{(1 +
 
 ### Tipo 15: Área de un cilindro
 
-**Método.** Parametrizar con el ángulo y la altura: un elemento de área mide $R\thinspace d\theta\thinspace dz$. Para cada $\theta$, la altura va desde $z_{inf}(\theta)$ hasta $z_{sup}(\theta)$.
+**Método.** Parametrizar con el ángulo y la altura: un elemento de área mide $R\thinspace d\theta\thinspace dz$. Para cada $\theta$, la altura va desde $z_ {inf}(\theta)$ hasta $z_ {sup}(\theta)$.
 
 **Ejemplo** ([2.º Parcial 19/11/2024, z2051 Tema 1, P2](segundo-parcial-2024-11-19.md)).
 
@@ -551,11 +551,11 @@ $$A = \frac\pi2\int_1^2r\sqrt{1 + 4r^2}\thinspace dr = \frac\pi2\left[\frac{(1 +
 
 *Paso 2 — Región.* $1 \le r^2 \le 4$, entonces $1 \le r \le 2$.
 
-*Paso 3 — Integrar.* $M = \displaystyle\int_0^{2\pi}\int_1^2r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{15}{4}$.
+*Paso 3 — Integrar.* $M = \displaystyle\int_ 0^{2\pi}\int_ 1^2r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\cdot\frac{15}{4}$.
 
 **Resultado:** $M = \dfrac{15\pi}{2}$.
 
-**Variante con eje $y$** ([2019, P1](segundo-parcial-2019-06-18.md)): $y = \sqrt{x^2 + z^2}$, $1 \le y \le 3$, densidad proporcional a la distancia al plano $xz$. Es $\delta = ky$, $\Vert\vec n\Vert = \sqrt2$, y $M = \sqrt2\thinspace k\cdot2\pi\displaystyle\int_1^3r^2\thinspace dr = \frac{52\sqrt2\thinspace k\pi}{3}$.
+**Variante con eje** $y$ ([2019, P1](segundo-parcial-2019-06-18.md)): $y = \sqrt{x^2 + z^2}$, $1 \le y \le 3$, densidad proporcional a la distancia al plano $xz$. Es $\delta = ky$, $\Vert\vec n\Vert = \sqrt2$, y $M = \sqrt2\thinspace k\cdot2\pi\displaystyle\int_1^3r^2\thinspace dr = \frac{52\sqrt2\thinspace k\pi}{3}$.
 
 ### Tipo 17: Flujo directo por un gráfico
 
@@ -578,13 +578,13 @@ $$A = \frac\pi2\int_1^2r\sqrt{1 + 4r^2}\thinspace dr = \frac\pi2\left[\frac{(1 +
 
 $$\vec f\cdot\vec n = 2x(2y - 6) - 2x(2y - 6) + (-z + 2y) = 2y - z$$
 
-*Paso 3 — Reemplazar $z$.* $2y - 9 + x^2 + (y - 3)^2 = x^2 + y^2 - 4y$.
+*Paso 3 — Reemplazar* $z$. $2y - 9 + x^2 + (y - 3)^2 = x^2 + y^2 - 4y$.
 
 *Paso 4 — Proyección.* $z \ge 2y$ equivale a $x^2 + y^2 - 4y \le 0$: disco $x^2 + (y - 2)^2 \le 4$. En polares desplazadas, el integrando es $r^2 - 4$.
 
 *Paso 5 — Integrar.*
 
-$$\Phi = \int_0^{2\pi}\int_0^2(r^2 - 4)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(4 - 8)$$
+$$\Phi = \int_ 0^{2\pi}\int_ 0^2(r^2 - 4)\thinspace r\thinspace dr\thinspace d\theta = 2\pi(4 - 8)$$
 
 **Resultado:** $\Phi = -8\pi$ con normal hacia arriba ($8\pi$ con la opuesta).
 
@@ -600,7 +600,7 @@ $$\Phi = \int_0^{2\pi}\int_0^2(r^2 - 4)\thinspace r\thinspace dr\thinspace d\the
 
 *Paso 1 — Parametrizar.* Como $z < 0$: $z = -\sqrt{x^2 + y^2} = -r$, con $1 \le r \le 2$.
 
-*Paso 2 — Normal.* Se elige la de componente $z$ positiva: $(-z'_x, -z'_y, 1) = \left(\dfrac xr,\ \dfrac yr,\ 1\right)$.
+*Paso 2 — Normal.* Se elige la de componente $z$ positiva: $(-z'_ x, -z'_ y, 1) = \left(\dfrac xr,\ \dfrac yr,\ 1\right)$.
 
 *Paso 3 — Producto escalar.*
 
@@ -608,7 +608,7 @@ $$\vec F\cdot\vec n = \frac{-z(x^2 + y^2)}{r} + z^2 = -zr + z^2 = r^2 + r^2 = 2r
 
 *Paso 4 — Integrar.*
 
-$$\Phi = \int_0^{2\pi}\int_1^22r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\left[\frac{r^4}{2}\right]_1^2$$
+$$\Phi = \int_ 0^{2\pi}\int_ 1^22r^2\cdot r\thinspace dr\thinspace d\theta = 2\pi\left[\frac{r^4}{2}\right]_ 1^2$$
 
 **Resultado:** $\Phi = 15\pi$ con $\breve n\cdot(0,0,1) > 0$ ($-15\pi$ con la opuesta).
 
@@ -624,7 +624,7 @@ Teoría completa de la unidad: [Unidad 11 - Teoremas Integrales/teoria.md](../Un
 
 Para $\vec f = (P, Q, R)$:
 
-$$\mathop{\mathrm{div}}\vec f = P'_x + Q'_y + R'_z, \qquad \mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$$
+$$\mathop{\mathrm{div}}\vec f = P'_ x + Q'_ y + R'_ z, \qquad \mathop{\mathrm{rot}}\vec f = \nabla\times\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$$
 
 **Propiedades** (funciones $C^2$): $\nabla\times(\nabla\varphi) = \vec 0$; $\mathop{\mathrm{div}}(\nabla\times\vec f) = 0$, por lo que el flujo de un rotor por una superficie cerrada es 0; $\mathop{\mathrm{div}}(\nabla\varphi) = \Delta\varphi$. **Solenoidal:** $\mathop{\mathrm{div}}\vec f = 0$. **Irrotacional:** $\nabla\times\vec f = \vec 0$.
 
@@ -632,17 +632,17 @@ $$\mathop{\mathrm{div}}\vec f = P'_x + Q'_y + R'_z, \qquad \mathop{\mathrm{rot}}
 
 **Teorema de Green.** Sea $D \subset \mathbb{R}^2$ una región acotada cuya frontera $C = \partial D$ es una curva cerrada, simple, suave a trozos y orientada positivamente (dejando $D$ a la izquierda), y sea $\vec f = (P, Q)$ de clase $C^1$ en un abierto que contiene a $D$. Entonces
 
-$$\oint_CP\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dx\thinspace dy$$
+$$\oint_ CP\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dx\thinspace dy$$
 
 Vale también para regiones con agujeros, con la frontera exterior antihoraria y las interiores horarias.
 
 **Teorema de la divergencia (Gauss).** Sea $H \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial H$ es una superficie cerrada, suave a trozos, orientada con la **normal exterior**, y sea $\vec f$ de clase $C^1$ en un abierto que contiene a $H$. Entonces
 
-$$\iint_{\partial H}\vec f\cdot\breve n\thinspace dS = \iiint_H\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial H}\vec f\cdot\breve n\thinspace dS = \iiint_ H\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
-**Teorema del rotor (Stokes).** Sea $S$ una superficie orientable, suave a trozos, con normal $\breve n$, cuyo borde $\partial S$ es una curva cerrada simple, suave a trozos, **orientada de forma coherente con $\breve n$** (caminando por el borde con la cabeza hacia $\breve n$, la superficie queda a la izquierda). Si $\vec f$ es $C^1$ en un abierto que contiene a $S$,
+**Teorema del rotor (Stokes).** Sea $S$ una superficie orientable, suave a trozos, con normal $\breve n$, cuyo borde $\partial S$ es una curva cerrada simple, suave a trozos, **orientada de forma coherente con** $\breve n$ (caminando por el borde con la cabeza hacia $\breve n$, la superficie queda a la izquierda). Si $\vec f$ es $C^1$ en un abierto que contiene a $S$,
 
-$$\oint_{\partial S}\vec f\cdot d\vec s = \iint_S(\nabla\times\vec f)\cdot\breve n\thinspace dS$$
+$$\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ S(\nabla\times\vec f)\cdot\breve n\thinspace dS$$
 
 Dos superficies con el mismo borde y orientación coherente tienen el mismo flujo del rotor.
 
@@ -650,7 +650,7 @@ Dos superficies con el mismo borde y orientación coherente tienen el mismo fluj
 
 **Método.**
 
-1. Calcular $Q'_x - P'_y$, que suele simplificarse mucho.
+1. Calcular $Q'_ x - P'_ y$, que suele simplificarse mucho.
 2. Describir la región.
 3. Integrar, usando centroides o polares si conviene.
 4. Si la curva es **horaria**, el resultado lleva signo menos.
@@ -659,7 +659,7 @@ Dos superficies con el mismo borde y orientación coherente tienen el mismo fluj
 
 > Calcule la circulación de $\vec f = (2xe^y - 1;\ x^2e^y + yx)$ sobre la frontera de $x + y \ge 4$; $x + 2y \le 8$; $y \ge 0$, en sentido positivo.
 
-*Paso 1 — Green.* $Q'_x - P'_y = 2xe^y + y - 2xe^y = y$. Las exponenciales se cancelan.
+*Paso 1 — Green.* $Q'_ x - P'_ y = 2xe^y + y - 2xe^y = y$. Las exponenciales se cancelan.
 
 *Paso 2 — Región.* Es el triángulo de vértices $(4,0)$, $(8,0)$ y $(0,4)$, con área $\tfrac12\cdot4\cdot4 = 8$.
 
@@ -667,7 +667,7 @@ Dos superficies con el mismo borde y orientación coherente tienen el mismo fluj
 
 **Resultado:** $\dfrac{32}{3}$.
 
-**Variante horaria** ([2024, Tema 1, P4](segundo-parcial-2024-11-19.md)): con $\vec G = (x - y^2,\ 3x + y)$ sobre $x^2 + \frac{(y - 1)^2}{4} = 1$, $Q'_x - P'_y = 3 + 2y$. La elipse tiene área $2\pi$ y $\bar y = 1$, así que la integral doble vale $3\cdot2\pi + 2\cdot1\cdot2\pi = 10\pi$. Como es horaria: $-10\pi$.
+**Variante horaria** ([2024, Tema 1, P4](segundo-parcial-2024-11-19.md)): con $\vec G = (x - y^2,\ 3x + y)$ sobre $x^2 + \frac{(y - 1)^2}{4} = 1$, $Q'_ x - P'_ y = 3 + 2y$. La elipse tiene área $2\pi$ y $\bar y = 1$, así que la integral doble vale $3\cdot2\pi + 2\cdot1\cdot2\pi = 10\pi$. Como es horaria: $-10\pi$.
 
 ### Tipo 20: Green sobre un arco plano
 
@@ -688,13 +688,13 @@ Dos superficies con el mismo borde y orientación coherente tienen el mismo fluj
 
 *Paso 2 — Sentido.* La semicircunferencia va por arriba de izquierda a derecha, y el segmento vuelve por abajo: la curva cerrada es **horaria**.
 
-*Paso 3 — Green.* $Q'_x - P'_y = 5 - 1 = 4$. El medio disco tiene área $\frac\pi2$. Por ser horaria:
+*Paso 3 — Green.* $Q'_ x - P'_ y = 5 - 1 = 4$. El medio disco tiene área $\frac\pi2$. Por ser horaria:
 
-$$\int_C + \int_T = -4\cdot\frac\pi2 = -2\pi$$
+$$\int_ C + \int_ T = -4\cdot\frac\pi2 = -2\pi$$
 
 *Paso 4 — Segmento.* Sobre $T$, $y = 0$ y $dy = 0$, y por lo tanto $\varphi$ no aparece:
 
-$$\int_T\vec f\cdot d\vec s = \int_2^0x\thinspace dx = -2$$
+$$\int_ T\vec f\cdot d\vec s = \int_ 2^0x\thinspace dx = -2$$
 
 *Paso 5 — Despejar.* $\int_C = -2\pi - (-2)$.
 
@@ -702,9 +702,9 @@ $$\int_T\vec f\cdot d\vec s = \int_2^0x\thinspace dx = -2$$
 
 ### Tipo 21: Área con integrales de línea
 
-**Teoría.** Con un campo tal que $Q'_x - P'_y = 1$, Green da el área:
+**Teoría.** Con un campo tal que $Q'_ x - P'_ y = 1$, Green da el área:
 
-$$\text{Área}(D) = \oint_Cx\thinspace dy = -\oint_Cy\thinspace dx = \frac12\oint_C(x\thinspace dy - y\thinspace dx)$$
+$$\text{Área}(D) = \oint_ Cx\thinspace dy = -\oint_ Cy\thinspace dx = \frac12\oint_ C(x\thinspace dy - y\thinspace dx)$$
 
 Si sale negativo, la parametrización recorría la curva en sentido horario: el área es el valor absoluto.
 
@@ -714,27 +714,27 @@ Si sale negativo, la parametrización recorría la curva en sentido horario: el 
 
 *Paso 1 — Comprobar que es cerrada.* $\vec\alpha(-2) = (0, 0) = \vec\alpha(2)$.
 
-*Paso 2 — Campo.* $\vec f = (0, x)$, con $Q'_x - P'_y = 1$. Sobre la curva, $dy = -4t^3\thinspace dt$.
+*Paso 2 — Campo.* $\vec f = (0, x)$, con $Q'_ x - P'_ y = 1$. Sobre la curva, $dy = -4t^3\thinspace dt$.
 
 *Paso 3 — Integrar.*
 
-$$\oint x\thinspace dy = \int_{-2}^2(t^3 - 4t)(-4t^3)\thinspace dt = 2\int_0^2(-4t^6 + 16t^4)\thinspace dt = 2\left(-\frac{512}{7} + \frac{512}{5}\right)$$
+$$\oint x\thinspace dy = \int_ {-2}^2(t^3 - 4t)(-4t^3)\thinspace dt = 2\int_ 0^2(-4t^6 + 16t^4)\thinspace dt = 2\left(-\frac{512}{7} + \frac{512}{5}\right)$$
 
 **Resultado:** $\text{Área} = \dfrac{2048}{35}$. Es positivo: la curva se recorre en sentido antihorario.
 
-### Tipo 22: "La circulación vale $k$ veces el área"
+### Tipo 22: "La circulación vale k veces el área"
 
-**Método.** Por Green, la circulación es $\iint(Q'_x - P'_y)\thinspace dA$. Que valga $k\cdot$Área **para toda curva** exige $Q'_x - P'_y = k$ en todo punto.
+**Método.** Por Green, la circulación es $\iint(Q'_ x - P'_ y)\thinspace dA$. Que valga $k\cdot$Área **para toda curva** exige $Q'_ x - P'_ y = k$ en todo punto.
 
 **Ejemplo** ([2.º Parcial 24/11/2020, P1](segundo-parcial-2020-11-24.md)).
 
 > Sea $\vec f(x,y) = (3x^7 + 4yg(x);\ 2g'(x) + 3y + 5x)$. Halle $g$ tal que $\vec f(0,1) = (8,\ 3 - 4\sqrt2)$ y la circulación sobre toda curva simple, suave y cerrada con orientación positiva valga 5 veces el área encerrada.
 
-*Paso 1 — Condición.* $Q'_x - P'_y = 2g'' + 5 - 4g = 5$, entonces $g'' - 2g = 0$.
+*Paso 1 — Condición.* $Q'_ x - P'_ y = 2g'' + 5 - 4g = 5$, entonces $g'' - 2g = 0$.
 
-*Paso 2 — EDO.* $r^2 = 2$: $g = C_1e^{\sqrt2x} + C_2e^{-\sqrt2x}$.
+*Paso 2 — EDO.* $r^2 = 2$: $g = C_ 1e^{\sqrt2x} + C_ 2e^{-\sqrt2x}$.
 
-*Paso 3 — Condiciones.* $\vec f(0,1) = (4g(0),\ 2g'(0) + 3)$, de donde $g(0) = 2$ y $g'(0) = -2\sqrt2$. Entonces $C_1 + C_2 = 2$ y $C_1 - C_2 = -2$.
+*Paso 3 — Condiciones.* $\vec f(0,1) = (4g(0),\ 2g'(0) + 3)$, de donde $g(0) = 2$ y $g'(0) = -2\sqrt2$. Entonces $C_ 1 + C_ 2 = 2$ y $C_ 1 - C_ 2 = -2$.
 
 **Resultado:** $g(x) = 2e^{-\sqrt2x}$.
 
@@ -746,12 +746,12 @@ $$\oint x\thinspace dy = \int_{-2}^2(t^3 - 4t)(-4t^3)\thinspace dt = 2\int_0^2(-
 
 **Qué es Green.** Es un teorema que convierte la circulación sobre una curva **cerrada** del plano en una integral doble sobre la región $D$ que esa curva encierra. Si $C$ es cerrada, simple, suave a trozos y recorrida en sentido antihorario (dejando $D$ a la izquierda), y $\vec g = (P, Q)$ es $C^1$ en un abierto que contiene a $D$:
 
-$$\oint_CP\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dA$$
+$$\oint_ CP\thinspace dx + Q\thinspace dy = \iint_ D(Q'_ x - P'_ y)\thinspace dA$$
 
-- **Qué significa.** $Q'_x - P'_y$ mide cuánto tiende a hacer girar el campo alrededor de cada punto. Al sumar ese giro en toda $D$, los giros de zonas vecinas se cancelan entre sí en el interior y sólo sobrevive lo que ocurre en el borde: la circulación sobre $C$.
+- **Qué significa.** $Q'_ x - P'_ y$ mide cuánto tiende a hacer girar el campo alrededor de cada punto. Al sumar ese giro en toda $D$, los giros de zonas vecinas se cancelan entre sí en el interior y sólo sobrevive lo que ocurre en el borde: la circulación sobre $C$.
 - **Orientación.** Si $C$ se recorre en sentido horario, el resultado cambia de signo.
-- **Cuándo conviene.** Cuando la curva es cerrada y parametrizarla lleva a una integral difícil, pero $Q'_x - P'_y$ es simple.
-- **Relación con los conservativos.** Si el campo es conservativo y $C^1$ en un abierto que contiene a $D$, entonces $Q'_x = P'_y$: el integrando es 0 y la circulación también.
+- **Cuándo conviene.** Cuando la curva es cerrada y parametrizarla lleva a una integral difícil, pero $Q'_ x - P'_ y$ es simple.
+- **Relación con los conservativos.** Si el campo es conservativo y $C^1$ en un abierto que contiene a $D$, entonces $Q'_ x = P'_ y$: el integrando es 0 y la circulación también.
 - **Cuándo no se aplica directamente.** Si la curva no es cerrada, ver el [Tipo 20](#tipo-20-green-sobre-un-arco-plano); si el campo no es $C^1$ en algún punto de $D$, ver el [Tipo 24](#tipo-24-campo-con-una-singularidad). El enunciado formal está en la [teoría de la Unidad 11](#unidad-11-divergencia-rotor-y-teoremas-integrales).
 
 **Ejemplo** ([2.º Parcial 18/06/2019, P2](segundo-parcial-2019-06-18.md)).
@@ -760,7 +760,7 @@ $$\oint_CP\thinspace dx + Q\thinspace dy = \iint_D(Q'_x - P'_y)\thinspace dA$$
 
 *Paso 1 — Separar.* $C$ es cerrada: $\oint\vec f\cdot d\vec s = 0$, y queda $\oint\vec g\cdot d\vec s$.
 
-*Paso 2 — Green,* en sentido antihorario. Parametrizar $C$ obligaría a integrar el término $\mathop{\mathrm{sen}}(y^4)\thinspace dy$, que es muy incómodo. En cambio, $\vec g$ es $C^1$ en todo $\mathbb{R}^2$, con $P = xy$ y $Q = \mathop{\mathrm{sen}}(y^4)$. Como $Q$ no depende de $x$, $Q'_x = 0$; además, $P'_y = x$. Entonces $Q'_x - P'_y = 0 - x = -x$, y el término incómodo desaparece.
+*Paso 2 — Green,* en sentido antihorario. Parametrizar $C$ obligaría a integrar el término $\mathop{\mathrm{sen}}(y^4)\thinspace dy$, que es muy incómodo. En cambio, $\vec g$ es $C^1$ en todo $\mathbb{R}^2$, con $P = xy$ y $Q = \mathop{\mathrm{sen}}(y^4)$. Como $Q$ no depende de $x$, $Q'_ x = 0$; además, $P'_ y = x$. Entonces $Q'_ x - P'_ y = 0 - x = -x$, y el término incómodo desaparece.
 
 *Paso 3 — Región.* Completando cuadrados, $x^2 - 6x + y^2 = 0$ es $(x - 3)^2 + y^2 = 9$: la circunferencia de centro $(3, 0)$ y radio 3, así que $D$ es un disco de área $9\pi$. Como $\iint_Dx\thinspace dA = \bar x\cdot\text{Área}$ con centroide $\bar x = 3$:
 
@@ -789,19 +789,19 @@ $$\vec f(x,y) = \left(\frac{-y}{x^2 + y^2},\ \frac{x}{x^2 + y^2}\right), \qquad 
 
 **a)** *Simetría,* con $D = 4x^2 + y^2$:
 
-$$P'_y = \frac{-D + 2y^2}{D^2} = \frac{y^2 - 4x^2}{D^2}, \qquad Q'_x = \frac{D - 8x^2}{D^2} = \frac{y^2 - 4x^2}{D^2}$$
+$$P'_ y = \frac{-D + 2y^2}{D^2} = \frac{y^2 - 4x^2}{D^2}, \qquad Q'_ x = \frac{D - 8x^2}{D^2} = \frac{y^2 - 4x^2}{D^2}$$
 
 Son iguales, pero el dominio $\mathbb{R}^2 - \lbrace\vec 0\rbrace$ tiene un agujero, así que todavía no se concluye nada.
 
 *Curva conveniente:* sobre la elipse $4x^2 + y^2 = 1$ el denominador vale 1. Con $x = \tfrac12\cos t$, $y = \mathop{\mathrm{sen}} t$:
 
-$$\oint\vec f\cdot d\vec s = \int_0^{2\pi}\left(\mathop{\mathrm{sen}} t\cdot\tfrac12\mathop{\mathrm{sen}} t + \tfrac12\cos t\cdot\cos t\right)dt = \int_0^{2\pi}\tfrac12\thinspace dt = \pi$$
+$$\oint\vec f\cdot d\vec s = \int_ 0^{2\pi}\left(\mathop{\mathrm{sen}} t\cdot\tfrac12\mathop{\mathrm{sen}} t + \tfrac12\cos t\cdot\cos t\right)dt = \int_ 0^{2\pi}\tfrac12\thinspace dt = \pi$$
 
 Como hay una curva cerrada con circulación no nula, **no admite potencial** en su dominio.
 
-**b)** Sea $C$ cerrada simple, antihoraria, que encierra al origen, y sea $E$ una elipse chica $4x^2 + y^2 = \varepsilon^2$ dentro de $C$. En la región entre ambas el campo es $C^1$ y $Q'_x - P'_y = 0$. Por Green, con $E$ recorrida en sentido horario como parte del borde:
+**b)** Sea $C$ cerrada simple, antihoraria, que encierra al origen, y sea $E$ una elipse chica $4x^2 + y^2 = \varepsilon^2$ dentro de $C$. En la región entre ambas el campo es $C^1$ y $Q'_ x - P'_ y = 0$. Por Green, con $E$ recorrida en sentido horario como parte del borde:
 
-$$\oint_C\vec f\cdot d\vec s - \oint_E\vec f\cdot d\vec s = 0$$
+$$\oint_ C\vec f\cdot d\vec s - \oint_ E\vec f\cdot d\vec s = 0$$
 
 La misma cuenta del punto a muestra que la circulación sobre $E$ vale $\pi$ para cualquier $\varepsilon$.
 
@@ -815,19 +815,19 @@ La misma cuenta del punto a muestra que la circulación sobre $E$ vale $\pi$ par
 
 **Ejemplo** ([2.º Parcial 01/12/2012, T2](segundo-parcial-2012-12-01.md)).
 
-> $\vec f = (P, Q)$ tiene jacobiana continua y simétrica en $D = \mathbb{R}^2 - \lbrace A, B\rbrace$. Se sabe que $\oint_{C_2} = 2$ (rodea sólo a $A$) y $\oint_{C_3} = 4$ (rodea sólo a $B$). Calcule la circulación sobre $C_1$ (rodea a ambos) y sobre $C_4$ (no rodea a ninguno). ¿Admite potencial?
+> $\vec f = (P, Q)$ tiene jacobiana continua y simétrica en $D = \mathbb{R}^2 - \lbrace A, B\rbrace$. Se sabe que $\oint_ {C_ 2} = 2$ (rodea sólo a $A$) y $\oint_ {C_ 3} = 4$ (rodea sólo a $B$). Calcule la circulación sobre $C_ 1$ (rodea a ambos) y sobre $C_ 4$ (no rodea a ninguno). ¿Admite potencial?
 
 ![Curvas C1, C2, C3 y C4 con los puntos A y B](img/parcial2-2012-12-01-t2-curvas.jpeg)
 
-*Curva* $C_4$: $C_4$ y su interior están en $D$. Por Green, $\oint_{C_4} = \pm\iint(Q'_x - P'_y)\thinspace dA = 0$.
+*Curva* $C_ 4$: $C_ 4$ y su interior están en $D$. Por Green, $\oint_ {C_ 4} = \pm\iint(Q'_ x - P'_ y)\thinspace dA = 0$.
 
-*Curva* $C_1$: se aplica Green en la región entre $C_1$ y las curvas $C_2$, $C_3$. Su frontera positiva es $C_1$ antihoraria y $C_2$, $C_3$ horarias:
+*Curva* $C_ 1$: se aplica Green en la región entre $C_ 1$ y las curvas $C_ 2$, $C_ 3$. Su frontera positiva es $C_ 1$ antihoraria y $C_ 2$, $C_ 3$ horarias:
 
-$$\oint_{C_1} - \oint_{C_2} - \oint_{C_3} = \iint(Q'_x - P'_y)\thinspace dA = 0$$
+$$\oint_ {C_ 1} - \oint_ {C_ 2} - \oint_ {C_ 3} = \iint(Q'_ x - P'_ y)\thinspace dA = 0$$
 
-*Potencial:* $\oint_{C_2} = 2 \ne 0$, así que no es conservativo en $D$.
+*Potencial:* $\oint_ {C_ 2} = 2 \ne 0$, así que no es conservativo en $D$.
 
-**Resultado:** $\oint_{C_1} = 6$, $\oint_{C_4} = 0$, y no admite potencial en $D$.
+**Resultado:** $\oint_ {C_ 1} = 6$, $\oint_ {C_ 4} = 0$, y no admite potencial en $D$.
 
 ### Tipo 26: Campo singular que sí es conservativo
 
@@ -864,7 +864,7 @@ $$\oint_{C_1} - \oint_{C_2} - \oint_{C_3} = \iint(Q'_x - P'_y)\thinspace dA = 0$
 
 *Paso 3 — Volumen.*
 
-$$V = \int_0^{\pi/4}\int_0^4\int_r^4r\thinspace dz\thinspace dr\thinspace d\theta = \frac\pi4\int_0^4r(4 - r)\thinspace dr = \frac\pi4\cdot\frac{32}{3}$$
+$$V = \int_ 0^{\pi/4}\int_ 0^4\int_ r^4r\thinspace dz\thinspace dr\thinspace d\theta = \frac\pi4\int_ 0^4r(4 - r)\thinspace dr = \frac\pi4\cdot\frac{32}{3}$$
 
 **Resultado:** $\Phi = \dfrac{8\pi}{3}$ con normal exterior.
 
@@ -877,7 +877,7 @@ $$V = \int_0^{\pi/4}\int_0^4\int_r^4r\thinspace dz\thinspace dr\thinspace d\thet
 1. Calcular la divergencia.
 2. Agregar una **tapa** plana $T$ con normal exterior al sólido.
 3. Verificar que la superficie dada queda orientada como se pide.
-4. Aplicar Gauss: $\Phi_S + \Phi_T = \iiint\mathop{\mathrm{div}}\vec f\thinspace dV$.
+4. Aplicar Gauss: $\Phi_ S + \Phi_ T = \iiint\mathop{\mathrm{div}}\vec f\thinspace dV$.
 5. Calcular $\Phi_T$ y restarlo.
 
 **Ejemplo** ([2.º Parcial 18/06/2019, P3](segundo-parcial-2019-06-18.md)).
@@ -894,11 +894,11 @@ $$V = \int_1^{\sqrt5}\pi(5 - z^2)\thinspace dz = \frac{2\pi(5\sqrt5 - 7)}{3}$$
 
 *Paso 4 — Flujo por la tapa.* $\vec f\cdot(0,0,-1) = -z = -1$, sobre un disco de área $4\pi$: $\Phi_T = -4\pi$.
 
-*Paso 5 — Despejar.* $\Phi_S = V - \Phi_T$.
+*Paso 5 — Despejar.* $\Phi_ S = V - \Phi_ T$.
 
 **Resultado:** $\Phi_S = \dfrac{2\pi(5\sqrt5 - 7)}{3} + 4\pi$ con normal hacia afuera de la esfera.
 
-**Variante con datos incompletos** ([2012, T1](segundo-parcial-2012-12-01.md)): con $\mathop{\mathrm{div}}\vec f = 2$ y $\vec f(x,y,0) = (y^2 + x;\ y + x^2;\ 1)$, sobre la semiesfera $z = \sqrt{4 - x^2 - y^2}$. El campo sólo se conoce sobre la tapa, y es justamente lo que hace falta: $\iiint 2\thinspace dV = \frac{32\pi}{3}$, $\Phi_T = -1\cdot4\pi$, y $\Phi_S = \frac{44\pi}{3}$.
+**Variante con datos incompletos** ([2012, T1](segundo-parcial-2012-12-01.md)): con $\mathop{\mathrm{div}}\vec f = 2$ y $\vec f(x,y,0) = (y^2 + x;\ y + x^2;\ 1)$, sobre la semiesfera $z = \sqrt{4 - x^2 - y^2}$. El campo sólo se conoce sobre la tapa, y es justamente lo que hace falta: $\iiint 2\thinspace dV = \frac{32\pi}{3}$, $\Phi_ T = -1\cdot4\pi$, y $\Phi_ S = \frac{44\pi}{3}$.
 
 ### Tipo 29: Hallar una función a partir de la divergencia
 
@@ -910,13 +910,13 @@ $$V = \int_1^{\sqrt5}\pi(5 - z^2)\thinspace dz = \frac{2\pi(5\sqrt5 - 7)}{3}$$
 
 **a)** $\mathop{\mathrm{div}}\vec f = g'' + 4g + 8x = 4$, es decir $g'' + 4g = 4 - 8x$.
 
-- Homogénea: $r = \pm2i$, $g_h = C_1\cos2x + C_2\mathop{\mathrm{sen}}2x$.
+- Homogénea: $r = \pm2i$, $g_ h = C_ 1\cos2x + C_ 2\mathop{\mathrm{sen}}2x$.
 - Particular: $g_p = Ax + B$. Entonces $4Ax + 4B = 4 - 8x$, con $A = -2$, $B = 1$.
-- Datos: $g'(0) = 4$ y $4g(0) = 4$. De $g(0) = C_1 + 1 = 1$ sale $C_1 = 0$. De $g'(0) = 2C_2 - 2 = 4$ sale $C_2 = 3$.
+- Datos: $g'(0) = 4$ y $4g(0) = 4$. De $g(0) = C_ 1 + 1 = 1$ sale $C_ 1 = 0$. De $g'(0) = 2C_ 2 - 2 = 4$ sale $C_ 2 = 3$.
 
 **b)** Se cierra con la tapa $z = 0$, $r \le 2$, normal $(0,0,-1)$.
 
-- Volumen: $\displaystyle\int_0^{2\pi}\int_0^2r(4 - r^2)\thinspace dr\thinspace d\theta = 8\pi$, así que $\iiint4\thinspace dV = 32\pi$.
+- Volumen: $\displaystyle\int_ 0^{2\pi}\int_ 0^2r(4 - r^2)\thinspace dr\thinspace d\theta = 8\pi$, así que $\iiint4\thinspace dV = 32\pi$.
 - Tapa: $\vec f\cdot(0,0,-1) = -(8x\cdot0 + 3) = -3$, entonces $\Phi_T = -3\cdot4\pi = -12\pi$.
 - $\Phi_S = 32\pi + 12\pi$.
 
@@ -952,7 +952,7 @@ $$x^2 + (2 - x)^2 + 2y^2 = 4(2 - x) \ \Rightarrow\ 2x^2 + 2y^2 = 4 \ \Rightarrow
 
 **Resultado:** $2\pi$ en sentido antihorario visto desde arriba ($-2\pi$ en el contrario).
 
-**Variante con disco horizontal** ([2024, z2051 Tema 1, P1](segundo-parcial-2024-11-19.md)): si la curva está en un plano $z = c$, sólo importa $Q'_x - P'_y$. Para $\vec G = (yz + \mathop{\mathrm{arctg}}z,\ e^zy + \mathop{\mathrm{sen}} z,\ z^3)$ sobre el cono y el cilindro $r = 1$, $z = 1$: $Q'_x - P'_y = -z = -1$, y la circulación antihoraria es $-\pi$.
+**Variante con disco horizontal** ([2024, z2051 Tema 1, P1](segundo-parcial-2024-11-19.md)): si la curva está en un plano $z = c$, sólo importa $Q'_ x - P'_ y$. Para $\vec G = (yz + \mathop{\mathrm{arctg}}z,\ e^zy + \mathop{\mathrm{sen}} z,\ z^3)$ sobre el cono y el cilindro $r = 1$, $z = 1$: $Q'_ x - P'_ y = -z = -1$, y la circulación antihoraria es $-\pi$.
 
 ### Tipo 31: Stokes sobre el borde de una superficie dada
 
@@ -962,13 +962,13 @@ $$x^2 + (2 - x)^2 + 2y^2 = 4(2 - x) \ \Rightarrow\ 2x^2 + 2y^2 = 4 \ \Rightarrow
 
 > Calcule la circulación de $\vec f = (x^5 + y + 5,\ z + \mathop{\mathrm{sen}}(y^2),\ z^{10} - 3x + 3)$ a lo largo del borde de $S$, en el primer octante: $y = 4 - x^2$, $0 \le z \le 4$. Indique la orientación.
 
-*Paso 1 — Rotor.* $(R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (-1,\ 3,\ -1)$. Los términos $x^5$, $\mathop{\mathrm{sen}}(y^2)$ y $z^{10}$ no aportan.
+*Paso 1 — Rotor.* $(R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (-1,\ 3,\ -1)$. Los términos $x^5$, $\mathop{\mathrm{sen}}(y^2)$ y $z^{10}$ no aportan.
 
 *Paso 2 — Parametrizar.* $\vec\Sigma(x,z) = (x,\ 4 - x^2,\ z)$, con $0 \le x \le 2$, $0 \le z \le 4$. Se elige la normal $\vec n = (2x, 1, 0)$, hacia afuera del cilindro.
 
 *Paso 3 — Integrar.*
 
-$$\int_0^4\int_0^2(-2x + 3)\thinspace dx\thinspace dz = 4\cdot(-4 + 6)$$
+$$\int_ 0^4\int_ 0^2(-2x + 3)\thinspace dx\thinspace dz = 4\cdot(-4 + 6)$$
 
 **Resultado:** $8$ con normal $(2x, 1, 0)$ ($-8$ con la opuesta).
 
@@ -986,7 +986,7 @@ $$\int_0^4\int_0^2(-2x + 3)\thinspace dx\thinspace dz = 4\cdot(-4 + 6)$$
 
 *Paso 2 — Superficie alternativa.* El disco $z = 1$, $r \le 4$, con normal $(0,0,1)$, coherente con la normal hacia arriba de $S$.
 
-*Paso 3 — Componente $z$ del rotor.* $Q'_x - P'_y = -1 - 1 = -2$. La función $\mu$ sólo aparece en $R$, y no interviene.
+*Paso 3 — Componente* $z$ *del rotor.* $Q'_ x - P'_ y = -1 - 1 = -2$. La función $\mu$ sólo aparece en $R$, y no interviene.
 
 *Paso 4 — Integrar.* $-2\cdot16\pi$.
 
@@ -1000,22 +1000,22 @@ Teoría completa de la unidad: [Unidad 12 - Ecuaciones Diferenciales II/teoria.m
 
 ### Teoría
 
-**Estructura:** para $y^{(n)} + a_{n-1}y^{(n-1)} + \dots + a_0y = q(x)$ con coeficientes constantes, $y = y_h + y_p$, con $y_h$ la solución general de la homogénea ($n$ constantes) e $y_p$ una solución particular.
+**Estructura:** para $y^{(n)} + a_ {n-1}y^{(n-1)} + \dots + a_ 0y = q(x)$ con coeficientes constantes, $y = y_ h + y_ p$, con $y_ h$ la solución general de la homogénea ($n$ constantes) e $y_ p$ una solución particular.
 
-**Ecuación característica:** $r^n + a_{n-1}r^{n-1} + \dots + a_0 = 0$.
+**Ecuación característica:** $r^n + a_ {n-1}r^{n-1} + \dots + a_ 0 = 0$.
 
 | Raíces | Aporte a $y_h$ |
 |---|---|
 | Real simple $r$ | $Ce^{rx}$ |
-| Real doble $r$ | $(C_1 + C_2x)e^{rx}$ |
-| Real de multiplicidad $m$ | $(C_1 + C_2x + \dots + C_mx^{m-1})e^{rx}$ |
-| Complejas $\alpha \pm \beta i$ | $e^{\alpha x}(C_1\cos\beta x + C_2\mathop{\mathrm{sen}}\beta x)$ |
+| Real doble $r$ | $(C_ 1 + C_ 2x)e^{rx}$ |
+| Real de multiplicidad $m$ | $(C_ 1 + C_ 2x + \dots + C_ mx^{m-1})e^{rx}$ |
+| Complejas $\alpha \pm \beta i$ | $e^{\alpha x}(C_ 1\cos\beta x + C_ 2\mathop{\mathrm{sen}}\beta x)$ |
 
 | $q(x)$ | Proponer $y_p$ |
 |---|---|
 | Polinomio de grado $k$ | Polinomio completo de grado $k$ |
 | $Ae^{ax}$ | $Be^{ax}$ |
-| $P_k(x)e^{ax}$ | $Q_k(x)e^{ax}$, con $Q_k$ polinomio completo |
+| $P_ k(x)e^{ax}$ | $Q_ k(x)e^{ax}$, con $Q_ k$ polinomio completo |
 | $A\cos bx + B\mathop{\mathrm{sen}} bx$ | $C\cos bx + D\mathop{\mathrm{sen}} bx$, siempre los dos |
 
 **Resonancia:** si la propuesta (o parte de ella) ya es solución de la homogénea, se multiplica por $x^m$, con $m$ la multiplicidad de la raíz: $a$ para $e^{ax}$, $0$ para polinomios, $bi$ para senos y cosenos.
@@ -1046,7 +1046,7 @@ $y' = \dfrac{2y}{x}$, entonces $\dfrac{dy}{y} = \dfrac{2\thinspace dx}{x}$ e $y 
 
 *Paso 2 — Área.* Es la elipse $x^2 + \dfrac{y^2}{9} = 1$. Con polares elípticas, $x = r\cos\theta$, $y = 3r\mathop{\mathrm{sen}}\theta$, $|J| = 3r$:
 
-$$A = \int_0^{2\pi}\int_0^13r\thinspace dr\thinspace d\theta$$
+$$A = \int_ 0^{2\pi}\int_ 0^13r\thinspace dr\thinspace d\theta$$
 
 **Resultado:** $A = 3\pi$.
 
@@ -1057,17 +1057,17 @@ $$A = \int_0^{2\pi}\int_0^13r\thinspace dr\thinspace d\theta$$
 1. Ecuación característica y $y_h$.
 2. Proponer $y_p$, revisando resonancia.
 3. Reemplazar e igualar coeficientes.
-4. Escribir $y = y_h + y_p$ y **recién ahí** aplicar las condiciones.
+4. Escribir $y = y_ h + y_ p$ y **recién ahí** aplicar las condiciones.
 
 **Ejemplo** ([2.º Parcial 18/06/2019, P4 a](segundo-parcial-2019-06-18.md)).
 
 > Halle la solución de $y'' + 4y' = -10e^x$ con $y(0) = 3$, $y'(0) = -2$.
 
-*Paso 1 — Homogénea.* $r(r + 4) = 0$: $y_h = C_1 + C_2e^{-4x}$.
+*Paso 1 — Homogénea.* $r(r + 4) = 0$: $y_ h = C_ 1 + C_ 2e^{-4x}$.
 
 *Paso 2 — Particular.* $y_p = Ae^x$, sin resonancia porque 1 no es raíz. $A + 4A = -10$, así que $A = -2$.
 
-*Paso 3 — Condiciones.* $y = C_1 + C_2e^{-4x} - 2e^x$. $y'(0) = -4C_2 - 2 = -2$ da $C_2 = 0$. $y(0) = C_1 - 2 = 3$ da $C_1 = 5$.
+*Paso 3 — Condiciones.* $y = C_ 1 + C_ 2e^{-4x} - 2e^x$. $y'(0) = -4C_ 2 - 2 = -2$ da $C_ 2 = 0$. $y(0) = C_ 1 - 2 = 3$ da $C_ 1 = 5$.
 
 **Resultado:** $y = 5 - 2e^x$.
 
@@ -1081,7 +1081,7 @@ $$A = \int_0^{2\pi}\int_0^13r\thinspace dr\thinspace d\theta$$
 
 *Paso 1 — Homogénea.* $r(r^2 + 4r + 5) = 0$, con raíces $0$ y $-2 \pm i$:
 
-$$y_h = C_1 + e^{-2x}(C_2\cos x + C_3\mathop{\mathrm{sen}} x)$$
+$$y_ h = C_ 1 + e^{-2x}(C_ 2\cos x + C_ 3\mathop{\mathrm{sen}} x)$$
 
 *Paso 2 — Propuesta.* Un polinomio de grado 1 sería $Ax + B$, pero $r = 0$ es raíz simple: se multiplica por $x$, y queda $y_p = Ax^2 + Bx$.
 
@@ -1091,9 +1091,9 @@ $$8A + 10Ax + 5B = 4x$$
 
 De ahí $10A = 4$, es decir $A = \tfrac25$; y $8A + 5B = 0$, es decir $B = -\tfrac{16}{25}$.
 
-**Resultado:** $y = C_1 + e^{-2x}(C_2\cos x + C_3\mathop{\mathrm{sen}} x) + \dfrac25x^2 - \dfrac{16}{25}x$.
+**Resultado:** $y = C_ 1 + e^{-2x}(C_ 2\cos x + C_ 3\mathop{\mathrm{sen}} x) + \dfrac25x^2 - \dfrac{16}{25}x$.
 
-**Forma de $y_p$ sin calcular** ([Práctica 10, T2](practica-segundo-parcial-10.md)). Para $y'' - 4y' + 4y = f$, con $r = 2$ doble: si $f = e^{2x}$, $y_p = Ax^2e^{2x}$; si $f = x$, $y_p = Ax + B$; si $f = \mathop{\mathrm{sen}} x$, $y_p = A\cos x + B\mathop{\mathrm{sen}} x$.
+**Forma de** $y_ p$ **sin calcular** ([Práctica 10, T2](practica-segundo-parcial-10.md)). Para $y'' - 4y' + 4y = f$, con $r = 2$ doble: si $f = e^{2x}$, $y_ p = Ax^2e^{2x}$; si $f = x$, $y_ p = Ax + B$; si $f = \mathop{\mathrm{sen}} x$, $y_ p = A\cos x + B\mathop{\mathrm{sen}} x$.
 
 ### Tipo 36: Hallar coeficientes y usar la recta tangente
 
@@ -1102,22 +1102,22 @@ De ahí $10A = 4$, es decir $A = \tfrac25$; y $8A + 5B = 0$, es decir $B = -\tfr
 1. Cada solución dada indica una raíz. $xe^{rx}$ indica que $r$ es **doble**.
 2. Armar el polinomio característico y leer los coeficientes.
 3. Resolver la no homogénea.
-4. La recta tangente $y = mx + c$ en $x = 0$ da **$y(0) = c$ e $y'(0) = m$**.
+4. La recta tangente $y = mx + c$ en $x = 0$ da $y(0) = c$ **e** $y'(0) = m$.
 
 **Ejemplo** ([2.º Parcial 16/11/2021, Tema 1, T1](segundo-parcial-2021-11-16.md)).
 
-> Dada $y'' + ay' + by = 3e^x$: a) halle $a$ y $b$ si $y_1 = xe^{2x}$ es solución de la homogénea; b) halle la solución con recta tangente $y = 2x + 3$ en $(0, y_0)$.
+> Dada $y'' + ay' + by = 3e^x$: a) halle $a$ y $b$ si $y_ 1 = xe^{2x}$ es solución de la homogénea; b) halle la solución con recta tangente $y = 2x + 3$ en $(0, y_ 0)$.
 
 **a)** $xe^{2x}$ indica $r = 2$ doble: $(r - 2)^2 = r^2 - 4r + 4$. Entonces $a = -4$, $b = 4$.
 
 **b)** *Particular:* $y_p = Ae^x$. $A - 4A + 4A = 3$, así que $A = 3$.
 
-*General:* $y = (C_1 + C_2x)e^{2x} + 3e^x$.
+*General:* $y = (C_ 1 + C_ 2x)e^{2x} + 3e^x$.
 
 *Condiciones:* $y(0) = 3$ e $y'(0) = 2$.
 
-- $y(0) = C_1 + 3 = 3$ da $C_1 = 0$.
-- $y'(0) = 2C_1 + C_2 + 3 = 2$ da $C_2 = -1$.
+- $y(0) = C_ 1 + 3 = 3$ da $C_ 1 = 0$.
+- $y'(0) = 2C_ 1 + C_ 2 + 3 = 2$ da $C_ 2 = -1$.
 
 **Resultado:** $a = -4$, $b = 4$ e $y = -xe^{2x} + 3e^x$.
 
@@ -1155,9 +1155,9 @@ De ahí $10A = 4$, es decir $A = \tfrac25$; y $8A + 5B = 0$, es decir $B = -\tfr
 
 **Demostración 1: conservativo implica jacobiana simétrica** ([2.º Parcial 18/06/2019, T1](segundo-parcial-2019-06-18.md)).
 
-> Sea $\vec f = (P, Q) \in C^1$ en un abierto. Si $\vec f$ es conservativo, entonces $Q'_x = P'_y$.
+> Sea $\vec f = (P, Q) \in C^1$ en un abierto. Si $\vec f$ es conservativo, entonces $Q'_ x = P'_ y$.
 
-1. Por ser conservativo, existe $\varphi$ con $\varphi'_x = P$ y $\varphi'_y = Q$.
+1. Por ser conservativo, existe $\varphi$ con $\varphi'_ x = P$ y $\varphi'_ y = Q$.
 2. Como $P, Q \in C^1$, resulta $\varphi \in C^2$.
 3. Por el teorema de Schwarz, $\varphi''_ {xy} = \varphi''_ {yx}$, es decir, $P'_ y = Q'_ x$. $\blacksquare$
 
@@ -1167,15 +1167,15 @@ De ahí $10A = 4$, es decir $A = \tfrac25$; y $8A + 5B = 0$, es decir $B = -\tfr
 
 > Muestre que el volumen de un sólido $V$ se calcula con $\dfrac13\iint_{\partial V}\vec F\cdot\breve n\thinspace d\sigma$, siendo $\vec F = (x, y, z)$.
 
-$\vec F$ es $C^1$ en $\mathbb{R}^3$ y $\mathop{\mathrm{div}}\vec F = 3$. Por el teorema de la divergencia, $\iint_{\partial V}\vec F\cdot\breve n\thinspace d\sigma = \iiint_V3\thinspace dV = 3\mathop{\mathrm{Vol}}(V)$. Dividiendo por 3 se obtiene el volumen. $\blacksquare$
+$\vec F$ es $C^1$ en $\mathbb{R}^3$ y $\mathop{\mathrm{div}}\vec F = 3$. Por el teorema de la divergencia, $\iint_ {\partial V}\vec F\cdot\breve n\thinspace d\sigma = \iiint_ V3\thinspace dV = 3\mathop{\mathrm{Vol}}(V)$. Dividiendo por 3 se obtiene el volumen. $\blacksquare$
 
 **Ejemplo con Green** ([2024, z2051, T1](segundo-parcial-2024-11-19.md)).
 
 > Sea $C$ el borde de un rectángulo de base $b$ y altura $h$. Muestre que $\int_Cxy^2\thinspace dx + (x^2y + 2x)\thinspace dy$ no depende de la ubicación del rectángulo.
 
-El campo es polinómico. Por Green, $Q'_x - P'_y = 2xy + 2 - 2xy = 2$, entonces $\oint_C = \iint_D2\thinspace dA = 2bh$ en sentido positivo, que sólo depende de $b$ y $h$. $\blacksquare$
+El campo es polinómico. Por Green, $Q'_ x - P'_ y = 2xy + 2 - 2xy = 2$, entonces $\oint_ C = \iint_ D2\thinspace dA = 2bh$ en sentido positivo, que sólo depende de $b$ y $h$. $\blacksquare$
 
-**Coordenadas polares** ([2022, T1](segundo-parcial-2022-11-15.md)). Definición: $\vec T(r, \theta) = (r\cos\theta,\ r\mathop{\mathrm{sen}}\theta)$, con $r \ge 0$ y $\theta\in[0, 2\pi)$. Su jacobiano es $r$. El cálculo está en el [Tipo 6](#tipo-6-integral-doble-en-polares).
+**Coordenadas polares** ([2022, T1](segundo-parcial-2022-11-15.md)). Definición: $\vec T(r, \theta) = (r\cos\theta,\ r\mathop{\mathrm{sen}}\theta)$, con $r \ge 0$ y $\theta\in[0, 2\pi). Su jacobiano es r$. El cálculo está en el [Tipo 6](#tipo-6-integral-doble-en-polares).
 
 ---
 
@@ -1190,8 +1190,8 @@ El campo es polinómico. Por Green, $Q'_x - P'_y = 2xy + 2 - 2xy = 2$, entonces 
 - **Sentido del borde en Stokes** incoherente con la normal elegida.
 - **Parametrizar una curva fea** sin revisar antes si el campo es conservativo.
 - **No aplicar resonancia**, o proponer sólo $\cos$ sin $\mathop{\mathrm{sen}}$.
-- **Aplicar las condiciones iniciales a $y_h$** en lugar de a $y = y_h + y_p$.
-- Si el enunciado da la recta tangente $y = mx + c$ en $x = 0$, **confundir $y(0) = c$ con $y'(0) = m$**.
+- **Aplicar las condiciones iniciales a** $y_ h$ en lugar de a $y = y_ h + y_ p$.
+- Si el enunciado da la recta tangente $y = mx + c$ en $x = 0$, **confundir** $y(0) = c$ **con** $y'(0) = m$.
 
 ---
 

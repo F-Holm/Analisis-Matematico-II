@@ -47,7 +47,7 @@ En Análisis I se estudiaban funciones $f:\mathbb{R}\to\mathbb{R}$. Pero los fen
 
 **Definición:** la gráfica de $f: D\subseteq\mathbb{R}^n \to \mathbb{R}$ es
 
-$$G(f) = \lbrace(x_1, \dots, x_n, z) \in \mathbb{R}^{n+1} : (x_1,\dots,x_n) \in D,\ z = f(x_1,\dots,x_n)\rbrace$$
+$$G(f) = \lbrace(x_ 1, \dots, x_ n, z) \in \mathbb{R}^{n+1} : (x_ 1,\dots,x_ n) \in D,\ z = f(x_ 1,\dots,x_ n)\rbrace$$
 
 - Para $n = 1$ es una curva en el plano y para $n = 2$ es (en general) una **superficie** en $\mathbb{R}^3$.
 - Para $n \ge 3$ no se puede dibujar: es una "hipersuperficie" de $\mathbb{R}^{n+1}$.
@@ -58,7 +58,7 @@ Marcar puntos sueltos no alcanza para imaginar una superficie, así que se usan 
 
 ## 3. Conjuntos de nivel
 
-**Definición:** para cada $k$ de la imagen de $f$, el **conjunto de nivel $k$** es
+**Definición:** para cada $k$ de la imagen de $f$, el **conjunto de nivel** $k$ es
 
 $$C_k = \lbrace\vec x \in D : f(\vec x) = k\rbrace$$
 
@@ -67,7 +67,7 @@ Es un subconjunto del **dominio**, no de la gráfica.
 - Si $n = 2$, en general son **curvas de nivel**: son la proyección sobre el plano $xy$ de la intersección de la gráfica con el plano $z = k$, como en un **mapa topográfico**.
 - Si $n = 3$, en general son **superficies de nivel**. Es la única forma de "ver" un campo de 3 variables, porque su gráfica estaría en $\mathbb{R}^4$.
 - Si las curvas se dibujan para valores de $k$ equiespaciados, la superficie es **más empinada donde las curvas están más juntas**.
-- **Dos conjuntos de nivel distintos nunca se cortan:** si un punto estuviera en $C_a$ y en $C_b$, sería $f = a$ y $f = b$ a la vez, lo que es imposible porque $f$ es función.
+- **Dos conjuntos de nivel distintos nunca se cortan:** si un punto estuviera en $C_ a$ y en $C_ b$, sería $f = a$ y $f = b$ a la vez, lo que es imposible porque $f$ es función.
 - Un conjunto de nivel puede no ser una curva: puede ser un punto, una región o el conjunto vacío.
 
 ![Figura 2.13: gráfica de un campo escalar (izquierda) y su mapa de curvas de nivel (derecha)](img/teoria-fig-2-13-grafica-y-curvas-de-nivel.png)
@@ -102,7 +102,7 @@ Es un subconjunto del **dominio**, no de la gráfica.
 ## 4. Representación de campos vectoriales y funciones vectoriales
 
 - **Campos vectoriales** de $\mathbb{R}^2$ o $\mathbb{R}^3$: se dibuja, en cada punto, una flecha con el valor del campo (por ejemplo, el campo de velocidades de un fluido).
-- **Funciones vectoriales** $\vec g(t) = (x(t), y(t), z(t))$, $t \in [a,b]$: se dibuja la **imagen**. Si las componentes son continuas, describe una **curva** con un **sentido de recorrido** (de $\vec g(a)$ a $\vec g(b)$). Las ecuaciones $x = x(t)$, $y = y(t)$, $z = z(t)$ son las **ecuaciones paramétricas** de la curva.
+- **Funciones vectoriales** $\vec g(t) = (x(t), y(t), z(t))$, $t \in [a,b]$: se dibuja la **imagen**. Si las componentes son continuas, describe una **curva** con un **sentido de recorrido** (de $\vec g(a)$ a $\vec g(b){}$). Las ecuaciones $x = x(t)$, $y = y(t)$, $z = z(t)$ son las **ecuaciones paramétricas** de la curva.
 
 **Ejemplos:**
 
@@ -125,7 +125,7 @@ Para parametrizar la curva intersección de dos superficies:
 
 **Distancia euclídea:**
 
-$$d(\vec x, \vec y) = \Vert\vec x - \vec y\Vert = \sqrt{(x_1 - y_1)^2 + \dots + (x_n - y_n)^2}$$
+$$d(\vec x, \vec y) = \Vert\vec x - \vec y\Vert = \sqrt{(x_ 1 - y_ 1)^2 + \dots + (x_ n - y_ n)^2}$$
 
 Cumple tres propiedades:
 
@@ -139,7 +139,7 @@ Cumple tres propiedades:
 |---|---|---|---|
 | Bola abierta | $B(\vec a, r)$ o $E(\vec a, r)$ | $\lbrace\vec x : d(\vec x, \vec a) < r\rbrace$ | círculo sin el borde |
 | Bola cerrada | $B[\vec a, r]$ | $\lbrace\vec x : d(\vec x, \vec a) \le r\rbrace$ | círculo con el borde |
-| Bola reducida | $B^*(\vec a, r)$ o $E'(\vec a, r)$ | $\lbrace\vec x : 0 < d(\vec x, \vec a) < r\rbrace$ | círculo sin borde y sin centro |
+| Bola reducida | $B^{\ast}(\vec a, r)$ o $E'(\vec a, r)$ | $\lbrace\vec x : 0 < d(\vec x, \vec a) < r\rbrace$ | círculo sin borde y sin centro |
 
 ---
 
@@ -150,7 +150,7 @@ Cumple tres propiedades:
 | **Interior** | existe $r > 0$ con $B(\vec a, r) \subseteq A$ | está "bien adentro" |
 | **Exterior** | existe $r > 0$ con $B(\vec a, r) \subseteq A^c$ | está "bien afuera" |
 | **Frontera** | toda $B(\vec a, r)$ tiene puntos de $A$ **y** de $A^c$ | está "en el borde" (puede o no pertenecer a $A$) |
-| **De acumulación** | toda $B^*(\vec a, r)$ contiene puntos de $A$ (infinitos) | se puede llegar a él caminando por $A$ (puede no pertenecer a $A$) |
+| **De acumulación** | toda $B^{\ast}(\vec a, r)$ contiene puntos de $A$ (infinitos) | se puede llegar a él caminando por $A$ (puede no pertenecer a $A$) |
 | **Aislado** | $\vec a \in A$ y existe $r$ con $B(\vec a, r)\cap A = \lbrace\vec a\rbrace$ | es un punto "suelto" de $A$ |
 
 **Notación:**
@@ -228,15 +228,15 @@ Un conjunto no vacío en el que se definió una distancia es un **espacio métri
 | Espacio | $d(A,B)$ |
 |---|---|
 | $\mathbb{R}$ | $\lvert b - a\rvert$ |
-| $\mathbb{R}^2$ | $\sqrt{(b_1 - a_1)^2 + (b_2 - a_2)^2}$ |
-| $\mathbb{R}^3$ | $\sqrt{(b_1 - a_1)^2 + (b_2 - a_2)^2 + (b_3 - a_3)^2}$ |
-| $\mathbb{R}^n$ | $\sqrt{\sum_{i=1}^n(a_i - b_i)^2}$ |
+| $\mathbb{R}^2$ | $\sqrt{(b_ 1 - a_ 1)^2 + (b_ 2 - a_ 2)^2}$ |
+| $\mathbb{R}^3$ | $\sqrt{(b_ 1 - a_ 1)^2 + (b_ 2 - a_ 2)^2 + (b_ 3 - a_ 3)^2}$ |
+| $\mathbb{R}^n$ | $\sqrt{\sum_ {i=1}^n(a_ i - b_ i)^2}$ |
 
-**Entorno (simétrico) de $A$ de radio $\delta$:** $E(A;\delta) = \lbrace X \in M : d(X, A) < \delta\rbrace$.
+**Entorno (simétrico) de** $A$ **de radio** $\delta$: $E(A;\delta) = \lbrace X \in M : d(X, A) < \delta\rbrace$.
 
 - En $\mathbb{R}$: el intervalo $(a - \delta,\ a + \delta)$.
-- En $\mathbb{R}^2$: el círculo abierto $(x - a_1)^2 + (y - a_2)^2 < \delta^2$.
-- En $\mathbb{R}^3$: la esfera abierta $(x - a_1)^2 + (y - a_2)^2 + (z - a_3)^2 < \delta^2$.
+- En $\mathbb{R}^2$: el círculo abierto $(x - a_ 1)^2 + (y - a_ 2)^2 < \delta^2$.
+- En $\mathbb{R}^3$: la esfera abierta $(x - a_ 1)^2 + (y - a_ 2)^2 + (z - a_ 3)^2 < \delta^2$.
 
 **Entorno reducido** (sin el centro): $E'(A;\delta) = \lbrace X : 0 < d(X,A) < \delta\rbrace$.
 
@@ -256,7 +256,7 @@ Un conjunto no vacío en el que se definió una distancia es un **espacio métri
 **Función.** Dados $A$ y $B$, una función $f: A \to B$ es un subconjunto de $A\times B$ (pares ordenados) tal que:
 
 1. **Existencia:** todo $x \in A$ tiene imagen: $\forall x \in A\ \exists y \in B : (x, y) \in f$.
-2. **Unicidad:** la imagen es única: $(x, y_1) \in f \wedge (x, y_2) \in f \Rightarrow y_1 = y_2$.
+2. **Unicidad:** la imagen es única: $(x, y_ 1) \in f \wedge (x, y_ 2) \in f \Rightarrow y_ 1 = y_ 2$.
 
 $A$ es el dominio, $B$ el conjunto de llegada, y el conjunto de los elementos de $B$ que son imagen de alguno de $A$ es el **conjunto imagen**.
 
@@ -320,7 +320,7 @@ Es la circunferencia de centro $(3,3,3)$ y radio 3 en el plano $z = 3$, contenid
 
 | Concepto | Fórmula |
 |---|---|
-| Distancia | $d(\vec x,\vec y) = \sqrt{\sum (x_i - y_i)^2}$ |
+| Distancia | $d(\vec x,\vec y) = \sqrt{\sum (x_ i - y_ i)^2}$ |
 | Bola abierta | $B(\vec a, r) = \lbrace\vec x : d(\vec x, \vec a) < r\rbrace$ |
 | Gráfica | $G(f) = \lbrace(\vec x, f(\vec x)) : \vec x \in D\rbrace$ |
 | Conjunto de nivel | $C_k = \lbrace\vec x \in D : f(\vec x) = k\rbrace$ |

@@ -27,47 +27,33 @@ Dadas $f$ y $g$, analice en cada caso si quedan definidas $f\circ g$ y $g\circ f
 
 *Jacobianas genéricas:*
 
-```math
-D\vec f(x,y) = \begin{pmatrix} y & x \cr 1 & -1 \end{pmatrix}, \qquad D\vec g(u,v) = \begin{pmatrix} 2u & 0 \cr -1 & 1 \end{pmatrix}
-```
+$$D\vec f(x,y) = \left(\matrix{y\vphantom{y x} \cr 1\vphantom{1 -1}}\quad \matrix{x\vphantom{y x} \cr -1\vphantom{1 -1}}\right), \qquad D\vec g(u,v) = \left(\matrix{2u\vphantom{2u 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2u 0} \cr 1\vphantom{-1 1}}\right)$$
 
 *Composición* $f\circ g$ en $(1,1)$:
 
 - $\vec g(1,1) = (1, 0)$.
 -
 
-  ```math
-  D\vec f(1,0) = \begin{pmatrix} 0 & 1 \cr 1 & -1 \end{pmatrix}
-  ```
+  $$D\vec f(1,0) = \left(\matrix{0\vphantom{0 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{0 1} \cr -1\vphantom{1 -1}}\right)$$
 
   y
 
-  ```math
-  D\vec g(1,1) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}
-  ```
+  $$D\vec g(1,1) = \left(\matrix{2\vphantom{2 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2 0} \cr 1\vphantom{-1 1}}\right)$$
 
-```math
-D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} 0\cdot2 + 1\cdot(-1) & 0\cdot0 + 1\cdot1 \cr 1\cdot2 + (-1)(-1) & 1\cdot0 + (-1)\cdot1 \end{pmatrix} = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}
-```
+$$D(\vec f\circ\vec g)(1,1) = \left(\matrix{0\cdot2 + 1\cdot(-1)\vphantom{0\cdot2 + 1\cdot(-1) 0\cdot0 + 1\cdot1} \cr 1\cdot2 + (-1)(-1)\vphantom{1\cdot2 + (-1)(-1) 1\cdot0 + (-1)\cdot1}}\quad \matrix{0\cdot0 + 1\cdot1\vphantom{0\cdot2 + 1\cdot(-1) 0\cdot0 + 1\cdot1} \cr 1\cdot0 + (-1)\cdot1\vphantom{1\cdot2 + (-1)(-1) 1\cdot0 + (-1)\cdot1}}\right) = \left(\matrix{-1\vphantom{-1 1} \cr 3\vphantom{3 -1}}\quad \matrix{1\vphantom{-1 1} \cr -1\vphantom{3 -1}}\right)$$
 
 *Composición* $g\circ f$ en $(1,1)$:
 
 - $\vec f(1,1) = (1, 0)$.
 -
 
-  ```math
-  D\vec g(1,0) = \begin{pmatrix} 2 & 0 \cr -1 & 1 \end{pmatrix}
-  ```
+  $$D\vec g(1,0) = \left(\matrix{2\vphantom{2 0} \cr -1\vphantom{-1 1}}\quad \matrix{0\vphantom{2 0} \cr 1\vphantom{-1 1}}\right)$$
 
   y
 
-  ```math
-  D\vec f(1,1) = \begin{pmatrix} 1 & 1 \cr 1 & -1 \end{pmatrix}
-  ```
+  $$D\vec f(1,1) = \left(\matrix{1\vphantom{1 1} \cr 1\vphantom{1 -1}}\quad \matrix{1\vphantom{1 1} \cr -1\vphantom{1 -1}}\right)$$
 
-```math
-D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr -1 + 1 & -1 - 1 \end{pmatrix} = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}
-```
+$$D(\vec g\circ\vec f)(1,1) = \left(\matrix{2\vphantom{2 2} \cr -1 + 1\vphantom{-1 + 1 -1 - 1}}\quad \matrix{2\vphantom{2 2} \cr -1 - 1\vphantom{-1 + 1 -1 - 1}}\right) = \left(\matrix{2\vphantom{2 2} \cr 0\vphantom{0 -2}}\quad \matrix{2\vphantom{2 2} \cr -2\vphantom{0 -2}}\right)$$
 
 **b)** $f: \Re^2\to\Re$ (dominio $y \ge 0$) y $\vec g: \Re\to\Re^2$.
 
@@ -79,16 +65,12 @@ $$(f\circ g)'(u) = \sqrt{2-u} - \frac{u}{2\sqrt{2-u}} \ \Rightarrow\ (f\circ g)'
 
 -
 
-  ```math
-  D\vec g = \begin{pmatrix} 1 \cr -1 \end{pmatrix}
-  ```
+  $$D\vec g = \left(\matrix{1 \cr -1}\right)$$
 
   (constante).
 - $Df(1,1) = \left(\sqrt y,\ \dfrac{x}{2\sqrt y}\right)\Big|_{(1,1)} = \left(1,\ \tfrac12\right)$.
 
-```math
-D(\vec g\circ f)(1,1) = \begin{pmatrix} 1 \cr -1 \end{pmatrix}\left(1\ \ \tfrac12\right) = \begin{pmatrix} 1 & \tfrac12 \cr -1 & -\tfrac12 \end{pmatrix}
-```
+$$D(\vec g\circ f)(1,1) = \left(\matrix{1 \cr -1}\right)\left(1\ \ \tfrac12\right) = \left(\matrix{1\vphantom{1 \tfrac12} \cr -1\vphantom{-1 -\tfrac12}}\quad \matrix{\tfrac12\vphantom{1 \tfrac12} \cr -\tfrac12\vphantom{-1 -\tfrac12}}\right)$$
 
 **c)**
 
@@ -102,49 +84,33 @@ D(\vec g\circ f)(1,1) = \begin{pmatrix} 1 \cr -1 \end{pmatrix}\left(1\ \ \tfrac1
 - $\vec g(0,1,1) = (-1,\ 1\cdot\sqrt1) = (-1, 1)$.
 -
 
-  ```math
-  D\vec f(x,y) = \begin{pmatrix} y^2 & 2xy \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
-  ```
+  $$D\vec f(x,y) = \left(\matrix{y^2\vphantom{y^2 2xy} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{2xy\vphantom{y^2 2xy} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
 
   que en $(-1,1)$ es
 
-  ```math
-  \begin{pmatrix} 1 & -2 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
-  ```
+  $$\left(\matrix{1\vphantom{1 -2} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{-2\vphantom{1 -2} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
 -
 
-  ```math
-  D\vec g(u,v,w) = \begin{pmatrix} 1 & -1 & 0 \cr \frac{-w}{2\sqrt{1-u}} & 0 & \sqrt{1-u} \end{pmatrix}
-  ```
+  $$D\vec g(u,v,w) = \left(\matrix{1\vphantom{1 -1 0} \cr \frac{-w}{2\sqrt{1-u}}\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\quad \matrix{0\vphantom{1 -1 0} \cr \sqrt{1-u}\vphantom{\frac{-w}{2\sqrt{1-u}} 0 \sqrt{1-u}}}\right)$$
 
   que en $(0,1,1)$ es
 
-  ```math
-  \begin{pmatrix} 1 & -1 & 0 \cr -\frac12 & 0 & 1 \end{pmatrix}
-  ```
+  $$\left(\matrix{1\vphantom{1 -1 0} \cr -\frac12\vphantom{-\frac12 0 1}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{-\frac12 0 1}}\quad \matrix{0\vphantom{1 -1 0} \cr 1\vphantom{-\frac12 0 1}}\right)$$
 
-```math
-D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 1 + 1 & -1 & -2 \cr -1 - \frac12 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 & -2 \cr -\frac32 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}
-```
+$$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{1 + 1\vphantom{1 + 1 -1 -2} \cr -1 - \frac12\vphantom{-1 - \frac12 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{1 + 1 -1 -2} \cr 1\vphantom{-1 - \frac12 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{1 + 1 -1 -2} \cr 1\vphantom{-1 - \frac12 1 1} \cr 0\vphantom{1 -1 0}}\right) = \left(\matrix{2\vphantom{2 -1 -2} \cr -\frac32\vphantom{-\frac32 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{2 -1 -2} \cr 1\vphantom{-\frac32 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{2 -1 -2} \cr 1\vphantom{-\frac32 1 1} \cr 0\vphantom{1 -1 0}}\right)$$
 
 *Composición* $g\circ f$: $\vec g(xy^2,\ y - x,\ x) = (xy^2 - y + x,\ x\sqrt{1 - xy^2})$, con dominio $xy^2 \le 1$. Calculamos en $(0,1)$:
 
 - $\vec f(0,1) = (0, 1, 0)$.
 -
 
-  ```math
-  D\vec g(0,1,0) = \begin{pmatrix} 1 & -1 & 0 \cr 0 & 0 & 1 \end{pmatrix}
-  ```
+  $$D\vec g(0,1,0) = \left(\matrix{1\vphantom{1 -1 0} \cr 0\vphantom{0 0 1}}\quad \matrix{-1\vphantom{1 -1 0} \cr 0\vphantom{0 0 1}}\quad \matrix{0\vphantom{1 -1 0} \cr 1\vphantom{0 0 1}}\right)$$
 
   y
 
-  ```math
-  D\vec f(0,1) = \begin{pmatrix} 1 & 0 \cr -1 & 1 \cr 1 & 0 \end{pmatrix}
-  ```
+  $$D\vec f(0,1) = \left(\matrix{1\vphantom{1 0} \cr -1\vphantom{-1 1} \cr 1\vphantom{1 0}}\quad \matrix{0\vphantom{1 0} \cr 1\vphantom{-1 1} \cr 0\vphantom{1 0}}\right)$$
 
-```math
-D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 1 + 1 & -1 \cr 1 & 0 \end{pmatrix} = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}
-```
+$$D(\vec g\circ\vec f)(0,1) = \left(\matrix{1 + 1\vphantom{1 + 1 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{1 + 1 -1} \cr 0\vphantom{1 0}}\right) = \left(\matrix{2\vphantom{2 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{2 -1} \cr 0\vphantom{1 0}}\right)$$
 
 </details>
 
@@ -152,28 +118,18 @@ D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 1 + 1 & -1 \cr 1 & 0 \end{pmatrix} =
 
 - a) Ambas quedan definidas con dominio $\Re^2$.
 
-  ```math
-  D(\vec f\circ\vec g)(1,1) = \begin{pmatrix} -1 & 1 \cr 3 & -1 \end{pmatrix}
-  ```
+  $$D(\vec f\circ\vec g)(1,1) = \left(\matrix{-1\vphantom{-1 1} \cr 3\vphantom{3 -1}}\quad \matrix{1\vphantom{-1 1} \cr -1\vphantom{3 -1}}\right)$$
 
-  ```math
-  \ D(\vec g\circ\vec f)(1,1) = \begin{pmatrix} 2 & 2 \cr 0 & -2 \end{pmatrix}
-  ```
+  $$\ D(\vec g\circ\vec f)(1,1) = \left(\matrix{2\vphantom{2 2} \cr 0\vphantom{0 -2}}\quad \matrix{2\vphantom{2 2} \cr -2\vphantom{0 -2}}\right)$$
 - b) Dominio de $f\circ g = \lbrace u \in \Re / u \le 2\rbrace$; dominio de $g\circ f = \lbrace(x,y) \in \Re^2 / y \ge 0\rbrace$. $D(f\circ g)(1) = (0.5)$;
 
-  ```math
-  \ D(g\circ f)(1,1) = \begin{pmatrix} 1 & 1/2 \cr -1 & -1/2 \end{pmatrix}
-  ```
+  $$\ D(g\circ f)(1,1) = \left(\matrix{1\vphantom{1 1/2} \cr -1\vphantom{-1 -1/2}}\quad \matrix{1/2\vphantom{1 1/2} \cr -1/2\vphantom{-1 -1/2}}\right)$$
 - c) Ninguna queda definida; tampoco sus matrices jacobianas.
 - d) Dominio de $\vec f\circ\vec g = \lbrace(u,v,w) \in \Re^3 / u \le 1\rbrace$; dominio de $\vec g\circ\vec f = \lbrace(x,y) \in \Re^2 / xy^2 \le 1\rbrace$.
 
-  ```math
-  D(\vec f\circ\vec g)(0,1,1) = \begin{pmatrix} 2 & -1 & -2 \cr -3/2 & 1 & 1 \cr 1 & -1 & 0 \end{pmatrix}
-  ```
+  $$D(\vec f\circ\vec g)(0,1,1) = \left(\matrix{2\vphantom{2 -1 -2} \cr -3/2\vphantom{-3/2 1 1} \cr 1\vphantom{1 -1 0}}\quad \matrix{-1\vphantom{2 -1 -2} \cr 1\vphantom{-3/2 1 1} \cr -1\vphantom{1 -1 0}}\quad \matrix{-2\vphantom{2 -1 -2} \cr 1\vphantom{-3/2 1 1} \cr 0\vphantom{1 -1 0}}\right)$$
 
-  ```math
-  \ D(\vec g\circ\vec f)(0,1) = \begin{pmatrix} 2 & -1 \cr 1 & 0 \end{pmatrix}
-  ```
+  $$\ D(\vec g\circ\vec f)(0,1) = \left(\matrix{2\vphantom{2 -1} \cr 1\vphantom{1 0}}\quad \matrix{-1\vphantom{2 -1} \cr 0\vphantom{1 0}}\right)$$
 
 </details>
 
@@ -198,7 +154,7 @@ Dada $h : D \subset \Re^2 \to \Re \ /\ h(x,y) = x\ln(1 - xy)$ siendo $D$ su domi
 
 </details>
 
-**Respuesta:** Por ejemplo, $h = f\circ\vec g$ si $f : D_f \subset \Re^2 \to \Re \ /\ f(u,v) = u\ln(v)$ con $D_f = \lbrace(u,v) \in \Re^2 / v > 0\rbrace$ y $\vec g : D_g \subset \Re^2 \to \Re^2 \ /\ \vec g(x,y) = (x,\ 1 - xy)$ con $D_g = \lbrace(x,y) \in \Re^2 / xy < 1\rbrace$.
+**Respuesta:** Por ejemplo, $h = f\circ\vec g$ si $f : D_ f \subset \Re^2 \to \Re \ /\ f(u,v) = u\ln(v)$ con $D_ f = \lbrace(u,v) \in \Re^2 / v > 0\rbrace$ y $\vec g : D_ g \subset \Re^2 \to \Re^2 \ /\ \vec g(x,y) = (x,\ 1 - xy)$ con $D_ g = \lbrace(x,y) \in \Re^2 / xy < 1\rbrace$.
 
 </details>
 
@@ -216,7 +172,7 @@ resulta $z = h(x,y)$.
 
 - a) Reconozca las funciones $f$ y $g$ que generan $h$ como $h = f\circ g$.
 - b) Calcule la derivada direccional de $h$ en $(2,1)$, en la dirección que va hacia el $(5,5)$.
-- c) Sea $n_0$ la recta normal a la gráfica de $h$ en $(2,1,z_0)$, exprese $n_0$ como la intersección de dos superficies.
+- c) Sea $n_ 0$ la recta normal a la gráfica de $h$ en $(2,1,z_ 0)$, exprese $n_ 0$ como la intersección de dos superficies.
 - d) Analice si la recta $n_0$ mencionada en "c)" tiene algún punto en común con el eje $z$.
 
 <details>
@@ -229,20 +185,20 @@ resulta $z = h(x,y)$.
 
 **b)**
 
-*Paso 1 — Variables intermedias en $(2,1)$:* $u = 2 - 1 = 1$, $v = 2 + 4 - 1 = 5$, $v - u = 4$.
+*Paso 1 — Variables intermedias en* $(2,1)$: $u = 2 - 1 = 1$, $v = 2 + 4 - 1 = 5$, $v - u = 4$.
 
-*Paso 2 — Derivadas de $f$* (en $(u,v) = (1,5)$):
+*Paso 2 — Derivadas de* $f$ (en $(u,v) = (1,5){}$):
 
-$$f'_u = 2v + \frac{1}{\sqrt{v-u}} = 10 + \frac12 = \frac{21}{2}, \qquad f'_v = 2u - \frac{1}{\sqrt{v-u}} = 2 - \frac12 = \frac32$$
+$$f'_ u = 2v + \frac{1}{\sqrt{v-u}} = 10 + \frac12 = \frac{21}{2}, \qquad f'_ v = 2u - \frac{1}{\sqrt{v-u}} = 2 - \frac12 = \frac32$$
 
-*Paso 3 — Derivadas de $\vec g$* (en $(2,1)$):
+*Paso 3 — Derivadas de* $\vec g$ (en $(2,1){}$):
 
-- $u'_x = 1$ y $u'_y = -2y = -2$.
-- $v'_x = 1 + 2y = 3$ y $v'_y = 2x = 4$.
+- $u'_ x = 1$ y $u'_ y = -2y = -2$.
+- $v'_ x = 1 + 2y = 3$ y $v'_ y = 2x = 4$.
 
 *Paso 4 — Regla de la cadena:*
 
-$$h'_x = f'_u u'_x + f'_v v'_x = \frac{21}{2} + \frac32\cdot3 = 15, \qquad h'_y = f'_u u'_y + f'_v v'_y = -21 + 6 = -15$$
+$$h'_ x = f'_ u u'_ x + f'_ v v'_ x = \frac{21}{2} + \frac32\cdot3 = 15, \qquad h'_ y = f'_ u u'_ y + f'_ v v'_ y = -21 + 6 = -15$$
 
 *Paso 5 — Versor:* de $(2,1)$ a $(5,5)$ es $(3,4)$, con norma 5 ⇒ $\breve r = \left(\frac35, \frac45\right)$.
 
@@ -253,7 +209,7 @@ $$h'((2,1), \breve r) = \nabla h\cdot\breve r = \frac{15\cdot3 - 15\cdot4}{5} = 
 **c)**
 
 - $z_0 = h(2,1) = f(1,5) = 2\cdot1\cdot5 - 2\sqrt4 = 6$.
-- Normal a la gráfica: $(h'_x, h'_y, -1) = (15, -15, -1)$.
+- Normal a la gráfica: $(h'_ x, h'_ y, -1) = (15, -15, -1)$.
 - $n_0: (x, y, z) = (2 + 15t,\ 1 - 15t,\ 6 - t)$.
 
 Eliminamos $t$:
@@ -271,9 +227,7 @@ Eliminamos $t$:
 - b) $-3$.
 - c)
 
-  ```math
-  \begin{cases} x + y = 3 \cr x + 15z = 92 \end{cases}
-  ```
+  $$\left\lbrace\matrix{x + y = 3 \cr x + 15z = 92}\right.$$
 - d) No.
 
 </details>
@@ -290,11 +244,11 @@ Dada $w = u^3 - xv^2$ con $u = x\sqrt{y - x} \ \wedge\ v = 2x + y^2$, resulta $w
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Árbol.** $w$ depende de $u$, de $v$ y **también directamente de $x$**, por el término $-xv^2$. Entonces:
+**Paso 1 — Árbol.** $w$ depende de $u$, de $v$ y **también directamente de** $x$, por el término $-xv^2$. Entonces:
 
-$$f'_x = w'_u\thinspace u'_x + w'_v\thinspace v'_x + w'_x\big|_{\text{directa}}$$
+$$f'_ x = w'_ u\thinspace u'_ x + w'_ v\thinspace v'_ x + w'_ x\big|_ {\text{directa}}$$
 
-**Paso 2 — Valores en $(0,1)$:** $u = 0\cdot\sqrt1 = 0$ y $v = 0 + 1 = 1$.
+**Paso 2 — Valores en** $(0,1)$: $u = 0\cdot\sqrt1 = 0$ y $v = 0 + 1 = 1$.
 
 **Paso 3 — Derivadas:**
 
@@ -354,17 +308,17 @@ Sea $z = f\negthinspace\left(\dfrac{x^2 - y^2}{x^2 + y^2}\right)$ con $f$ difere
 
 **Paso 1 — Variable intermedia.** $t = \dfrac{x^2 - y^2}{x^2 + y^2}$, así que $z = f(t)$ y:
 
-$$z'_x = f'(t)\thinspace t'_x, \qquad z'_y = f'(t)\thinspace t'_y$$
+$$z'_ x = f'(t)\thinspace t'_ x, \qquad z'_ y = f'(t)\thinspace t'_ y$$
 
-**Paso 2 — Derivadas de $t$** (regla del cociente):
+**Paso 2 — Derivadas de** $t$ (regla del cociente):
 
-$$t'_x = \frac{2x(x^2+y^2) - (x^2-y^2)2x}{(x^2+y^2)^2} = \frac{4xy^2}{(x^2+y^2)^2}, \qquad t'_y = \frac{-2y(x^2+y^2) - (x^2-y^2)2y}{(x^2+y^2)^2} = \frac{-4x^2y}{(x^2+y^2)^2}$$
+$$t'_ x = \frac{2x(x^2+y^2) - (x^2-y^2)2x}{(x^2+y^2)^2} = \frac{4xy^2}{(x^2+y^2)^2}, \qquad t'_ y = \frac{-2y(x^2+y^2) - (x^2-y^2)2y}{(x^2+y^2)^2} = \frac{-4x^2y}{(x^2+y^2)^2}$$
 
 **Paso 3 — Combinación:**
 
-$$x\thinspace z'_x + y\thinspace z'_y = f'(t)\thinspace\frac{4x^2y^2 - 4x^2y^2}{(x^2+y^2)^2} = 0$$
+$$x\thinspace z'_ x + y\thinspace z'_ y = f'(t)\thinspace\frac{4x^2y^2 - 4x^2y^2}{(x^2+y^2)^2} = 0$$
 
-**Interpretación:** $t$ es homogénea de grado 0 ($t(\lambda x, \lambda y) = t(x,y)$), así que es constante sobre las rectas por el origen. La combinación $xz'_x + yz'_y$ es la derivada en la dirección radial, y por eso es 0.
+**Interpretación:** $t$ es homogénea de grado 0 ($t(\lambda x, \lambda y) = t(x,y){}$), así que es constante sobre las rectas por el origen. La combinación $xz'_ x + yz'_ y$ es la derivada en la dirección radial, y por eso es 0.
 
 </details>
 
@@ -376,7 +330,7 @@ $$x\thinspace z'_x + y\thinspace z'_y = f'(t)\thinspace\frac{4x^2y^2 - 4x^2y^2}{
 
 ### 07) Verificación de una identidad
 
-Dada $h(x,y) = f(2x/y) - f(y/x)$ con $f \in C^1$, verifique que $x\thinspace h'_x + y\thinspace h'_y = 0$ para todo punto $(x,y)$ tal que $xy \ne 0$.
+Dada $h(x,y) = f(2x/y) - f(y/x)$ con $f \in C^1$, verifique que $x\thinspace h'_ x + y\thinspace h'_ y = 0$ para todo punto $(x,y)$ tal que $xy \ne 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -386,11 +340,11 @@ Dada $h(x,y) = f(2x/y) - f(y/x)$ con $f \in C^1$, verifique que $x\thinspace h'_
 
 **Paso 1 — Derivadas.** Llamamos $s = 2x/y$ y $t = y/x$:
 
-$$h'_x = f'(s)\cdot\frac{2}{y} - f'(t)\cdot\left(-\frac{y}{x^2}\right), \qquad h'_y = f'(s)\cdot\left(-\frac{2x}{y^2}\right) - f'(t)\cdot\frac{1}{x}$$
+$$h'_ x = f'(s)\cdot\frac{2}{y} - f'(t)\cdot\left(-\frac{y}{x^2}\right), \qquad h'_ y = f'(s)\cdot\left(-\frac{2x}{y^2}\right) - f'(t)\cdot\frac{1}{x}$$
 
 **Paso 2 — Combinación.**
 
-$$x\thinspace h'_x + y\thinspace h'_y = f'(s)\left(\frac{2x}{y} - \frac{2x}{y}\right) + f'(t)\left(\frac{y}{x} - \frac{y}{x}\right) = 0 \ ✓$$
+$$x\thinspace h'_ x + y\thinspace h'_ y = f'(s)\left(\frac{2x}{y} - \frac{2x}{y}\right) + f'(t)\left(\frac{y}{x} - \frac{y}{x}\right) = 0 \ ✓$$
 
 Como en el ejercicio 06, $s$ y $t$ son homogéneas de grado 0.
 
@@ -414,7 +368,7 @@ Sean $f(x,y) = x^2 + y^2 + 1$ y $\vec g(x,y) = (x + y,\ ay)$, determine el valor
 
 **Paso 1 — Componer.** $h(x,y) = (x + y)^2 + a^2y^2 + 1$.
 
-**Paso 2 — Gradiente en $(1,1)$.**
+**Paso 2 — Gradiente en** $(1,1)$.
 
 $$\nabla h = \big(2(x+y),\ 2(x+y) + 2a^2y\big) \ \Rightarrow\ \nabla h(1,1) = (4,\ 4 + 2a^2)$$
 
@@ -484,11 +438,11 @@ Sobre la nota: $\dfrac{dT}{dt} = \nabla T\cdot\bar X'(t) = \lVert\bar X'(t)\rVer
 
 **e)** **Fórmula:**
 
-$$\varepsilon_{\text{rel}\thinspace T} = \left|\frac{x\thinspace T'_x}{T}\right|\varepsilon_{\text{rel}\thinspace x} + \left|\frac{y\thinspace T'_y}{T}\right|\varepsilon_{\text{rel}\thinspace y}$$
+$$\varepsilon_ {\text{rel}\thinspace T} = \left|\frac{x\thinspace T'_ x}{T}\right|\varepsilon_ {\text{rel}\thinspace x} + \left|\frac{y\thinspace T'_ y}{T}\right|\varepsilon_ {\text{rel}\thinspace y}$$
 
-Sale de dividir $\varepsilon_T = |T'_ x|\varepsilon_x + |T'_ y|\varepsilon_y$ por $|T|$ y escribir $\varepsilon_x = |x|\thinspace\varepsilon_{\text{rel}\thinspace x}$.
+Sale de dividir $\varepsilon_ T = |T'_ x|\varepsilon_ x + |T'_ y|\varepsilon_ y$ por $|T|$ y escribir $\varepsilon_ x = |x|\thinspace\varepsilon_ {\text{rel}\thinspace x}$.
 
-**Cálculo:** $T = \dfrac{30}{25}$, $T'_x = -\dfrac{9}{25}$ y $T'_y = \dfrac{12}{25}$:
+**Cálculo:** $T = \dfrac{30}{25}$, $T'_ x = -\dfrac{9}{25}$ y $T'_ y = \dfrac{12}{25}$:
 
 - $\left|\dfrac{2\cdot(-9)}{30}\right| = 0{,}6$.
 - $\left|\dfrac{(-1)\cdot12}{30}\right| = 0{,}4$.
@@ -519,17 +473,17 @@ La ecuación $xy - e^{z - x} = \ln(z)$ define implícitamente $z = f(x,y)$, hall
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Valor de $z$ en $(1,1)$.** $1 - e^{z-1} = \ln z$. Probando $z = 1$: $1 - 1 = 0 = \ln 1$ ✓. Entonces $z_0 = 1$.
+**Paso 1 — Valor de** $z$ **en** $(1,1)$. $1 - e^{z-1} = \ln z$. Probando $z = 1$: $1 - 1 = 0 = \ln 1$ ✓. Entonces $z_0 = 1$.
 
-**Paso 2 — Derivadas de $F = xy - e^{z-x} - \ln z$** en $(1,1,1)$:
+**Paso 2 — Derivadas de** $F = xy - e^{z-x} - \ln z$ en $(1,1,1)$:
 
 - $F'_x = y + e^{z-x} = 2$.
 - $F'_y = x = 1$.
 - $F'_z = -e^{z-x} - \frac1z = -2 \ne 0$, así que vale Cauchy-Dini.
 
-**Paso 3 — Derivadas de $f$.**
+**Paso 3 — Derivadas de** $f$.
 
-$$f'_x = -\frac{F'_x}{F'_z} = 1, \qquad f'_y = -\frac{F'_y}{F'_z} = \frac12$$
+$$f'_ x = -\frac{F'_ x}{F'_ z} = 1, \qquad f'_ y = -\frac{F'_ y}{F'_ z} = \frac12$$
 
 **Paso 4 — Aproximación lineal.**
 
@@ -557,15 +511,15 @@ La ecuación $z^3 + 2xz + yz - x = 0$ define $z = f(x,y)$ en un entorno del punt
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — $z_0$.** $z^3 + 2z - 2z - 1 = 0 \Rightarrow z^3 = 1 \Rightarrow z_0 = 1$.
+**Paso 1 —** $z_ 0$. $z^3 + 2z - 2z - 1 = 0 \Rightarrow z^3 = 1 \Rightarrow z_ 0 = 1$.
 
-**Paso 2 — Derivadas de $F$** en $(1,-2,1)$:
+**Paso 2 — Derivadas de** $F$ en $(1,-2,1)$:
 
 - $F'_x = 2z - 1 = 1$.
 - $F'_y = z = 1$.
 - $F'_z = 3z^2 + 2x + y = 3 + 2 - 2 = 3 \ne 0$.
 
-**a)** $\nabla f = \left(-\dfrac{F'_x}{F'_z},\ -\dfrac{F'_y}{F'_z}\right) = \left(-\dfrac13, -\dfrac13\right)$.
+**a)** $\nabla f = \left(-\dfrac{F'_ x}{F'_ z},\ -\dfrac{F'_ y}{F'_ z}\right) = \left(-\dfrac13, -\dfrac13\right)$.
 
 **b)** Como $\nabla F = (1, 1, 3)$ es normal a la superficie $F = 0$:
 
@@ -583,7 +537,7 @@ La ecuación $z^3 + 2xz + yz - x = 0$ define $z = f(x,y)$ en un entorno del punt
 
 - a) $\nabla f(1,-2) = (-1/3,\ -1/3)$.
 - b) Plano tangente: $x + y + 3z = 2$. Recta normal: $\bar X = (1 + t,\ -2 + t,\ 1 + 3t)$, $t \in \Re$.
-- c) Para $\pi/3$: $f'((1,-2), \breve r_1) = -(1 + \sqrt3)/6$. Para $-\pi/3$: $f'((1,-2), \breve r_2) = (-1 + \sqrt3)/6$.
+- c) Para $\pi/3$: $f'((1,-2), \breve r_ 1) = -(1 + \sqrt3)/6$. Para $-\pi/3$: $f'((1,-2), \breve r_ 2) = (-1 + \sqrt3)/6$.
 
 </details>
 
@@ -637,7 +591,7 @@ Dada $f(x,y,z) = 8x^2 - 2xy$, calcule la derivada de $f$ en $(3,1,2)$, en la dir
 
 $$\breve r = -\frac{(3,1,2)}{\sqrt{14}}$$
 
-**Paso 2 — Gradiente de $f$.** $\nabla f = (16x - 2y,\ -2x,\ 0)$, que en $(3,1,2)$ vale $(46, -6, 0)$.
+**Paso 2 — Gradiente de** $f$. $\nabla f = (16x - 2y,\ -2x,\ 0)$, que en $(3,1,2)$ vale $(46, -6, 0)$.
 
 **Paso 3 — Derivada.**
 
@@ -653,7 +607,7 @@ $$f' = -\frac{46\cdot3 - 6\cdot1 + 0}{\sqrt{14}} = -\frac{132}{\sqrt{14}} = -66\
 
 ### 14) Derivada en la dirección normal exterior a la línea de nivel
 
-Dada $f : \Re^2 - \lbrace\bar 0\rbrace \to \Re \ /\ f(x,y) = \ln(x^2 + y^2)$, calcule la derivada direccional de $f$ en el punto $(x_0,y_0)$ de su dominio natural, en la dirección normal exterior<sup>(@)</sup> a la línea de nivel de $f$ que pasa por dicho punto.
+Dada $f : \Re^2 - \lbrace\bar 0\rbrace \to \Re \ /\ f(x,y) = \ln(x^2 + y^2)$, calcule la derivada direccional de $f$ en el punto $(x_ 0,y_ 0)$ de su dominio natural, en la dirección normal exterior<sup>(@)</sup> a la línea de nivel de $f$ que pasa por dicho punto.
 
 <sup>(@)</sup> Hacia afuera de la región acotada que la línea encierra.
 
@@ -665,7 +619,7 @@ Dada $f : \Re^2 - \lbrace\bar 0\rbrace \to \Re \ /\ f(x,y) = \ln(x^2 + y^2)$, ca
 
 **Paso 1 — Líneas de nivel.** $\ln(x^2 + y^2) = k$ son circunferencias centradas en el origen. Su normal exterior es **radial hacia afuera**:
 
-$$\breve r = \frac{(x_0, y_0)}{\sqrt{x_0^2 + y_0^2}}$$
+$$\breve r = \frac{(x_ 0, y_ 0)}{\sqrt{x_ 0^2 + y_ 0^2}}$$
 
 **Paso 2 — Gradiente.**
 
@@ -673,13 +627,13 @@ $$\nabla f = \frac{(2x, 2y)}{x^2 + y^2}$$
 
 Tiene la misma dirección y sentido que $\breve r$. Por eso la derivada es la máxima, $\lVert\nabla f\rVert$.
 
-**Paso 3 — Derivada.** Con $\rho = \sqrt{x_0^2 + y_0^2}$:
+**Paso 3 — Derivada.** Con $\rho = \sqrt{x_ 0^2 + y_ 0^2}$:
 
-$$f' = \nabla f\cdot\breve r = \frac{2x_0^2 + 2y_0^2}{(x_0^2 + y_0^2)\thinspace\rho} = \frac{2}{\rho}$$
+$$f' = \nabla f\cdot\breve r = \frac{2x_ 0^2 + 2y_ 0^2}{(x_ 0^2 + y_ 0^2)\thinspace\rho} = \frac{2}{\rho}$$
 
 </details>
 
-**Respuesta:** $f'((x_0,y_0), \breve r) = 2/\sqrt{x_0^2 + y_0^2}$.
+**Respuesta:** $f'((x_ 0,y_ 0), \breve r) = 2/\sqrt{x_ 0^2 + y_ 0^2}$.
 
 </details>
 
@@ -687,7 +641,7 @@ $$f' = \nabla f\cdot\breve r = \frac{2x_0^2 + 2y_0^2}{(x_0^2 + y_0^2)\thinspace\
 
 ### 15) Derivada nula sobre el plano tangente
 
-Sea $\bar A$ un punto de una superficie de nivel del campo escalar $f$ y $\pi_0$ el plano tangente a dicha superficie en $\bar A$. Demuestre que la derivada direccional de $f$ en $\bar A$ es siempre nula si se calcula en la dirección que va desde $\bar A$ hacia cualquier punto $\bar X \in \pi_0$.
+Sea $\bar A$ un punto de una superficie de nivel del campo escalar $f$ y $\pi_ 0$ el plano tangente a dicha superficie en $\bar A$. Demuestre que la derivada direccional de $f$ en $\bar A$ es siempre nula si se calcula en la dirección que va desde $\bar A$ hacia cualquier punto $\bar X \in \pi_ 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -734,13 +688,11 @@ Siendo $C$ la curva intersección de las superficies: $x^2 - y^2 = 12$ y $z = x 
 
 **Paso 3 — Dirección tangente.**
 
-```math
-\bar d = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 8 & -4 & 0 \cr 1 & 4 & -1 \end{vmatrix} = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)
-```
+$$\bar d = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 8\vphantom{8 -4 0} \cr 1\vphantom{1 4 -1}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr -4\vphantom{8 -4 0} \cr 4\vphantom{1 4 -1}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr 0\vphantom{8 -4 0} \cr -1\vphantom{1 4 -1}}\right| = (4 - 0,\ -(-8 - 0),\ 32 + 4) = (4, 8, 36) \parallel (1, 2, 9)$$
 
 **Paso 4 — Recta tangente.** $\vec X = (4 + t,\ 2 + 2t,\ 8 + 9t)$.
 
-**Paso 5 — Intersección con $y = x^2$.**
+**Paso 5 — Intersección con** $y = x^2$.
 
 $$2 + 2t = (4 + t)^2 = 16 + 8t + t^2 \ \Rightarrow\ t^2 + 6t + 14 = 0$$
 
@@ -764,9 +716,9 @@ Dada $z = u + v\thinspace e^{u - v}$ con $(u,v) = (f(x,y),\ y^2)$ resulta $z = h
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Valor de $u$ en $(2,1)$.** $2 - 2u - \ln u = 0$. Probando $u = 1$: $2 - 2 - 0 = 0$ ✓. Además $v = 1^2 = 1$.
+**Paso 1 — Valor de** $u$ **en** $(2,1)$. $2 - 2u - \ln u = 0$. Probando $u = 1$: $2 - 2 - 0 = 0$ ✓. Además $v = 1^2 = 1$.
 
-**Paso 2 — Derivadas de $u = f(x,y)$** (Cauchy-Dini con $G = 2y - ux - \ln u$) en $(2,1,1)$:
+**Paso 2 — Derivadas de** $u = f(x,y)$ (Cauchy-Dini con $G = 2y - ux - \ln u$) en $(2,1,1)$:
 
 - $G'_x = -u = -1$.
 - $G'_y = 2$.
@@ -774,18 +726,18 @@ Dada $z = u + v\thinspace e^{u - v}$ con $(u,v) = (f(x,y),\ y^2)$ resulta $z = h
 
 Entonces:
 
-$$u'_x = -\frac{G'_x}{G'_u} = -\frac13, \qquad u'_y = -\frac{G'_y}{G'_u} = \frac23$$
+$$u'_ x = -\frac{G'_ x}{G'_ u} = -\frac13, \qquad u'_ y = -\frac{G'_ y}{G'_ u} = \frac23$$
 
-**Paso 3 — Derivadas de $v = y^2$:** $v'_x = 0$ y $v'_y = 2y = 2$.
+**Paso 3 — Derivadas de** $v = y^2$: $v'_ x = 0$ y $v'_ y = 2y = 2$.
 
-**Paso 4 — Derivadas de $z$ respecto de $u$, $v$** (en $u = v = 1$, donde $e^{u-v} = 1$):
+**Paso 4 — Derivadas de** $z$ **respecto de** $u$, $v$ (en $u = v = 1$, donde $e^{u-v} = 1$):
 
 - $z'_u = 1 + v\thinspace e^{u-v} = 2$.
 - $z'_v = e^{u-v} - v\thinspace e^{u-v} = 1 - 1 = 0$.
 
 **Paso 5 — Regla de la cadena.**
 
-$$h'_x = 2\cdot\left(-\frac13\right) + 0 = -\frac23, \qquad h'_y = 2\cdot\frac23 + 0\cdot2 = \frac43$$
+$$h'_ x = 2\cdot\left(-\frac13\right) + 0 = -\frac23, \qquad h'_ y = 2\cdot\frac23 + 0\cdot2 = \frac43$$
 
 Entonces $\nabla h(2,1) = \left(-\frac23, \frac43\right) \parallel (-1, 2)$.
 
@@ -793,7 +745,7 @@ Entonces $\nabla h(2,1) = \left(-\frac23, \frac43\right) \parallel (-1, 2)$.
 
 </details>
 
-**Respuesta:** $\breve r_{\text{nula}_ 1} = (2/\sqrt5,\ 1/\sqrt5)$, $\ \breve r_{\text{nula}_ 2} = (-2/\sqrt5,\ -1/\sqrt5)$.
+**Respuesta:** $\breve r_ {\text{nula}_ 1} = (2/\sqrt5,\ 1/\sqrt5)$, $\ \breve r_ {\text{nula}_ 2} = (-2/\sqrt5,\ -1/\sqrt5)$.
 
 </details>
 
@@ -809,7 +761,7 @@ Halle la ecuación cartesiana del plano normal a la curva $C$ en $\bar A = (2,1,
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Parametrizar $C$.** La proyección da $y = x^2 - 3$, y la superficie da $z = xy - 3x$. Con $x = t$:
+**Paso 1 — Parametrizar** $C$. La proyección da $y = x^2 - 3$, y la superficie da $z = xy - 3x$. Con $x = t$:
 
 $$\vec g(t) = \big(t,\ t^2 - 3,\ t(t^2 - 3) - 3t\big) = (t,\ t^2 - 3,\ t^3 - 6t)$$
 
@@ -839,17 +791,17 @@ Considere $h = f\circ\vec g$ con $\vec g(x) = (e^x,\ e^{x^2})$ y $f(u,v)$ defini
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Ecuación para $y = h(x)$.** Reemplazando $u = e^x$ y $v = e^{x^2}$ en la ecuación que define $f$:
+**Paso 1 — Ecuación para** $y = h(x)$. Reemplazando $u = e^x$ y $v = e^{x^2}$ en la ecuación que define $f$:
 
 $$y - 1 + \ln\negthinspace\left(y\thinspace e^x\thinspace e^{x^2}\right) = 0 \ \Rightarrow\ y - 1 + \ln y + x + x^2 = 0$$
 
 En $x = 0$: $y - 1 + \ln y = 0$ se cumple con $y = 1$, que es consistente con $h(0) = 1$.
 
-**Paso 2 — Derivar implícitamente respecto de $x$:**
+**Paso 2 — Derivar implícitamente respecto de** $x$:
 
 $$y' + \frac{y'}{y} + 1 + 2x = 0$$
 
-**Paso 3 — Multiplicar por $y$** ($y > 0$):
+**Paso 3 — Multiplicar por** $y$ ($y > 0$):
 
 $$y\thinspace y' + y' + (1 + 2x)\thinspace y = 0 \ \Rightarrow\ (1 + y)\thinspace y' + (1 + 2x)\thinspace y = 0 \ ✓$$
 
@@ -863,7 +815,7 @@ $$y\thinspace y' + y' + (1 + 2x)\thinspace y = 0 \ \Rightarrow\ (1 + y)\thinspac
 
 ### 20) Identidad para una implícita
 
-Verifique que $z = f(x,y)$ definida implícitamente por $x + yz - e^z = 0$ satisface la ecuación que $z\thinspace z'_x - z'_y = 0$.
+Verifique que $z = f(x,y)$ definida implícitamente por $x + yz - e^z = 0$ satisface la ecuación que $z\thinspace z'_ x - z'_ y = 0$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -871,15 +823,15 @@ Verifique que $z = f(x,y)$ definida implícitamente por $x + yz - e^z = 0$ satis
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Derivadas de $F = x + yz - e^z$:** $F'_x = 1$, $F'_y = z$ y $F'_z = y - e^z$. Suponemos $F'_z \ne 0$, que es la hipótesis de Cauchy-Dini.
+**Paso 1 — Derivadas de** $F = x + yz - e^z$: $F'_ x = 1$, $F'_ y = z$ y $F'_ z = y - e^z$. Suponemos $F'_ z \ne 0$, que es la hipótesis de Cauchy-Dini.
 
-**Paso 2 — Derivadas de $z$.**
+**Paso 2 — Derivadas de** $z$.
 
-$$z'_x = -\frac{1}{y - e^z}, \qquad z'_y = -\frac{z}{y - e^z}$$
+$$z'_ x = -\frac{1}{y - e^z}, \qquad z'_ y = -\frac{z}{y - e^z}$$
 
 **Paso 3 — Verificación.**
 
-$$z\thinspace z'_x - z'_y = -\frac{z}{y - e^z} + \frac{z}{y - e^z} = 0 \ ✓$$
+$$z\thinspace z'_ x - z'_ y = -\frac{z}{y - e^z} + \frac{z}{y - e^z} = 0 \ ✓$$
 
 </details>
 
@@ -899,11 +851,11 @@ Calcule la derivada direccional máxima de $h = f\circ\vec g$ en el punto $(1,1)
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Variables intermedias en $(1,1)$:** $u = 1$ y $v = 1 - 1 = 0$.
+**Paso 1 — Variables intermedias en** $(1,1)$: $u = 1$ y $v = 1 - 1 = 0$.
 
-**Paso 2 — Valor de $z$.** $z - 1 + 0 + \ln(z) = 0$. Probando $z = 1$: $0 + 0 = 0$ ✓.
+**Paso 2 — Valor de** $z$. $z - 1 + 0 + \ln(z) = 0$. Probando $z = 1$: $0 + 0 = 0$ ✓.
 
-**Paso 3 — Derivadas de $f$** (Cauchy-Dini con $F = z - u^2 + v^2 + \ln(v + z)$) en $(1, 0, 1)$:
+**Paso 3 — Derivadas de** $f$ (Cauchy-Dini con $F = z - u^2 + v^2 + \ln(v + z){}$) en $(1, 0, 1)$:
 
 - $F'_u = -2u = -2$.
 - $F'_v = 2v + \frac{1}{v+z} = 1$.
@@ -911,16 +863,16 @@ Calcule la derivada direccional máxima de $h = f\circ\vec g$ en el punto $(1,1)
 
 Entonces:
 
-$$f'_u = -\frac{-2}{2} = 1, \qquad f'_v = -\frac{1}{2}$$
+$$f'_ u = -\frac{-2}{2} = 1, \qquad f'_ v = -\frac{1}{2}$$
 
-**Paso 4 — Derivadas de $\vec g$** en $(1,1)$:
+**Paso 4 — Derivadas de** $\vec g$ en $(1,1)$:
 
-- $u'_x = y^2 = 1$ y $u'_y = 2xy = 2$.
-- $v'_x = -2x = -2$ y $v'_y = 1$.
+- $u'_ x = y^2 = 1$ y $u'_ y = 2xy = 2$.
+- $v'_ x = -2x = -2$ y $v'_ y = 1$.
 
 **Paso 5 — Regla de la cadena.**
 
-$$h'_x = 1\cdot1 + \left(-\frac12\right)(-2) = 2, \qquad h'_y = 1\cdot2 + \left(-\frac12\right)\cdot1 = \frac32$$
+$$h'_ x = 1\cdot1 + \left(-\frac12\right)(-2) = 2, \qquad h'_ y = 1\cdot2 + \left(-\frac12\right)\cdot1 = \frac32$$
 
 **Paso 6 — Máximo.**
 
@@ -956,22 +908,22 @@ resulta $w = h(x,y)$. Calcule aproximadamente $h(2.98,\ 2.01)$ sabiendo que $g$ 
 - $v$: $3v + \ln(v) - 3 = 0 \Rightarrow v = 1$, porque $3 + 0 - 3 = 0$.
 - $h(3,2) = 49\cdot1 + 3 = 52$.
 
-**Paso 2 — Derivadas de $v = g$** (con $G = xv + \ln(v + y - 2) - 3$) en $(3, 2, 1)$:
+**Paso 2 — Derivadas de** $v = g$ (con $G = xv + \ln(v + y - 2) - 3$) en $(3, 2, 1)$:
 
 - $G'_x = v = 1$.
 - $G'_y = \frac{1}{v + y - 2} = 1$.
 - $G'_v = x + \frac{1}{v+y-2} = 4$.
 
-Entonces $v'_x = -\frac14$ y $v'_y = -\frac14$.
+Entonces $v'_ x = -\frac14$ y $v'_ y = -\frac14$.
 
-**Paso 3 — Derivadas de $w$:**
+**Paso 3 — Derivadas de** $w$:
 
-- $w'_u = 2uv = 14$ y $w'_v = u^2 + 6v = 55$.
-- $u'_x = 1$ y $u'_y = 2y = 4$.
+- $w'_ u = 2uv = 14$ y $w'_ v = u^2 + 6v = 55$.
+- $u'_ x = 1$ y $u'_ y = 2y = 4$.
 
 **Paso 4 — Regla de la cadena.**
 
-$$h'_x = 14\cdot1 + 55\cdot\left(-\frac14\right) = 0{,}25, \qquad h'_y = 14\cdot4 + 55\cdot\left(-\frac14\right) = 42{,}25$$
+$$h'_ x = 14\cdot1 + 55\cdot\left(-\frac14\right) = 0{,}25, \qquad h'_ y = 14\cdot4 + 55\cdot\left(-\frac14\right) = 42{,}25$$
 
 **Paso 5 — Aproximación** con $\vec h = (-0{,}02;\ 0{,}01)$:
 
@@ -997,15 +949,15 @@ La ecuación $uy + x + e^{2u + y + x - 5} - 4 = 0$ define implícitamente $u = f
 
 **Paso 1 — Punto.** $\bar X(2) = (4 - 3,\ 2 + 0) = (1, 2)$.
 
-**Paso 2 — Valor de $u$.** $2u + 1 + e^{2u + 2 + 1 - 5} - 4 = 0 \Rightarrow 2u - 3 + e^{2u - 2} = 0$. Con $u = 1$: $2 - 3 + 1 = 0$ ✓.
+**Paso 2 — Valor de** $u$. $2u + 1 + e^{2u + 2 + 1 - 5} - 4 = 0 \Rightarrow 2u - 3 + e^{2u - 2} = 0$. Con $u = 1$: $2 - 3 + 1 = 0$ ✓.
 
-**Paso 3 — Derivadas de $F$** en $(x, y, u) = (1, 2, 1)$, donde la exponencial vale $e^0 = 1$:
+**Paso 3 — Derivadas de** $F$ en $(x, y, u) = (1, 2, 1)$, donde la exponencial vale $e^0 = 1$:
 
 - $F'_x = 1 + e^{(\cdot)} = 2$.
 - $F'_y = u + e^{(\cdot)} = 2$.
 - $F'_u = y + 2e^{(\cdot)} = 4$.
 
-Entonces $u'_x = -\frac24 = -\frac12$ y $u'_y = -\frac12$.
+Entonces $u'_ x = -\frac24 = -\frac12$ y $u'_ y = -\frac12$.
 
 **Paso 4 — Derivada de la curva.** $\bar X'(t) = (2t,\ \cos(t - 2))$, así que $\bar X'(2) = (4, 1)$.
 
@@ -1033,17 +985,17 @@ Sea $f \in C^1$ con $\nabla f = (1,-1)$ constante, halle $g$ derivable tal que $
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Derivada de $h$.** Con $u = x\thinspace g(x)$ y $v = g(x)$:
+**Paso 1 — Derivada de** $h$. Con $u = x\thinspace g(x)$ y $v = g(x)$:
 
-$$h'(x) = f'_u\thinspace u' + f'_v\thinspace v' = 1\cdot\big(g + x\thinspace g'\big) + (-1)\cdot g' = g + (x - 1)\thinspace g'$$
+$$h'(x) = f'_ u\thinspace u' + f'_ v\thinspace v' = 1\cdot\big(g + x\thinspace g'\big) + (-1)\cdot g' = g + (x - 1)\thinspace g'$$
 
-**Paso 2 — $h$ constante ⇔ $h' = 0$:**
+**Paso 2 —** $h$ **constante ⇔** $h' = 0$:
 
 $$g + (x - 1)\thinspace g' = 0 \ \Rightarrow\ \frac{g'}{g} = -\frac{1}{x - 1}$$
 
 **Paso 3 — Resolver (separable).** $\ln|g| = -\ln|x - 1| + c \Rightarrow g = \dfrac{C}{x - 1}$.
 
-**Paso 4 — Condición $g(3) = 1$.** $\dfrac{C}{2} = 1 \Rightarrow C = 2$.
+**Paso 4 — Condición** $g(3) = 1$. $\dfrac{C}{2} = 1 \Rightarrow C = 2$.
 
 </details>
 
@@ -1094,7 +1046,7 @@ Indique condiciones para que $f(x,y) = 0$ defina una curva plana que pasa por $\
 
 1. $f \in C^1$ en un entorno de $\bar A$;
 2. $f(\bar A) = 0$;
-3. $\nabla f(\bar A) \ne \bar 0$, es decir $f'_y(\bar A) \ne 0$ (se despeja $y = \varphi(x)$) o $f'_x(\bar A) \ne 0$ (se despeja $x = \psi(y)$).
+3. $\nabla f(\bar A) \ne \bar 0$, es decir $f'_ y(\bar A) \ne 0$ (se despeja $y = \varphi(x){}$) o $f'_ x(\bar A) \ne 0$ (se despeja $x = \psi(y){}$).
 
 En ese caso, cerca de $\bar A$ la ecuación define el gráfico de una función $C^1$. Por eso **sí** se puede asegurar que la curva es **regular** en $\bar A$: su vector tangente, $(1, \varphi')$ o $(\psi', 1)$, no se anula, y su normal es $\nabla f(\bar A) \ne \bar 0$.
 
@@ -1134,18 +1086,18 @@ Moviéndose un poco desde $\bar A$ en el sentido del gradiente, $\varphi$ **crec
 
 ### Cuestionario c)
 
-Sea $S$ una superficie regular en $\bar A$ y $\pi_0$ su plano tangente en $\bar A$. Demuestre que $\pi_0$ contiene a la recta tangente en $\bar A$ a cualquier curva regular $C \subset S$ que pase por dicho punto.
+Sea $S$ una superficie regular en $\bar A$ y $\pi_ 0$ su plano tangente en $\bar A$. Demuestre que $\pi_ 0$ contiene a la recta tangente en $\bar A$ a cualquier curva regular $C \subset S$ que pase por dicho punto.
 
 <details>
 <summary><b>Solución</b></summary>
 
 **Respuesta:** describimos $S$ localmente como $F = 0$, con $F \in C^1$ y $\nabla F(\bar A) \ne \bar 0$. El plano tangente es $\pi_0: \nabla F(\bar A)\cdot(\vec X - \bar A) = 0$.
 
-Si $C \subset S$ es una curva regular, $\vec g(t)$, con $\vec g(t_0) = \bar A$, entonces $F(\vec g(t)) = 0$ para todo $t$. Derivando, $\nabla F(\bar A)\cdot\vec g'(t_0) = 0$, así que el vector tangente $\vec g'(t_0)$ es perpendicular a la normal del plano.
+Si $C \subset S$ es una curva regular, $\vec g(t)$, con $\vec g(t_ 0) = \bar A$, entonces $F(\vec g(t)) = 0$ para todo $t$. Derivando, $\nabla F(\bar A)\cdot\vec g'(t_ 0) = 0$, así que el vector tangente $\vec g'(t_ 0)$ es perpendicular a la normal del plano.
 
-La recta tangente $\bar A + \lambda\vec g'(t_0)$ cumple entonces $\nabla F(\bar A)\cdot(\lambda\vec g'(t_0)) = 0$ para todo $\lambda$ ⇒ está contenida en $\pi_0$. $\blacksquare$
+La recta tangente $\bar A + \lambda\vec g'(t_ 0)$ cumple entonces $\nabla F(\bar A)\cdot(\lambda\vec g'(t_ 0)) = 0$ para todo $\lambda$ ⇒ está contenida en $\pi_ 0$. $\blacksquare$
 
-Con una parametrización $\vec X(u,v)$ se llega a lo mismo: el tangente a $\vec X(u(t), v(t))$ es $\vec X'_u u' + \vec X'_v v'$, que es una combinación de los vectores que generan $\pi_0$.
+Con una parametrización $\vec X(u,v)$ se llega a lo mismo: el tangente a $\vec X(u(t), v(t))$ es $\vec X'_ u u' + \vec X'_ v v'$, que es una combinación de los vectores que generan $\pi_ 0$.
 
 </details>
 
@@ -1162,16 +1114,12 @@ Proponga dos funciones discontinuas (no son continuas en todo punto) cuya compos
 
 -
 
-  ```math
-  g(x) = \begin{cases} 1 & x \ge 0 \cr -1 & x < 0 \end{cases}
-  ```
+  $$g(x) = \left\lbrace\matrix{1\vphantom{1 x \ge 0} \cr -1\vphantom{-1 x < 0}}\quad \matrix{x \ge 0\vphantom{1 x \ge 0} \cr x < 0\vphantom{-1 x < 0}}\right.$$
 
   discontinua en 0.
 -
 
-  ```math
-  f(u) = \begin{cases} 0 & u = \pm1 \cr 1 & u \ne \pm1 \end{cases}
-  ```
+  $$f(u) = \left\lbrace\matrix{0\vphantom{0 u = \pm1} \cr 1\vphantom{1 u \ne \pm1}}\quad \matrix{u = \pm1\vphantom{0 u = \pm1} \cr u \ne \pm1\vphantom{1 u \ne \pm1}}\right.$$
 
   discontinua en $\pm1$.
 

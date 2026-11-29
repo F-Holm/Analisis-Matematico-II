@@ -29,11 +29,11 @@ Calcular la maza del macizo H definido por $\sqrt{x^2 + z^2} \le y \le 3;\ z \ge
 
 **Paso 1 — Gráfico.** $y = \sqrt{x^2 + z^2}$ es un cono con vértice en el origen y eje $y$, que se abre hacia $y > 0$. El macizo es lo que queda dentro del cono hasta el plano $y = 3$ (la "tapa" es un disco de radio 3), cortado a la mitad por $z \ge 0$.
 
-**Paso 2 — Cilíndricas con eje $y$.** $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, $y = y$, jacobiano $r$. Entonces $r \le y \le 3$, $0 \le r \le 3$, y $z \ge 0 \iff 0 \le \theta \le \pi$. La densidad es $\delta = r^2$.
+**Paso 2 — Cilíndricas con eje** $y$. $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$, $y = y$, jacobiano $r$. Entonces $r \le y \le 3$, $0 \le r \le 3$, y $z \ge 0 \iff 0 \le \theta \le \pi$. La densidad es $\delta = r^2$.
 
 **Paso 3 — Calcular.**
 
-$$M = \int_0^{\pi}\negthinspace\negthinspace\int_0^3\negthinspace\negthinspace\int_r^3 r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = \pi\int_0^3 r^3(3 - r)\thinspace dr = \pi\left(\frac{3\cdot 81}{4} - \frac{243}{5}\right) = \frac{243\pi}{20}$$
+$$M = \int_ 0^{\pi}\negthinspace\negthinspace\int_ 0^3\negthinspace\negthinspace\int_ r^3 r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = \pi\int_ 0^3 r^3(3 - r)\thinspace dr = \pi\left(\frac{3\cdot 81}{4} - \frac{243}{5}\right) = \frac{243\pi}{20}$$
 
 </details>
 
@@ -55,7 +55,7 @@ Calcule el flujo de $\bar f(x,y,z) = (2y - 6;\ -2x;\ -z + 2y)$ a través de la p
 
 **Paso 1 — Proyección.** $9 - x^2 - (y - 3)^2 \ge 2y \iff x^2 + y^2 - 4y \le 0 \iff x^2 + (y - 2)^2 \le 4$: disco $D$ de centro $(0,2)$ y radio 2.
 
-**Paso 2 — Normal.** $\vec T(x,y) = (x,\ y,\ 9 - x^2 - (y - 3)^2)$, con normal hacia arriba $\vec n = (-z'_x, -z'_y, 1) = (2x,\ 2(y - 3),\ 1)$.
+**Paso 2 — Normal.** $\vec T(x,y) = (x,\ y,\ 9 - x^2 - (y - 3)^2)$, con normal hacia arriba $\vec n = (-z'_ x, -z'_ y, 1) = (2x,\ 2(y - 3),\ 1)$.
 
 **Paso 3 — Producto escalar.**
 
@@ -63,9 +63,9 @@ $$\bar f\cdot\vec n = (2y - 6)\thinspace 2x - 2x\cdot 2(y - 3) + (-z + 2y) = -z 
 
 Reemplazando $z$: $-9 + x^2 + (y - 3)^2 + 2y = x^2 + y^2 - 4y = x^2 + (y - 2)^2 - 4$.
 
-**Paso 4 — Polares centradas en $(0,2)$.** $x = \rho\cos\theta$, $y = 2 + \rho\mathop{\mathrm{sen}}\theta$:
+**Paso 4 — Polares centradas en** $(0,2)$. $x = \rho\cos\theta$, $y = 2 + \rho\mathop{\mathrm{sen}}\theta$:
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(\rho^2 - 4)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi(4 - 8) = -8\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(\rho^2 - 4)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi(4 - 8) = -8\pi$$
 
 </details>
 
@@ -87,7 +87,7 @@ Calcular $\int_C(y - 4xe^{y^2})dx + (x - 4yx^2e^{y^2})dy$ si C es el arco de cur
 
 **Paso 1 — Simetría.** $P = y - 4xe^{y^2}$, $Q = x - 4yx^2e^{y^2}$:
 
-$$P'_y = 1 - 8xye^{y^2} = Q'_x$$
+$$P'_ y = 1 - 8xye^{y^2} = Q'_ x$$
 
 El campo es $C^1$ en $\mathbb{R}^2$ (simplemente conexo) ⇒ es conservativo y la integral no depende del camino.
 
@@ -122,15 +122,15 @@ Siendo $\bar f(x,y) = (y + x;\ 5x + \varphi(y))$ con $\bar f \in C^1(R^2)$, calc
 
 **Paso 1 — Curva.** $(x - 1)^2 + y^2 = 1$ con $y \ge 0$: semicircunferencia superior de centro $(1,0)$, recorrida de $(0,0)$ a $(2,0)$, es decir, en sentido **horario**.
 
-**Paso 2 — Cerrar.** Se agrega el segmento $C_1$ de $(2,0)$ a $(0,0)$. $C \cup C_1$ encierra el semidisco $D$ (área $\frac{\pi}{2}$) en sentido horario.
+**Paso 2 — Cerrar.** Se agrega el segmento $C_ 1$ de $(2,0)$ a $(0,0)$. $C \cup C_ 1$ encierra el semidisco $D$ (área $\frac{\pi}{2}$) en sentido horario.
 
 **Paso 3 — Green** (con signo menos por ser horario):
 
-$$\oint_{C\cup C_1}\bar f\cdot d\bar s = -\iint_D(Q'_x - P'_y)\thinspace dA = -\iint_D(5 - 1)\thinspace dA = -4\cdot\frac{\pi}{2} = -2\pi$$
+$$\oint_ {C\cup C_ 1}\bar f\cdot d\bar s = -\iint_ D(Q'_ x - P'_ y)\thinspace dA = -\iint_ D(5 - 1)\thinspace dA = -4\cdot\frac{\pi}{2} = -2\pi$$
 
 **Paso 4 — Segmento.** En $C_1$: $y = 0$, $dy = 0$, $x$ de 2 a 0:
 
-$$\int_{C_1}\bar f\cdot d\bar s = \int_2^0 x\thinspace dx = -2$$
+$$\int_ {C_ 1}\bar f\cdot d\bar s = \int_ 2^0 x\thinspace dx = -2$$
 
 **Paso 5 — Despejar.**
 
@@ -164,14 +164,14 @@ b. Hallar la solución de la ecuación diferencial $y'' + ay' + by = 3e^x$ con r
 
 $$(r - 2)^2 = r^2 - 4r + 4 \quad\Longrightarrow\quad a = -4,\ b = 4$$
 
-**b) Paso 1 — Homogénea.** $y_h = (C_1 + C_2x)e^{2x}$.
+**b) Paso 1 — Homogénea.** $y_ h = (C_ 1 + C_ 2x)e^{2x}$.
 
 **Paso 2 — Particular.** $e^x$ no es solución de la homogénea: $y_p = Ae^x$. $A(1 - 4 + 4)e^x = 3e^x \Rightarrow A = 3$.
 
 **Paso 3 — Condiciones.** La recta tangente en $x = 0$ da $y(0) = 3$ (ordenada al origen) e $y'(0) = 2$ (pendiente).
 
-- $y(0) = C_1 + 3 = 3 \Rightarrow C_1 = 0$.
-- $y' = C_2e^{2x} + 2C_2xe^{2x} + 3e^x \Rightarrow y'(0) = C_2 + 3 = 2 \Rightarrow C_2 = -1$.
+- $y(0) = C_ 1 + 3 = 3 \Rightarrow C_ 1 = 0$.
+- $y' = C_ 2e^{2x} + 2C_ 2xe^{2x} + 3e^x \Rightarrow y'(0) = C_ 2 + 3 = 2 \Rightarrow C_ 2 = -1$.
 
 </details>
 
@@ -199,17 +199,17 @@ b) ¿Es posible conocer el valor $\int_C\bar f\thinspace\overline{ds}$ siendo C 
 
 **Paso 2 — Simetría.**
 
-$$P'_y = -\frac{(4x^2 + y^2) - 2y^2}{(4x^2 + y^2)^2} = \frac{y^2 - 4x^2}{(4x^2 + y^2)^2}, \qquad Q'_x = \frac{(4x^2 + y^2) - 8x^2}{(4x^2 + y^2)^2} = \frac{y^2 - 4x^2}{(4x^2 + y^2)^2}$$
+$$P'_ y = -\frac{(4x^2 + y^2) - 2y^2}{(4x^2 + y^2)^2} = \frac{y^2 - 4x^2}{(4x^2 + y^2)^2}, \qquad Q'_ x = \frac{(4x^2 + y^2) - 8x^2}{(4x^2 + y^2)^2} = \frac{y^2 - 4x^2}{(4x^2 + y^2)^2}$$
 
 La jacobiana es simétrica, pero como $D$ no es simplemente conexo eso no alcanza.
 
-**Paso 3 — Circulación sobre la elipse $4x^2 + y^2 = 1$.** $\vec\alpha(t) = \left(\frac{\cos t}{2},\ \mathop{\mathrm{sen}}t\right)$, $0 \le t \le 2\pi$. Sobre ella el denominador vale 1:
+**Paso 3 — Circulación sobre la elipse** $4x^2 + y^2 = 1$. $\vec\alpha(t) = \left(\frac{\cos t}{2},\ \mathop{\mathrm{sen}}t\right)$, $0 \le t \le 2\pi$. Sobre ella el denominador vale 1:
 
-$$\oint\bar f\cdot d\bar s = \int_0^{2\pi}\left(-\mathop{\mathrm{sen}}t\cdot\left(-\frac{\mathop{\mathrm{sen}}t}{2}\right) + \frac{\cos t}{2}\cos t\right)dt = \int_0^{2\pi}\frac12\thinspace dt = \pi \ne 0$$
+$$\oint\bar f\cdot d\bar s = \int_ 0^{2\pi}\left(-\mathop{\mathrm{sen}}t\cdot\left(-\frac{\mathop{\mathrm{sen}}t}{2}\right) + \frac{\cos t}{2}\cos t\right)dt = \int_ 0^{2\pi}\frac12\thinspace dt = \pi \ne 0$$
 
 Hay una curva cerrada en $D$ con circulación no nula ⇒ **no** admite función potencial en su dominio.
 
-**b)** Sí. Si $C$ es cerrada, simple, encierra al origen y está orientada positivamente, se aplica Green a la región entre $C$ y una elipse chica $E$: $4x^2 + y^2 = \varepsilon^2$ (contenida dentro de $C$). Como $Q'_x - P'_y = 0$ allí, $\oint_C = \oint_E = \pi$ (el mismo cálculo del paso 3 escalado da $\pi$ para todo $\varepsilon$).
+**b)** Sí. Si $C$ es cerrada, simple, encierra al origen y está orientada positivamente, se aplica Green a la región entre $C$ y una elipse chica $E$: $4x^2 + y^2 = \varepsilon^2$ (contenida dentro de $C$). Como $Q'_ x - P'_ y = 0$ allí, $\oint_ C = \oint_ E = \pi$ (el mismo cálculo del paso 3 escalado da $\pi$ para todo $\varepsilon$).
 
 </details>
 
@@ -235,11 +235,11 @@ Calcular la maza del macizo H definido por $\sqrt{x^2 + z^2} \le y \le 2;\ z \ge
 
 **Paso 1 — Gráfico.** Mitad superior ($z \ge 0$) del cono macizo de eje $y$, vértice en el origen, cerrado por el plano $y = 2$ (tapa: semidisco de radio 2).
 
-**Paso 2 — Cilíndricas con eje $y$.** $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$: $r \le y \le 2$, $0 \le r \le 2$, $0 \le \theta \le \pi$, $\delta = 2r^2$.
+**Paso 2 — Cilíndricas con eje** $y$. $x = r\cos\theta$, $z = r\mathop{\mathrm{sen}}\theta$: $r \le y \le 2$, $0 \le r \le 2$, $0 \le \theta \le \pi$, $\delta = 2r^2$.
 
 **Paso 3 — Calcular.**
 
-$$M = \int_0^{\pi}\negthinspace\negthinspace\int_0^2\negthinspace\negthinspace\int_r^2 2r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = 2\pi\int_0^2 r^3(2 - r)\thinspace dr = 2\pi\left(8 - \frac{32}{5}\right) = \frac{16\pi}{5}$$
+$$M = \int_ 0^{\pi}\negthinspace\negthinspace\int_ 0^2\negthinspace\negthinspace\int_ r^2 2r^2\cdot r\thinspace dy\thinspace dr\thinspace d\theta = 2\pi\int_ 0^2 r^3(2 - r)\thinspace dr = 2\pi\left(8 - \frac{32}{5}\right) = \frac{16\pi}{5}$$
 
 </details>
 
@@ -267,9 +267,9 @@ Calcule el flujo de $\bar f(x,y,z) = (2y - 8;\ -2x;\ z - 4y)$ a través de la po
 
 $$\bar f\cdot\vec n = (2y - 8)\thinspace 2x - 2x\cdot 2(y - 4) + z - 4y = z - 4y = -\left(x^2 + y^2 - 4y\right) = -\left(x^2 + (y - 2)^2 - 4\right)$$
 
-**Paso 4 — Polares centradas en $(0,2)$.**
+**Paso 4 — Polares centradas en** $(0,2)$.
 
-$$\Phi = \int_0^{2\pi}\negthinspace\negthinspace\int_0^2(4 - \rho^2)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi(8 - 4) = 8\pi$$
+$$\Phi = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^2(4 - \rho^2)\thinspace\rho\thinspace d\rho\thinspace d\theta = 2\pi(8 - 4) = 8\pi$$
 
 </details>
 
@@ -291,19 +291,19 @@ Calcular $\int_C(y - 4xy^2e^{x^2})dx + (x - 2y\thinspace e^{x^2})dy$ si C es el 
 
 **Paso 1 — Simetría.** $P = y - 4xy^2e^{x^2}$, $Q = x - 2ye^{x^2}$:
 
-$$P'_y = 1 - 8xye^{x^2}, \qquad Q'_x = 1 - 4xye^{x^2}$$
+$$P'_ y = 1 - 8xye^{x^2}, \qquad Q'_ x = 1 - 4xye^{x^2}$$
 
-**Con el enunciado tal como está, el campo no es conservativo.** Lo más probable es una errata: con $2xy^2e^{x^2}$ en lugar de $4xy^2e^{x^2}$ queda $P'_y = Q'_x$ (es la versión "espejada" del P3 del Tema 1). Se resuelven las dos lecturas.
+**Con el enunciado tal como está, el campo no es conservativo.** Lo más probable es una errata: con $2xy^2e^{x^2}$ en lugar de $4xy^2e^{x^2}$ queda $P'_ y = Q'_ x$ (es la versión "espejada" del P3 del Tema 1). Se resuelven las dos lecturas.
 
 **Paso 2 — Extremos.** $\bar\gamma(0) = (0, 1)$, $\bar\gamma(1) = (0,\ e^0 - 2) = (0, -1)$.
 
-**Paso 3 — Versión corregida ($2xy^2e^{x^2}$).** Potencial $\varphi = xy - y^2e^{x^2}$ ($\varphi'_x = y - 2xy^2e^{x^2}$, $\varphi'_y = x - 2ye^{x^2}$):
+**Paso 3 — Versión corregida (**$2xy^2e^{x^2}$). Potencial $\varphi = xy - y^2e^{x^2}$ ($\varphi'_ x = y - 2xy^2e^{x^2}$, $\varphi'_ y = x - 2ye^{x^2}$):
 
 $$\int_C = \varphi(0,-1) - \varphi(0,1) = (-1) - (-1) = 0$$
 
 **Paso 4 — Versión literal.** Se escribe $\bar f = \nabla\varphi + (-2xy^2e^{x^2},\ 0)$. La parte gradiente aporta 0 (paso 3) y queda
 
-$$\int_C -2xy^2e^{x^2}\thinspace dx = \int_0^1 -2x(t)\thinspace y(t)^2e^{x(t)^2}x'(t)\thinspace dt, \qquad x = t - t^2,\ y = e^{t^2 - t} - 2t$$
+$$\int_ C -2xy^2e^{x^2}\thinspace dx = \int_ 0^1 -2x(t)\thinspace y(t)^2e^{x(t)^2}x'(t)\thinspace dt, \qquad x = t - t^2,\ y = e^{t^2 - t} - 2t$$
 
 que no tiene primitiva elemental; numéricamente vale $\approx 0{,}0181$.
 
@@ -331,9 +331,9 @@ Siendo $\bar f(x,y) = (y + \omega(x);\ 5x + y)$ con $\bar f \in C^1(R^2)$, calcu
 
 **Paso 3 — Green.**
 
-$$\oint_{C\cup C_1}\bar f\cdot d\bar s = -\iint_D(5 - 1)\thinspace dA = -4\cdot 2\pi = -8\pi$$
+$$\oint_ {C\cup C_ 1}\bar f\cdot d\bar s = -\iint_ D(5 - 1)\thinspace dA = -4\cdot 2\pi = -8\pi$$
 
-**Paso 4 — Segmento.** En $C_1$: $x = 0$, $dx = 0$: $\int_0^4 y\thinspace dy = 8$.
+**Paso 4 — Segmento.** En $C_ 1$: $x = 0$, $dx = 0$: $\int_ 0^4 y\thinspace dy = 8$.
 
 **Paso 5 — Despejar.** $\int_C = -8\pi - 8$.
 
@@ -363,14 +363,14 @@ b. Hallar la solución de la ecuación diferencial $y'' + ay' + by = e^x$ con re
 
 **a)** $r = 4$ debe ser raíz doble: $(r - 4)^2 = r^2 - 8r + 16 \Rightarrow a = -8$, $b = 16$.
 
-**b) Paso 1 — Homogénea.** $y_h = (C_1 + C_2x)e^{4x}$.
+**b) Paso 1 — Homogénea.** $y_ h = (C_ 1 + C_ 2x)e^{4x}$.
 
 **Paso 2 — Particular.** $y_p = Ae^x$: $A(1 - 8 + 16) = 1 \Rightarrow A = \frac19$.
 
 **Paso 3 — Condiciones.** $y(0) = \frac19$ e $y'(0) = -3$.
 
-- $y(0) = C_1 + \frac19 = \frac19 \Rightarrow C_1 = 0$.
-- $y'(0) = C_2 + \frac19 = -3 \Rightarrow C_2 = -\frac{28}{9}$.
+- $y(0) = C_ 1 + \frac19 = \frac19 \Rightarrow C_ 1 = 0$.
+- $y'(0) = C_ 2 + \frac19 = -3 \Rightarrow C_ 2 = -\frac{28}{9}$.
 
 </details>
 
@@ -396,17 +396,17 @@ b. ¿Es posible conocer el valor $\int_C\bar f\thinspace\overline{ds}$ siendo C 
 
 **a) Paso 1 — Simetría.** En $D = \mathbb{R}^2 - \{0\}$:
 
-$$P'_y = \frac{9y^2 - x^2}{(x^2 + 9y^2)^2} = Q'_x$$
+$$P'_ y = \frac{9y^2 - x^2}{(x^2 + 9y^2)^2} = Q'_ x$$
 
 Pero $D$ no es simplemente conexo.
 
-**Paso 2 — Circulación sobre $x^2 + 9y^2 = 1$.** $\vec\alpha(t) = \left(\cos t,\ \frac{\mathop{\mathrm{sen}}t}{3}\right)$:
+**Paso 2 — Circulación sobre** $x^2 + 9y^2 = 1$. $\vec\alpha(t) = \left(\cos t,\ \frac{\mathop{\mathrm{sen}}t}{3}\right)$:
 
 $$\oint\bar f\cdot d\bar s = \int_0^{2\pi}\left(\frac{\mathop{\mathrm{sen}}^2t}{3} + \frac{\cos^2t}{3}\right)dt = \frac{2\pi}{3} \ne 0$$
 
 ⇒ **no** admite función potencial en su dominio.
 
-**b)** Sí: por Green en la región entre $C$ y una elipse chica $x^2 + 9y^2 = \varepsilon^2$ (donde $Q'_x - P'_y = 0$), la circulación sobre toda curva cerrada simple que encierra al origen es la misma que sobre la elipse: $\frac{2\pi}{3}$ en sentido positivo.
+**b)** Sí: por Green en la región entre $C$ y una elipse chica $x^2 + 9y^2 = \varepsilon^2$ (donde $Q'_ x - P'_ y = 0$), la circulación sobre toda curva cerrada simple que encierra al origen es la misma que sobre la elipse: $\frac{2\pi}{3}$ en sentido positivo.
 
 </details>
 

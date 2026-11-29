@@ -10,9 +10,9 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 > - La ecuación vectorial de una curva $C$ impone una forma de recorrerla; la ***orientación***, o ***sentido de los arcos crecientes***, es aquella según la cual se desplaza $\bar g(t)$ sobre la curva cuando el parámetro $t$ crece.
 > - Según la representación dada por $\bar g$, la curva $C$ es ***regular*** cuando existe $\bar g'$ y $\bar g'(t) \ne \bar 0$ en todo el $[a,b]$<sup>(\*\*)</sup>; si además $\bar g'$ es continua, la curva es ***suave***. Cuando $C$ es suave, el versor tangente ($T = \bar g'/\Vert\bar g'\Vert$) se "desplaza" con continuidad sobre la curva. La curva es ***suave a trozos*** cuando el intervalo $[a,b]$ puede ser dividido en cantidad finita de intervalos cerrados en cada uno de los cuales $\bar g'$ es continua y no nula.
 > - $\int_C f\thinspace ds$ simboliza la ***integral de línea*** del campo escalar $f$ a lo largo de la curva $C$, siendo $ds = \Vert\bar g'(t)\Vert dt$ el *diferencial de arco de curva*.
-> - $\int_C \bar f\cdot d\bar s \equiv \int_C \bar f\cdot d\bar g$ simboliza la ***integral de línea*** o ***circulación***<sup>(#)</sup> del campo vectorial $\bar f$ a lo largo de la curva $C$, siendo $d\bar s \equiv d\bar g \doteq T\thinspace ds = \bar g'(t)\thinspace dt$.
+> - $\int_ C \bar f\cdot d\bar s \equiv \int_ C \bar f\cdot d\bar g$ simboliza la ***integral de línea*** o ***circulación***<sup>(#)</sup> del campo vectorial $\bar f$ a lo largo de la curva $C$, siendo $d\bar s \equiv d\bar g \doteq T\thinspace ds = \bar g'(t)\thinspace dt$.
 >
-> ***Observación***: Si $C$ es suave y simple según dos representaciones $\bar g_1$ y $\bar g_2$, la $\int_C f\thinspace ds$ tiene el mismo resultado usando cualquiera de ellas, mientras que se observará un cambio de signo en el resultado de $\int_C \bar f\cdot d\bar s$ cuando $\bar g_1$ y $\bar g_2$ orienten a $C$ en sentidos opuestos.
+> ***Observación***: Si $C$ es suave y simple según dos representaciones $\bar g_ 1$ y $\bar g_ 2$, la $\int_ C f\thinspace ds$ tiene el mismo resultado usando cualquiera de ellas, mientras que se observará un cambio de signo en el resultado de $\int_ C \bar f\cdot d\bar s$ cuando $\bar g_ 1$ y $\bar g_ 2$ orienten a $C$ en sentidos opuestos.
 >
 > <sup>(\*)</sup> A veces llamado *arco de curva* por estar definido en intervalo $[a,b]$ cerrado y acotado.
 > <sup>(\*\*)</sup> La derivabilidad en los puntos frontera del intervalo cerrado se cumple cuando existen las derivadas laterales (límite del cociente incremental por derecha para $a$ y por izquierda para $b$).
@@ -85,7 +85,7 @@ $$L = \frac12\left[\frac{w\sqrt{1+w^2}}{2} + \frac{\mathop{\mathrm{argsenh}}w}{2
 
 *Longitud:* $\lVert(1, 2t, -1)\rVert = \sqrt{2 + 4t^2} = \sqrt2\sqrt{1 + 2t^2}$. Con $w = \sqrt2\thinspace t$ (y $dt = dw/\sqrt2$):
 
-$$L = \int_0^{2\sqrt2}\sqrt{1 + w^2}\thinspace dw = \left[\frac{w\sqrt{1+w^2}}{2} + \frac{\mathop{\mathrm{argsenh}}w}{2}\right]_0^{2\sqrt2} = \frac{2\sqrt2\cdot3}{2} + \frac{\mathop{\mathrm{argsenh}}(2\sqrt2)}{2} = 3\sqrt2 + \frac{\mathop{\mathrm{argsenh}}(2\sqrt2)}{2} \approx 5{,}1240$$
+$$L = \int_ 0^{2\sqrt2}\sqrt{1 + w^2}\thinspace dw = \left[\frac{w\sqrt{1+w^2}}{2} + \frac{\mathop{\mathrm{argsenh}}w}{2}\right]_ 0^{2\sqrt2} = \frac{2\sqrt2\cdot3}{2} + \frac{\mathop{\mathrm{argsenh}}(2\sqrt2)}{2} = 3\sqrt2 + \frac{\mathop{\mathrm{argsenh}}(2\sqrt2)}{2} \approx 5{,}1240$$
 
 **f)** Como en la Unidad 4: $z = 2$ y $x^2 + y^2 = 4$.
 
@@ -189,17 +189,17 @@ Entre los puntos $(0,0,0)$ y $(1,1,1)$, en la intersección del plano $y = x$ co
 
 **Paso 1 — Parametrizar.** Con $y = x = t$: $z = 2t - t^2$, así que $\bar X = (t,\ t,\ 2t - t^2)$, con $t\in[0,1]$.
 
-**Paso 2 — $ds$.** $\bar X' = (1, 1, 2 - 2t)$ ⇒ $\lVert\bar X'\rVert = \sqrt{2 + 4(1-t)^2}$.
+**Paso 2 —** $ds$. $\bar X' = (1, 1, 2 - 2t)$ ⇒ $\lVert\bar X'\rVert = \sqrt{2 + 4(1-t)^2}$.
 
 **Paso 3 — Resistividad.** La distancia al plano $x = 1$ es $|1 - x| = 1 - t$, así que $\rho = k(1 - t)$.
 
 **Paso 4 — Resistencia.**
 
-$$R = \int_C\rho\thinspace ds = k\int_0^1(1-t)\sqrt{2 + 4(1-t)^2}\thinspace dt$$
+$$R = \int_ C\rho\thinspace ds = k\int_ 0^1(1-t)\sqrt{2 + 4(1-t)^2}\thinspace dt$$
 
 Con $w = 1 - t$:
 
-$$R = k\int_0^1 w\sqrt{2 + 4w^2}\thinspace dw = k\left[\frac{(2 + 4w^2)^{3/2}}{12}\right]_0^1 = \frac{k}{12}\left(6\sqrt6 - 2\sqrt2\right) = k\left(\frac{\sqrt6}{2} - \frac{\sqrt2}{6}\right)$$
+$$R = k\int_ 0^1 w\sqrt{2 + 4w^2}\thinspace dw = k\left[\frac{(2 + 4w^2)^{3/2}}{12}\right]_ 0^1 = \frac{k}{12}\left(6\sqrt6 - 2\sqrt2\right) = k\left(\frac{\sqrt6}{2} - \frac{\sqrt2}{6}\right)$$
 
 Como $\dfrac{\sqrt6}{2} = \sqrt{3/2}$, el resultado es $k\left(\sqrt{3/2} - \sqrt2/6\right) \approx 0{,}989\thinspace k$.
 
@@ -229,7 +229,7 @@ Halle las coordenadas del centro de masa de un alambre filiforme cuya densidad l
 
 $$M = \int_0^{4/3}k\sqrt5\thinspace t\thinspace\sqrt{14}\thinspace dt = k\sqrt{70}\cdot\frac{(4/3)^2}{2} = \frac{8}{9}k\sqrt{70}$$
 
-**Paso 4 — Momento respecto de $x$.**
+**Paso 4 — Momento respecto de** $x$.
 
 $$\int x\thinspace\delta\thinspace ds = k\sqrt{70}\int_0^{4/3}t^2\thinspace dt = k\sqrt{70}\thinspace\frac{(4/3)^3}{3} = \frac{64}{81}k\sqrt{70}$$
 
@@ -239,8 +239,8 @@ $$x_{CM} = \frac{64/81}{8/9} = \frac89$$
 
 Las otras dos son funciones lineales de $t$, así que sus promedios ponderados siguen las mismas relaciones:
 
-- $y_{CM} = 2x_{CM} = \frac{16}{9}$;
-- $z_{CM} = 4 - 3x_{CM} = \frac43$.
+- $y_ {CM} = 2x_ {CM} = \frac{16}{9}$;
+- $z_ {CM} = 4 - 3x_ {CM} = \frac43$.
 
 </details>
 
@@ -278,9 +278,9 @@ Por lo tanto $\bar h \perp \bar h'$ (cuando ambos son no nulos). $\blacksquare$
 
 Sea $C \subset \Re^3$ una curva suave de ecuación $\bar X = \bar g(t)$ con $t \in I$ (intervalo real).
 
-Dado $b \in I$, $\boxed{s = \lambda(t) \doteq \int_b^t\Vert\bar g'(t)\Vert\thinspace dt}$ es la ***abscisa curvilínea*** del punto $\bar g(t) \in C$, donde $s_b = \lambda(b) = 0$ es el origen de dicha abscisa.
+Dado $b \in I$, $\boxed{s = \lambda(t) \doteq \int_ b^t\Vert\bar g'(t)\Vert\thinspace dt}$ es la ***abscisa curvilínea*** del punto $\bar g(t) \in C$, donde $s_ b = \lambda(b) = 0$ es el origen de dicha abscisa.
 
-Siendo $s' = \lambda'(t) = \Vert\bar g'(t)\Vert > 0 \Rightarrow \lambda$ estrictamente creciente $\Rightarrow \exists\thinspace\lambda^{-1}$ tal que $t = \lambda^{-1}(s)$, componiendo con $\bar g$ resulta: $\boxed{\bar X = \underbrace{\bar g(\lambda^{-1}(s))}_{\bar G(s)} \text{ con } s \in I_s}$ que es la ecuación ***normal*** de $C$, donde $I_s$ es la imagen de $I$ a través de $\lambda$.
+Siendo $s' = \lambda'(t) = \Vert\bar g'(t)\Vert > 0 \Rightarrow \lambda$ estrictamente creciente $\Rightarrow \exists\thinspace\lambda^{-1}$ tal que $t = \lambda^{-1}(s)$, componiendo con $\bar g$ resulta: $\boxed{\bar X = \underbrace{\bar g(\lambda^{-1}(s))}_ {\bar G(s)} \text{ con } s \in I_ s}$ que es la ecuación ***normal*** de $C$, donde $I_ s$ es la imagen de $I$ a través de $\lambda$.
 
 Se define el ***versor tangente principal*** $T \doteq d\bar G/ds$; aplicando la regla de la cadena y la regla de derivación de función inversa resulta:
 
@@ -288,15 +288,15 @@ $$T = \frac{d\bar g}{dt}\frac{dt}{ds} = \bar g'\thinspace\frac{1}{s'} = \frac{\b
 
 versor orientado según $\bar g'$ (sentido de los arcos crecientes). Suponiendo existente y no nula la $dT/ds$, esta derivada es ortogonal a $T$ ($\Vert T\Vert$ constante) y quedan definidos el ***versor normal principal*** $N \doteq \dfrac{dT/ds}{\Vert dT/ds\Vert}$ y el ***versor binormal*** $B \doteq T \times N$.
 
-Así como (1) permite hallar $T$ sin obtener una ecuación normal de la curva, denotando $s_o = \lambda(t_o)$ y suponiendo existentes $\bar g'_o = \bar g'(t_o)$, $\bar g''_o = \bar g''(t_o)$, $\bar g'''_o = \bar g'''(t_o)$, es posible demostrar que en todo $\bar X_o = \bar g(t_o) \in C$, si $\bar g'_o \times \bar g''_o \ne \bar 0$ resultan:
+Así como (1) permite hallar $T$ sin obtener una ecuación normal de la curva, denotando $s_ o = \lambda(t_ o)$ y suponiendo existentes $\bar g'_ o = \bar g'(t_ o)$, $\bar g''_ o = \bar g''(t_ o)$, $\bar g'''_ o = \bar g'''(t_ o)$, es posible demostrar que en todo $\bar X_ o = \bar g(t_ o) \in C$, si $\bar g'_ o \times \bar g''_ o \ne \bar 0$ resultan:
 
-$$\boxed{T_o = \frac{\bar g'_o}{\Vert\bar g'_o\Vert}, \quad B_o = \frac{\bar g'_o \times \bar g''_o}{\Vert\bar g'_o \times \bar g''_o\Vert}, \quad N_o = B_o \times T_o.}$$
+$$\boxed{T_ o = \frac{\bar g'_ o}{\Vert\bar g'_ o\Vert}, \quad B_ o = \frac{\bar g'_ o \times \bar g''_ o}{\Vert\bar g'_ o \times \bar g''_ o\Vert}, \quad N_ o = B_ o \times T_ o.}$$
 
-El ***triedro intrínseco*** de $C$ en $\bar X_o$ está formado por los planos ***normal***, ***osculador*** y ***rectificante*** que son perpendiculares en dicho punto a $T_o$, $B_o$ y $N_o$ respectivamente.
+El ***triedro intrínseco*** de $C$ en $\bar X_ o$ está formado por los planos ***normal***, ***osculador*** y ***rectificante*** que son perpendiculares en dicho punto a $T_ o$, $B_ o$ y $N_ o$ respectivamente.
 
-La ***curvatura de flexión*** de $C$ en $\bar X_o$ es: $\boxed{cf_o \doteq \left\Vert\frac{dT}{ds}(s_o)\right\Vert = \frac{\Vert\bar g'_o \times \bar g''_o\Vert}{\Vert\bar g'_o\Vert^3}}$
+La ***curvatura de flexión*** de $C$ en $\bar X_ o$ es: $\boxed{cf_ o \doteq \left\Vert\frac{dT}{ds}(s_ o)\right\Vert = \frac{\Vert\bar g'_ o \times \bar g''_ o\Vert}{\Vert\bar g'_ o\Vert^3}}$
 
-La ***curvatura de torsión*** de $C$ en $\bar X_o$ es: $\boxed{ct_o \doteq \left\Vert\frac{dB}{ds}(s_o)\right\Vert = -\frac{(\bar g'_o \times \bar g''_o)\cdot\bar g'''_o}{\Vert\bar g'_o \times \bar g''_o\Vert^2}}$
+La ***curvatura de torsión*** de $C$ en $\bar X_ o$ es: $\boxed{ct_ o \doteq \left\Vert\frac{dB}{ds}(s_ o)\right\Vert = -\frac{(\bar g'_ o \times \bar g''_ o)\cdot\bar g'''_ o}{\Vert\bar g'_ o \times \bar g''_ o\Vert^2}}$
 
 - a) Halle la ecuación normal de la curva de ecuación $\bar X = (2\cos(t),\ 2\mathop{\mathrm{sen}}(t),\ 4t)$ con $t \in [0, 2\pi]$, definiendo como origen de abscisa curvilínea el punto $(0,2,2\pi)$.
 - b) Halle la ecuación cartesiana del plano osculador de la curva $C$ intersección del cilindro parabólico de ecuación $z = x^2$ con el plano de ecuación $z + x = 2$ en el punto $(1,1,1)$; y calcule las curvaturas de flexión y de torsión de $C$ en dicho punto.
@@ -352,9 +352,7 @@ Es constante: igual en todos los puntos.
 - $\bar g' = (2, 1, 3t^2) \to (2, 1, 12)$.
 - $\bar g'' = (0, 0, 6t) \to (0, 0, 12)$.
 
-```math
-\bar g'\times\bar g'' = \begin{vmatrix} \breve\imath & \breve\jmath & \breve k \cr 2 & 1 & 12 \cr 0 & 0 & 12 \end{vmatrix} = (12,\ -24,\ 0)
-```
+$$\bar g'\times\bar g'' = \left|\matrix{\breve\imath\vphantom{\breve\imath \breve\jmath \breve k} \cr 2\vphantom{2 1 12} \cr 0\vphantom{0 0 12}}\quad \matrix{\breve\jmath\vphantom{\breve\imath \breve\jmath \breve k} \cr 1\vphantom{2 1 12} \cr 0\vphantom{0 0 12}}\quad \matrix{\breve k\vphantom{\breve\imath \breve\jmath \breve k} \cr 12\vphantom{2 1 12} \cr 12\vphantom{0 0 12}}\right| = (12,\ -24,\ 0)$$
 
 *Curvatura:* $\lVert\bar g'\rVert = \sqrt{149}$ y $\lVert\bar g'\times\bar g''\rVert = \sqrt{720} = 12\sqrt5$ ⇒ $cf = \dfrac{12\sqrt5}{149^{3/2}}$ y $\rho = \dfrac{1}{cf} = \dfrac{149^{3/2}}{12\sqrt5}$.
 
@@ -398,7 +396,7 @@ $$\bar a = s''\thinspace T + s'\thinspace\frac{dT}{dt} = s''\thinspace T + (s')^
 
 ### 08) Notación diferencial
 
-En $\Re^2$, si $\bar f = (P,Q)$, interprete la igualdad $\displaystyle\int_C \bar f\cdot d\bar s = \int_C P(x,y)\thinspace dx + Q(x,y)\thinspace dy$ e indique como se expresaría en $\Re^3$.
+En $\Re^2$, si $\bar f = (P,Q)$, interprete la igualdad $\displaystyle\int_ C \bar f\cdot d\bar s = \int_ C P(x,y)\thinspace dx + Q(x,y)\thinspace dy$ e indique como se expresaría en $\Re^3$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -409,7 +407,7 @@ $$\bar f\cdot d\bar s = (P, Q)\cdot(dx, dy) = P\thinspace dx + Q\thinspace dy$$
 
 En $\Re^3$, con $\bar f = (P, Q, R)$ y $d\bar s = (dx, dy, dz)$:
 
-$$\int_C\bar f\cdot d\bar s = \int_C P\thinspace dx + Q\thinspace dy + R\thinspace dz$$
+$$\int_ C\bar f\cdot d\bar s = \int_ C P\thinspace dx + Q\thinspace dy + R\thinspace dz$$
 
 </details>
 
@@ -427,7 +425,7 @@ Sea $\bar F$ constante en todo punto del segmento $\overline{AB}$, verifique que
 
 Parametrizamos: $\bar X = \bar A + t(\bar B - \bar A)$, $t\in[0,1]$, con $\bar X' = \bar B - \bar A$:
 
-$$\int_{\overline{AB}}\bar F\cdot d\bar s = \int_0^1\bar F\cdot(\bar B - \bar A)\thinspace dt = \bar F\cdot(\bar B - \bar A)$$
+$$\int_ {\overline{AB}}\bar F\cdot d\bar s = \int_ 0^1\bar F\cdot(\bar B - \bar A)\thinspace dt = \bar F\cdot(\bar B - \bar A)$$
 
 **Relación con la física:** es la fórmula $W = \vec F\cdot\Delta\vec r = \lVert\vec F\rVert\thinspace\lVert\Delta\vec r\rVert\cos\alpha$: el trabajo de una fuerza constante es "fuerza por desplazamiento" (sólo cuenta la componente en la dirección del movimiento).
 
@@ -453,7 +451,7 @@ Sea $C$ un arco de curva suave y simple, demuestre que si $\bar H = k\thinspace 
 
 Como $d\bar s = T\thinspace ds$ y $T\cdot T = 1$:
 
-$$\int_C\bar H\cdot d\bar s = \int_C k\thinspace T\cdot T\thinspace ds = k\int_C ds = k\cdot\text{longitud}(C)$$
+$$\int_ C\bar H\cdot d\bar s = \int_ C k\thinspace T\cdot T\thinspace ds = k\int_ C ds = k\cdot\text{longitud}(C)$$
 
 Además $H = \lVert k\thinspace T\rVert = k$, porque $k > 0$ y $\lVert T\rVert = 1$. $\blacksquare$
 
@@ -485,15 +483,15 @@ Calcule la circulación de $\bar f(x,y) = (y,\ -x)$ a lo largo de la frontera de
 
 **Paso 2 — Cada integral.**
 
-- $C_1$: $\bar f = (t^2, -t)$ y $\bar X' = (1, 2t)$ ⇒ $\bar f\cdot\bar X' = t^2 - 2t^2 = -t^2$ ⇒ $\displaystyle\int_0^1 -t^2\thinspace dt = -\frac13$.
+- $C_ 1$: $\bar f = (t^2, -t)$ y $\bar X' = (1, 2t)$ ⇒ $\bar f\cdot\bar X' = t^2 - 2t^2 = -t^2$ ⇒ $\displaystyle\int_ 0^1 -t^2\thinspace dt = -\frac13$.
 - $C_2$: $\bar f = (1, -(1-t))$ y $\bar X' = (-1, 0)$ ⇒ el producto es $-1$ ⇒ la integral vale $-1$.
 - $C_3$: $\bar f = (1 - t, 0)$ y $\bar X' = (0, -1)$ ⇒ el producto es $0$ ⇒ la integral vale $0$.
 
 **Paso 3 — Total.** $-\dfrac13 - 1 + 0 = -\dfrac43$.
 
-*Control con Green (Unidad 11):* $\displaystyle\iint(Q'_x - P'_y)\thinspace dA = \iint(-1 - 1)\thinspace dA = -2\cdot\text{Área}$, con $\text{Área} = \displaystyle\int_0^1(1 - x^2)\thinspace dx = \frac23$. Resulta $-\frac43$ ✓.
+*Control con Green (Unidad 11):* $\displaystyle\iint(Q'_ x - P'_ y)\thinspace dA = \iint(-1 - 1)\thinspace dA = -2\cdot\text{Área}$, con $\text{Área} = \displaystyle\int_ 0^1(1 - x^2)\thinspace dx = \frac23$. Resulta $-\frac43$ ✓.
 
-La circulación no es nula porque $\bar f$ **no es conservativo**: $P'_y = 1 \ne Q'_x = -1$.
+La circulación no es nula porque $\bar f$ **no es conservativo**: $P'_ y = 1 \ne Q'_ x = -1$.
 
 </details>
 
@@ -521,7 +519,7 @@ $$\bar f\cdot\bar X' = (t - t^2) + 2t^2 + (t^3 - t^6)(1 - 4t^3) = t + t^2 + t^3 
 
 **Paso 3 — Integrar.**
 
-$$\int_1^{-1}(\dots)\thinspace dt = -\int_{-1}^{1}(t + t^2 + t^3 - 5t^6 + 4t^9)\thinspace dt$$
+$$\int_ 1^{-1}(\dots)\thinspace dt = -\int_ {-1}^{1}(t + t^2 + t^3 - 5t^6 + 4t^9)\thinspace dt$$
 
 En el intervalo simétrico, las potencias impares se anulan:
 
@@ -555,7 +553,7 @@ $$\bar f\cdot\bar X' = 3t - 3 + 2t(-2t^2 + 2t) + 4t^3 = 3t - 3 - 4t^3 + 4t^2 + 4
 
 $$W = \int_1^3(4t^2 + 3t - 3)\thinspace dt = \frac43(27 - 1) + \frac32(9 - 1) - 3(2) = \frac{104}{3} + 12 - 6 = \frac{122}{3}$$
 
-**Paso 4 — ¿Independiente del camino?** Haría falta que $\bar f$ fuera conservativo, pero $D\bar f$ no es simétrica: por ejemplo, $P'_y = 0$ y $Q'_x = -z$. Entonces **no** se puede asegurar: con otra curva el trabajo puede cambiar.
+**Paso 4 — ¿Independiente del camino?** Haría falta que $\bar f$ fuera conservativo, pero $D\bar f$ no es simétrica: por ejemplo, $P'_ y = 0$ y $Q'_ x = -z$. Entonces **no** se puede asegurar: con otra curva el trabajo puede cambiar.
 
 </details>
 
@@ -585,31 +583,31 @@ Verifique si los siguientes campos admiten función potencial; de existir, deter
 1. Verificar la jacobiana simétrica. Todos los dominios son $\Re^2$ o $\Re^3$, que son simplemente conexos, así que con la simetría alcanza.
 2. Integrar componente a componente.
 
-**a)** $P'_y = 1 - 2x$ y $Q'_x = 1 - 2x$ ✓.
+**a)** $P'_ y = 1 - 2x$ y $Q'_ x = 1 - 2x$ ✓.
 
 - $\phi = \int(y - 2xy + 1)\thinspace dx = xy - x^2y + x + g(y)$.
 - $\phi'_y = x - x^2 + g'(y) = x + 1 - x^2 \Rightarrow g' = 1 \Rightarrow g = y + C$.
 - $\phi = x + y + xy - x^2y + C$.
 
-**b)** $P'_y = -2y$ y $Q'_x = -2x$: no son iguales ⇒ **no admite** función potencial.
+**b)** $P'_ y = -2y$ y $Q'_ x = -2x$: no son iguales ⇒ **no admite** función potencial.
 
 **c)** Simetría:
 
-- $P'_y = 0 = Q'_x$ ✓.
-- $P'_z = \cos(xz) - xz\mathop{\mathrm{sen}}(xz) = R'_x$ ✓.
-- $Q'_z = 1 = R'_y$ ✓.
+- $P'_ y = 0 = Q'_ x$ ✓.
+- $P'_ z = \cos(xz) - xz\mathop{\mathrm{sen}}(xz) = R'_ x$ ✓.
+- $Q'_ z = 1 = R'_ y$ ✓.
 
 Integración:
 
 - $\phi = \int z\cos(xz)\thinspace dx = \mathop{\mathrm{sen}}(xz) + g(y,z)$.
-- $\phi'_y = g'_y = z \Rightarrow g = yz + h(z)$.
+- $\phi'_ y = g'_ y = z \Rightarrow g = yz + h(z)$.
 - $\phi'_z = x\cos(xz) + y + h'(z) = y + x\cos(xz) \Rightarrow h' = 0$.
 - $\phi = yz + \mathop{\mathrm{sen}}(xz) + C$.
 
-**d)** Simetría: $P'_y = 1 = Q'_x$, $P'_z = 0 = R'_x$ y $Q'_z = 1 = R'_y$ ✓.
+**d)** Simetría: $P'_ y = 1 = Q'_ x$, $P'_ z = 0 = R'_ x$ y $Q'_ z = 1 = R'_ y$ ✓.
 
 - $\phi = x^2 + xy + x + g(y,z)$.
-- $\phi'_y = x + g'_y = x + z \Rightarrow g = yz + h(z)$.
+- $\phi'_ y = x + g'_ y = x + z \Rightarrow g = yz + h(z)$.
 - $\phi'_z = y + h' = y + 2z \Rightarrow h = z^2$.
 - $\phi = x^2 + xy + x + yz + z^2 + C$.
 
@@ -628,7 +626,7 @@ Integración:
 
 ### 15) Energía potencial
 
-Siendo $\bar f = \nabla\phi$ un campo de fuerzas y $C$ un arco de curva recorrido desde $\bar A$ hasta $\bar B$ el trabajo realizado por el campo es $\displaystyle\int_C\bar f\cdot d\bar s = \phi(\bar B) - \phi(\bar A)$. Para calcular $-\displaystyle\int_C\bar f\cdot d\bar s$ que es el trabajo en contra del campo, se acostumbra denominar función potencial a $U = -\phi$; demuestre que en este caso resultan: $\bar f = -\nabla U$ y $-\displaystyle\int_C\bar f\cdot d\bar s = U(\bar B) - U(\bar A)$.
+Siendo $\bar f = \nabla\phi$ un campo de fuerzas y $C$ un arco de curva recorrido desde $\bar A$ hasta $\bar B$ el trabajo realizado por el campo es $\displaystyle\int_ C\bar f\cdot d\bar s = \phi(\bar B) - \phi(\bar A)$. Para calcular $-\displaystyle\int_ C\bar f\cdot d\bar s$ que es el trabajo en contra del campo, se acostumbra denominar función potencial a $U = -\phi$; demuestre que en este caso resultan: $\bar f = -\nabla U$ y $-\displaystyle\int_ C\bar f\cdot d\bar s = U(\bar B) - U(\bar A)$.
 
 <details>
 <summary><b>Solución</b></summary>
@@ -656,7 +654,7 @@ En este caso, ¿puede asegurar que $\bar f$ admite función potencial en su domi
 
 **Paso 1 — Jacobiana.** Con $r^2 = x^2 + y^2$:
 
-$$P'_y = \frac{r^2 - y\cdot2y}{r^4} = \frac{x^2 - y^2}{r^4}, \qquad Q'_x = -\frac{r^2 - x\cdot2x}{r^4} = \frac{x^2 - y^2}{r^4}$$
+$$P'_ y = \frac{r^2 - y\cdot2y}{r^4} = \frac{x^2 - y^2}{r^4}, \qquad Q'_ x = -\frac{r^2 - x\cdot2x}{r^4} = \frac{x^2 - y^2}{r^4}$$
 
 Son iguales ⇒ **simétrica**. Todas las derivadas son racionales con denominador $r^4 \ne 0$ ⇒ **continuas** en $\Re^2 - \lbrace\bar 0\rbrace$.
 
@@ -695,18 +693,18 @@ y $C$ una curva abierta cualquiera con puntos extremos $\bar A$ perteneciente al
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Reconstruir $\phi$.** $D\bar f$ es el Hessiano de $\phi$:
+**Paso 1 — Reconstruir** $\phi$. $D\bar f$ es el Hessiano de $\phi$:
 
-- $\phi''_{xx} = 2y - 6x$, así que $\phi'_x = 2xy - 3x^2 + a(y)$.
+- $\phi''_ {xx} = 2y - 6x$, así que $\phi'_ x = 2xy - 3x^2 + a(y)$.
 - $\phi''_{xy} = 2x + a'(y) = 2x \Rightarrow a =$ constante $= a$.
 - $\phi = x^2y - x^3 + ax + c(y)$.
-- $\phi''_{yy} = c''(y) = 0 \Rightarrow c = by + c_0$.
+- $\phi''_ {yy} = c''(y) = 0 \Rightarrow c = by + c_ 0$.
 
-**Paso 2 — Datos del plano tangente $z = y + 2$ en $(1,1,3)$:** $\phi(1,1) = 3$, $\phi'_x(1,1) = 0$ y $\phi'_y(1,1) = 1$.
+**Paso 2 — Datos del plano tangente** $z = y + 2$ **en** $(1,1,3)$: $\phi(1,1) = 3$, $\phi'_ x(1,1) = 0$ y $\phi'_ y(1,1) = 1$.
 
 - $\phi'_x(1,1) = 2 - 3 + a = 0 \Rightarrow a = 1$.
 - $\phi'_y = x^2 + b \Rightarrow 1 + b = 1 \Rightarrow b = 0$.
-- $\phi(1,1) = 1 - 1 + 1 + c_0 = 3 \Rightarrow c_0 = 2$.
+- $\phi(1,1) = 1 - 1 + 1 + c_ 0 = 3 \Rightarrow c_ 0 = 2$.
 
 $$\phi(x,y) = x^2y - x^3 + x + 2$$
 
@@ -735,7 +733,7 @@ Sea $\bar f \in C^1 \ /\ \bar f(x,y) = (xy^2,\ y\thinspace g(x))$, determine $g$
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Condición de simetría** (el dominio es $\Re^2$, simplemente conexo): $P'_y = 2xy$ y $Q'_x = y\thinspace g'(x)$ ⇒ $g'(x) = 2x$ ⇒ $g(x) = x^2 + c$.
+**Paso 1 — Condición de simetría** (el dominio es $\Re^2$, simplemente conexo): $P'_ y = 2xy$ y $Q'_ x = y\thinspace g'(x)$ ⇒ $g'(x) = 2x$ ⇒ $g(x) = x^2 + c$.
 
 **Paso 2 — Dato.** $\bar f(2,1) = (2\cdot1,\ 1\cdot g(2)) = (2, 6) \Rightarrow g(2) = 4 + c = 6 \Rightarrow c = 2$.
 
@@ -757,12 +755,12 @@ Siendo $\bar f(x,y,z) = (2xy + z^2,\ x^2,\ 2xz)$, **verifique** que admite funci
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Simetría en $\Re^3$.** $P'_y = 2x = Q'_x$, $P'_z = 2z = R'_x$ y $Q'_z = 0 = R'_y$ ✓.
+**Paso 1 — Simetría en** $\Re^3$. $P'_ y = 2x = Q'_ x$, $P'_ z = 2z = R'_ x$ y $Q'_ z = 0 = R'_ y$ ✓.
 
 **Paso 2 — Potencial.**
 
 - $\phi = \int(2xy + z^2)\thinspace dx = x^2y + xz^2 + g(y,z)$.
-- $\phi'_y = x^2 + g'_y = x^2 \Rightarrow g = h(z)$.
+- $\phi'_ y = x^2 + g'_ y = x^2 \Rightarrow g = h(z)$.
 - $\phi'_z = 2xz + h' = 2xz \Rightarrow h$ constante.
 
 $$\phi = x^2y + xz^2$$
@@ -796,7 +794,7 @@ Sea $\bar X = \bar g(t)$ la "posición" y $\bar X' = \bar g'(t)$ la "velocidad" 
 
 Sea $\bar F = k\thinspace\bar X'$ con $k \ne 0$, y sea una trayectoria **cerrada** recorrida con $\bar X' \ne \bar 0$, por ejemplo una circunferencia. La circulación es:
 
-$$\oint\bar F\cdot d\bar s = \int_{t_0}^{t_1}k\thinspace\bar X'(t)\cdot\bar X'(t)\thinspace dt = k\int_{t_0}^{t_1}\lVert\bar X'(t)\rVert^2\thinspace dt \ne 0$$
+$$\oint\bar F\cdot d\bar s = \int_ {t_ 0}^{t_ 1}k\thinspace\bar X'(t)\cdot\bar X'(t)\thinspace dt = k\int_ {t_ 0}^{t_ 1}\lVert\bar X'(t)\rVert^2\thinspace dt \ne 0$$
 
 El integrando es positivo. Una fuerza conservativa tendría circulación 0 sobre **toda** curva cerrada ⇒ $\bar F$ **no** es conservativa. Con $k < 0$, como el rozamiento viscoso, el trabajo es negativo y disipa energía. $\blacksquare$
 
@@ -849,7 +847,7 @@ $C$ arco simple $\Rightarrow \displaystyle\int_C T\cdot d\bar s = \text{longitud
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** $d\bar s = T\thinspace ds$ ⇒ $\displaystyle\int_C T\cdot T\thinspace ds = \int_C 1\thinspace ds = \text{longitud}(C)$. Es el ejercicio 10 con $k = 1$. $\blacksquare$
+**Respuesta:** $d\bar s = T\thinspace ds$ ⇒ $\displaystyle\int_ C T\cdot T\thinspace ds = \int_ C 1\thinspace ds = \text{longitud}(C)$. Es el ejercicio 10 con $k = 1$. $\blacksquare$
 
 </details>
 
@@ -862,7 +860,7 @@ $\bar f = \nabla\phi \in C^1 \Rightarrow D\bar f$ simétrica.
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** las componentes de $\bar f$ son $f_i = \phi'_ {x_i}$, así que $(D\bar f)_ {ij} = \dfrac{\partial f_i}{\partial x_j} = \phi''_ {x_ix_j}$: $D\bar f$ es el Hessiano de $\phi$. Como $\bar f \in C^1$, $\phi \in C^2$, y por el teorema de Schwarz $\phi''_ {x_ix_j} = \phi''_ {x_jx_i}$ ⇒ $D\bar f$ simétrica. $\blacksquare$
+**Respuesta:** las componentes de $\bar f$ son $f_ i = \phi'_ {x_ i}$, así que $(D\bar f)_ {ij} = \dfrac{\partial f_ i}{\partial x_ j} = \phi''_ {x_ ix_ j}$: $D\bar f$ es el Hessiano de $\phi$. Como $\bar f \in C^1$, $\phi \in C^2$, y por el teorema de Schwarz $\phi''_ {x_ ix_ j} = \phi''_ {x_ jx_ i}$ ⇒ $D\bar f$ simétrica. $\blacksquare$
 
 </details>
 
@@ -883,14 +881,14 @@ $\bar f = \nabla\phi \in C^1 \ \wedge\ \displaystyle\int_C\bar f\cdot d\bar s = 
 
 ### Propiedad d)
 
-$\displaystyle\oint_C\bar f\cdot d\bar s = 0\ \forall C \Rightarrow \int_{C_1}\bar f\cdot d\bar s = \int_{C_2}\bar f\cdot d\bar s$ donde $C_1$ y $C_2$ son curvas abiertas recorridas desde $\bar A$ hasta $\bar B$.
+$\displaystyle\oint_ C\bar f\cdot d\bar s = 0\ \forall C \Rightarrow \int_ {C_ 1}\bar f\cdot d\bar s = \int_ {C_ 2}\bar f\cdot d\bar s$ donde $C_ 1$ y $C_ 2$ son curvas abiertas recorridas desde $\bar A$ hasta $\bar B$.
 
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** recorriendo $C_1$ de $\bar A$ a $\bar B$ y luego $C_2$ en sentido inverso (de $\bar B$ a $\bar A$) se obtiene una curva cerrada $C$. Por hipótesis:
+**Respuesta:** recorriendo $C_ 1$ de $\bar A$ a $\bar B$ y luego $C_ 2$ en sentido inverso (de $\bar B$ a $\bar A$) se obtiene una curva cerrada $C$. Por hipótesis:
 
-$$0 = \oint_C\bar f\cdot d\bar s = \int_{C_1}\bar f\cdot d\bar s - \int_{C_2}\bar f\cdot d\bar s$$
+$$0 = \oint_ C\bar f\cdot d\bar s = \int_ {C_ 1}\bar f\cdot d\bar s - \int_ {C_ 2}\bar f\cdot d\bar s$$
 
 El signo menos aparece por invertir la orientación de $C_2$. Por lo tanto ambas integrales son iguales. $\blacksquare$
 

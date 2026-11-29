@@ -28,11 +28,11 @@ La parte gradiente no aporta sobre una curva cerrada.
 
 **Paso 2 — Rotor.** $\nabla\times\bar f = \nabla\times(-2y, 2x, 0) = (0,\ 0,\ 2 + 2) = (0, 0, 4)$.
 
-**Paso 3 — Parametrización.** $\vec T(u,y) = (\cos u,\ y,\ \mathop{\mathrm{sen}}u)$, $0 \le u \le \frac{\pi}{2}$, $0 \le y \le 2$. Se elige la normal exterior (alejándose del eje $y$): $\vec n = (\cos u,\ 0,\ \mathop{\mathrm{sen}}u)$, con $\Vert\vec T'_u\times\vec T'_y\Vert = 1$.
+**Paso 3 — Parametrización.** $\vec T(u,y) = (\cos u,\ y,\ \mathop{\mathrm{sen}}u)$, $0 \le u \le \frac{\pi}{2}$, $0 \le y \le 2$. Se elige la normal exterior (alejándose del eje $y$): $\vec n = (\cos u,\ 0,\ \mathop{\mathrm{sen}}u)$, con $\Vert\vec T'_ u\times\vec T'_ y\Vert = 1$.
 
 **Paso 4 — Stokes.**
 
-$$\oint_C\bar f\cdot d\bar s = \int_0^2\negthinspace\negthinspace\int_0^{\pi/2}(0,0,4)\cdot(\cos u, 0, \mathop{\mathrm{sen}}u)\thinspace du\thinspace dy = \int_0^2\negthinspace\negthinspace\int_0^{\pi/2}4\mathop{\mathrm{sen}}u\thinspace du\thinspace dy = 8$$
+$$\oint_ C\bar f\cdot d\bar s = \int_ 0^2\negthinspace\negthinspace\int_ 0^{\pi/2}(0,0,4)\cdot(\cos u, 0, \mathop{\mathrm{sen}}u)\thinspace du\thinspace dy = \int_ 0^2\negthinspace\negthinspace\int_ 0^{\pi/2}4\mathop{\mathrm{sen}}u\thinspace du\thinspace dy = 8$$
 
 **Paso 5 — Sentido del borde.** Con la normal exterior el borde se recorre $(1,0,0)\to(1,2,0)\to(0,2,1)\to(0,0,1)\to(1,0,0)$ (los arcos sobre $y = 2$ e $y = 0$ son cuartos de circunferencia).
 
@@ -66,7 +66,7 @@ $$\mathop{\mathrm{div}}\bar f = 2 - 2 - x = -x$$
 
 **Paso 4 — Calcular.**
 
-$$\iiint_M x\thinspace dV = \int_0^9\left(\int_0^{9 - z}x\thinspace dx\right)\left(\int_0^{9 - z}dy\right)dz = \int_0^9\frac{(9 - z)^3}{2}\thinspace dz = \frac{9^4}{8} = \frac{6561}{8}$$
+$$\iiint_ M x\thinspace dV = \int_ 0^9\left(\int_ 0^{9 - z}x\thinspace dx\right)\left(\int_ 0^{9 - z}dy\right)dz = \int_ 0^9\frac{(9 - z)^3}{2}\thinspace dz = \frac{9^4}{8} = \frac{6561}{8}$$
 
 </details>
 
@@ -90,11 +90,11 @@ Determinar, usando integrales dobles, el área de la región limitada por la cur
 
 $$y\thinspace dy = -9x\thinspace dx \Rightarrow \frac{y^2}{2} = -\frac{9x^2}{2} + C \Rightarrow 9x^2 + y^2 = K$$
 
-**Paso 2 — Por $(1,0)$.** $K = 9$: la elipse $x^2 + \frac{y^2}{9} = 1$.
+**Paso 2 — Por** $(1,0)$. $K = 9$: la elipse $x^2 + \frac{y^2}{9} = 1$.
 
 **Paso 3 — Área con integral doble.** Cambio a polares "elípticas": $x = r\cos\theta$, $y = 3r\mathop{\mathrm{sen}}\theta$, jacobiano $3r$, con $0 \le r \le 1$, $0 \le \theta \le 2\pi$:
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1 3r\thinspace dr\thinspace d\theta = 3\pi$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1 3r\thinspace dr\thinspace d\theta = 3\pi$$
 
 </details>
 

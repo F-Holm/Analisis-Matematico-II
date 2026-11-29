@@ -50,7 +50,7 @@ Enuncie el teorema de la divergencia y utilícelo para calcular el flujo salient
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
 **Paso 1 — Divergencia.** $\mathop{\mathrm{div}}\vec f = 1 + 1 + 1 = 3$ (los términos $yz$ y $-xz$ no dependen de la variable que se deriva).
 
@@ -80,11 +80,11 @@ Calcule la circulación de $\vec f(x,y,z) = (z,\ x,\ y)$ a lo largo de la curva 
 
 **Paso 1 — Rotor.** $\mathop{\mathrm{rot}}\vec f = (1,\ 1,\ 1)$.
 
-**Paso 2 — Superficie.** $z = x + y + 2$ sobre el disco $x^2 + y^2 \le 1$, con normal hacia arriba $\vec N = (-z'_x,\ -z'_y,\ 1) = (-1,\ -1,\ 1)$.
+**Paso 2 — Superficie.** $z = x + y + 2$ sobre el disco $x^2 + y^2 \le 1$, con normal hacia arriba $\vec N = (-z'_ x,\ -z'_ y,\ 1) = (-1,\ -1,\ 1)$.
 
 **Paso 3 — Stokes.**
 
-$$\oint_C\vec f\cdot d\vec s = \iint_D(1,1,1)\cdot(-1,-1,1)\thinspace dA = \iint_D(-1)\thinspace dA = -\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ D(1,1,1)\cdot(-1,-1,1)\thinspace dA = \iint_ D(-1)\thinspace dA = -\pi$$
 
 </details>
 
@@ -106,13 +106,13 @@ Calcule el área de la superficie $\vec X(u,v) = (u\cos v,\ u\mathop{\mathrm{sen
 
 **Paso 1 — Vector normal.**
 
-$$\vec X'_u = (\cos v,\ \mathop{\mathrm{sen}}v,\ 0),\qquad \vec X'_v = (-u\mathop{\mathrm{sen}}v,\ u\cos v,\ 1)$$
+$$\vec X'_ u = (\cos v,\ \mathop{\mathrm{sen}}v,\ 0),\qquad \vec X'_ v = (-u\mathop{\mathrm{sen}}v,\ u\cos v,\ 1)$$
 
-$$\vec X'_u\times\vec X'_v = (\mathop{\mathrm{sen}}v,\ -\cos v,\ u) \Rightarrow \Vert\vec X'_u\times\vec X'_v\Vert = \sqrt{1 + u^2}$$
+$$\vec X'_ u\times\vec X'_ v = (\mathop{\mathrm{sen}}v,\ -\cos v,\ u) \Rightarrow \Vert\vec X'_ u\times\vec X'_ v\Vert = \sqrt{1 + u^2}$$
 
 **Paso 2 — Integral.**
 
-$$A = \int_0^{2\pi}\negthinspace\negthinspace\int_0^1\sqrt{1 + u^2}\thinspace du\thinspace dv = 2\pi\left[\frac{u\sqrt{1 + u^2}}{2} + \frac{\ln\left(u + \sqrt{1 + u^2}\right)}{2}\right]_0^1$$
+$$A = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1\sqrt{1 + u^2}\thinspace du\thinspace dv = 2\pi\left[\frac{u\sqrt{1 + u^2}}{2} + \frac{\ln\left(u + \sqrt{1 + u^2}\right)}{2}\right]_ 0^1$$
 
 $$= \pi\left(\sqrt2 + \ln(1 + \sqrt2)\right)$$
 
@@ -138,7 +138,7 @@ Calcule la masa de la chapa triangular $D: 0 \le x \le y \le 1$ cuya densidad es
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^1\negthinspace\int_0^y e^{y^2}\thinspace dx\thinspace dy = \int_0^1 y\thinspace e^{y^2}\thinspace dy = \left[\frac{e^{y^2}}{2}\right]_0^1 = \frac{e - 1}{2}$$
+$$M = \int_ 0^1\negthinspace\int_ 0^y e^{y^2}\thinspace dx\thinspace dy = \int_ 0^1 y\thinspace e^{y^2}\thinspace dy = \left[\frac{e^{y^2}}{2}\right]_ 0^1 = \frac{e - 1}{2}$$
 
 </details>
 
@@ -167,12 +167,12 @@ Sea $g: \mathbb{R} \to \mathbb{R}$ una función $C^2$ y $\vec f(x,y,z) = \left(g
 
 *Condiciones:* $g'(0) = 3$, $g(0) = 1$.
 
-*Solución:* $g_H = C_1\cos x + C_2\mathop{\mathrm{sen}}x$, $g_P = 2x$.
+*Solución:* $g_ H = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x$, $g_ P = 2x$.
 
 - $g(0) = C_1 = 1$.
-- $g'(0) = C_2 + 2 = 3 \Rightarrow C_2 = 1$.
+- $g'(0) = C_ 2 + 2 = 3 \Rightarrow C_ 2 = 1$.
 
-**b)** *Cerrar con la tapa* $T$: $z = 0$, $x^2 + y^2 \le 1$, normal $(0,0,-1)$. Como $\mathop{\mathrm{div}}\vec f = 0$, $\Phi_S + \Phi_T = 0$.
+**b)** *Cerrar con la tapa* $T$: $z = 0$, $x^2 + y^2 \le 1$, normal $(0,0,-1)$. Como $\mathop{\mathrm{div}}\vec f = 0$, $\Phi_ S + \Phi_ T = 0$.
 
 *Tapa:* $\vec f\cdot(0,0,-1) = -(5 - 2xz) = -5$ en $z = 0$ ⇒ $\Phi_T = -5\pi$.
 

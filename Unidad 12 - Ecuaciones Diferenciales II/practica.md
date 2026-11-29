@@ -97,7 +97,7 @@ Fracciones simples: $\dfrac{1 - z^2}{z(1+z^2)} = \dfrac1z - \dfrac{2z}{1 + z^2}$
 
 $$\ln|z| - \ln(1 + z^2) = \ln|x| + c \Rightarrow \frac{z}{1 + z^2} = Kx$$
 
-**Paso 4 — Volver a $x$, $y$.** $\dfrac{z}{1+z^2} = \dfrac{y/x}{(x^2+y^2)/x^2} = \dfrac{xy}{x^2 + y^2}$:
+**Paso 4 — Volver a** $x$, $y$. $\dfrac{z}{1+z^2} = \dfrac{y/x}{(x^2+y^2)/x^2} = \dfrac{xy}{x^2 + y^2}$:
 
 $$\frac{xy}{x^2 + y^2} = Kx \Rightarrow x^2 + y^2 = K'y$$
 
@@ -135,7 +135,7 @@ $$z + uz' = \frac{1 - z}{1 + z} \Rightarrow uz' = \frac{1 - 2z - z^2}{1 + z} \Ri
 
 $$-\frac12\ln|1 - 2z - z^2| = \ln|u| + c \Rightarrow (1 - 2z - z^2)\thinspace u^2 = K \Rightarrow u^2 - 2uv - v^2 = K$$
 
-**Paso 3 — Volver a $x$, $y$** con $u = x + 1$ y $v = y + 2$:
+**Paso 3 — Volver a** $x$, $y$ con $u = x + 1$ y $v = y + 2$:
 
 $$(x+1)^2 - 2(x+1)(y+2) - (y+2)^2 = x^2 - 2xy - y^2 - 2x - 6y - 7 = K$$
 
@@ -170,50 +170,50 @@ Resuelva las siguiente ecuaciones diferenciales totales exactas o convertibles a
 
 **Método:** con $M\thinspace dx + N\thinspace dy = 0$:
 
-1. Verificar $M'_y = N'_x$.
-2. Hallar $U$ con $U'_x = M$ y $U'_y = N$.
+1. Verificar $M'_ y = N'_ x$.
+2. Hallar $U$ con $U'_ x = M$ y $U'_ y = N$.
 3. La solución es $U = C$.
 
 Si no es exacta, se busca un factor integrante $\mu(x)$ o $\mu(y)$.
 
-**a)** $M'_y = 2x = N'_x$ ✓.
+**a)** $M'_ y = 2x = N'_ x$ ✓.
 
 - $U = x^2y + g(y)$.
 - $U'_y = x^2 + g' = x^2 + \cos y \Rightarrow g = \mathop{\mathrm{sen}}y$.
 
 Resultado: $x^2y + \mathop{\mathrm{sen}}y = C$.
 
-**b)** Pasando a forma diferencial: $(xy^2 - 1)\thinspace dx + (x^2y - 1)\thinspace dy = 0$, con $M'_y = 2xy = N'_x$ ✓.
+**b)** Pasando a forma diferencial: $(xy^2 - 1)\thinspace dx + (x^2y - 1)\thinspace dy = 0$, con $M'_ y = 2xy = N'_ x$ ✓.
 
 - $U = \dfrac{x^2y^2}{2} - x - y$.
 - Con $y(-1) = 1$: $\frac12 + 1 - 1 = \frac12 = C$.
 - $\dfrac{x^2y^2}{2} - x - y = \dfrac12$, es decir $2x + 2y - x^2y^2 + 1 = 0$.
 
-**c)** $M'_y = 6x - 3y^2 = N'_x$ ✓.
+**c)** $M'_ y = 6x - 3y^2 = N'_ x$ ✓.
 
 - $U = 3x^2y - xy^3 + g(y)$.
 - $U'_y = 3x^2 - 3xy^2 + g' = 4y + 3x^2 - 3xy^2 \Rightarrow g = 2y^2$.
 
 Resultado: $3x^2y - xy^3 + 2y^2 = C$.
 
-**d)** $M'_y = 2y - 1$ y $N'_x = 1$: no es exacta.
+**d)** $M'_ y = 2y - 1$ y $N'_ x = 1$: no es exacta.
 
-- $\dfrac{N'_x - M'_y}{M} = \dfrac{2 - 2y}{y(y-1)} = -\dfrac2y$ depende sólo de $y$ ⇒ $\mu(y) = e^{\int -2/y\thinspace dy} = y^{-2}$.
-- Queda $\left(1 - \frac1y\right)dx + \frac{x}{y^2}dy = 0$, que ahora es exacta: $M'_y = \frac{1}{y^2} = N'_x$.
+- $\dfrac{N'_ x - M'_ y}{M} = \dfrac{2 - 2y}{y(y-1)} = -\dfrac2y$ depende sólo de $y$ ⇒ $\mu(y) = e^{\int -2/y\thinspace dy} = y^{-2}$.
+- Queda $\left(1 - \frac1y\right)dx + \frac{x}{y^2}dy = 0$, que ahora es exacta: $M'_ y = \frac{1}{y^2} = N'_ x$.
 - $U = x - \dfrac xy = C$ ⇒ $\dfrac xy = x - C$ ⇒ $y = \dfrac{x}{x - C}$. Renombrando la constante, $y = \dfrac{x}{x + C}$.
 
 *Como separable:* $\dfrac{dy}{y(1 - y)} = \dfrac{dx}{x}$ ⇒ $\ln\left|\dfrac{y}{1-y}\right| = \ln|x| + c$ ⇒ $y = \dfrac{Kx}{1 + Kx}$, la misma familia. En ambos métodos $y = 0$ aparece aparte: es solución, pero se pierde al dividir por $y$ (o al multiplicar por $y^{-2}$).
 
-**e)** $M'_y = 2y$ y $N'_x = -2y$: no es exacta.
+**e)** $M'_ y = 2y$ y $N'_ x = -2y$: no es exacta.
 
-- $\dfrac{M'_y - N'_x}{N} = \dfrac{4y}{-2xy} = -\dfrac2x$ ⇒ $\mu(x) = x^{-2}$.
-- Queda $\left(\frac1x + \frac{y^2}{x^2}\right)dx - \frac{2y}{x}dy = 0$, exacta: $M'_y = \frac{2y}{x^2} = N'_x$.
+- $\dfrac{M'_ y - N'_ x}{N} = \dfrac{4y}{-2xy} = -\dfrac2x$ ⇒ $\mu(x) = x^{-2}$.
+- Queda $\left(\frac1x + \frac{y^2}{x^2}\right)dx - \frac{2y}{x}dy = 0$, exacta: $M'_ y = \frac{2y}{x^2} = N'_ x$.
 - $U = \ln|x| - \dfrac{y^2}{x} = C$, es decir $\ln|x| = C + \dfrac{y^2}{x}$.
 
-**f)** $M'_y = 2y\cos x$ y $N'_x = 5y\cos x$: no es exacta.
+**f)** $M'_ y = 2y\cos x$ y $N'_ x = 5y\cos x$: no es exacta.
 
-- $\dfrac{N'_x - M'_y}{M} = \dfrac{3y\cos x}{y^2\cos x} = \dfrac3y$ ⇒ $\mu(y) = y^3$.
-- Queda $y^5\cos x\thinspace dx + (4y^3 + 5y^4\mathop{\mathrm{sen}}x)\thinspace dy = 0$, exacta: $M'_y = 5y^4\cos x = N'_x$.
+- $\dfrac{N'_ x - M'_ y}{M} = \dfrac{3y\cos x}{y^2\cos x} = \dfrac3y$ ⇒ $\mu(y) = y^3$.
+- Queda $y^5\cos x\thinspace dx + (4y^3 + 5y^4\mathop{\mathrm{sen}}x)\thinspace dy = 0$, exacta: $M'_ y = 5y^4\cos x = N'_ x$.
 - $U = y^5\mathop{\mathrm{sen}}x + g(y)$ con $g' = 4y^3$, así que $g = y^4$.
 
 Resultado: $y^4 + y^5\mathop{\mathrm{sen}}x = C$.
@@ -255,7 +255,7 @@ $$\left(q\thinspace x^2e^{1/x}\right)' = x^2e^{1/x}\cdot\frac{e^{-1/x}}{x^3} = \
 
 **Paso 3 — Integrar.** $q\thinspace x^2e^{1/x} = \ln x + C$.
 
-**Paso 4 — Volver a $y$.** $y = x^2q = (C + \ln x)\thinspace e^{-1/x}$.
+**Paso 4 — Volver a** $y$. $y = x^2q = (C + \ln x)\thinspace e^{-1/x}$.
 
 *Control:* como lineal directa, $y' - \frac{y}{x^2} = \frac{e^{-1/x}}{x}$, con $y_H = Ce^{-1/x}$ y $K' = 1/x$, se llega a lo mismo.
 
@@ -284,13 +284,13 @@ Halle la S.G. de las siguientes ecuaciones diferenciales.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Método:** $y = y_H + y_P$. $y_H$ sale de la ecuación característica; $y_P$, por coeficientes indeterminados o variación de parámetros.
+**Método:** $y = y_ H + y_ P$. $y_ H$ sale de la ecuación característica; $y_ P$, por coeficientes indeterminados o variación de parámetros.
 
 **a)** $r^2 + 8r + 25 = 0 \Rightarrow r = \dfrac{-8 \pm \sqrt{64 - 100}}{2} = -4 \pm 3i$.
 
 $$y = e^{-4x}(A\cos3x + B\mathop{\mathrm{sen}}3x)$$
 
-**b)** $r^3 - 5r^2 + 8r - 4 = (r - 1)(r - 2)^2$, porque $r = 1$ es raíz. Entonces $y_H = C_1e^x + (C_2 + C_3x)e^{2x}$.
+**b)** $r^3 - 5r^2 + 8r - 4 = (r - 1)(r - 2)^2$, porque $r = 1$ es raíz. Entonces $y_ H = C_ 1e^x + (C_ 2 + C_ 3x)e^{2x}$.
 
 $y_P = A$ (constante): $-4A = 2 \Rightarrow A = -\frac12$.
 
@@ -299,23 +299,23 @@ $y_P = A$ (constante): $-4A = 2 \Rightarrow A = -\frac12$.
 - Para $2x$: $y_P = Ax + B$ ⇒ $-3A + 2Ax + 2B = 2x$ ⇒ $A = 1$, $B = \frac32$.
 - Para $xe^x$: $r = 1$ es raíz simple ⇒ **resonancia**, se propone $y_P = (Cx^2 + Dx)e^x = p\thinspace e^x$. Al reemplazar queda $(p'' - p')e^x = xe^x$ ⇒ $2C - 2Cx - D = x$ ⇒ $C = -\frac12$, $D = -1$.
 
-$$y = C_1e^x + C_2e^{2x} - \frac{x^2}{2}e^x - xe^x + x + \frac32$$
+$$y = C_ 1e^x + C_ 2e^{2x} - \frac{x^2}{2}e^x - xe^x + x + \frac32$$
 
-**d)** $y_1 = \cos x$, $y_2 = \mathop{\mathrm{sen}}x$ y $W = 1$. Con $f = \sec x$, que no admite coeficientes indeterminados, usamos **variación de parámetros**:
+**d)** $y_ 1 = \cos x$, $y_ 2 = \mathop{\mathrm{sen}}x$ y $W = 1$. Con $f = \sec x$, que no admite coeficientes indeterminados, usamos **variación de parámetros**:
 
-- $C_1' = -\mathop{\mathrm{sen}}x\sec x = -\tan x \Rightarrow C_1 = \ln|\cos x|$.
-- $C_2' = \cos x\sec x = 1 \Rightarrow C_2 = x$.
+- $C_ 1' = -\mathop{\mathrm{sen}}x\sec x = -\tan x \Rightarrow C_ 1 = \ln|\cos x|$.
+- $C_ 2' = \cos x\sec x = 1 \Rightarrow C_ 2 = x$.
 
-$$y = C_1\mathop{\mathrm{sen}}x + C_2\cos x + x\mathop{\mathrm{sen}}x + \cos x\ln|\cos x|$$
+$$y = C_ 1\mathop{\mathrm{sen}}x + C_ 2\cos x + x\mathop{\mathrm{sen}}x + \cos x\ln|\cos x|$$
 
-**e)** $(r - 1)^2 = 0$ ⇒ $y_1 = e^x$, $y_2 = xe^x$ y $W = e^{2x}$. Con $f = \dfrac{e^x}{x}$:
+**e)** $(r - 1)^2 = 0$ ⇒ $y_ 1 = e^x$, $y_ 2 = xe^x$ y $W = e^{2x}$. Con $f = \dfrac{e^x}{x}$:
 
-- $C_1' = -\dfrac{xe^x\cdot e^x/x}{e^{2x}} = -1 \Rightarrow C_1 = -x$.
-- $C_2' = \dfrac{e^x\cdot e^x/x}{e^{2x}} = \dfrac1x \Rightarrow C_2 = \ln|x|$.
+- $C_ 1' = -\dfrac{xe^x\cdot e^x/x}{e^{2x}} = -1 \Rightarrow C_ 1 = -x$.
+- $C_ 2' = \dfrac{e^x\cdot e^x/x}{e^{2x}} = \dfrac1x \Rightarrow C_ 2 = \ln|x|$.
 
-$y_P = -xe^x + xe^x\ln|x|$, y el término $-xe^x$ se absorbe en $y_H$:
+$y_ P = -xe^x + xe^x\ln|x|$, y el término $-xe^x$ se absorbe en $y_ H$:
 
-$$y = C_1e^x + C_2xe^x + xe^x\ln|x|$$
+$$y = C_ 1e^x + C_ 2xe^x + xe^x\ln|x|$$
 
 **f)** $r^2 + r = 0 \Rightarrow r = 0, -1$. Proponemos $y_P = A\cos x + B\mathop{\mathrm{sen}}x$:
 
@@ -324,18 +324,18 @@ $$y = C_1e^x + C_2xe^x + xe^x\ln|x|$$
 
 Entonces $A = B = -1$.
 
-$$y = C_1e^{-x} + C_2 - \mathop{\mathrm{sen}}x - \cos x$$
+$$y = C_ 1e^{-x} + C_ 2 - \mathop{\mathrm{sen}}x - \cos x$$
 
 </details>
 
 **Respuesta:**
 
 - a) $y = Ae^{-4x}\cos(3x) + Be^{-4x}\mathop{\mathrm{sen}}(3x)$.
-- b) $y = C_1e^x + C_2e^{2x} + C_3xe^{2x} - 2^{-1}$.
-- c) $y = C_1e^x + C_2e^{2x} - \dfrac{x^2}{2}e^x - xe^x + x + \dfrac32$.
-- d) $y = C_1\mathop{\mathrm{sen}}(x) + C_2\cos(x) + x\mathop{\mathrm{sen}}(x) + \cos(x)\ln(|\cos(x)|)$.
-- e) $y = C_1e^x + C_2xe^x + xe^x\ln(|x|)$.
-- f) $y = C_1e^{-x} + C_2 - \mathop{\mathrm{sen}}(x) - \cos(x)$.
+- b) $y = C_ 1e^x + C_ 2e^{2x} + C_ 3xe^{2x} - 2^{-1}$.
+- c) $y = C_ 1e^x + C_ 2e^{2x} - \dfrac{x^2}{2}e^x - xe^x + x + \dfrac32$.
+- d) $y = C_ 1\mathop{\mathrm{sen}}(x) + C_ 2\cos(x) + x\mathop{\mathrm{sen}}(x) + \cos(x)\ln(|\cos(x)|)$.
+- e) $y = C_ 1e^x + C_ 2xe^x + xe^x\ln(|x|)$.
+- f) $y = C_ 1e^{-x} + C_ 2 - \mathop{\mathrm{sen}}(x) - \cos(x)$.
 
 </details>
 
@@ -351,17 +351,17 @@ Halle $g$ de manera que $\bar f(x,y) = (y\thinspace g'(x),\ x^2 - g'(x))$ admita
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Condición** (dominio $\mathbb{R}^2$): $P'_y = Q'_x \Rightarrow g'(x) = 2x - g''(x)$, es decir:
+**Paso 1 — Condición** (dominio $\mathbb{R}^2$): $P'_ y = Q'_ x \Rightarrow g'(x) = 2x - g''(x)$, es decir:
 
 $$g'' + g' = 2x$$
 
-**Paso 2 — Homogénea.** $r^2 + r = 0 \Rightarrow g_H = C_1 + C_2e^{-x}$.
+**Paso 2 — Homogénea.** $r^2 + r = 0 \Rightarrow g_ H = C_ 1 + C_ 2e^{-x}$.
 
 **Paso 3 — Particular.** $r = 0$ es raíz ⇒ $g_P = x(ax + b) = ax^2 + bx$. Reemplazando: $2a + 2ax + b = 2x$ ⇒ $a = 1$, $b = -2$.
 
 </details>
 
-**Respuesta:** $g(x) = C_1 + C_2e^{-x} + x^2 - 2x$.
+**Respuesta:** $g(x) = C_ 1 + C_ 2e^{-x} + x^2 - 2x$.
 
 </details>
 
@@ -383,7 +383,7 @@ Halle la solución particular (S.P.).
 <details>
 <summary>Solución paso a paso</summary>
 
-**a)** *Homogénea:* $r^2 - r - 2 = (r-2)(r+1)$ ⇒ $y_H = c_1e^{2x} + c_2e^{-x}$.
+**a)** *Homogénea:* $r^2 - r - 2 = (r-2)(r+1)$ ⇒ $y_ H = c_ 1e^{2x} + c_ 2e^{-x}$.
 
 *Particular:* $y_P = Ax^2 + Bx + C$. Igualando coeficientes:
 
@@ -393,17 +393,17 @@ Halle la solución particular (S.P.).
 
 *Condiciones:*
 
-- $y(0) = c_1 + c_2 - 3 = 1$;
-- $y'(0) = 2c_1 - c_2 + 2 = 4$.
+- $y(0) = c_ 1 + c_ 2 - 3 = 1$;
+- $y'(0) = 2c_ 1 - c_ 2 + 2 = 4$.
 
-Entonces $c_1 = c_2 = 2$.
+Entonces $c_ 1 = c_ 2 = 2$.
 
 **b)** La tangente $y = 2x + 1$ en $x = 0$ da $y(0) = 1$ e $y'(0) = 2$.
 
 - $y_P = Ae^{3x}$: $(9 - 3 - 2)A = 1 \Rightarrow A = \frac14$.
-- $c_1 + c_2 + \frac14 = 1$ y $2c_1 - c_2 + \frac34 = 2$ ⇒ $c_1 = \frac23$, $c_2 = \frac{1}{12}$.
+- $c_ 1 + c_ 2 + \frac14 = 1$ y $2c_ 1 - c_ 2 + \frac34 = 2$ ⇒ $c_ 1 = \frac23$, $c_ 2 = \frac{1}{12}$.
 
-**c)** *Homogénea:* $r = -1 \pm i$ ⇒ $y_H = e^{-x}(c_1\cos x + c_2\mathop{\mathrm{sen}}x)$.
+**c)** *Homogénea:* $r = -1 \pm i$ ⇒ $y_ H = e^{-x}(c_ 1\cos x + c_ 2\mathop{\mathrm{sen}}x)$.
 
 *Particular:* $y_P = A\cos2x + B\mathop{\mathrm{sen}}2x$:
 
@@ -414,10 +414,10 @@ Entonces $A = -\frac{3}{10}$ y $B = \frac{1}{10}$.
 
 *Condiciones:*
 
-- $y(0) = c_1 - \frac{3}{10} = 0 \Rightarrow c_1 = \frac{3}{10}$;
-- $y'(0) = -c_1 + c_2 + 2B = 1 \Rightarrow c_2 = \frac{11}{10}$.
+- $y(0) = c_ 1 - \frac{3}{10} = 0 \Rightarrow c_ 1 = \frac{3}{10}$;
+- $y'(0) = -c_ 1 + c_ 2 + 2B = 1 \Rightarrow c_ 2 = \frac{11}{10}$.
 
-**d)** *Homogénea:* $r(r - 1)(r - 2)$ ⇒ $y_H = c_0 + c_1e^x + c_2e^{2x}$.
+**d)** *Homogénea:* $r(r - 1)(r - 2)$ ⇒ $y_ H = c_ 0 + c_ 1e^x + c_ 2e^{2x}$.
 
 *Particular:* $r = 0$ es raíz ⇒ $y_P = Ax^3 + Bx^2 + Cx$. Al reemplazar:
 
@@ -425,16 +425,16 @@ $$6Ax^2 + (4B - 18A)x + (6A - 6B + 2C) = x^2 - x \Rightarrow A = \frac16,\ B = \
 
 *Condiciones:*
 
-- $c_0 + c_1 + c_2 = 0$;
-- $c_1 + 2c_2 + 1 = 2$;
-- $c_1 + 4c_2 + 1 = 2$.
+- $c_ 0 + c_ 1 + c_ 2 = 0$;
+- $c_ 1 + 2c_ 2 + 1 = 2$;
+- $c_ 1 + 4c_ 2 + 1 = 2$.
 
-Entonces $c_2 = 0$, $c_1 = 1$, $c_0 = -1$.
+Entonces $c_ 2 = 0$, $c_ 1 = 1$, $c_ 0 = -1$.
 
 **e)** *Recta normal* $x + 3y = 6$ en $x = 0$: $y_0 = 2$. Su pendiente es $-\frac13$, así que la tangente tiene pendiente $3$ ⇒ $y'(0) = 3$.
 
-- $y_H = c_1e^x + c_2e^{-x}$ e $y_P = -2x + 1$.
-- $c_1 + c_2 + 1 = 2$ y $c_1 - c_2 - 2 = 3$ ⇒ $c_1 = 3$, $c_2 = -2$.
+- $y_ H = c_ 1e^x + c_ 2e^{-x}$ e $y_ P = -2x + 1$.
+- $c_ 1 + c_ 2 + 1 = 2$ y $c_ 1 - c_ 2 - 2 = 3$ ⇒ $c_ 1 = 3$, $c_ 2 = -2$.
 
 </details>
 
@@ -457,9 +457,9 @@ Dada $y'' + y = f(x)$, halle su S.G. sabiendo que $y = 2x^2$ es una S.P.
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** $y = y_H + y_P$, con $y_H = C_1\cos x + C_2\mathop{\mathrm{sen}}x$ (raíces $\pm i$) e $y_P = 2x^2$. No hace falta conocer $f$:
+**Respuesta:** $y = y_ H + y_ P$, con $y_ H = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x$ (raíces $\pm i$) e $y_ P = 2x^2$. No hace falta conocer $f$:
 
-$$y = C_1\cos(x) + C_2\mathop{\mathrm{sen}}(x) + 2x^2$$
+$$y = C_ 1\cos(x) + C_ 2\mathop{\mathrm{sen}}(x) + 2x^2$$
 
 </details>
 
@@ -487,7 +487,7 @@ Siendo: $\underbrace{F - \underbrace{kx}_ {\text{resorte}} - \underbrace{dx'}_ {
 - $x_P = F/k = 4{,}35/87 = 0{,}05$ m es el equilibrio.
 - Condiciones: $x(0) = 0$ y $x'(0) = 0$.
 
-**a₁) $d = 12$:** $3r^2 + 12r + 87 = 0 \Rightarrow r^2 + 4r + 29 = 0 \Rightarrow r = -2 \pm 5i$, raíces complejas ⇒ **oscila**.
+**a₁)** $d = 12$: $3r^2 + 12r + 87 = 0 \Rightarrow r^2 + 4r + 29 = 0 \Rightarrow r = -2 \pm 5i$, raíces complejas ⇒ **oscila**.
 
 $$x = 0{,}05 + e^{-2t}(A\cos5t + B\mathop{\mathrm{sen}}5t)$$
 
@@ -502,7 +502,7 @@ $$x(t) = \frac{1}{100}\left[5 - \sqrt{29}\thinspace e^{-2t}\mathop{\mathrm{sen}}
 
 ![x(t) para d = 12: oscilación amortiguada alrededor de 50 mm](img/tp12-ej10a1.svg)
 
-**a₂) $d = 38$:** $3r^2 + 38r + 87 = 0 \Rightarrow r = \dfrac{-38 \pm 20}{6} \Rightarrow r = -3,\ -\dfrac{29}{3}$, reales ⇒ **no oscila**.
+**a₂)** $d = 38$: $3r^2 + 38r + 87 = 0 \Rightarrow r = \dfrac{-38 \pm 20}{6} \Rightarrow r = -3,\ -\dfrac{29}{3}$, reales ⇒ **no oscila**.
 
 $$x = 0{,}05 + Ae^{-3t} + Be^{-29t/3}$$
 
@@ -542,15 +542,15 @@ En ambos casos, $x(t) \to 0{,}05$ m $= 50$ mm.
 
 ### 11) Circuito RLC
 
-En el circuito se observa una llave $LL$, una fuente de tensión $E$ constante, un resistor de resistencia $R$, un inductor con inductancia $L$ y un capacitor con capacitancia $C$; se suponen componentes ideales. Se denotan $v_R$, $v_L$ y $v$ las tensiones entre terminales del resistor, inductor y capacitor respectivamente.
+En el circuito se observa una llave $LL$, una fuente de tensión $E$ constante, un resistor de resistencia $R$, un inductor con inductancia $L$ y un capacitor con capacitancia $C$; se suponen componentes ideales. Se denotan $v_ R$, $v_ L$ y $v$ las tensiones entre terminales del resistor, inductor y capacitor respectivamente.
 
 ![Circuito RLC serie con fuente E y llave LL](img/tp12-ej11-circuito.png)
 
-Con $LL$ cerrada se cumple que: $E = v_R + v_L + v \quad (1)$
+Con $LL$ cerrada se cumple que: $E = v_ R + v_ L + v \quad (1)$
 
 Siendo<sup>(#)</sup> $i = C\thinspace v'$, resultan:
 
-$$\begin{cases} v_R = R\thinspace i = RC\thinspace v' \cr v_L = L\thinspace i' = LC\thinspace v'' \end{cases}$$
+$$\begin{cases} v_ R = R\thinspace i = RC\thinspace v' \cr v_ L = L\thinspace i' = LC\thinspace v'' \end{cases}$$
 
 Reemplazando en (1) se obtiene: $\boxed{LC\thinspace v'' + RC\thinspace v' + v = E}$
 
@@ -645,24 +645,22 @@ Halle y grafique la familia de líneas de campo en los siguientes casos, al graf
 
 **a)** *Paramétrico:* $x' = 2y - x$, $y' = x$, con matriz
 
-```math
-\begin{pmatrix} -1 & 2 \cr 1 & 0 \end{pmatrix}
-```
+$$\left(\matrix{-1\vphantom{-1 2} \cr 1\vphantom{1 0}}\quad \matrix{2\vphantom{-1 2} \cr 0\vphantom{1 0}}\right)$$
 
 - Autovalores: $\lambda^2 + \lambda - 2 = 0 \Rightarrow \lambda = 1, -2$.
 - Autovectores: $(1,1)$ y $(2,-1)$.
 
-$$\bar X = (C_1e^t + 2C_2e^{-2t},\ C_1e^t - C_2e^{-2t})$$
+$$\bar X = (C_ 1e^t + 2C_ 2e^{-2t},\ C_ 1e^t - C_ 2e^{-2t})$$
 
-*Cartesiano:* $x - y = 3C_2e^{-2t}$ y $x + 2y = 3C_1e^t$ ⇒ $(x - y)(x + 2y)^2 = K$.
+*Cartesiano:* $x - y = 3C_ 2e^{-2t}$ y $x + 2y = 3C_ 1e^t$ ⇒ $(x - y)(x + 2y)^2 = K$.
 
 ![Líneas de campo de (2y − x, x) con el campo dibujado](img/tp12-ej13a.svg)
 
-**b)** $\dfrac{dy}{dx} = \dfrac xy \Rightarrow y^2 - x^2 = K$. *Paramétrico:* $(C_1e^t + C_2e^{-t},\ C_1e^t - C_2e^{-t})$.
+**b)** $\dfrac{dy}{dx} = \dfrac xy \Rightarrow y^2 - x^2 = K$. *Paramétrico:* $(C_ 1e^t + C_ 2e^{-t},\ C_ 1e^t - C_ 2e^{-t})$.
 
 ![Líneas de campo de (y, x)](img/tp12-ej13b.svg)
 
-**c)** $\dfrac{dy}{dx} = \dfrac{2y}{x} \Rightarrow y = Kx^2$, más el eje $y$. *Paramétrico:* $(C_1e^{t/2},\ C_2e^t)$.
+**c)** $\dfrac{dy}{dx} = \dfrac{2y}{x} \Rightarrow y = Kx^2$, más el eje $y$. *Paramétrico:* $(C_ 1e^{t/2},\ C_ 2e^t)$.
 
 ![Líneas de campo de (x/2, y)](img/tp12-ej13c.svg)
 
@@ -676,9 +674,9 @@ $$\bar X = (C_1e^t + 2C_2e^{-2t},\ C_1e^t - C_2e^{-2t})$$
 
 **g)** $x' = y$, $y' = z$, $z' = x$ ⇒ $x''' = x$. Las raíces de $\lambda^3 = 1$ son $\lambda = 1$ y $\lambda = -\frac12 \pm \frac{\sqrt3}{2}i$:
 
-$$x = C_1e^t + e^{-t/2}\left(C_2\cos\tfrac{\sqrt3}{2}t + C_3\mathop{\mathrm{sen}}\tfrac{\sqrt3}{2}t\right), \qquad y = x', \qquad z = x''$$
+$$x = C_ 1e^t + e^{-t/2}\left(C_ 2\cos\tfrac{\sqrt3}{2}t + C_ 3\mathop{\mathrm{sen}}\tfrac{\sqrt3}{2}t\right), \qquad y = x', \qquad z = x''$$
 
-**h)** El campo es constante ⇒ las líneas son **rectas** paralelas a $(2,1,3)$: $\bar X = (C_1 + 2t,\ C_2 + t,\ C_3 + 3t)$. En forma cartesiana, $\dfrac{x - A}{2} = y = \dfrac{z - B}{3}$.
+**h)** El campo es constante ⇒ las líneas son **rectas** paralelas a $(2,1,3)$: $\bar X = (C_ 1 + 2t,\ C_ 2 + t,\ C_ 3 + 3t)$. En forma cartesiana, $\dfrac{x - A}{2} = y = \dfrac{z - B}{3}$.
 
 </details>
 
@@ -690,15 +688,15 @@ $$x = C_1e^t + e^{-t/2}\left(C_2\cos\tfrac{\sqrt3}{2}t + C_3\mathop{\mathrm{sen}
 - d) $ky^2 - x^2 = K$.
 - e) Excluido el origen, familia de semirrectas que parten (si $kq > 0$) del origen o llegan (si $kq < 0$) al origen en el plano $xy$.
 - f) Ídem "e" en el espacio $xyz$.
-- g) Conviene el planteo paramétrico: $x = C_1e^t + e^{-t/2}(C_2\cos(\frac{\sqrt3}{2}t) + C_3\mathop{\mathrm{sen}}(\frac{\sqrt3}{2}t))$, $y = x'$, $z = x''$.
+- g) Conviene el planteo paramétrico: $x = C_ 1e^t + e^{-t/2}(C_ 2\cos(\frac{\sqrt3}{2}t) + C_ 3\mathop{\mathrm{sen}}(\frac{\sqrt3}{2}t))$, $y = x'$, $z = x''$.
 - h) $\dfrac{x - A}{2} = y = \dfrac{z - B}{3}$; todas las rectas de $\Re^3$ dirigidas y orientadas por $(2,1,3)$.
 
 En forma paramétrica:
 
-- a) $\bar X = (C_1e^t + 2C_2e^{-2t},\ C_1e^t - C_2e^{-2t})$.
-- b) $\bar X = (C_1e^t + C_2e^{-t},\ C_1e^t - C_2e^{-t})$.
-- c) $\bar X = (C_1e^{t/2},\ C_2e^t)$.
-- h) $\bar X = (C_1 + 2t,\ C_2 + t,\ C_3 + 3t)$.
+- a) $\bar X = (C_ 1e^t + 2C_ 2e^{-2t},\ C_ 1e^t - C_ 2e^{-2t})$.
+- b) $\bar X = (C_ 1e^t + C_ 2e^{-t},\ C_ 1e^t - C_ 2e^{-t})$.
+- c) $\bar X = (C_ 1e^{t/2},\ C_ 2e^t)$.
+- h) $\bar X = (C_ 1 + 2t,\ C_ 2 + t,\ C_ 3 + 3t)$.
 
 Comentario: observe que para $k = 1$ las respuestas "b" y "d" coinciden pero los campos son distintos; es decir, la forma cartesiana de las líneas de campo no permite deducir de qué campo vectorial son las líneas que se están describiendo.
 
@@ -720,13 +718,13 @@ Demuestre que si $\bar f : D \subset \Re^2 \to \Re^2$ es un campo de gradientes,
 
 **Paso 1 — Planteo.** $\bar f = \nabla\phi$ (suponemos $\phi \in C^1$ y $\nabla\phi \ne \bar 0$). Las equipotenciales son las curvas de nivel $\phi = c$.
 
-**Paso 2 — Tangente a una equipotencial.** Si $\bar r(t)$ recorre una equipotencial, $\phi(\bar r(t)) = c$. Derivando: $\nabla\phi\cdot\bar r\thinspace' = 0$, así que **$\nabla\phi$ es normal** a la equipotencial.
+**Paso 2 — Tangente a una equipotencial.** Si $\bar r(t)$ recorre una equipotencial, $\phi(\bar r(t)) = c$. Derivando: $\nabla\phi\cdot\bar r\thinspace' = 0$, así que $\nabla\phi$ **es normal** a la equipotencial.
 
 **Paso 3 — Tangente a una línea de campo.** Por definición, la línea de campo tiene en cada punto la dirección de $\bar f = \nabla\phi$.
 
 **Conclusión:** en cada punto, la tangente a la línea de campo es perpendicular a la tangente a la equipotencial ⇒ son **ortogonales**.
 
-**En $\Re^3$:** las líneas de campo de $\bar f = \nabla\phi$ son ortogonales a las **superficies** equipotenciales $\phi = c$.
+**En** $\Re^3$: las líneas de campo de $\bar f = \nabla\phi$ son ortogonales a las **superficies** equipotenciales $\phi = c$.
 
 </details>
 
@@ -744,7 +742,7 @@ Resuelva los siguientes sistemas de ecuaciones diferenciales lineales de 1° ord
 
 $$\begin{cases} x' + y' = e^{-t} + y \cr 2x' + y' = \mathop{\mathrm{sen}}(t) - 2y \end{cases}$$
 
-**b)** $m\thinspace(x'', y'', z'') = (0, 0, -mg)$ tiro libre de masa puntual $m$ desde $(0,0,0)$ en el instante $t = 0$ con velocidad inicial $\bar v(0) = (v_x, 0, v_z)$; $g$ constante (ac. de la gravedad).
+**b)** $m\thinspace(x'', y'', z'') = (0, 0, -mg)$ tiro libre de masa puntual $m$ desde $(0,0,0)$ en el instante $t = 0$ con velocidad inicial $\bar v(0) = (v_ x, 0, v_ z)$; $g$ constante (ac. de la gravedad).
 
 **c)**
 
@@ -756,9 +754,9 @@ $$\begin{pmatrix} 4 & -1 \cr 1 & 0 \end{pmatrix}\begin{pmatrix} x' \cr y' \end{p
 
 **d)** $(x',\ y',\ z') = (y + z,\ 3x + z,\ 3x + y)$.
 
-**e)** Con $y_1(0) = y_2(0) = 1$, $y_3(0) = -2$:
+**e)** Con $y_ 1(0) = y_ 2(0) = 1$, $y_ 3(0) = -2$:
 
-$$\begin{pmatrix} 1 & 2 & 0 \cr 1 & 1 & 0 \cr 0 & -2 & 1 \end{pmatrix}\begin{pmatrix} y_1' \cr y_2' \cr y_3' \end{pmatrix} = \begin{pmatrix} -1 & -1 & -1 \cr -1 & 0 & -1 \cr 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} y_1 \cr y_2 \cr y_3 \end{pmatrix}$$
+$$\begin{pmatrix} 1 & 2 & 0 \cr 1 & 1 & 0 \cr 0 & -2 & 1 \end{pmatrix}\begin{pmatrix} y_ 1' \cr y_ 2' \cr y_ 3' \end{pmatrix} = \begin{pmatrix} -1 & -1 & -1 \cr -1 & 0 & -1 \cr 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} y_ 1 \cr y_ 2 \cr y_ 3 \end{pmatrix}$$
 
 **f)** $(x',\ y') = (3x - y/2 - 3t^2 - t/2 + 3/2,\ 2y - 2t - 1)$ con $x(0) = 2$, $y(0) = 3$.
 
@@ -799,15 +797,13 @@ Con $x(0) = -2$: $-\frac{171}{170} - \frac{34}{170} - \frac{50}{170} + K = -\fra
 
 **c)** De la segunda, $y = \cos t - x'$ ⇒ $y' = -\mathop{\mathrm{sen}}t - x''$. En la primera:
 
-$$4x' + \mathop{\mathrm{sen}}t + x'' + 3x = \mathop{\mathrm{sen}}t \Rightarrow x'' + 4x' + 3x = 0 \Rightarrow x = C_1e^{-3t} + C_2e^{-t}$$
+$$4x' + \mathop{\mathrm{sen}}t + x'' + 3x = \mathop{\mathrm{sen}}t \Rightarrow x'' + 4x' + 3x = 0 \Rightarrow x = C_ 1e^{-3t} + C_ 2e^{-t}$$
 
-$$y = \cos t - x' = 3C_1e^{-3t} + C_2e^{-t} + \cos t$$
+$$y = \cos t - x' = 3C_ 1e^{-3t} + C_ 2e^{-t} + \cos t$$
 
 **d)** La matriz es
 
-```math
-A = \begin{pmatrix} 0 & 1 & 1 \cr 3 & 0 & 1 \cr 3 & 1 & 0 \end{pmatrix}
-```
+$$A = \left(\matrix{0\vphantom{0 1 1} \cr 3\vphantom{3 0 1} \cr 3\vphantom{3 1 0}}\quad \matrix{1\vphantom{0 1 1} \cr 0\vphantom{3 0 1} \cr 1\vphantom{3 1 0}}\quad \matrix{1\vphantom{0 1 1} \cr 1\vphantom{3 0 1} \cr 0\vphantom{3 1 0}}\right)$$
 
 con polinomio característico $-(\lambda^3 - 7\lambda - 6) = -(\lambda + 1)(\lambda + 2)(\lambda - 3)$:
 
@@ -817,17 +813,17 @@ con polinomio característico $-(\lambda^3 - 7\lambda - 6) = -(\lambda + 1)(\lam
 | $3$ | $(2/3,\ 1,\ 1)$ |
 | $-1$ | $(0, 1, -1)$ |
 
-$$\bar X = C_1e^{-2t}(1,-1,-1) + C_2e^{3t}(2/3, 1, 1) + C_3e^{-t}(0, 1, -1)$$
+$$\bar X = C_ 1e^{-2t}(1,-1,-1) + C_ 2e^{3t}(2/3, 1, 1) + C_ 3e^{-t}(0, 1, -1)$$
 
 **e)** Las ecuaciones son:
 
-1. $y_1' + 2y_2' = -y_1 - y_2 - y_3$;
-2. $y_1' + y_2' = -y_1 - y_3$;
-3. $-2y_2' + y_3' = y_2$.
+1. $y_ 1' + 2y_ 2' = -y_ 1 - y_ 2 - y_ 3$;
+2. $y_ 1' + y_ 2' = -y_ 1 - y_ 3$;
+3. $-2y_ 2' + y_ 3' = y_ 2$.
 
-- Restando 1. − 2.: $y_2' = -y_2 \Rightarrow y_2 = e^{-t}$.
-- De 3.: $y_3' = y_2 + 2y_2' = -e^{-t} \Rightarrow y_3 = e^{-t} + K$. Con $y_3(0) = -2$: $y_3 = e^{-t} - 3$.
-- De 2.: $y_1' + y_1 = -y_3 - y_2' = 3 \Rightarrow y_1 = 3 + De^{-t}$. Con $y_1(0) = 1$: $y_1 = 3 - 2e^{-t}$.
+- Restando 1. − 2.: $y_ 2' = -y_ 2 \Rightarrow y_ 2 = e^{-t}$.
+- De 3.: $y_ 3' = y_ 2 + 2y_ 2' = -e^{-t} \Rightarrow y_ 3 = e^{-t} + K$. Con $y_ 3(0) = -2$: $y_ 3 = e^{-t} - 3$.
+- De 2.: $y_ 1' + y_ 1 = -y_ 3 - y_ 2' = 3 \Rightarrow y_ 1 = 3 + De^{-t}$. Con $y_ 1(0) = 1$: $y_ 1 = 3 - 2e^{-t}$.
 
 **f)** La ecuación de $y$ está desacoplada: $y' - 2y = -2t - 1$.
 
@@ -847,35 +843,25 @@ $$x' - 3x = -e^{2t} - 3t^2 - t + 1$$
 
 **a)**
 
-```math
-\begin{cases} x = -\frac15e^{-t} - \frac{171}{170}e^{4t} - \frac{5}{17}\cos(t) - \frac{3}{17}\mathop{\mathrm{sen}}(t) - \frac12 \cr y = -\frac25e^{-t} + \frac{114}{85}e^{4t} + \frac{1}{17}\cos(t) + \frac{4}{17}\mathop{\mathrm{sen}}(t) \end{cases}
-```
+$$\left\lbrace\matrix{x = -\frac15e^{-t} - \frac{171}{170}e^{4t} - \frac{5}{17}\cos(t) - \frac{3}{17}\mathop{\mathrm{sen}}(t) - \frac12 \cr y = -\frac25e^{-t} + \frac{114}{85}e^{4t} + \frac{1}{17}\cos(t) + \frac{4}{17}\mathop{\mathrm{sen}}(t)}\right.$$
 
-**b)** $(x,y,z) = (v_xt,\ 0,\ v_zt - \frac12gt^2)$.
+**b)** $(x,y,z) = (v_ xt,\ 0,\ v_ zt - \frac12gt^2)$.
 
 **c)**
 
-```math
-\begin{cases} x = C_1e^{-3t} + C_2e^{-t} \cr y = 3C_1e^{-3t} + C_2e^{-t} + \cos(t) \end{cases}
-```
+$$\left\lbrace\matrix{x = C_ 1e^{-3t} + C_ 2e^{-t} \cr y = 3C_ 1e^{-3t} + C_ 2e^{-t} + \cos(t)}\right.$$
 
 **d)**
 
-```math
-\begin{cases} x = C_1e^{-2t} + (2/3)C_2e^{3t} \cr y = -C_1e^{-2t} + C_2e^{3t} + C_3e^{-t} \cr z = -C_1e^{-2t} + C_2e^{3t} - C_3e^{-t} \end{cases}
-```
+$$\left\lbrace\matrix{x = C_ 1e^{-2t} + (2/3)C_ 2e^{3t} \cr y = -C_ 1e^{-2t} + C_ 2e^{3t} + C_ 3e^{-t} \cr z = -C_ 1e^{-2t} + C_ 2e^{3t} - C_ 3e^{-t}}\right.$$
 
 **e)**
 
-```math
-\begin{cases} y_1 = 3 - 2e^{-t} \cr y_2 = e^{-t} \cr y_3 = e^{-t} - 3 \end{cases}
-```
+$$\left\lbrace\matrix{y_ 1 = 3 - 2e^{-t} \cr y_ 2 = e^{-t} \cr y_ 3 = e^{-t} - 3}\right.$$
 
 **f)**
 
-```math
-\begin{cases} x = e^{2t} + e^{3t} + t + t^2 \cr y = 2e^{2t} + t + 1 \end{cases}
-```
+$$\left\lbrace\matrix{x = e^{2t} + e^{3t} + t + t^2 \cr y = 2e^{2t} + t + 1}\right.$$
 
 </details>
 
@@ -890,9 +876,9 @@ Enuncie el teorema de existencia y unicidad de la solución de una ecuación dif
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta (primer orden):** si $f(x,y)$ y $\dfrac{\partial f}{\partial y}$ son continuas en un rectángulo que contiene a $(x_0, y_0)$ en su interior, entonces el problema $y' = f(x,y)$, $y(x_0) = y_0$ tiene **una única** solución definida en un entorno de $x_0$.
+**Respuesta (primer orden):** si $f(x,y)$ y $\dfrac{\partial f}{\partial y}$ son continuas en un rectángulo que contiene a $(x_ 0, y_ 0)$ en su interior, entonces el problema $y' = f(x,y)$, $y(x_ 0) = y_ 0$ tiene **una única** solución definida en un entorno de $x_ 0$.
 
-**Orden $n$:** si $y^{(n)} = f(x, y, y', \dots, y^{(n-1)})$, con $f$ y sus derivadas parciales respecto de $y, \dots, y^{(n-1)}$ continuas en un entorno del punto inicial, hay solución única con las $n$ condiciones $y(x_0), \dots, y^{(n-1)}(x_0)$.
+**Orden** $n$: si $y^{(n)} = f(x, y, y', \dots, y^{(n-1)})$, con $f$ y sus derivadas parciales respecto de $y, \dots, y^{(n-1)}$ continuas en un entorno del punto inicial, hay solución única con las $n$ condiciones $y(x_ 0), \dots, y^{(n-1)}(x_ 0)$.
 
 </details>
 
@@ -917,14 +903,14 @@ Defina los tipos de soluciones de una ecuación diferencial ordinaria.
 
 ### Cuestionario c)
 
-Si $y_{p_1}$ e $y_{p_2}$ son soluciones de la ec. diferencial $ay'' + by' + cy = f(x)$, demuestre que $y = y_{p_1} - y_{p_2}$ es solución de la homogénea.
+Si $y_ {p_ 1}$ e $y_ {p_ 2}$ son soluciones de la ec. diferencial $ay'' + by' + cy = f(x)$, demuestre que $y = y_ {p_ 1} - y_ {p_ 2}$ es solución de la homogénea.
 
 <details>
 <summary><b>Solución</b></summary>
 
 **Respuesta:** por linealidad de la derivada:
 
-$$a(y_{p_1} - y_{p_2})'' + b(y_{p_1} - y_{p_2})' + c(y_{p_1} - y_{p_2}) = (ay_{p_1}'' + by_{p_1}' + cy_{p_1}) - (ay_{p_2}'' + by_{p_2}' + cy_{p_2}) = f - f = 0 \quad\blacksquare$$
+$$a(y_ {p_ 1} - y_ {p_ 2})'' + b(y_ {p_ 1} - y_ {p_ 2})' + c(y_ {p_ 1} - y_ {p_ 2}) = (ay_ {p_ 1}'' + by_ {p_ 1}' + cy_ {p_ 1}) - (ay_ {p_ 2}'' + by_ {p_ 2}' + cy_ {p_ 2}) = f - f = 0 \quad\blacksquare$$
 
 </details>
 
@@ -932,14 +918,14 @@ $$a(y_{p_1} - y_{p_2})'' + b(y_{p_1} - y_{p_2})' + c(y_{p_1} - y_{p_2}) = (ay_{p
 
 ### Cuestionario d)
 
-Si $y_{p_1}$ e $y_{p_2}$ son respectivamente S.P. de $ay'' + by' + cy = f_1(x)$ e $ay'' + by' + cy = f_2(x)$, demuestre que $y = y_{p_1} + y_{p_2}$ es S.P. de $ay'' + by' + cy = f_1(x) + f_2(x)$.
+Si $y_ {p_ 1}$ e $y_ {p_ 2}$ son respectivamente S.P. de $ay'' + by' + cy = f_ 1(x)$ e $ay'' + by' + cy = f_ 2(x)$, demuestre que $y = y_ {p_ 1} + y_ {p_ 2}$ es S.P. de $ay'' + by' + cy = f_ 1(x) + f_ 2(x)$.
 
 <details>
 <summary><b>Solución</b></summary>
 
 **Respuesta (principio de superposición):**
 
-$$a(y_{p_1} + y_{p_2})'' + b(y_{p_1} + y_{p_2})' + c(y_{p_1} + y_{p_2}) = (ay_{p_1}'' + by_{p_1}' + cy_{p_1}) + (ay_{p_2}'' + by_{p_2}' + cy_{p_2}) = f_1 + f_2 \quad\blacksquare$$
+$$a(y_ {p_ 1} + y_ {p_ 2})'' + b(y_ {p_ 1} + y_ {p_ 2})' + c(y_ {p_ 1} + y_ {p_ 2}) = (ay_ {p_ 1}'' + by_ {p_ 1}' + cy_ {p_ 1}) + (ay_ {p_ 2}'' + by_ {p_ 2}' + cy_ {p_ 2}) = f_ 1 + f_ 2 \quad\blacksquare$$
 
 </details>
 

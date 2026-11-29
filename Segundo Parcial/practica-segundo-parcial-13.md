@@ -26,11 +26,11 @@ a lo largo de la circunferencia $x^2 + y^2 = 4$, $z = 3$, recorrida en sentido a
 
 **Enunciado:** sea $S$ una superficie suave a trozos, orientable, cuyo borde $\partial S$ es una curva cerrada, simple y suave a trozos, orientada en forma compatible con la normal de $S$. Si $\vec f \in C^1$ en un abierto que contiene a $S$:
 
-$$\oint_{\partial S}\vec f\cdot d\vec s = \iint_S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
+$$\oint_ {\partial S}\vec f\cdot d\vec s = \iint_ S\mathop{\mathrm{rot}}\vec f\cdot\breve n\thinspace d\sigma$$
 
 **Paso 1 — Rotor.**
 
-$$\mathop{\mathrm{rot}}\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (1 - 1,\ 0 - 0,\ 1 + 1) = (0,\ 0,\ 2)$$
+$$\mathop{\mathrm{rot}}\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (1 - 1,\ 0 - 0,\ 1 + 1) = (0,\ 0,\ 2)$$
 
 **Paso 2 — Superficie.** El disco $z = 3$, $x^2 + y^2 \le 4$, con normal $\breve k$ (compatible con el sentido antihorario visto desde arriba).
 
@@ -86,7 +86,7 @@ Calcule el volumen del sólido interior a la esfera $x^2 + y^2 + z^2 = 4z$ y por
 
 **Paso 3 — Integral.**
 
-$$V = \int_0^{2\pi}\negthinspace\negthinspace\int_0^{\pi/4}\negthinspace\negthinspace\int_0^{4\cos\varphi}\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\frac{64}{3}\int_0^{\pi/4}\cos^3\varphi\mathop{\mathrm{sen}}\varphi\thinspace d\varphi$$
+$$V = \int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^{\pi/4}\negthinspace\negthinspace\int_ 0^{4\cos\varphi}\rho^2\mathop{\mathrm{sen}}\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta = 2\pi\cdot\frac{64}{3}\int_ 0^{\pi/4}\cos^3\varphi\mathop{\mathrm{sen}}\varphi\thinspace d\varphi$$
 
 $$= 2\pi\cdot\frac{64}{3}\cdot\frac14\left(1 - \frac14\right) = 8\pi$$
 
@@ -116,7 +116,7 @@ $$\vec f\cdot\vec N = 2xy - 2xy - z = -(x^2 + y^2)$$
 
 **Paso 3 — Polares** sobre $r \le 1$:
 
-$$\Phi = -\int_0^{2\pi}\negthinspace\negthinspace\int_0^1 r^2\cdot r\thinspace dr\thinspace d\theta = -\frac{\pi}{2}$$
+$$\Phi = -\int_ 0^{2\pi}\negthinspace\negthinspace\int_ 0^1 r^2\cdot r\thinspace dr\thinspace d\theta = -\frac{\pi}{2}$$
 
 </details>
 
@@ -136,14 +136,14 @@ Resuelva $y'' + 3y' = 6$ con $y(0) = 1$ e $y'(0) = -1$.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Homogénea.** $r^2 + 3r = 0 \Rightarrow r = 0,\ r = -3$ ⇒ $y_H = C_1 + C_2e^{-3x}$.
+**Paso 1 — Homogénea.** $r^2 + 3r = 0 \Rightarrow r = 0,\ r = -3$ ⇒ $y_ H = C_ 1 + C_ 2e^{-3x}$.
 
 **Paso 2 — Particular.** El término independiente es constante y $0$ **es** raíz ⇒ $y_P = Ax$: $3A = 6 \Rightarrow A = 2$.
 
-**Paso 3 — Constantes.** $y = C_1 + C_2e^{-3x} + 2x$:
+**Paso 3 — Constantes.** $y = C_ 1 + C_ 2e^{-3x} + 2x$:
 
-- $y(0) = C_1 + C_2 = 1$.
-- $y'(0) = -3C_2 + 2 = -1 \Rightarrow C_2 = 1$, y $C_1 = 0$.
+- $y(0) = C_ 1 + C_ 2 = 1$.
+- $y'(0) = -3C_ 2 + 2 = -1 \Rightarrow C_ 2 = 1$, y $C_ 1 = 0$.
 
 </details>
 
@@ -167,7 +167,7 @@ Calcule la masa de un alambre con forma del arco de parábola $y = x^2$, $0 \le 
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^1 t\sqrt{1 + 4t^2}\thinspace dt = \left[\frac{(1 + 4t^2)^{3/2}}{12}\right]_0^1 = \frac{5\sqrt5 - 1}{12}$$
+$$M = \int_ 0^1 t\sqrt{1 + 4t^2}\thinspace dt = \left[\frac{(1 + 4t^2)^{3/2}}{12}\right]_ 0^1 = \frac{5\sqrt5 - 1}{12}$$
 
 </details>
 

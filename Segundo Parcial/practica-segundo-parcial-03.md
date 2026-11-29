@@ -12,7 +12,7 @@ Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y,
 
 ### T1) Condición necesaria para campos conservativos
 
-Sea $\vec f: A \subset \mathbb{R}^2 \to \mathbb{R}^2$, $A$ abierto, $\vec f = (P,Q) \in C^1$. Demuestre que si $\vec f$ es conservativo, entonces $Q'_x = P'_y$ en $A$.
+Sea $\vec f: A \subset \mathbb{R}^2 \to \mathbb{R}^2$, $A$ abierto, $\vec f = (P,Q) \in C^1$. Demuestre que si $\vec f$ es conservativo, entonces $Q'_ x = P'_ y$ en $A$.
 
 ¿Es cierta la recíproca? Analícelo con $\vec f(x,y) = \left(\dfrac{-y}{x^2 + y^2},\ \dfrac{x}{x^2 + y^2}\right)$ en $A = \mathbb{R}^2 - \lbrace\bar 0\rbrace$.
 
@@ -22,15 +22,13 @@ Sea $\vec f: A \subset \mathbb{R}^2 \to \mathbb{R}^2$, $A$ abierto, $\vec f = (P
 <details>
 <summary>Solución paso a paso</summary>
 
-**Demostración.** Si $\vec f$ es conservativo existe $\phi$ con $\phi'_x = P$ y $\phi'_y = Q$. Como $P, Q \in C^1$, $\phi \in C^2$ y por el teorema de Schwarz:
+**Demostración.** Si $\vec f$ es conservativo existe $\phi$ con $\phi'_ x = P$ y $\phi'_ y = Q$. Como $P, Q \in C^1$, $\phi \in C^2$ y por el teorema de Schwarz:
 
-```math
-P'_y = \phi''_{xy} = \phi''_{yx} = Q'_x \quad\blacksquare
-```
+$$P'_ y = \phi''_ {xy} = \phi''_ {yx} = Q'_ x \quad\blacksquare$$
 
 **Recíproca.** Para el campo dado:
 
-$$Q'_x = \frac{(x^2 + y^2) - 2x^2}{(x^2 + y^2)^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = P'_y$$
+$$Q'_ x = \frac{(x^2 + y^2) - 2x^2}{(x^2 + y^2)^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = P'_ y$$
 
 La jacobiana es simétrica en todo $A$. Sin embargo, sobre la circunferencia $\vec\alpha(t) = (\cos t,\ \mathop{\mathrm{sen}}t)$:
 
@@ -40,7 +38,7 @@ Una circulación no nula sobre una curva cerrada impide que $\vec f$ sea conserv
 
 </details>
 
-**Respuesta:** La recíproca **no** es cierta en general: el campo dado cumple $Q'_x = P'_y$ en $\mathbb{R}^2 - \lbrace\bar 0\rbrace$ pero su circulación sobre la circunferencia unitaria es $2\pi$. Vale si el dominio es simplemente conexo.
+**Respuesta:** La recíproca **no** es cierta en general: el campo dado cumple $Q'_ x = P'_ y$ en $\mathbb{R}^2 - \lbrace\bar 0\rbrace$ pero su circulación sobre la circunferencia unitaria es $2\pi$. Vale si el dominio es simplemente conexo.
 
 </details>
 
@@ -58,19 +56,17 @@ Enuncie el teorema de la divergencia (Gauss). Demuestre que si $\vec g \in C^2(\
 
 **Enunciado:** sea $V \subset \mathbb{R}^3$ un sólido acotado cuya frontera $\partial V$ es una superficie cerrada, suave a trozos y orientada con normal exterior. Si $\vec f \in C^1$ en un abierto que contiene a $V$:
 
-$$\iint_{\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_V\mathop{\mathrm{div}}\vec f\thinspace dV$$
+$$\iint_ {\partial V}\vec f\cdot\breve n\thinspace d\sigma = \iiint_ V\mathop{\mathrm{div}}\vec f\thinspace dV$$
 
-**Demostración.** Con $\vec g = (P,Q,R)$, $\mathop{\mathrm{rot}}\vec g = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y)$:
+**Demostración.** Con $\vec g = (P,Q,R)$, $\mathop{\mathrm{rot}}\vec g = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y)$:
 
-```math
-\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\vec g) = R''_{yx} - Q''_{zx} + P''_{zy} - R''_{xy} + Q''_{xz} - P''_{yz} = 0
-```
+$$\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\vec g) = R''_ {yx} - Q''_ {zx} + P''_ {zy} - R''_ {xy} + Q''_ {xz} - P''_ {yz} = 0$$
 
 porque, por Schwarz ($\vec g \in C^2$), las derivadas cruzadas se cancelan de a pares. $\blacksquare$
 
 **Aplicación.** $\mathop{\mathrm{rot}}\vec g \in C^1$ y el cubo cumple las hipótesis de Gauss:
 
-$$\iint_{\partial V}\mathop{\mathrm{rot}}\vec g\cdot\breve n\thinspace d\sigma = \iiint_V 0\thinspace dV = 0$$
+$$\iint_ {\partial V}\mathop{\mathrm{rot}}\vec g\cdot\breve n\thinspace d\sigma = \iiint_ V 0\thinspace dV = 0$$
 
 </details>
 
@@ -96,7 +92,7 @@ Calcule la masa de la chapa plana $D$ limitada por las curvas $y = x^2$ e $y = 2
 
 **Paso 2 — Integral.**
 
-$$M = \int_0^2\negthinspace\int_{x^2}^{2x}x\thinspace dy\thinspace dx = \int_0^2(2x^2 - x^3)\thinspace dx = \frac{16}{3} - 4 = \frac43$$
+$$M = \int_ 0^2\negthinspace\int_ {x^2}^{2x}x\thinspace dy\thinspace dx = \int_ 0^2(2x^2 - x^3)\thinspace dx = \frac{16}{3} - 4 = \frac43$$
 
 </details>
 
@@ -118,13 +114,13 @@ Calcule la circulación de $\vec f(x,y,z) = \left(3y + e^{x^2},\ x + z,\ yz\righ
 
 **Paso 1 — Rotor.** El término $e^{x^2}$ no admite primitiva elemental, pero no aporta al rotor:
 
-$$\mathop{\mathrm{rot}}\vec f = (R'_y - Q'_z,\ P'_z - R'_x,\ Q'_x - P'_y) = (z - 1,\ 0,\ 1 - 3) = (z - 1,\ 0,\ -2)$$
+$$\mathop{\mathrm{rot}}\vec f = (R'_ y - Q'_ z,\ P'_ z - R'_ x,\ Q'_ x - P'_ y) = (z - 1,\ 0,\ 1 - 3) = (z - 1,\ 0,\ -2)$$
 
 **Paso 2 — Superficie.** La curva es la circunferencia $x^2 + y^2 = 4$ en el plano $z = 4$. Se toma el disco $S$: $z = 4$, $x^2 + y^2 \le 4$. Para el sentido horario visto desde arriba, la normal compatible es $\breve n = (0,0,-1)$.
 
 **Paso 3 — Stokes.**
 
-$$\oint_C\vec f\cdot d\vec s = \iint_S(z - 1,\ 0,\ -2)\cdot(0,0,-1)\thinspace d\sigma = \iint_S 2\thinspace d\sigma = 2\cdot4\pi = 8\pi$$
+$$\oint_ C\vec f\cdot d\vec s = \iint_ S(z - 1,\ 0,\ -2)\cdot(0,0,-1)\thinspace d\sigma = \iint_ S 2\thinspace d\sigma = 2\cdot4\pi = 8\pi$$
 
 </details>
 
@@ -152,7 +148,7 @@ $$\vec f\cdot\breve n = x^2z^2 + y^2 = z^2\cos^2\theta + \mathop{\mathrm{sen}}\n
 
 **Paso 3 — Integral.**
 
-$$\Phi = \int_0^2\negthinspace\int_0^{2\pi}(z^2\cos^2\theta + \mathop{\mathrm{sen}}\nolimits^2\theta)\thinspace d\theta\thinspace dz = \pi\cdot\frac83 + \pi\cdot2 = \frac{14\pi}{3}$$
+$$\Phi = \int_ 0^2\negthinspace\int_ 0^{2\pi}(z^2\cos^2\theta + \mathop{\mathrm{sen}}\nolimits^2\theta)\thinspace d\theta\thinspace dz = \pi\cdot\frac83 + \pi\cdot2 = \frac{14\pi}{3}$$
 
 </details>
 
@@ -174,14 +170,14 @@ Halle la solución de $y'' + 2y' + y = 4e^x$ cuya gráfica pasa por el punto $(0
 
 **Paso 1 — Condiciones.** Pasa por $(0,1)$ ⇒ $y(0) = 1$; tangente horizontal ⇒ $y'(0) = 0$.
 
-**Paso 2 — Homogénea.** $r^2 + 2r + 1 = 0 \Rightarrow r = -1$ (doble) ⇒ $y_H = (C_1 + C_2x)e^{-x}$.
+**Paso 2 — Homogénea.** $r^2 + 2r + 1 = 0 \Rightarrow r = -1$ (doble) ⇒ $y_ H = (C_ 1 + C_ 2x)e^{-x}$.
 
 **Paso 3 — Particular.** $1$ no es raíz ⇒ $y_P = Ae^x$: $A + 2A + A = 4 \Rightarrow A = 1$.
 
-**Paso 4 — Constantes.** $y = (C_1 + C_2x)e^{-x} + e^x$:
+**Paso 4 — Constantes.** $y = (C_ 1 + C_ 2x)e^{-x} + e^x$:
 
-- $y(0) = C_1 + 1 = 1 \Rightarrow C_1 = 0$.
-- $y' = (C_2 - C_1 - C_2x)e^{-x} + e^x$ ⇒ $y'(0) = C_2 - C_1 + 1 = 0 \Rightarrow C_2 = -1$.
+- $y(0) = C_ 1 + 1 = 1 \Rightarrow C_ 1 = 0$.
+- $y' = (C_ 2 - C_ 1 - C_ 2x)e^{-x} + e^x$ ⇒ $y'(0) = C_ 2 - C_ 1 + 1 = 0 \Rightarrow C_ 2 = -1$.
 
 </details>
 

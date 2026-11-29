@@ -17,9 +17,7 @@ Analice la existencia de los siguiente límites de funciones escalares de una va
 - c) $\displaystyle\lim_{x\to0} \sqrt{x}$.
 - d) $\displaystyle\lim_{x\to0} f(x)$ si
 
-  ```math
-  f(x) = \begin{cases} 2x - 1 & \text{si } x \ge 0 \cr x^2 & \text{si } x < 0 \end{cases}
-  ```
+  $$f(x) = \left\lbrace\matrix{2x - 1\vphantom{2x - 1 \text{si } x \ge 0} \cr x^2\vphantom{x^2 \text{si } x < 0}}\quad \matrix{\text{si } x \ge 0\vphantom{2x - 1 \text{si } x \ge 0} \cr \text{si } x < 0\vphantom{x^2 \text{si } x < 0}}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -29,7 +27,7 @@ Analice la existencia de los siguiente límites de funciones escalares de una va
 
 **a)** Es una indeterminación $\frac00$. Factorizamos $x^2 - 1 = (x-1)(x+1)$ y simplificamos (vale porque $x \ne 1$):
 
-$$\lim_{x\to1}\frac{(x-1)(x+1)}{x-1} = \lim_{x\to1}(x+1) = 2$$
+$$\lim_ {x\to1}\frac{(x-1)(x+1)}{x-1} = \lim_ {x\to1}(x+1) = 2$$
 
 **b)** Como aparece $|x|$, calculamos los límites laterales:
 
@@ -62,7 +60,7 @@ Son distintos ⇒ no existe.
 
 ### 02) Dominio natural de una función vectorial
 
-¿Por qué existe el $\displaystyle\lim_{u\to0} \left(\frac{\mathop{\mathrm{sen}}(u)}{|u|},\ u\ln(u)\right)$ pero no existe el $\displaystyle\lim_{u\to0} \left(\frac{\mathop{\mathrm{sen}}(u)}{|u|},\ u\right)$?
+¿Por qué existe el $\displaystyle\lim_ {u\to0} \left(\frac{\mathop{\mathrm{sen}}(u)}{|u|},\ u\ln(u)\right)$ pero no existe el $\displaystyle\lim_ {u\to0} \left(\frac{\mathop{\mathrm{sen}}(u)}{|u|},\ u\right)$?
 
 <details>
 <summary><b>Solución</b></summary>
@@ -134,15 +132,11 @@ Represente el conjunto imagen de las siguientes funciones vectoriales de una var
 - e) $\vec g : D \subset \Re \to \Re^2 \ /\ \vec g(x) = (x,\ x^2)$ con $D = \lbrace x \in \Re \ /\ |x| > 1\rbrace$
 - f)
 
-  ```math
-  \vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}
-  ```
+  $$\vec g(u) = \left\lbrace\matrix{u^2 + 1\vphantom{u^2 + 1 \text{si } u \ge 0} \cr u^2\vphantom{u^2 \text{si } u < 0}}\quad \matrix{\text{si } u \ge 0\vphantom{u^2 + 1 \text{si } u \ge 0} \cr \text{si } u < 0\vphantom{u^2 \text{si } u < 0}}\right.$$
 
 > **Fe de erratas (31/07/18):** en el ítem 04-f dice
 >
-> ```math
-> \vec g(u) = \begin{cases} u^2 + 1 & \text{si } u \ge 0 \cr u^2 & \text{si } u < 0 \end{cases}
-> ```
+> $$\vec g(u) = \left\lbrace\matrix{u^2 + 1\vphantom{u^2 + 1 \text{si } u \ge 0} \cr u^2\vphantom{u^2 \text{si } u < 0}}\quad \matrix{\text{si } u \ge 0\vphantom{u^2 + 1 \text{si } u \ge 0} \cr \text{si } u < 0\vphantom{u^2 \text{si } u < 0}}\right.$$
 >
 > **debe decir**
 >
@@ -166,7 +160,7 @@ Represente el conjunto imagen de las siguientes funciones vectoriales de una var
 
 **c)** $(\cos\varphi, \mathop{\mathrm{sen}}\varphi)$ con $\varphi \in [0,\pi]$: es la **semicircunferencia** superior de radio 1, recorrida de $(1,0)$ a $(-1,0)$ ⇒ **es curva**.
 
-**d)** $(t, 2t, 1 - t) = (0, 0, 1) + t\thinspace(1, 2, -1)$: es una **recta en $\Re^3$** ⇒ **es curva**.
+**d)** $(t, 2t, 1 - t) = (0, 0, 1) + t\thinspace(1, 2, -1)$: es una **recta en** $\Re^3$ ⇒ **es curva**.
 
 **e)** $(x, x^2)$ con $|x| > 1$: son dos arcos separados de la parábola $y = x^2$, uno con $x < -1$ y otro con $x > 1$. El dominio $(-\infty,-1)\cup(1,+\infty)$ **no es un intervalo** (es desconexo) ⇒ **no es curva**.
 
@@ -216,19 +210,13 @@ Analice la existencia de los siguientes límites de campos escalares.
 - n) $\displaystyle\lim_{(x,y)\to(0,0)} (x + y)\mathop{\mathrm{sen}}(1/x)\cos(1/y)$
 - o) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  ```math
-  f(x,y) = \begin{cases} x^3/(x^2 - y^2) & \text{si } x^2 - y^2 \ne 0 \cr 0 & \text{si } x^2 - y^2 = 0 \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{x^3/(x^2 - y^2)\vphantom{x^3/(x^2 - y^2) \text{si } x^2 - y^2 \ne 0} \cr 0\vphantom{0 \text{si } x^2 - y^2 = 0}}\quad \matrix{\text{si } x^2 - y^2 \ne 0\vphantom{x^3/(x^2 - y^2) \text{si } x^2 - y^2 \ne 0} \cr \text{si } x^2 - y^2 = 0\vphantom{0 \text{si } x^2 - y^2 = 0}}\right.$$
 - p) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  ```math
-  f(x,y) = \begin{cases} xy & \text{si } y \ge x \cr x\mathop{\mathrm{sen}}(\frac{1}{y}) & \text{si } y < x \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{xy\vphantom{xy \text{si } y \ge x} \cr x\mathop{\mathrm{sen}}(\frac{1}{y})\vphantom{x\mathop{\mathrm{sen}}(\frac{1}{y}) \text{si } y < x}}\quad \matrix{\text{si } y \ge x\vphantom{xy \text{si } y \ge x} \cr \text{si } y < x\vphantom{x\mathop{\mathrm{sen}}(\frac{1}{y}) \text{si } y < x}}\right.$$
 - q) $\displaystyle\lim_{(x,y)\to(0,0)} f(x,y)$ si
 
-  ```math
-  f(x,y) = \begin{cases} (x + y)/(x^2 + xy + y^2) & \text{si } (x,y) \ne (0,0) \cr 0 & \text{si } (x,y) = (0,0) \end{cases}
-  ```
+  $$f(x,y) = \left\lbrace\matrix{(x + y)/(x^2 + xy + y^2)\vphantom{(x + y)/(x^2 + xy + y^2) \text{si } (x,y) \ne (0,0)} \cr 0\vphantom{0 \text{si } (x,y) = (0,0)}}\quad \matrix{\text{si } (x,y) \ne (0,0)\vphantom{(x + y)/(x^2 + xy + y^2) \text{si } (x,y) \ne (0,0)} \cr \text{si } (x,y) = (0,0)\vphantom{0 \text{si } (x,y) = (0,0)}}\right.$$
 
 <details>
 <summary><b>Solución</b></summary>
@@ -269,7 +257,7 @@ Queda $\dfrac{uv}{u^2+v^2}$ con $(u,v)\to(0,0)$. Por $v = mu$ da $\dfrac{m}{1+m^
 
 **e)** Infinitésimo por acotada:
 
-$$\frac{3x^2y}{x^2+y^2} = \underbrace{3y}_{\to 0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_{\in[0,1]} \to 0$$
+$$\frac{3x^2y}{x^2+y^2} = \underbrace{3y}_ {\to 0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_ {\in[0,1]} \to 0$$
 
 **f)** En polares:
 
@@ -307,13 +295,13 @@ $$0 < e^{-y/x^2} < e^{-1/(2x^2)} \xrightarrow[x\to0]{} 0$$
 
 Por el sándwich, $L = 0$.
 
-**m)** $y^3 + 1 \to 1$, pero $\cos\negthinspace\left(\dfrac{1}{x^2+y^2}\right)$ oscila. Sobre $y = 0$ queda $\cos(1/x^2)$, que no tiene límite: sobre $x_n = \frac{1}{\sqrt{2n\pi}}$ vale 1 y sobre $x_n = \frac{1}{\sqrt{(2n+1)\pi}}$ vale $-1$ ⇒ $\nexists L$.
+**m)** $y^3 + 1 \to 1$, pero $\cos\negthinspace\left(\dfrac{1}{x^2+y^2}\right)$ oscila. Sobre $y = 0$ queda $\cos(1/x^2)$, que no tiene límite: sobre $x_ n = \frac{1}{\sqrt{2n\pi}}$ vale 1 y sobre $x_ n = \frac{1}{\sqrt{(2n+1)\pi}}$ vale $-1$ ⇒ $\nexists L$.
 
 **n)** Infinitésimo por acotada:
 
-$$\underbrace{(x + y)}_{\to 0}\cdot\underbrace{\mathop{\mathrm{sen}}(1/x)\cos(1/y)}_{|\cdot|\le 1} \to 0$$
+$$\underbrace{(x + y)}_ {\to 0}\cdot\underbrace{\mathop{\mathrm{sen}}(1/x)\cos(1/y)}_ {|\cdot|\le 1} \to 0$$
 
-**o)** Por rectas $y = mx$ (con $m \ne \pm1$) da $\dfrac{x^3}{x^2(1 - m^2)} = \dfrac{x}{1-m^2} \to 0$. Sobre las rectas $y = \pm x$, $f = 0$. Todo da 0, pero buscamos una **curva de nivel $k \ne 0$** que pase por el origen:
+**o)** Por rectas $y = mx$ (con $m \ne \pm1$) da $\dfrac{x^3}{x^2(1 - m^2)} = \dfrac{x}{1-m^2} \to 0$. Sobre las rectas $y = \pm x$, $f = 0$. Todo da 0, pero buscamos una **curva de nivel** $k \ne 0$ que pase por el origen:
 
 $$\frac{x^3}{x^2 - y^2} = k \iff y^2 = x^2 - \frac{x^3}{k} = x^2\left(1 - \frac{x}{k}\right)$$
 
@@ -321,7 +309,7 @@ Para $x$ cerca de 0 el paréntesis es positivo, así que $y = \pm x\sqrt{1 - x/k
 
 ![Curvas de nivel de x³/(x²−y²): todas llegan al origen](img/tp03-ej05o.svg)
 
-**p)** Usamos el teorema de la **unión finita**: el dominio es $S_1 \cup S_2$, con $S_1 = \lbrace y \ge x\rbrace$ y $S_2 = \lbrace y < x\rbrace$.
+**p)** Usamos el teorema de la **unión finita**: el dominio es $S_ 1 \cup S_ 2$, con $S_ 1 = \lbrace y \ge x\rbrace$ y $S_ 2 = \lbrace y < x\rbrace$.
 
 - En $S_1$: $|xy| \to 0$.
 - En $S_2$: $|x\mathop{\mathrm{sen}}(1/y)| \le |x| \to 0$.
@@ -384,15 +372,15 @@ $D = \lbrace(x,y) : |x| < 1,\ x \ne 0\rbrace$: dos franjas verticales abiertas.
 
 La frontera son las rectas $x = -1$, $x = 0$ y $x = 1$.
 
-**b) Puntos $(\pm1, y_0)$:** cuando $x \to \pm1$, $1 - x^2 \to 0^+$ ⇒ $\ln(1 - x^2) \to -\infty$. El numerador está acotado ($|\mathop{\mathrm{sen}}| \le 1$):
+**b) Puntos** $(\pm1, y_0)$: cuando $x \to \pm1$, $1 - x^2 \to 0^+$ ⇒ $\ln(1 - x^2) \to -\infty$. El numerador está acotado ($|\mathop{\mathrm{sen}}| \le 1$):
 
 $$|f| \le \frac{1}{|\ln(1-x^2)|} \to 0$$
 
 Por lo tanto el límite es 0.
 
-**Puntos $(0, y_0)$:** cerca de $x = 0$ usamos $\ln(1 - x^2) \approx -x^2$ y $\mathop{\mathrm{sen}}(xy) \approx xy$. Más precisamente:
+**Puntos** $(0, y_0)$: cerca de $x = 0$ usamos $\ln(1 - x^2) \approx -x^2$ y $\mathop{\mathrm{sen}}(xy) \approx xy$. Más precisamente:
 
-$$f = \underbrace{\frac{\mathop{\mathrm{sen}}(xy)}{xy}}_{\to 1}\cdot\underbrace{\frac{-x^2}{\ln(1-x^2)}}_{\to 1}\cdot\left(-\frac{y}{x}\right)$$
+$$f = \underbrace{\frac{\mathop{\mathrm{sen}}(xy)}{xy}}_ {\to 1}\cdot\underbrace{\frac{-x^2}{\ln(1-x^2)}}_ {\to 1}\cdot\left(-\frac{y}{x}\right)$$
 
 (si $y = 0$, $f = 0$). El límite de $f$ es entonces el de $-\dfrac{y}{x}$:
 
@@ -404,7 +392,7 @@ $$f = \underbrace{\frac{\mathop{\mathrm{sen}}(xy)}{xy}}_{\to 1}\cdot\underbrace{
 **Respuesta:**
 
 - a) $D = \lbrace(x,y) \in \Re^2 / |x| < 1 \wedge x \ne 0\rbrace$.
-- b) $\nexists \displaystyle\lim_{(x,y)\to(0,y_0)} f(x,y)$, $\ \displaystyle\lim_{(x,y)\to(-1,y_0)} f(x,y) = \lim_{(x,y)\to(1,y_0)} f(x,y) = 0$.
+- b) $\nexists \displaystyle\lim_ {(x,y)\to(0,y_ 0)} f(x,y)$, $\ \displaystyle\lim_ {(x,y)\to(-1,y_ 0)} f(x,y) = \lim_ {(x,y)\to(1,y_ 0)} f(x,y) = 0$.
 
 </details>
 
@@ -429,8 +417,8 @@ Analice la existencia de los siguientes límites.
 
 **a)** Por dos caminos:
 
-- Sobre el eje $x$ (puntos $(x, 0, 0)$): $\dfrac{x}{x} = 1$.
-- Sobre el eje $z$ (puntos $(0,0,z)$): $\dfrac{-z}{z} = -1$.
+- Sobre el eje $x$ (puntos $(x, 0, 0){}$): $\dfrac{x}{x} = 1$.
+- Sobre el eje $z$ (puntos $(0,0,z){}$): $\dfrac{-z}{z} = -1$.
 
 Son distintos ⇒ $\nexists L$.
 
@@ -443,7 +431,7 @@ Son distintos ⇒ $\nexists L$.
 
 **c)** Diferencia de cuadrados en el denominador: $16 - x^2y^2 = (4 - xy)(4 + xy)$. Con $u = 4 - xy \to 0$:
 
-$$\frac{\mathop{\mathrm{sen}}(4 - xy)}{(4 - xy)(4 + xy)} = \underbrace{\frac{\mathop{\mathrm{sen}}u}{u}}_{\to 1}\cdot\underbrace{\frac{1}{4 + xy}}_{\to 1/8} \to \frac18$$
+$$\frac{\mathop{\mathrm{sen}}(4 - xy)}{(4 - xy)(4 + xy)} = \underbrace{\frac{\mathop{\mathrm{sen}}u}{u}}_ {\to 1}\cdot\underbrace{\frac{1}{4 + xy}}_ {\to 1/8} \to \frac18$$
 
 **d)** Por dos caminos:
 
@@ -520,9 +508,7 @@ Sea $C$ la curva de ecuación $\vec X = (t,\ t^2,\ 2t^2)$ con $t \in \Re$.
 
 **a)** Eliminamos el parámetro: $x = t$, $y = t^2 = x^2$, $z = 2t^2 = 2x^2$. Entonces:
 
-```math
-C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases} \quad\text{o también}\quad C: \begin{cases} y = x^2 \cr z = 2y \end{cases}
-```
+$$C: \left\lbrace\matrix{y = x^2 \cr z = 2x^2}\right. \quad\text{o también}\quad C: \left\lbrace\matrix{y = x^2 \cr z = 2y}\right.$$
 
 Son dos cilindros parabólicos (primera forma), o un cilindro parabólico y un plano (segunda forma).
 
@@ -544,15 +530,11 @@ Verificamos con los puntos de $C$: $x^2 + y = t^2 + t^2 = 2t^2 = z$ ✓. Todos l
 
 - a) Por ejemplo
 
-  ```math
-  C: \begin{cases} y = x^2 \cr z = 2x^2 \end{cases}
-  ```
+  $$C: \left\lbrace\matrix{y = x^2 \cr z = 2x^2}\right.$$
 
   (1); también podría ser
 
-  ```math
-  C: \begin{cases} y = x^2 \cr z = 2y \end{cases}
-  ```
+  $$C: \left\lbrace\matrix{y = x^2 \cr z = 2y}\right.$$
 
   (2).
 - b) La forma (2) muestra que los puntos de $C$ están sobre el plano de ecuación $z = 2y$; por lo tanto $C$ es una curva plana.
@@ -783,7 +765,7 @@ Sea $f(x,y) = x^3/(x^2 + y^2)$ si $(x,y) \ne (0,0)$, $f(0,0) = 0$.
 
 **a)** Escribimos $f$ como infinitésimo por acotada:
 
-$$f(x,y) = \underbrace{x}_{\to 0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_{0\thinspace\le\thinspace\cdot\thinspace\le\thinspace1}$$
+$$f(x,y) = \underbrace{x}_ {\to 0}\cdot\underbrace{\frac{x^2}{x^2+y^2}}_ {0\thinspace\le\thinspace\cdot\thinspace\le\thinspace1}$$
 
 En todo entorno reducido del origen vale $\left|\dfrac{x^2}{x^2+y^2}\right| \le 1$. Entonces $|f(x,y)| \le |x| \to 0$, y el límite es $0 = f(0,0)$ ⇒ continua.
 
@@ -816,17 +798,17 @@ Sean $\vec f$ y $\vec g$ de $\Re^3$ en $\Re^3$ campos vectoriales continuos, dem
 <details>
 <summary>Solución paso a paso</summary>
 
-**Paso 1 — Componentes.** Sean $\vec f = (f_1, f_2, f_3)$ y $\vec g = (g_1, g_2, g_3)$. Como $\vec f$ y $\vec g$ son continuos, **cada componente** $f_i$, $g_i$ es un campo escalar continuo (un campo vectorial es continuo si y sólo si lo son sus componentes).
+**Paso 1 — Componentes.** Sean $\vec f = (f_ 1, f_ 2, f_ 3)$ y $\vec g = (g_ 1, g_ 2, g_ 3)$. Como $\vec f$ y $\vec g$ son continuos, **cada componente** $f_ i$, $g_ i$ es un campo escalar continuo (un campo vectorial es continuo si y sólo si lo son sus componentes).
 
 **Paso 2 — Producto escalar.**
 
-$$h = \vec f\cdot\vec g = f_1g_1 + f_2g_2 + f_3g_3$$
+$$h = \vec f\cdot\vec g = f_ 1g_ 1 + f_ 2g_ 2 + f_ 3g_ 3$$
 
 Es suma de productos de campos escalares continuos ⇒ continuo.
 
 **Paso 3 — Producto vectorial.**
 
-$$\vec w = \vec f\times\vec g = \big(f_2g_3 - f_3g_2,\ \ f_3g_1 - f_1g_3,\ \ f_1g_2 - f_2g_1\big)$$
+$$\vec w = \vec f\times\vec g = \big(f_ 2g_ 3 - f_ 3g_ 2,\ \ f_ 3g_ 1 - f_ 1g_ 3,\ \ f_ 1g_ 2 - f_ 2g_ 1\big)$$
 
 Cada componente es una resta de productos de continuos ⇒ continua. Como sus tres componentes son continuas, $\vec w$ es continuo. $\blacksquare$
 
@@ -849,11 +831,11 @@ Defina límite de un campo cuando $\vec X \to \vec A$ acercándose por una curva
 <details>
 <summary><b>Solución</b></summary>
 
-**Respuesta:** sea $C$ una curva parametrizada por $\vec g: I \to \Re^n$ continua, con $\vec g(t_0) = \vec A$, y con $\vec A$ punto de acumulación de $C \cap D_f$. El límite de $f$ acercándose a $\vec A$ por $C$ es el límite restringido a $C$:
+**Respuesta:** sea $C$ una curva parametrizada por $\vec g: I \to \Re^n$ continua, con $\vec g(t_ 0) = \vec A$, y con $\vec A$ punto de acumulación de $C \cap D_ f$. El límite de $f$ acercándose a $\vec A$ por $C$ es el límite restringido a $C$:
 
-$$\lim_{\substack{\vec X\to\vec A \cr \vec X\in C}} f(\vec X) = \lim_{t\to t_0} f(\vec g(t))$$
+$$\lim_ {\substack{\vec X\to\vec A \cr \vec X\in C}} f(\vec X) = \lim_ {t\to t_ 0} f(\vec g(t))$$
 
-Es decir: $L_C$ es ese límite si $\forall\varepsilon>0\ \exists\delta>0$ tal que si $\vec X \in C \cap D_f$ y $0 < \Vert\vec X - \vec A\Vert < \delta$, entonces $|f(\vec X) - L_C| < \varepsilon$.
+Es decir: $L_ C$ es ese límite si $\forall\varepsilon>0\ \exists\delta>0$ tal que si $\vec X \in C \cap D_ f$ y $0 < \Vert\vec X - \vec A\Vert < \delta$, entonces $|f(\vec X) - L_ C| < \varepsilon$.
 
 </details>
 
@@ -868,9 +850,7 @@ Indique un ejemplo de campo escalar con una discontinuidad evitable.
 
 **Respuesta:**
 
-```math
-f(x,y) = \begin{cases} \dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}
-```
+$$f(x,y) = \left\lbrace\matrix{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2}\vphantom{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} (x,y)\ne(0,0)} \cr 0\vphantom{0 (x,y) = (0,0)}}\quad \matrix{(x,y)\ne(0,0)\vphantom{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} (x,y)\ne(0,0)} \cr (x,y) = (0,0)\vphantom{0 (x,y) = (0,0)}}\right.$$
 
 El límite en el origen existe y vale 1, pero $f(0,0) = 0 \ne 1$. Redefiniendo $f(0,0) = 1$ queda continua.
 
@@ -887,9 +867,7 @@ Indique un ejemplo de campo escalar con una discontinuidad esencial.
 
 **Respuesta:**
 
-```math
-f(x,y) = \begin{cases} \dfrac{2xy}{x^2+y^2} & (x,y)\ne(0,0) \cr 0 & (x,y) = (0,0) \end{cases}
-```
+$$f(x,y) = \left\lbrace\matrix{\dfrac{2xy}{x^2+y^2}\vphantom{\dfrac{2xy}{x^2+y^2} (x,y)\ne(0,0)} \cr 0\vphantom{0 (x,y) = (0,0)}}\quad \matrix{(x,y)\ne(0,0)\vphantom{\dfrac{2xy}{x^2+y^2} (x,y)\ne(0,0)} \cr (x,y) = (0,0)\vphantom{0 (x,y) = (0,0)}}\right.$$
 
 El límite en el origen no existe: por $y = mx$ da $\dfrac{2m}{1+m^2}$. Ningún valor de $f(0,0)$ la hace continua.
 
