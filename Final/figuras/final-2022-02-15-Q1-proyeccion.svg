@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453" height="426" viewBox="0 0 453 426" font-family="sans-serif" font-size="15">
+<rect width="100%" height="100%" fill="white"/>
+<polygon points="78.0,357.0 78.0,87.0 348.0,87.0" fill="#bcd3ee" fill-opacity="0.9" stroke="none"/>
+<line x1="24.0" y1="357.0" x2="429.0" y2="357.0" stroke="#444"/>
+<line x1="78.0" y1="402.0" x2="78.0" y2="24.0" stroke="#444"/>
+<text x="417.0" y="375.0" fill="black" font-size="15">x</text>
+<text x="86.0" y="36.0" fill="black" font-size="15">z</text>
+<text x="162.0" y="375.0" fill="black" font-size="15">1</text>
+<text x="342.0" y="375.0" fill="black" font-size="15">3</text>
+<text x="52.0" y="272.0" fill="black" font-size="15">1</text>
+<text x="52.0" y="92.0" fill="black" font-size="15">3</text>
+<polyline points="78.0,357.0 78.0,87.0 348.0,87.0 78.0,357.0" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="78.0,222.0 85.8,238.2" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="78.0,222.0 70.2,238.2" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="213.0,87.0 196.8,94.8" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="213.0,87.0 196.8,79.2" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="213.0,222.0 218.9,205.0" fill="none" stroke="#b03030" stroke-width="2"/>
+<polyline points="213.0,222.0 230.0,216.1" fill="none" stroke="#b03030" stroke-width="2"/>
+<circle cx="168.0" cy="267.0" r="3" fill="#b03030"/>
+<text x="176.0" y="273.0" fill="black" font-size="15">(1, 2, 1)</text>
+<text x="132.0" y="159.0" fill="black" font-size="15" font-weight="bold">D</text>
+<text x="258.0" y="222.0" fill="#b03030" font-size="15">x = z</text>
+</svg>

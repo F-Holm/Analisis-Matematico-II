@@ -1,6 +1,6 @@
 # Unidad 7 — Polinomio de Taylor y extremos
 
-Resumen del material teórico de la unidad ([U07-Teoria-Taylor-Extremos.pdf](../aula-virtual/07-Taylor-Extremos/U07-Teoria-Taylor-Extremos.pdf)), de las [notas de clase sobre extremos](../aula-virtual/07-Taylor-Extremos/Notas-2021-06-29-Extremos.pdf) y de la hoja [Condición suficiente para n = 3](../aula-virtual/07-Taylor-Extremos/Extremos-Condicion-Suficiente-n3.pdf), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U07-Teoria-Taylor-Extremos.pdf](../aula-virtual/07-Taylor-Extremos/U07-Teoria-Taylor-Extremos.pdf)), de las [notas de clase sobre extremos](../aula-virtual/07-Taylor-Extremos/Notas-2021-06-29-Extremos.pdf) y de la hoja [Condición suficiente para n = 3](../aula-virtual/07-Taylor-Extremos/Extremos-Condicion-Suficiente-n3.pdf), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

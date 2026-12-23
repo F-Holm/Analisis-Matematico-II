@@ -1,6 +1,6 @@
 # Unidad 6 — Funciones compuestas e implícitas
 
-Resumen del material teórico de la unidad ([U06-Teoria-Funciones-Implicitas.pdf](../aula-virtual/06-Compuestas-Implicitas/U06-Teoria-Funciones-Implicitas.pdf)) y de la parte de regla de la cadena del [pizarrón de clase de la Unidad 5](../aula-virtual/05-Diferenciabilidad/Pizarron-2025-06-03-Diferencial-Compuestas.pdf), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U06-Teoria-Funciones-Implicitas.pdf](../aula-virtual/06-Compuestas-Implicitas/U06-Teoria-Funciones-Implicitas.pdf)) y de la parte de regla de la cadena del [pizarrón de clase de la Unidad 5](../aula-virtual/05-Diferenciabilidad/Pizarron-2025-06-03-Diferencial-Compuestas.pdf), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

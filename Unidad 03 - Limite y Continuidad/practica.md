@@ -831,6 +831,21 @@ Defina límite de un campo cuando $\vec X \to \vec A$ acercándose por una curva
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Idea.** En una variable, a un punto solo se llega desde la izquierda o desde la derecha. En el plano se puede llegar por infinitos caminos: rectas, parábolas, espirales. El límite por una curva mira qué valor toma $f$ **solo** sobre los puntos de esa curva.
+
+**Cómo se calcula.** Si la curva está parametrizada por $\vec g(t)$ y pasa por $\vec A$ cuando $t = t_ 0$, se reemplaza: $f(\vec g(t))$ es una función de **una** variable, y se calcula su límite cuando $t\to t_ 0$ como en Análisis I.
+
+**Ejemplo.** $f(x,y) = \dfrac{xy}{x^2 + y^2}$ por la recta $\vec g(t) = (t,\ 2t)$ hacia el origen: $f(t,2t) = \dfrac{2t^2}{5t^2} = \dfrac25$, que tiende a $\dfrac25$.
+
+**Para qué sirve.** Si por dos curvas distintas se obtienen límites distintos, el límite (doble) no existe. Que coincidan por muchas curvas no prueba que exista.
+
+**Por qué se pide punto de acumulación.** Para que haya puntos de la curva (y del dominio) tan cerca de $\vec A$ como se quiera; si no, no hay hacia dónde "acercarse".
+
+</details>
+
 **Respuesta:** sea $C$ una curva parametrizada por $\vec g: I \to \Re^n$ continua, con $\vec g(t_ 0) = \vec A$, y con $\vec A$ punto de acumulación de $C \cap D_ f$. El límite de $f$ acercándose a $\vec A$ por $C$ es el límite restringido a $C$:
 
 $$\lim_ {\substack{\vec X\to\vec A \cr \vec X\in C}} f(\vec X) = \lim_ {t\to t_ 0} f(\vec g(t))$$
@@ -848,6 +863,21 @@ Indique un ejemplo de campo escalar con una discontinuidad evitable.
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una discontinuidad evitable.** $f$ es continua en $\vec A$ si $\displaystyle \lim_ {\vec X\to\vec A}f(\vec X) = f(\vec A)$. La discontinuidad es **evitable** cuando el límite existe pero no coincide con $f(\vec A)$ (o $f$ no está definida ahí). Se "evita" redefiniendo el valor en ese punto.
+
+**Cómo construir el ejemplo.** Se busca una expresión con límite conocido y se le asigna a propósito otro valor en el punto.
+
+**Paso 1: el límite.** Con $u = x^2 + y^2$, cuando $(x,y)\to(0,0)$ vale $u\to0$, y $\dfrac{\mathop{\mathrm{sen}}u}{u}\to1$ (límite notable de Análisis I).
+
+**Paso 2: comparar con el valor.** Se definió $f(0,0) = 0$, que es distinto de $1$. Entonces $f$ no es continua en el origen, pero el límite existe.
+
+**Paso 3: evitarla.** Si en cambio se define $f(0,0) = 1$, el límite coincide con el valor y $f$ pasa a ser continua.
+
+</details>
+
 **Respuesta:**
 
 $$f(x,y) = \left\lbrace\matrix{\dfrac{\mathop{\mathrm{sen}}(x^2+y^2)}{x^2+y^2} \cr 0}\quad \matrix{(x,y)\ne(0,0) \cr (x,y) = (0,0)}\right.$$
@@ -864,6 +894,25 @@ Indique un ejemplo de campo escalar con una discontinuidad esencial.
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una discontinuidad esencial.** Es cuando el límite en el punto **no existe**. Entonces no hay ningún valor que se pueda asignar a $f(\vec A)$ para hacerla continua.
+
+**Cómo probar que el límite no existe.** Alcanza con encontrar dos caminos hacia el punto por los que $f$ tienda a valores distintos.
+
+**Paso 1: rectas por el origen.** Sobre $y = mx$ (con $x\ne0$):
+
+$$f(x,mx) = \frac{2x\cdot mx}{x^2 + m^2x^2} = \frac{2m}{1 + m^2}$$
+
+Es una constante que depende de $m$.
+
+**Paso 2: comparar.** Con $m = 0$ da $0$; con $m = 1$ da $1$. Dos caminos con límites distintos.
+
+**Conclusión.** El límite doble no existe, y por lo tanto ningún valor de $f(0,0)$ la vuelve continua: la discontinuidad es esencial.
+
+</details>
 
 **Respuesta:**
 
@@ -913,6 +962,23 @@ Indique un ejemplo de campo escalar que tenga límite, aún con límites sucesiv
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué son los límites sucesivos (iterados).** Se calcula primero el límite en una variable con la otra fija, y después en la otra: $\displaystyle \lim_ {x\to0}\left(\lim_ {y\to0}f(x,y)\right)$. No es lo mismo que el límite doble, donde $(x,y)$ se acerca de cualquier forma.
+
+**Paso 1: el límite doble existe.** Como $|\mathop{\mathrm{sen}}|\le1$:
+
+$$|f(x,y)|\le|x|\cdot1 + |y|\cdot1 = |x| + |y|$$
+
+Cuando $(x,y)\to(0,0)$, el lado derecho tiende a $0$. Por el teorema del sándwich ("acotada por algo que tiende a 0"), $f\to0$.
+
+**Paso 2: el iterado no existe.** Fijando $x\ne0$ y haciendo $y\to0$: el término $y\mathop{\mathrm{sen}}(1/x)\to0$, pero $x\mathop{\mathrm{sen}}(1/y)$ oscila entre $-|x|$ y $|x|$ sin estabilizarse. El límite interior no existe, así que el iterado tampoco.
+
+**Moraleja.** El límite doble puede existir aunque los iterados no; los iterados solo sirven para descartar (si existen y son distintos, el doble no existe).
+
+</details>
+
 **Respuesta:** $f(x,y) = x\mathop{\mathrm{sen}}(1/y) + y\mathop{\mathrm{sen}}(1/x)$ en el origen.
 
 - **Tiene límite 0:** $|f| \le |x| + |y| \to 0$.
@@ -928,6 +994,17 @@ Indique un ejemplo de campo escalar que tenga límite, aún con límites sucesiv
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Recordatorio.** Un límite restringido es el límite de $f$ mirando solo los puntos de un subconjunto $S$ del dominio. El teorema dice: si el límite doble existe y vale $L$, el restringido a cualquier $S$ (que llegue a $\vec A$) también existe y vale $L$.
+
+**Por qué los iterados son distintos.** En un límite iterado primero se hace tender una variable con la otra **fija** (por ejemplo $x\ne0$ fijo), es decir, se calcula un límite en un punto $(x,0)$ que **no** es el origen. Por eso no es un límite restringido hacia $\vec A$ y puede no existir.
+
+**Por qué con curvas no pasa.** Una curva que llega a $\vec A$ es un subconjunto del que $\vec A$ es punto de acumulación. Si el límite doble existe, por el teorema el límite por la curva existe y es el mismo. No puede haber un ejemplo así.
+
+</details>
 
 **Respuesta:** **No.** Si existe $\lim_{\vec X\to\vec A} f = L$, entonces, por el teorema de los límites restringidos, el límite restringido a **cualquier** subconjunto del que $\vec A$ sea punto de acumulación existe y vale $L$. En particular, existe por toda curva que llegue a $\vec A$ dentro del dominio. A diferencia de los límites sucesivos, el límite por una curva es un límite restringido.
 

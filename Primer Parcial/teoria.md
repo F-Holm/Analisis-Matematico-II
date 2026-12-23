@@ -147,7 +147,7 @@ $$\frac{dy}{y + 1} = (x - 2)\thinspace dx \ \Rightarrow\ \ln|y + 1| = \frac{x^2}
 4. Con esa $v$, despejar $u'$ e integrar **con constante**.
 5. Armar $y = uv$.
 
-**Ejemplo** ([1.er Parcial 05/05/2017, P1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_6705.JPG)).
+**Ejemplo** ([1.er Parcial 05/05/2017, P1](../UTNianos/parciales/primer-parcial-2017-05-05-resolucion-hoja-1.jpg)).
 
 > Halle la SG de $\cos(x)\thinspace y' + \mathop{\mathrm{sen}}(x)\thinspace y = 1$.
 
@@ -251,7 +251,7 @@ Por lo tanto $w = uv = -\dfrac x2 - \dfrac14 + Ce^{2x}$.
 4. Resolver la EDO nueva.
 5. Si se pide, elegir la curva que pasa por el punto dado.
 
-**Ejemplo** ([1.er Parcial 08/10/2014, P1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)).
+**Ejemplo** ([1.er Parcial 08/10/2014, P1](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)).
 
 > Halle la familia de curvas ortogonales a $x = ky^2$ y, de ella, la curva que pasa por $(2,4)$.
 
@@ -409,7 +409,7 @@ $$\frac{ky^6}{k^2y^6 + y^6} = \frac{k}{k^2 + 1}$$
 3. O bien pasar a polares y mostrar $|f - L| \le g(r)\thinspace h(\theta)$, con $g(r) \to 0$ y $h$ acotada.
 4. Límites notables: $\dfrac{\mathop{\mathrm{sen}} u}{u} \to 1$, $\dfrac{1 - \cos u}{u^2} \to \dfrac12$, $\dfrac{e^u - 1}{u} \to 1$, $\dfrac{\ln(1 + u)}{u} \to 1$.
 
-**Ejemplo** ([1.er Parcial 08/10/2014, T1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)).
+**Ejemplo** ([1.er Parcial 08/10/2014, T1](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)).
 
 > Determine si $f(x,y) = \dfrac{x^3 - y^3}{x^2 + y^2}$, con $f(0,0) = 0$, es continua en $(0,0)$.
 
@@ -497,7 +497,7 @@ En el último paso se usó $a^2 + 2b^2 = (a^2 + b^2) + b^2 = 1 + b^2$.
 
 **Cómo se reconoce.** "Analice la continuidad y la existencia de derivadas direccionales en…". Se combinan los Tipos 10, 11 y 13.
 
-**Ejemplo** ([1.er Parcial 1C 2014, E1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/AMII%20-%202014-05-26%20-%201er%20Parcial%20Campillo.jpg)).
+**Ejemplo** ([1.er Parcial 1C 2014, E1](../UTNianos/parciales/primer-parcial-2014-05-29-enunciado-parte-1.jpg)).
 
 > Sea $f(x,y) = \dfrac{x^2 + 2y^2}{x - y^2}$ si $x \ne y^2$, y $f(x,y) = 0$ si $x = y^2$. a) Analice la continuidad en el origen. b) ¿Existen las derivadas direccionales en $(0,0)$? c) ¿Se puede aplicar la fórmula de cálculo para las derivadas direccionales?
 
@@ -522,7 +522,7 @@ El valor depende de $k$: el límite no existe y $f$ **no es continua**.
 
 **Qué hay que saber.** Una **curva** es la imagen de una función continua $\vec g: I \to \mathbb{R}^n$. Un **punto regular** es uno donde $\vec g$ es derivable con $\vec g'(t) \ne \vec 0$.
 
-**Ejemplo** ([1.er Parcial 1C 2014, T1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/AMII%20-%202014-05-26%20-%201er%20Parcial%20Campillo%282%29.jpg)).
+**Ejemplo** ([1.er Parcial 1C 2014, T1](../UTNianos/parciales/primer-parcial-2014-05-29-enunciado-parte-2.jpg)).
 
 > Dada $C$: $z = y - x^2$, $x - y = 0$, demuestre que todos sus puntos son regulares y halle el plano normal en $(1,1,0)$.
 
@@ -643,7 +643,7 @@ $$\frac{f(h,k) - 0 - 0}{\sqrt{h^2 + k^2}} = \underbrace{\frac{k}{\sqrt{h^2 + k^2
 3. Calcular la normal en el punto.
 4. Armar el plano, o la recta normal.
 
-**Ejemplo** ([1.er Parcial 08/10/2014, P2](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)).
+**Ejemplo** ([1.er Parcial 08/10/2014, P2](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)).
 
 > Halle el plano tangente a $h(x,y,z) = x^3y^4 + x^2z^3 - yz^2 - 1 = 0$ en $(1,1,1)$.
 
@@ -723,7 +723,7 @@ Otros iguales: [Repaso R1](repaso-primer-parcial.md) (intersección con un plano
 2. Calcular el vector tangente a la curva y la normal a la superficie.
 3. La curva es perpendicular a la superficie si esos dos vectores son **paralelos**.
 
-**Ejemplo** ([1.er Parcial 1C 2014, E2](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/AMII%20-%202014-05-26%20-%201er%20Parcial%20Campillo.jpg)).
+**Ejemplo** ([1.er Parcial 1C 2014, E2](../UTNianos/parciales/primer-parcial-2014-05-29-enunciado-parte-1.jpg)).
 
 > Sea $S$ la superficie $\vec f(u,v) = (2u,\ u - v,\ u + v)$ y $C$: $x^2 + y + z = 2$, $x + z = 3$, con $x \ge 0$. Demuestre que $C$ es normal a $S$ en el punto común.
 
@@ -860,7 +860,7 @@ $$\nabla h(2,1) = \left(-\tfrac73,\ -\tfrac23\right)\begin{pmatrix} 4 & -4 \cr 3
 
 **Resultado:** derivada máxima $\dfrac{2\sqrt{613}}{3} \approx 16{,}51$; direcciones nulas $\pm\dfrac{(18, 17)}{\sqrt{613}}$.
 
-**Variante: derivada respecto de un vector** ([1.er Parcial 1C 2014, E4](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/AMII%20-%202014-05-26%20-%201er%20Parcial%20Campillo%282%29.jpg)).
+**Variante: derivada respecto de un vector** ([1.er Parcial 1C 2014, E4](../UTNianos/parciales/primer-parcial-2014-05-29-enunciado-parte-2.jpg)).
 
 > Sea $h = f\circ\vec g$, con $\vec g(x,y) = (2x - y^2,\ y - 3x)$ y $f(u,v)$ definida por $w - u + 2v + e^w = uv - 1$. Halle $\dfrac{\partial h}{\partial(-1,2)}(1,0)$ sin componer. ¿Es una derivada direccional?
 
@@ -961,7 +961,7 @@ Hf = \begin{pmatrix} 2y & 2x \cr 2x & 8y \end{pmatrix}
 | $(0, 1)$ | $16 > 0$ | $2 > 0$ | mínimo local | $-\frac53$ |
 | $(0, -1)$ | $16 > 0$ | $-2 < 0$ | máximo local | $\frac{11}{3}$ |
 
-**Variante con parámetros** ([1.er Parcial 08/10/2014, P4](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)): para que $(2,3)$ sea crítico de $x^2 + y^2 + ax + by - 10$, se impone $\nabla f(2,3) = \vec 0$: $4 + a = 0$ y $6 + b = 0$. Con $a = -4$ y $b = -6$, $H = 2\cdot2 - 0 = 4 > 0$ y $f''_ {xx} = 2 > 0$: es un mínimo local.
+**Variante con parámetros** ([1.er Parcial 08/10/2014, P4](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)): para que $(2,3)$ sea crítico de $x^2 + y^2 + ax + by - 10$, se impone $\nabla f(2,3) = \vec 0$: $4 + a = 0$ y $6 + b = 0$. Con $a = -4$ y $b = -6$, $H = 2\cdot2 - 0 = 4 > 0$ y $f''_ {xx} = 2 > 0$: es un mínimo local.
 
 ### Tipo 27: El hessiano no decide
 
@@ -1110,13 +1110,13 @@ De $f'_ y = 0$: $x = 0$ o $y = 0$. Con $x = 0$ el numerador de $f'_ x$ es $1 + y
 2. Como $\cos\theta \le 1$, resulta $f'(\vec A,\breve r) \le \Vert\nabla f(\vec A)\Vert$ para todo versor.
 3. La cota se alcanza: como $\nabla f(\vec A) \ne \vec 0$, se puede tomar $\breve r_ 0 = \dfrac{\nabla f(\vec A)}{\Vert\nabla f(\vec A)\Vert}$, y entonces $f'(\vec A, \breve r_ 0) = \dfrac{\nabla f\cdot\nabla f}{\Vert\nabla f\Vert} = \Vert\nabla f(\vec A)\Vert$. $\blacksquare$
 
-**Demostración 2: diferenciable implica continua** ([1.er Parcial 08/10/2014, T1](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)).
+**Demostración 2: diferenciable implica continua** ([1.er Parcial 08/10/2014, T1](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)).
 
 1. Se llama $\varepsilon(\vec h)$ al cociente de la definición, que tiende a 0. Entonces $f(\vec A + \vec h) - f(\vec A) = \nabla f(\vec A)\cdot\vec h + \Vert\vec h\Vert\thinspace \varepsilon(\vec h)$.
 2. Cuando $\vec h \to \vec 0$, los dos términos de la derecha tienden a 0.
 3. Por lo tanto $\lim\limits_{\vec h\to\vec 0}f(\vec A + \vec h) = f(\vec A)$. $\blacksquare$
 
-**Demostración 3: diferenciable implica derivable en toda dirección** ([1.er Parcial 1C 2014, T2](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/AMII%20-%202014-05-26%20-%201er%20Parcial%20Campillo%282%29.jpg)).
+**Demostración 3: diferenciable implica derivable en toda dirección** ([1.er Parcial 1C 2014, T2](../UTNianos/parciales/primer-parcial-2014-05-29-enunciado-parte-2.jpg)).
 
 1. En la definición de diferenciable se toma $\vec h = t\breve r$, con $t \to 0$ y $\Vert\breve r\Vert = 1$, de modo que $\Vert\vec h\Vert = |t|$:
 
@@ -1128,7 +1128,7 @@ $$\lim_{t\to0}\left[\frac{f(\vec A + t\breve r) - f(\vec A)}{t} - \nabla f(\vec 
 
 3. Entonces la derivada existe y vale $f'(\vec A,\breve r) = \nabla f(\vec A)\cdot\breve r$. $\blacksquare$
 
-**Demostración 4: una función vectorial es derivable si y sólo si lo son sus componentes** ([1.er Parcial 08/10/2014, T2](../UTNianos/La%20Gloria/AM2%20-%201er%20Parcial/08-11-14/IMG_1354.JPG)).
+**Demostración 4: una función vectorial es derivable si y sólo si lo son sus componentes** ([1.er Parcial 08/10/2014, T2](../UTNianos/parciales/primer-parcial-2014-10-08-enunciado.jpg)).
 
 El cociente incremental de $\vec\lambda = (\lambda_ 1, \dots, \lambda_ n)$ es un vector cuyas componentes son los cocientes incrementales de cada $\lambda_ i$. Un límite vectorial existe si y sólo si existe el límite de cada componente. Por lo tanto, $\vec\lambda'(t_ 0)$ existe si y sólo si existe cada $\lambda_ i'(t_ 0)$, y $\vec\lambda'(t_ 0) = (\lambda_ 1'(t_ 0), \dots, \lambda_ n'(t_ 0))$. $\blacksquare$
 

@@ -931,6 +931,23 @@ Demuestre que $Df(A)$ es la matriz asociada a la transformación lineal que figu
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Recordatorio: diferenciable.** $f$ es diferenciable en $A$ si existe una transformación lineal $T$ tal que $f(A + \vec h) - f(A) = T(\vec h) + \lVert\vec h\rVert\thinspace\varphi(\vec h)$ con $\varphi\to0$. Es decir, cerca de $A$ el incremento se parece a algo lineal.
+
+**Recordatorio: matriz asociada.** Toda transformación lineal $T:\Re^n\to\Re$ se escribe como un producto por una matriz fila $M$: $T(\vec h) = M\vec h$. La columna $j$ de $M$ es $T(\breve e_ j)$, donde $\breve e_ j$ es el versor del eje $j$. Por ejemplo, $\breve e_ 1 = (1,0,\dots,0)$.
+
+**Recordatorio:** $Df(A)$ es la matriz que tiene por elementos las derivadas parciales en $A$: $\left(\matrix{f'_ {x_ 1}(A) & \cdots & f'_ {x_ n}(A)}\right)$.
+
+**Paso 1: usar el ítem a).** Si $f$ es diferenciable, $f'(A,\vec r) = T(\vec r)$ para todo $\vec r$.
+
+**Paso 2: elegir** $\vec r = \breve e_ j$. La derivada direccional en la dirección del eje $j$ es la derivada parcial respecto de $x_ j$. Entonces $T(\breve e_ j) = f'_ {x_ j}(A)$.
+
+**Paso 3: comparar.** La columna $j$ de $M$ es $T(\breve e_ j) = f'_ {x_ j}(A)$, que es la columna $j$ de $Df(A)$. Como coinciden todas las columnas, $M = Df(A)$.
+
+</details>
+
 **Respuesta:** por el ítem a), $f'(A, \vec r) = T(\vec r)$. En particular, con los versores canónicos:
 
 $$T(\breve e_ j) = f'(A, \breve e_ j) = \frac{\partial f}{\partial x_ j}(A)$$
@@ -948,6 +965,25 @@ Proponga un ejemplo de función de varias variables que resulte derivable pero n
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué hay que mostrar.** Derivable significa que existen todas las derivadas direccionales $f'(\bar0,\breve r)$. Diferenciable es más fuerte: además tiene que valer $f'(\bar0,\breve r) = \nabla f(\bar0)\cdot\breve r$ para todo $\breve r$ (y el resto tiene que tender a cero). Basta encontrar una dirección donde esa fórmula falle.
+
+**Paso 1: las direccionales.** Con $\breve r = (u,v)$, $u^2 + v^2 = 1$:
+
+$$f'(\bar0,\breve r) = \lim_ {h\to0}\frac{f(hu,hv)}h = \lim_ {h\to0}\frac{h^3u^2v}{h\cdot h^2(u^2 + v^2)} = u^2v$$
+
+Existen en todas las direcciones: $f$ es derivable.
+
+**Paso 2: el gradiente.** Con $(u,v) = (1,0)$ y $(0,1)$ da $f'_ x = 0$ y $f'_ y = 0$, así que $\nabla f(\bar0) = (0,0)$.
+
+**Paso 3: comparar.** Si fuera diferenciable, todas las direccionales serían $\nabla f\cdot\breve r = 0$. Pero en $\breve r = \left(\frac1{\sqrt2},\frac1{\sqrt2}\right)$ vale $u^2v = \frac1{2\sqrt2}\ne0$.
+
+**Conclusión.** $f$ es derivable pero no diferenciable en el origen, que es un punto interior del dominio $\Re^2$.
+
+</details>
+
 **Respuesta:** $f(x,y) = \dfrac{x^2y}{x^2+y^2}$ con $f(0,0) = 0$ (ejercicio 04 b). Es derivable en toda dirección en el origen, con $f' = u^2v$, pero no es diferenciable, porque $\nabla f(\bar 0) = \bar 0$ y las direccionales no son todas nulas.
 
 </details>
@@ -960,6 +996,25 @@ Determine los casos en los que $\Delta w = dw$.
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es cada cosa.**
+- $\Delta w = f(\vec A + \vec h) - f(\vec A)$ es el incremento **real** de la función.
+- $dw = \nabla f(\vec A)\cdot\vec h$ es el diferencial: el incremento que predice la aproximación lineal (el plano tangente).
+
+La diferencia entre ambos es el error de aproximar por el plano tangente.
+
+**Cuándo el error es siempre cero.** Cuando la función coincide con su plano tangente, es decir, cuando la gráfica **es** un plano. Eso pasa exactamente si $f$ es afín: $f(\vec x) = \vec c\cdot\vec x + d$.
+
+**Verificación.** Si $f = \vec c\cdot\vec x + d$, entonces $\nabla f = \vec c$ y
+
+$$\Delta w = \vec c\cdot(\vec A + \vec h) + d - \vec c\cdot\vec A - d = \vec c\cdot\vec h = dw$$
+
+**Ejemplo donde no coinciden.** $f(x,y) = x^2$ en $(1,0)$ con $\vec h = (0.1,\ 0)$: $\Delta w = 1.21 - 1 = 0.21$ y $dw = 2\cdot0.1 = 0.2$.
+
+</details>
 
 **Respuesta:** $\Delta w - dw = \lVert\vec h\rVert\thinspace\varphi(\vec h)$ es el "resto" de la aproximación lineal. Es nulo para **todo** incremento si y sólo si $f$ es **afín**: $f(\vec x) = \vec c\cdot\vec x + d$ (un polinomio de grado $\le 1$). En ese caso $f(\vec A + \vec h) - f(\vec A) = \vec c\cdot\vec h = df$ exactamente. Para otras funciones puede coincidir sólo para algunos incrementos particulares.
 

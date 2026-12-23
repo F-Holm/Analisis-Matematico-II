@@ -1042,6 +1042,24 @@ Indique condiciones para que $f(x,y) = 0$ defina una curva plana que pasa por $\
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**El problema.** Una ecuación como $f(x,y) = 0$ no siempre se puede "despejar". Por ejemplo, $x^2 + y^2 - 1 = 0$ es una circunferencia: cerca de $(0,1)$ se puede escribir $y = \sqrt{1 - x^2}$, pero cerca de $(1,0)$ no se puede escribir $y$ como función de $x$, porque a cada $x\lt1$ le tocan dos valores de $y$.
+
+**El teorema de Cauchy-Dini (función implícita).** Da condiciones para que, **cerca** de un punto, la ecuación defina una función derivable.
+
+**Las condiciones, una por una.**
+1. $f\in C^1$ cerca de $\bar A$: hace falta para poder derivar y aproximar linealmente.
+2. $f(\bar A) = 0$: el punto tiene que estar sobre la curva.
+3. $f'_ y(\bar A)\ne0$: la curva no tiene tangente vertical ahí, así que se puede despejar $y = \varphi(x)$. Si en cambio $f'_ x(\bar A)\ne0$, se despeja $x = \psi(y)$.
+
+**En el ejemplo.** $\nabla f = (2x,\ 2y)$. En $(0,1)$, $f'_ y = 2\ne0$ y se despeja $y$. En $(1,0)$, $f'_ y = 0$ pero $f'_ x = 2\ne0$ y se despeja $x = \sqrt{1 - y^2}$.
+
+**Regularidad.** Una curva es regular en un punto si tiene un vector tangente no nulo. Si $y = \varphi(x)$, se parametriza como $(x,\ \varphi(x))$, con tangente $(1,\ \varphi'(x))$, que nunca es nulo porque su primera componente es $1$. Por eso la respuesta es sí.
+
+</details>
+
 **Respuesta:** por el teorema de Cauchy-Dini, alcanza con:
 
 1. $f \in C^1$ en un entorno de $\bar A$;
@@ -1091,6 +1109,23 @@ Sea $S$ una superficie regular en $\bar A$ y $\pi_ 0$ su plano tangente en $\bar
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué hay que probar.** Una curva que vive dentro de la superficie, al pasar por $\bar A$, tiene su recta tangente acostada sobre el plano tangente. Intuitivamente: si caminás sobre una superficie, tu velocidad es tangente a ella.
+
+**Paso 1: describir la superficie.** Cerca de $\bar A$ se escribe $S$ como $F(x,y,z) = 0$, con $F\in C^1$ y $\nabla F(\bar A)\ne\bar0$ (eso es ser regular). El gradiente es normal a $S$, así que el plano tangente es $\nabla F(\bar A)\cdot(\vec X - \bar A) = 0$.
+
+**Paso 2: la curva está en la superficie.** Si $\vec g(t)$ parametriza $C$, todos sus puntos cumplen la ecuación: $F(\vec g(t)) = 0$ para todo $t$.
+
+**Paso 3: derivar.** Por la regla de la cadena, $\frac d{dt}F(\vec g(t)) = \nabla F(\vec g(t))\cdot\vec g'(t)$. Como $F(\vec g(t))$ es constante, la derivada es $0$. En $t_ 0$: $\nabla F(\bar A)\cdot\vec g'(t_ 0) = 0$.
+
+**Paso 4: la recta.** Sus puntos son $\vec X = \bar A + \lambda\vec g'(t_ 0)$. Reemplazando en la ecuación del plano: $\nabla F(\bar A)\cdot\lambda\vec g'(t_ 0) = \lambda\cdot0 = 0$. Todos sus puntos están en el plano.
+
+Que $C$ sea regular asegura que $\vec g'(t_ 0)\ne\vec0$, así que de verdad es una recta.
+
+</details>
+
 **Respuesta:** describimos $S$ localmente como $F = 0$, con $F \in C^1$ y $\nabla F(\bar A) \ne \bar 0$. El plano tangente es $\pi_0: \nabla F(\bar A)\cdot(\vec X - \bar A) = 0$.
 
 Si $C \subset S$ es una curva regular, $\vec g(t)$, con $\vec g(t_ 0) = \bar A$, entonces $F(\vec g(t)) = 0$ para todo $t$. Derivando, $\nabla F(\bar A)\cdot\vec g'(t_ 0) = 0$, así que el vector tangente $\vec g'(t_ 0)$ es perpendicular a la normal del plano.
@@ -1109,6 +1144,23 @@ Proponga dos funciones discontinuas (no son continuas en todo punto) cuya compos
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**La idea.** Que $f$ y $g$ sean discontinuas no impide que $f\circ g$ sea buena. Si $g$ solo toma valores donde $f$ vale lo mismo, la composición queda constante.
+
+**Paso 1: elegir** $g$. Una función escalón, que salta de $-1$ a $1$ en $x = 0$. Es discontinua en $0$ y solo toma los valores $1$ y $-1$.
+
+**Paso 2: elegir** $f$. Una función que valga lo mismo en $1$ y en $-1$, y que sea discontinua en algún lado. Por ejemplo, $f = 0$ en $\pm1$ y $f = 1$ en el resto: tiene "agujeros" en $\pm1$.
+
+**Paso 3: componer.** Para cualquier $x$, $g(x)$ es $1$ o $-1$, y $f$ de cualquiera de los dos es $0$. Entonces $(f\circ g)(x) = 0$ siempre.
+
+**Paso 4: concluir.** Una función constante es continua y su derivada es $0$ en todo punto.
+
+Este ejemplo muestra que el teorema "composición de continuas es continua" da una condición suficiente, no necesaria.
+
+</details>
 
 **Respuesta:** por ejemplo:
 

@@ -235,6 +235,8 @@ $$\oint = \frac58 - \frac16 = \frac{11}{24}$$
 
 Sea $\Sigma$ el trozo de plano sombreado en la figura: el triángulo de vértices $(2,0,0)$, $(0,2,0)$ y $(0,0,3)$, con el versor normal $\breve n$ apuntando hacia afuera del origen. **Calcule** el flujo de $\vec f$ a través de $\Sigma$ orientado según el $\breve n$ que se indica, sabiendo que $\vec f(x,y,z) = (2y,\ 2x,\ 2z)$.
 
+![Triángulo sombreado de vértices (2,0,0), (0,2,0) y (0,0,3), con la normal apuntando hacia afuera del origen](img/repaso2-ej06-triangulo.png)
+
 <details>
 <summary><b>Solución</b></summary>
 

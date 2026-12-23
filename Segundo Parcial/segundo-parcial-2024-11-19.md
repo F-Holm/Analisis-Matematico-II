@@ -265,9 +265,22 @@ Calcular el volumen del sólido definido por: $y - x^2 \le 0$; $y \ge 0$; $z + x
 <details>
 <summary><b>Solución</b></summary>
 
-Es el mismo enunciado que el P4 del Tema 1 (ver arriba, con la misma observación sobre $x \ge 0$).
+<details>
+<summary>Solución paso a paso</summary>
 
-**Respuesta:** $V = \dfrac{64}{3}$.
+Es el mismo enunciado que el P4 del Tema 1 (ver arriba). Se asume el primer octante, $x \ge 0$, porque si no el sólido no es acotado.
+
+**Paso 1: leer las desigualdades.**
+- $y - x^2 \le 0$ e $y \ge 0$ dan $0 \le y \le x^2$: la región entre el eje $x$ y la parábola.
+- $z + x \le 4$ y $z \ge 0$ dan $0 \le z \le 4 - x$: entre el piso y un plano inclinado. Para que haya espacio hace falta $x \le 4$.
+
+**Paso 2: los límites de** $x$. Van de $0$ a $4$.
+
+**Paso 3: integrar de adentro hacia afuera.** La integral en $z$ da la altura $4 - x$; la integral en $y$ multiplica por el ancho $x^2$; queda $\displaystyle \int_ 0^4 x^2(4 - x)\thinspace dx = \frac{256}3 - 64$.
+
+</details>
+
+**Respuesta:** $\displaystyle V = \int_ 0^4\int_ 0^{x^2}\int_ 0^{4 - x}dz\thinspace dy\thinspace dx = \frac{64}{3}$.
 
 </details>
 

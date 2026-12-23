@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="625" height="466" viewBox="0 0 625 466" font-family="sans-serif" font-size="15">
+<rect width="100%" height="100%" fill="white"/>
+<polygon points="409,409 519,299 79,79" fill="#7aa7e0" fill-opacity="0.55" stroke="none"/>
+<line x1="24" y1="409" x2="601.5" y2="409" stroke="#444"/>
+<line x1="409" y1="442.0" x2="409" y2="24" stroke="#444"/>
+<text x="589.5" y="427" fill="black" font-size="15">y</text>
+<text x="417" y="36" fill="black" font-size="15">z</text>
+<text x="75" y="427" fill="black" font-size="15">-6</text>
+<text x="515" y="427" fill="black" font-size="15">2</text>
+<text x="393" y="304" fill="black" font-size="15">2</text>
+<text x="393" y="84" fill="black" font-size="15">6</text>
+<polyline points="409,409 574,244" fill="none" stroke="#1f4e8c" stroke-width="2"/>
+<polyline points="409,409 35.0,35.0" fill="none" stroke="#1f4e8c" stroke-width="2"/>
+<polyline points="24,51.5 601.5,340.2" fill="none" stroke="#c0392b" stroke-width="2"/>
+<text x="552.0" y="222.0" fill="#1f4e8c" font-size="15">z = y</text>
+<text x="69.5" y="39.5" fill="#1f4e8c" font-size="15">z = −y</text>
+<text x="321.0" y="150.5" fill="#c0392b" font-size="15">y + 2z = 6</text>
+<circle cx="519" cy="299" r="3.5" fill="black"/>
+<circle cx="79" cy="79" r="3.5" fill="black"/>
+<text x="525" y="313" fill="black" font-size="15">(2,2)</text>
+<text x="69" y="99" fill="black" font-size="15">(−6,6)</text>
+</svg>

@@ -891,6 +891,21 @@ La función del ítem 17a genera máximo local y mínimo local, observe que el m
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Local contra absoluto.**
+- $f(\bar A)$ es **máximo local** si existe un entorno de $\bar A$ donde $f(\vec X)\le f(\bar A)$. Solo se compara con los vecinos.
+- Es **máximo absoluto** si $f(\vec X)\le f(\bar A)$ para **todo** $\vec X$ del dominio.
+
+Lo mismo vale para mínimos, con la desigualdad al revés.
+
+**Por qué un máximo local puede ser menor que un mínimo local.** Como cada uno solo mira su vecindario, nada los obliga a compararse entre sí. Un ejemplo en una variable: $f(x) = x + \frac1x$ tiene un máximo local $f(-1) = -2$ y un mínimo local $f(1) = 2$, y $-2\lt2$.
+
+**Qué ayuda a que pase.** Que la función sea discontinua o que el dominio esté partido en pedazos. En 17a la función no está definida sobre los ejes y ahí tiende a $\pm\infty$, así que cada cuadrante es un mundo aparte: en uno $f$ toma valores negativos y tiene un máximo local; en otro toma valores positivos y tiene un mínimo local.
+
+</details>
+
 **Respuesta:** porque los extremos **locales** sólo comparan $f$ con los valores **cercanos** al punto, no con todo el dominio.
 
 En 17a, además, el dominio ($x \ne 0$, $y \ne 0$) está formado por **cuatro cuadrantes separados**, y $f$ es discontinua (explota) sobre los ejes. El máximo local $-32$ está en el 3.er cuadrante, donde $f$ es negativa; el mínimo local $32$ está en el 1.º, donde $f$ es positiva. No hay ninguna contradicción: son extremos de "pedazos" distintos, y ninguno es absoluto.
@@ -905,6 +920,25 @@ Proponga $f$ tal que $f(x_ 0,y_ 0)$ sea mínimo local y el Hessiano sea nulo en 
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es el Hessiano.** Es el determinante de la matriz de derivadas segundas:
+
+$$H = \det\left(\matrix{f''_ {xx} & f''_ {xy}\cr f''_ {yx} & f''_ {yy}}\right)$$
+
+En un punto crítico, $H\gt0$ con $f''_ {xx}\gt0$ da mínimo, $H\gt0$ con $f''_ {xx}\lt0$ da máximo, $H\lt0$ da punto silla, y $H = 0$ **no decide**.
+
+**Qué piden.** Un ejemplo donde el criterio no decide pero igual hay mínimo. Para eso conviene una función que sea "más chata" que una cuadrática cerca del punto, como las potencias cuartas.
+
+**Paso 1: es mínimo.** $x^4\ge0$ e $y^4\ge0$, así que $f(x,y)\ge0 = f(0,0)$ en todo el plano.
+
+**Paso 2: derivadas segundas.** $f''_ {xx} = 12x^2$, $f''_ {yy} = 12y^2$ y $f''_ {xy} = 0$. En el origen son todas $0$, así que $H = 0$.
+
+**Moraleja.** Cuando $H = 0$ hay que analizar la función directamente, por ejemplo mirando su signo cerca del punto.
+
+</details>
 
 **Respuesta:** $f(x,y) = x^4 + y^4$ en $(0,0)$.
 
@@ -921,6 +955,21 @@ Dada $f$ diferenciable, si $f(x_ 0,y_ 0)$ es extremo local, demuestre que el pla
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Idea.** Si la función tiene un extremo en un punto, ahí la gráfica "no sube ni baja" en ninguna dirección, así que el plano tangente tiene que ser horizontal.
+
+**Paso 1: reducir a una variable.** Se mira $f$ solo sobre la recta horizontal que pasa por el punto: $g(t) = f(x_ 0 + t,\ y_ 0)$. Si $f(x_ 0,y_ 0)$ es mayor (o menor) que todos sus vecinos en el plano, en particular lo es para los vecinos de esa recta. Entonces $g(0)$ es extremo local de $g$.
+
+**Paso 2: Fermat de Análisis I.** Si una función de una variable derivable tiene un extremo local en un punto interior, su derivada ahí es $0$. Y $g'(0)$ es justamente $f'_ x(x_ 0,y_ 0)$. Entonces $f'_ x(x_ 0,y_ 0) = 0$.
+
+**Paso 3: lo mismo en $y$.** Con $h(t) = f(x_ 0,\ y_ 0 + t)$ se obtiene $f'_ y(x_ 0,y_ 0) = 0$.
+
+**Paso 4: el plano tangente.** Como $f$ es diferenciable, su plano tangente es $z = f(x_ 0,y_ 0) + f'_ x\cdot(x - x_ 0) + f'_ y\cdot(y - y_ 0)$. Con las dos derivadas nulas queda $z = f(x_ 0,y_ 0)$, una constante: es un plano horizontal.
+
+</details>
 
 **Respuesta:** sea $g(t) = f(x_ 0 + t, y_ 0)$. Como $f(x_ 0,y_ 0)$ es extremo local de $f$, $g(0)$ es extremo local de $g$. $g$ es derivable (porque $f$ es diferenciable), así que por Fermat en una variable:
 
@@ -942,6 +991,21 @@ Proponga una función de dos variables que produzca extremo local en un punto do
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué se busca.** El teorema dice: si hay extremo y $f$ es diferenciable, el gradiente es nulo. Pero los extremos también pueden estar en puntos donde $f$ **no** es derivable (los "puntos críticos" incluyen esos casos). Hay que mostrar uno.
+
+**Imagen.** La gráfica de $f(x,y) = \sqrt{x^2 + y^2}$ es un cono con la punta hacia abajo en el origen. La punta es el punto más bajo, pero ahí el cono tiene un "pico" y no hay plano tangente.
+
+**Paso 1: es mínimo.** Una raíz cuadrada nunca es negativa, así que $f(x,y)\ge0 = f(0,0)$.
+
+**Paso 2: no es derivable.** Por definición, $\displaystyle f'_ x(0,0) = \lim_ {h\to0}\frac{\sqrt{h^2} - 0}h = \lim_ {h\to0}\frac{|h|}h$. Por la derecha da $1$ y por la izquierda $-1$, así que no existe.
+
+Es la misma situación que $|x|$ en una variable: mínimo en $0$ sin derivada.
+
+</details>
 
 **Respuesta:** $f(x,y) = \sqrt{x^2 + y^2}$ en $(0,0)$.
 

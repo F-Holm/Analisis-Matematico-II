@@ -880,6 +880,23 @@ Sea el cuerpo $H$ convexo y simétrico respecto del plano $xz$, calcule $\displa
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una integral triple.** $\iiint_ H g\thinspace dV$ suma los valores de $g$ multiplicados por pedacitos de volumen de todo el cuerpo $H$.
+
+**Qué dice la simetría.** Que $H$ sea simétrico respecto del plano $xz$ (el plano $y = 0$) significa que es igual a su reflejo en un espejo puesto en ese plano: si $(x,y,z)$ está en $H$, también está $(x,-y,z)$.
+
+**Paso 1: el integrando es impar en** $y$. Con $n$ impar, $(-y)^n = -y^n$. Por ejemplo, $(-2)^3 = -8 = -(2^3)$.
+
+**Paso 2: emparejar puntos.** Cada punto con $y\gt0$ tiene su reflejo con $-y$. En uno el integrando vale $y^n$ y en el otro $-y^n$, y los dos pedacitos de volumen son iguales. Sumados dan $0$.
+
+**Paso 3: concluir.** Toda la mitad $y\gt0$ se cancela con la mitad $y\lt0$; los puntos con $y = 0$ aportan $0$. La integral es $0$.
+
+Es lo mismo que en Análisis I: $\int_ {-a}^ax^3\thinspace dx = 0$ porque $x^3$ es impar y el intervalo es simétrico.
+
+</details>
+
 **Respuesta:** $0$. Al ser $H$ simétrico respecto del plano $xz$, si $(x,y,z) \in H$ también $(x,-y,z) \in H$. Como $n$ es impar, $(-y)^n = -y^n$: las contribuciones de los puntos simétricos se cancelan de a pares.
 
 </details>
@@ -982,6 +999,21 @@ $$V = 2\pi\left[8\rho^2 - 2\rho^4 + \frac{\rho^6}{6}\right]_0^2 = 2\pi\left(32 -
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es el jacobiano.** Al cambiar de variables, el área de un rectangulito $du\thinspace dv$ se transforma en un área $|J|\thinspace du\thinspace dv$; $|J|$ es el factor de escala. En polares, $|J| = \rho$.
+
+**El problema.** En el origen $\rho = 0$, así que $J = 0$. Además, todos los ángulos $\varphi$ con $\rho = 0$ van al mismo punto, así que la transformación no es biyectiva ahí. El teorema de cambio de variables, en su versión más simple, pide $J\ne0$ y biyectividad.
+
+**Por qué igual se puede.** Esos problemas ocurren solo en un punto (o sobre un segmento del plano $\rho\varphi$), que tiene área nula. Un conjunto de área nula no aporta nada a una integral doble.
+
+**Cómo verlo.** Se saca de la región un disquito de radio $\varepsilon$ alrededor del origen. En lo que queda, $\rho\ge\varepsilon\gt0$ y el teorema se aplica sin problemas. Al hacer $\varepsilon\to0$, la integral sobre el disquito tiende a $0$ (si el integrando es acotado, es a lo sumo una constante por $\pi\varepsilon^2$).
+
+**Ejemplo.** El área del disco de radio $R$: $\int_ 0^{2\pi}\int_ 0^R\rho\thinspace d\rho\thinspace d\varphi = \pi R^2$, que es correcto aunque el disco contiene al origen.
+
+</details>
+
 **Respuesta:** **Sí.** El teorema de cambio de variables admite que el jacobiano se anule (o que la transformación no sea biyectiva) en un conjunto de **área nula**, como un punto o un segmento. Una forma de verlo: se integra en la región sin un disquito de radio $\varepsilon$ alrededor del origen, donde todo vale, y se hace $\varepsilon \to 0$. Lo que se quita tiende a 0.
 
 </details>
@@ -995,6 +1027,19 @@ $$V = 2\pi\left[8\rho^2 - 2\rho^4 + \frac{\rho^6}{6}\right]_0^2 = 2\pi\left(32 -
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Área como integral.** El área de una región $D$ es $\iint_ D1\thinspace dA$. Se calcula cubriendo la región con rectangulitos cada vez más chicos.
+
+**Qué es área nula.** Un conjunto tiene área nula si se puede cubrir con rectángulos cuya área total sea tan chica como se quiera.
+
+**La circunferencia tiene área nula.** Es una curva: no tiene "espesor". Por ejemplo, se cubre con $N$ cuadraditos de lado $\frac{2\pi R}N$ colocados a lo largo de ella. Su área total es $N\cdot\frac{4\pi^2R^2}{N^2} = \frac{4\pi^2R^2}N$, que tiende a $0$ cuando $N$ crece.
+
+**Conclusión.** El disco cerrado es el disco abierto más la circunferencia. Las áreas se suman: $\pi R^2 + 0$. Agregar o quitar un conjunto de área nula no cambia ninguna integral doble.
+
+</details>
+
 **Respuesta:** porque la circunferencia tiene **área nula**: se puede cubrir con rectángulos de área total tan chica como se quiera. Agregar o quitar un conjunto de área nula no cambia el valor de una integral doble.
 
 </details>
@@ -1007,6 +1052,23 @@ Realice una interpretación geométrica de la fórmula de cambio de variables en
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**El problema.** Al cambiar de variables, $(x,y) = T(u,v)$, no alcanza con reemplazar $x$ e $y$ en el integrando: también hay que saber cómo se deforman las áreas.
+
+**Paso 1: un rectangulito en** $uv$. Tiene lados $du$ (en la dirección de $u$) y $dv$ (en la de $v$).
+
+**Paso 2: su imagen en** $xy$. Al mover $u$ en $du$, el punto se mueve aproximadamente $T'_ u\thinspace du$ (derivada por incremento). Al mover $v$, se mueve $T'_ v\thinspace dv$. La imagen es aproximadamente el paralelogramo con esos dos lados.
+
+**Paso 3: área del paralelogramo.** Es el módulo del producto vectorial de los lados, o lo que es lo mismo en el plano, el valor absoluto del determinante con esos vectores como columnas. Ese determinante es el jacobiano $J = \frac{\partial(x,y)}{\partial(u,v)}$.
+
+**Interpretación.** $|J|$ dice por cuánto se multiplica el área de un pedacito al pasar de $uv$ a $xy$. Por eso $dx\thinspace dy = |J|\thinspace du\thinspace dv$.
+
+**Ejemplo en polares.** El rectangulito $d\rho\times d\varphi$ va a un trozo de corona de ancho $d\rho$ y largo de arco $\rho\thinspace d\varphi$. Su área es $\rho\thinspace d\rho\thinspace d\varphi$, y efectivamente $|J| = \rho$.
+
+</details>
 
 **Respuesta:** la transformación $T(u,v)$ lleva un rectangulito $du\times dv$ del plano $uv$ a un "paralelogramo curvo" del plano $xy$. Ese paralelogramo está generado aproximadamente por los vectores $T'_ u\thinspace du$ y $T'_ v\thinspace dv$, así que su área es:
 
@@ -1024,6 +1086,23 @@ Describa las superficies coordenadas de cilíndricas y esféricas en el espacio 
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una superficie coordenada.** Es lo que se obtiene al fijar una de las tres coordenadas y dejar libres las otras dos.
+
+**Cilíndricas.** $x = \rho\cos\varphi$, $y = \rho\mathop{\mathrm{sen}}\varphi$, $z = z$. Aquí $\rho$ es la distancia al eje $z$ y $\varphi$ el ángulo en el plano $xy$.
+- Fijar $\rho = 2$: todos los puntos a distancia $2$ del eje $z$. Es el cilindro $x^2 + y^2 = 4$.
+- Fijar $\varphi = \frac\pi4$: todos los puntos en la dirección de la recta $y = x$ (con $x\gt0$), a cualquier altura. Es un semiplano vertical con borde en el eje $z$.
+- Fijar $z = 1$: el plano horizontal a altura $1$.
+
+**Esféricas.** $r$ es la distancia al origen, $\theta$ el ángulo con el semieje $z$ positivo y $\varphi$ el mismo ángulo que en cilíndricas.
+- Fijar $r = 3$: la esfera de radio $3$ centrada en el origen.
+- Fijar $\theta = \frac\pi4$: los puntos que forman $45^\circ$ con el eje $z$. Es el cono $z = \sqrt{x^2 + y^2}$. Con $\theta = \frac\pi2$ el "cono" se abre hasta ser el plano $xy$.
+- Fijar $\varphi$: igual que en cilíndricas, un semiplano vertical.
+
+</details>
 
 **Respuesta:**
 

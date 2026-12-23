@@ -1,6 +1,6 @@
 # Unidad 2 — Funciones de varias variables y nociones de topología
 
-Resumen del material teórico de la unidad ([U02-Teoria-Funciones-Varias-Variables.pdf](../aula-virtual/02-Topologia-Funciones/U02-Teoria-Funciones-Varias-Variables.pdf)), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U02-Teoria-Funciones-Varias-Variables.pdf](../aula-virtual/02-Topologia-Funciones/U02-Teoria-Funciones-Varias-Variables.pdf)), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

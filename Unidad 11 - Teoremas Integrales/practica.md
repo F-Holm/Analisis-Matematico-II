@@ -981,6 +981,25 @@ Si $\bar f = \mathop{\mathrm{rot}}(\bar g)$, se dice que $\bar g$ es el ***poten
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es un potencial vectorial.** Así como un campo con potencial escalar es un gradiente ($\bar f = \nabla\phi$), uno con potencial vectorial es un rotor: $\bar f = \mathop{\mathrm{rot}}\bar g$.
+
+**Herramienta: teorema de la divergencia (Gauss).** Si $S$ es una superficie cerrada que encierra un cuerpo $H$, y $\bar f\in C^1$, el flujo saliente es $\iint_ S\bar f\cdot\breve n\thinspace d\sigma = \iiint_ H\mathop{\mathrm{div}}\bar f\thinspace dV$. Así, una integral de superficie se convierte en una de volumen.
+
+**Paso 1: la divergencia de un rotor es cero.** Con $\bar g = (P,Q,R)$:
+
+$$\mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\bar g) = (R'_ y - Q'_ z)'_ x + (P'_ z - R'_ x)'_ y + (Q'_ x - P'_ y)'_ z$$
+
+Si $\bar g\in C^2$, por Schwarz las derivadas cruzadas son iguales ($R''_ {yx} = R''_ {xy}$, etc.) y todo se cancela de a pares.
+
+**Paso 2: aplicar Gauss.** $\iint_ S\bar f\cdot\breve n\thinspace d\sigma = \iiint_ H0\thinspace dV = 0$.
+
+**Consecuencia práctica.** Si un campo tiene divergencia no nula en algún lado, no puede ser un rotor. Y para calcular el flujo de un rotor por una superficie abierta, se la puede reemplazar por cualquier otra con el mismo borde.
+
+</details>
+
 **Respuesta:** por el ejercicio 19 b), $\mathop{\mathrm{div}}\bar f = \mathop{\mathrm{div}}(\mathop{\mathrm{rot}}\bar g) = 0$ (suponiendo $\bar g \in C^2$). Por el teorema de la divergencia, con $H$ el cuerpo limitado por $S$:
 
 $$\oint\negthinspace\negthinspace\negthinspace\oint_ S\bar f\cdot\breve n\thinspace d\sigma = \iiint_ H 0\thinspace dV = 0 \quad\blacksquare$$

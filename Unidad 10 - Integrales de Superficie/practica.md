@@ -302,6 +302,21 @@ Sea $\bar F = k\thinspace\breve n$ con $k > 0$ constante, demuestre que $\displa
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es el flujo.** $\iint_ S\bar F\cdot\breve n\thinspace d\sigma$ mide cuánto "atraviesa" el campo la superficie. En cada pedacito de área $d\sigma$ solo cuenta la componente del campo perpendicular a la superficie, que es $\bar F\cdot\breve n$ ($\breve n$ es el versor normal, de módulo $1$).
+
+**Paso 1: el campo es normal.** $\bar F = k\breve n$ apunta en cada punto exactamente como la normal. Entonces $\bar F\cdot\breve n = k\thinspace\breve n\cdot\breve n = k\lVert\breve n\rVert^2 = k$.
+
+**Paso 2: su módulo.** $F = \lVert k\breve n\rVert = k\cdot1 = k$, porque $k\gt0$.
+
+**Paso 3: integrar una constante.** $\iint_ Sk\thinspace d\sigma = k\iint_ Sd\sigma$, y $\iint_ Sd\sigma$ es el área de $S$.
+
+**Ejemplo.** En una esfera de radio $R$, el campo $\bar F = \frac{(x,y,z)}R$ es normal de módulo $1$; su flujo es $4\pi R^2$, el área de la esfera.
+
+</details>
+
 **Respuesta:** $\bar F\cdot\breve n = k\thinspace\breve n\cdot\breve n = k$, y además $F = \lVert k\breve n\rVert = k$. Entonces:
 
 $$\iint_ S\bar F\cdot\breve n\thinspace d\sigma = k\iint_ S d\sigma = F\cdot\text{área}(S) \quad\blacksquare$$
@@ -318,6 +333,21 @@ Demuestre que el flujo de $\bar F$ constante a través de $S$ plana con normal $
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es el flujo.** $\iint_ S\bar F\cdot\breve n\thinspace d\sigma$: en cada pedacito de área se multiplica su tamaño por la componente del campo perpendicular a la superficie, $\bar F\cdot\breve n$, y se suma todo.
+
+**Paso 1: la normal de un plano es la misma en todos lados.** Un plano no se curva, así que su versor normal $\breve n$ es constante.
+
+**Paso 2: el producto escalar es constante.** Si $\bar F$ y $\breve n$ son constantes, $\bar F\cdot\breve n$ es un número fijo y sale fuera de la integral.
+
+**Paso 3: lo que queda.** $\iint_ Sd\sigma$ es el área de $S$.
+
+**Interpretación.** Es como agua que cae con velocidad constante sobre una ventana: el caudal es la componente de la velocidad perpendicular a la ventana por su área. Si el agua corre paralela a la ventana, $\bar F\cdot\breve n = 0$ y no pasa nada.
+
+</details>
 
 **Respuesta:** como $S$ es plana, $\breve n$ es constante; como $\bar F$ también lo es, el producto $\bar F\cdot\breve n$ es una constante que sale de la integral:
 

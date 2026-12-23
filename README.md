@@ -21,7 +21,7 @@ Resúmenes de teoría y ejercicios resueltos de la materia, armados a partir del
 | 11 | Teoremas integrales (Green, Gauss, Stokes) | [Resumen](Unidad%2011%20-%20Teoremas%20Integrales/teoria.md) | [TP 11](Unidad%2011%20-%20Teoremas%20Integrales/practica.md) | [Aula virtual](aula-virtual/11-Teoremas-Integrales) |
 | 12 | Ecuaciones diferenciales (2.ª parte) | [Resumen](Unidad%2012%20-%20Ecuaciones%20Diferenciales%20II/teoria.md) | [TP 12](Unidad%2012%20-%20Ecuaciones%20Diferenciales%20II/practica.md) | [Aula virtual](aula-virtual/12-Ecuaciones-Diferenciales-2) |
 
-Material general: [resumen de UTNianos](UTNianos/Resumen%20AM2.pdf), [respuestas oficiales de la guía](aula-virtual/00-Guia-TP/Guia-TP-2016-Respuestas.pdf), [fe de erratas 2018](aula-virtual/00-Guia-TP/Guia-TP-2016-Fe-de-Erratas-2018-07-31.pdf) y [tabla de derivadas e integrales](aula-virtual/Referencia/Tabla-Derivadas-Integrales.pdf).
+Material general: [resumen de UTNianos](UTNianos/apuntes/resumen-am2.pdf), [respuestas oficiales de la guía](aula-virtual/00-Guia-TP/Guia-TP-2016-Respuestas.pdf), [fe de erratas 2018](aula-virtual/00-Guia-TP/Guia-TP-2016-Fe-de-Erratas-2018-07-31.pdf) y [tabla de derivadas e integrales](aula-virtual/Referencia/Tabla-Derivadas-Integrales.pdf).
 
 ## Parciales
 
@@ -58,6 +58,10 @@ Material general: [resumen de UTNianos](UTNianos/Resumen%20AM2.pdf), [respuestas
 | [2.º Parcial sin fecha — B](Segundo%20Parcial/segundo-parcial-sin-fecha-b.md) | Stokes en cuarto de cilindro, Gauss, área encerrada por una línea de campo, área de un plano |
 | [2.º Parcial sin fecha — C](Segundo%20Parcial/segundo-parcial-sin-fecha-c.md) | Gauss, Stokes en elipsoide y plano, trabajo sobre línea de campo, área de un dominio, Green y área, potencial |
 | [Repaso](Segundo%20Parcial/repaso-segundo-parcial.md) | ejercicios de las diapositivas de repaso de la cátedra |
+
+## Final
+
+🎓 **[Finales](Final/README.md)**: 276 finales resueltos (1995–2025), ordenados por año, con un conteo de los temas que más se toman y el material de UTNianos para prepararlo.
 
 #### Parciales de práctica (no oficiales)
 
@@ -101,4 +105,6 @@ Unidad NN - Tema/          teoria.md, practica.md e img/ (gráficos)
 Primer Parcial/            teoria.md, parciales y repasos del 1.er parcial
 Segundo Parcial/           teoria.md, parciales, repasos y prácticas del 2.º parcial
 aula-virtual/              PDFs originales, ordenados por unidad, y fotos de parciales
+Final/                     finales resueltos y, en fotos/, sus originales
+UTNianos/                  libros, apuntes, material para el final y parciales subidos a UTNianos
 ```

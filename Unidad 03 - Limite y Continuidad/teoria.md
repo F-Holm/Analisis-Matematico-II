@@ -1,6 +1,6 @@
 # Unidad 3 — Límite y continuidad
 
-Resumen del material teórico de la unidad ([U03-Teoria-Limite-Continuidad.pdf](../aula-virtual/03-Limite-Continuidad/U03-Teoria-Limite-Continuidad.pdf)) y de la clase de repaso ([Clase-Limite.pdf](../aula-virtual/03-Limite-Continuidad/Clase-Limite.pdf)), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U03-Teoria-Limite-Continuidad.pdf](../aula-virtual/03-Limite-Continuidad/U03-Teoria-Limite-Continuidad.pdf)) y de la clase de repaso ([Clase-Limite.pdf](../aula-virtual/03-Limite-Continuidad/Clase-Limite.pdf)), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

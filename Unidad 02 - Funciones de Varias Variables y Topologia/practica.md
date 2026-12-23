@@ -755,6 +755,23 @@ Defina campo escalar y campo vectorial.
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una función.** Una función es una regla que a cada elemento de un conjunto (el dominio $D$) le asigna **un único** elemento de otro conjunto. Lo que cambia entre un campo escalar y uno vectorial es qué tipo de cosa devuelve.
+
+**Campo escalar.** Recibe un punto de $\Re^n$ (varias variables) y devuelve **un número**.
+- Ejemplo: $f(x,y) = x^2 + y^2$. En $(1,2)$ vale $5$.
+- Ejemplo físico: la temperatura en cada punto de una habitación, $T(x,y,z)$.
+
+**Campo vectorial.** Recibe un punto de $\Re^n$ y devuelve **un vector** de $\Re^m$, con $m\ge2$. Cada componente es un campo escalar.
+- Ejemplo: $\vec F(x,y) = (y,\ -x)$. En $(1,2)$ vale el vector $(2,-1)$.
+- Ejemplo físico: la velocidad del viento en cada punto.
+
+La palabra "unívoca" de la definición significa que a cada punto le toca un solo valor.
+
+</details>
+
 **Respuesta:**
 
 - **Campo escalar:** función $f: D \subseteq \Re^n \to \Re$ que asigna de manera unívoca un número real a cada punto $\vec x \in D$.
@@ -770,6 +787,20 @@ Defina gráfica y conjunto de nivel.
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Gráfica.** Es el conjunto de puntos que se obtiene al "levantar" cada punto del dominio a la altura que indica la función. Si $f$ tiene $n$ variables, la gráfica vive en $\Re^{n+1}$: las $n$ coordenadas del punto más una para el valor.
+- Ejemplo: la gráfica de $f(x,y) = x^2 + y^2$ es el paraboloide $z = x^2 + y^2$ en $\Re^3$.
+
+**Conjunto de nivel.** Se fija un valor $k$ y se buscan todos los puntos del dominio donde la función vale exactamente $k$. Vive en el dominio ($\Re^n$), no en $\Re^{n+1}$.
+- Ejemplo: para $f(x,y) = x^2 + y^2$, el conjunto de nivel $4$ es $x^2 + y^2 = 4$, la circunferencia de radio $2$.
+- Si $k$ no está en la imagen (por ejemplo $k = -1$), el conjunto queda vacío. Por eso se pide $k$ en la imagen.
+
+**Relación entre los dos.** El conjunto de nivel $k$ es la proyección sobre el dominio del corte de la gráfica con el plano $z = k$, como las curvas de nivel de un mapa topográfico.
+
+</details>
 
 **Respuesta:**
 
@@ -836,6 +867,19 @@ Demuestre que si $f(x, y) = a$ y $f(x, y) = b$ con $a \neq b$ son dos conjuntos 
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Idea.** El punto $P$ del conjunto de nivel $a$ cumple $f(P) = a$; el del nivel $b$ cumple $f(P) = b$. Un punto común tendría que cumplir las dos cosas a la vez.
+
+**Por qué es imposible.** Una función asigna a cada punto **un único** valor (es la definición de función). Si $P$ estuviera en los dos conjuntos, $f$ le asignaría dos valores distintos, $a$ y $b$.
+
+**Método: demostración por el absurdo.** Se supone lo contrario de lo que se quiere probar (que hay un punto común) y se llega a una contradicción con la hipótesis $a\ne b$.
+
+**Ejemplo.** Con $f(x,y) = x^2 + y^2$, los niveles $1$ y $4$ son dos circunferencias concéntricas de radios $1$ y $2$: no se tocan.
+
+</details>
 
 **Respuesta (demostración por el absurdo):** supongamos que existe un punto $P$ en ambos conjuntos. Entonces $f(P) = a$ y $f(P) = b$. Como $f$ es una función, a cada punto le asigna **un único** valor, así que $a = b$, lo que contradice la hipótesis $a \ne b$. Por lo tanto los conjuntos de nivel no tienen puntos comunes. $\blacksquare$
 

@@ -1025,6 +1025,24 @@ Exprese la definición de $f'''_{xyx}(a,b)$.
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una derivada parcial.** $f'_ x(a,b)$ mide cómo cambia $f$ cuando solo se mueve $x$ (con $y$ fijo):
+
+$$f'_ x(a,b) = \lim_ {h\to0}\frac{f(a + h,\ b) - f(a,b)}h$$
+
+**Derivadas sucesivas.** Si $f'_ x$ existe en un entorno, es a su vez una función de $(x,y)$ y se puede volver a derivar. Cada subíndice nuevo es una derivación más.
+
+**Cómo leer** $f'''_ {xyx}$. Los subíndices se leen de izquierda a derecha, en el orden en que se deriva:
+1. primero respecto de $x$: se obtiene $f'_ x$;
+2. después respecto de $y$: $f''_ {xy} = (f'_ x)'_ y$;
+3. por último respecto de $x$: $f'''_ {xyx} = (f''_ {xy})'_ x$.
+
+**La definición.** Se escribe el cociente incremental de la **última** derivación, aplicado a la función que se obtuvo en el paso anterior. Esa función, a su vez, se define con su propio límite, que es lo que muestra la respuesta.
+
+</details>
+
 **Respuesta:** con la convención de subíndices (se deriva en el orden en que se leen), $f'''_ {xyx}$ es la derivada respecto de $x$ de $f''_ {xy}$, que a su vez es la derivada respecto de $y$ de $f'_ x$:
 
 $$f'''_ {xyx}(a,b) = \lim_ {h\to0}\frac{f''_ {xy}(a + h,\ b) - f''_ {xy}(a,b)}{h}, \qquad \text{donde } f''_ {xy}(x,y) = \lim_ {k\to0}\frac{f'_ x(x, y + k) - f'_ x(x,y)}{k}$$
@@ -1094,6 +1112,27 @@ Si existe $f'(\bar A, \bar r)$, demuestre que existe $f'(\bar A, -\bar r)$ y $f'
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es la derivada direccional.** $f'(\bar A,\bar r)$ mide cómo cambia $f$ al moverse desde $\bar A$ en la dirección del vector $\bar r$:
+
+$$f'(\bar A,\bar r) = \lim_ {h\to0}\frac{f(\bar A + h\bar r) - f(\bar A)}h$$
+
+**Idea.** Ir en la dirección $-\bar r$ es recorrer la misma recta en sentido contrario, así que la variación debe cambiar de signo.
+
+**Paso 1: escribir la definición con** $-\bar r$. $\displaystyle f'(\bar A,-\bar r) = \lim_ {h\to0}\frac{f(\bar A - h\bar r) - f(\bar A)}h$.
+
+**Paso 2: cambio de variable** $s = -h$. Cuando $h\to0$, también $s\to0$; además $h = -s$ y $\bar A - h\bar r = \bar A + s\bar r$:
+
+$$\lim_ {s\to0}\frac{f(\bar A + s\bar r) - f(\bar A)}{-s} = -\lim_ {s\to0}\frac{f(\bar A + s\bar r) - f(\bar A)}{s}$$
+
+**Paso 3: reconocer.** El último límite es $f'(\bar A,\bar r)$, que existe por hipótesis. Entonces el de la izquierda también existe y vale $-f'(\bar A,\bar r)$.
+
+**Ejemplo.** Si la temperatura sube a razón de $3$ grados por metro hacia el norte, hacia el sur baja a razón de $3$.
+
+</details>
+
 **Respuesta:** es la homogeneidad con $\lambda = -1$. Directamente, con $s = -h$:
 
 $$f'(\bar A, -\bar r) = \lim_ {h\to0}\frac{f(\bar A - h\bar r) - f(\bar A)}{h} = -\lim_ {s\to0}\frac{f(\bar A + s\bar r) - f(\bar A)}{s} = -f'(\bar A, \bar r) \quad\blacksquare$$
@@ -1108,6 +1147,25 @@ Si $f : \Re^n \to \Re$ ($n > 1$) es una transformación lineal, justifique que: 
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es una transformación lineal.** Una $f:\Re^n\to\Re$ es lineal si $f(\bar u + \bar v) = f(\bar u) + f(\bar v)$ y $f(\lambda\bar u) = \lambda f(\bar u)$. Por ejemplo, $f(x,y) = 2x - 3y$.
+
+**Paso 1: la derivada direccional de una lineal.** Por la linealidad, $f(\bar X + h\bar r) = f(\bar X) + h\thinspace f(\bar r)$. Entonces
+
+$$f'(\bar X,\bar r) = \lim_ {h\to0}\frac{f(\bar X) + hf(\bar r) - f(\bar X)}h = f(\bar r)$$
+
+La derivada en la dirección $\bar r$ es la propia $f$ evaluada en $\bar r$ (es el ejercicio 14).
+
+**Paso 2: aplicar con** $\bar r = \bar u + \bar v$. $f'(\bar X,\bar u + \bar v) = f(\bar u + \bar v)$.
+
+**Paso 3: usar la linealidad otra vez.** $f(\bar u + \bar v) = f(\bar u) + f(\bar v)$, y por el paso 1 eso es $f'(\bar X,\bar u) + f'(\bar X,\bar v)$.
+
+**Ejemplo.** Con $f(x,y) = 2x - 3y$, $\bar u = (1,0)$ y $\bar v = (0,1)$: $f'(\bar X,(1,1)) = -1 = 2 + (-3)$.
+
+</details>
 
 **Respuesta:** por el ejercicio 14, para una transformación lineal $f'(\bar X, \bar r) = f(\bar r)$. Entonces, usando la linealidad:
 

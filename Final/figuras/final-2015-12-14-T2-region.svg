@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="448" viewBox="0 0 304 448" font-family="sans-serif" font-size="15">
+<rect width="100%" height="100%" fill="white"/>
+<polygon points="72.0,304.0 210.6,64.0 210.6,384.0" fill="#7aa7e0" fill-opacity="0.55" stroke="none"/>
+<line x1="24.0" y1="304.0" x2="280.0" y2="304.0" stroke="#444"/>
+<line x1="72.0" y1="424.0" x2="72.0" y2="24.0" stroke="#444"/>
+<text x="268.0" y="322.0" fill="black" font-size="15">x</text>
+<text x="80.0" y="36.0" fill="black" font-size="15">y</text>
+<text x="204.6" y="322.0" fill="black" font-size="15">√3</text>
+<text x="56.0" y="69.0" fill="black" font-size="15">3</text>
+<text x="56.0" y="389.0" fill="black" font-size="15">-1</text>
+<polyline points="72.0,304.0 232.0,26.9" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="72.0,304.0 256.0,410.2" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="210.6,416.0 210.6,32.0" fill="none" stroke="#1f4e8c" stroke-width="2"/>
+<text x="140.0" y="44.0" fill="#c0392b" font-size="15">y = √3 x</text>
+<text x="49.0" y="362.0" fill="#c0392b" font-size="15">y = −x/√3</text>
+<text x="216.6" y="184.0" fill="#1f4e8c" font-size="15">x = √3</text>
+<text x="152.0" y="264.0" fill="black" font-size="15">D</text>
+</svg>

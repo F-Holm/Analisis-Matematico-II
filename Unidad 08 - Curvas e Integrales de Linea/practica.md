@@ -401,6 +401,21 @@ En $\Re^2$, si $\bar f = (P,Q)$, interprete la igualdad $\displaystyle\int_ C \b
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué significa** $\int_ C\bar f\cdot d\bar s$. Es la circulación de $\bar f$ a lo largo de $C$: se suma, punto a punto, el producto escalar de $\bar f$ con un pedacito de desplazamiento $d\bar s$ a lo largo de la curva. Físicamente, si $\bar f$ es una fuerza, es el trabajo.
+
+**Paso 1: qué es** $d\bar s$. Si la curva se parametriza como $\bar g(t) = (x(t),\ y(t))$, al avanzar de $t$ a $t + dt$ el punto se mueve $\bar g'(t)\thinspace dt = (x'(t)\thinspace dt,\ y'(t)\thinspace dt)$. Y $x'(t)\thinspace dt$ es lo que en Análisis I se escribe $dx$. Entonces $d\bar s = (dx,\ dy)$.
+
+**Paso 2: el producto escalar.** $(P,Q)\cdot(dx,dy) = P\thinspace dx + Q\thinspace dy$. Por eso las dos notaciones dicen lo mismo.
+
+**Paso 3: cómo se calcula.** En la práctica se reemplaza todo en función de $t$: $\displaystyle \int_ a^b\left[P(\bar g(t))\thinspace x'(t) + Q(\bar g(t))\thinspace y'(t)\right]dt$.
+
+**En** $\Re^3$. Se agrega la tercera componente: $\bar f = (P,Q,R)$ y $d\bar s = (dx,dy,dz)$, así que aparece el término $R\thinspace dz$.
+
+</details>
+
 **Respuesta:** si $\bar X = (x(t), y(t)) = \bar g(t)$, entonces $d\bar s = \bar g'(t)\thinspace dt = (x'\thinspace dt,\ y'\thinspace dt) = (dx, dy)$. Por lo tanto:
 
 $$\bar f\cdot d\bar s = (P, Q)\cdot(dx, dy) = P\thinspace dx + Q\thinspace dy$$
@@ -631,6 +646,21 @@ Siendo $\bar f = \nabla\phi$ un campo de fuerzas y $C$ un arco de curva recorrid
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Contexto.** Si $\bar f = \nabla\phi$, el trabajo del campo de $\bar A$ a $\bar B$ es $\phi(\bar B) - \phi(\bar A)$: no depende del camino. En física se prefiere hablar del trabajo **en contra** del campo, que es el que se acumula como energía potencial. Por eso se usa $U = -\phi$.
+
+**Paso 1: el gradiente de** $U$. El gradiente es lineal: el de $-\phi$ es $-\nabla\phi$. Como $\nabla\phi = \bar f$, queda $\nabla U = -\bar f$, o sea $\bar f = -\nabla U$.
+
+**Paso 2: el trabajo en contra.** Se cambia de signo la fórmula conocida y se reagrupa:
+
+$$-\int_ C\bar f\cdot d\bar s = -\phi(\bar B) + \phi(\bar A) = U(\bar B) - U(\bar A)$$
+
+**Ejemplo.** Para la gravedad cerca del suelo, $\bar f = (0,0,-mg)$ y $U = mgz$. Subir un objeto de altura $0$ a altura $h$ cuesta $U(h) - U(0) = mgh$, la energía potencial de siempre.
+
+</details>
+
 **Respuesta:**
 
 - $\nabla U = \nabla(-\phi) = -\nabla\phi = -\bar f$ ⇒ $\bar f = -\nabla U$.
@@ -847,6 +877,21 @@ $C$ arco simple $\Rightarrow \displaystyle\int_C T\cdot d\bar s = \text{longitud
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es** $T$. Es el versor tangente: el vector de módulo $1$ que apunta en el sentido del recorrido de la curva.
+
+**Qué es** $ds$. Es la longitud de un pedacito de curva. Sumando todos los $ds$ se obtiene la longitud total: $\int_ C ds = \text{longitud}(C)$.
+
+**Paso 1: escribir** $d\bar s$. El vector desplazamiento tiene la dirección de la tangente y longitud $ds$, así que $d\bar s = T\thinspace ds$. Con una parametrización: $d\bar s = \bar g'\thinspace dt$, $T = \frac{\bar g'}{\lVert\bar g'\rVert}$ y $ds = \lVert\bar g'\rVert\thinspace dt$.
+
+**Paso 2: el producto.** $T\cdot d\bar s = T\cdot T\thinspace ds = \lVert T\rVert^2ds = ds$, porque $T$ es unitario.
+
+**Paso 3: integrar.** $\int_ C ds$ es la longitud. Se pide arco simple (sin autointersecciones) para no contar dos veces un mismo tramo.
+
+</details>
+
 **Respuesta:** $d\bar s = T\thinspace ds$ ⇒ $\displaystyle\int_ C T\cdot T\thinspace ds = \int_ C 1\thinspace ds = \text{longitud}(C)$. Es el ejercicio 10 con $k = 1$. $\blacksquare$
 
 </details>
@@ -859,6 +904,21 @@ $\bar f = \nabla\phi \in C^1 \Rightarrow D\bar f$ simétrica.
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es** $D\bar f$. Es la matriz jacobiana: en la fila $i$, columna $j$, está la derivada de la componente $i$ respecto de la variable $j$. Es simétrica si el elemento $(i,j)$ es igual al $(j,i)$.
+
+**Paso 1: las componentes.** Como $\bar f = \nabla\phi$, la componente $i$ es $f_ i = \phi'_ {x_ i}$.
+
+**Paso 2: los elementos de la matriz.** $(D\bar f)_ {ij} = (\phi'_ {x_ i})'_ {x_ j} = \phi''_ {x_ ix_ j}$, y $(D\bar f)_ {ji} = \phi''_ {x_ jx_ i}$.
+
+**Paso 3: Schwarz.** Si $\bar f\in C^1$, entonces $\phi$ tiene derivadas segundas continuas ($\phi\in C^2$), y el teorema de Schwarz dice que el orden de derivación no importa: $\phi''_ {x_ ix_ j} = \phi''_ {x_ jx_ i}$.
+
+**Para qué sirve.** Es la condición necesaria para que un campo tenga potencial. En $\Re^2$, con $\bar f = (P,Q)$, se reduce a $P'_ y = Q'_ x$. Si no se cumple, el campo no es un gradiente.
+
+</details>
 
 **Respuesta:** las componentes de $\bar f$ son $f_ i = \phi'_ {x_ i}$, así que $(D\bar f)_ {ij} = \dfrac{\partial f_ i}{\partial x_ j} = \phi''_ {x_ ix_ j}$: $D\bar f$ es el Hessiano de $\phi$. Como $\bar f \in C^1$, $\phi \in C^2$, y por el teorema de Schwarz $\phi''_ {x_ ix_ j} = \phi''_ {x_ jx_ i}$ ⇒ $D\bar f$ simétrica. $\blacksquare$
 
@@ -873,6 +933,19 @@ $\bar f = \nabla\phi \in C^1 \ \wedge\ \displaystyle\int_C\bar f\cdot d\bar s = 
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Equipotencial.** Un conjunto equipotencial es un conjunto de nivel de $\phi$: todos sus puntos tienen el mismo valor de potencial.
+
+**Paso 1: la fórmula del trabajo.** Como $\bar f = \nabla\phi$, la integral de línea de $\bar A$ a $\bar B$ es $\phi(\bar B) - \phi(\bar A)$. Es la "regla de Barrow" para integrales de línea.
+
+**Paso 2: usar el dato.** La integral vale $0$, así que $\phi(\bar B) - \phi(\bar A) = 0$.
+
+**Conclusión.** $\phi(\bar A) = \phi(\bar B)$: los dos extremos están sobre la misma equipotencial. Un caso particular es una curva cerrada ($\bar A = \bar B$).
+
+</details>
+
 **Respuesta:** $0 = \displaystyle\int_C\bar f\cdot d\bar s = \phi(\bar B) - \phi(\bar A)$ ⇒ $\phi(\bar A) = \phi(\bar B)$: los extremos están sobre el mismo conjunto de nivel de $\phi$ (equipotencial). $\blacksquare$
 
 </details>
@@ -885,6 +958,23 @@ $\displaystyle\oint_ C\bar f\cdot d\bar s = 0\ \forall C \Rightarrow \int_ {C_ 1
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Idea.** Dos caminos con los mismos extremos forman, juntos, una curva cerrada: se va por uno y se vuelve por el otro.
+
+**Paso 1: armar la curva cerrada.** $C$ es: recorrer $C_ 1$ de $\bar A$ a $\bar B$ y después $C_ 2$ al revés, de $\bar B$ a $\bar A$.
+
+**Paso 2: la integral sobre** $C$. Se parte en los dos tramos. Recorrer una curva en sentido contrario cambia el signo de la integral de línea (porque $d\bar s$ cambia de sentido). Entonces
+
+$$\oint_ C\bar f\cdot d\bar s = \int_ {C_ 1}\bar f\cdot d\bar s - \int_ {C_ 2}\bar f\cdot d\bar s$$
+
+**Paso 3: usar la hipótesis.** La circulación sobre cualquier curva cerrada es $0$. Igualando a $0$ y pasando de término, las dos integrales son iguales.
+
+**Moraleja.** Circulación nula en toda curva cerrada equivale a que la integral no dependa del camino.
+
+</details>
 
 **Respuesta:** recorriendo $C_ 1$ de $\bar A$ a $\bar B$ y luego $C_ 2$ en sentido inverso (de $\bar B$ a $\bar A$) se obtiene una curva cerrada $C$. Por hipótesis:
 
@@ -902,6 +992,21 @@ $f \in C^1 \Rightarrow \displaystyle\int_{\overline{AB}} f'(\bar X, \breve r)\th
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es** $f'(\bar X,\breve r)$. Es la derivada direccional: cuánto cambia $f$ por unidad de longitud si uno se mueve desde $\bar X$ en la dirección $\breve r$.
+
+**Idea.** Sobre el segmento uno se mueve siempre en la dirección $\breve r$. Sumar las variaciones por unidad de longitud a lo largo de todo el segmento da la variación total de $f$. Es el teorema fundamental del cálculo de Análisis I, aplicado sobre una recta.
+
+**Paso 1: parametrizar el segmento.** Con el parámetro longitud de arco: $\bar X(s) = \bar A + s\thinspace\breve r$, con $0\le s\le L$ y $L$ la longitud del segmento. En $s = L$ se llega a $\bar B$.
+
+**Paso 2: derivar** $f$ **sobre el segmento.** Con la regla de la cadena: $\frac d{ds}f(\bar X(s)) = \nabla f(\bar X(s))\cdot\bar X'(s) = \nabla f\cdot\breve r$. Como $f\in C^1$ es diferenciable, eso es $f'(\bar X(s),\breve r)$.
+
+**Paso 3: integrar.** La integral de una derivada es la diferencia de valores en los extremos (Barrow): $f(\bar X(L)) - f(\bar X(0)) = f(\bar B) - f(\bar A)$.
+
+</details>
 
 **Respuesta:** parametrizamos el segmento por longitud de arco: $\bar X(s) = \bar A + s\thinspace\breve r$, con $s\in[0, L]$ y $L = \lVert\bar B - \bar A\rVert$. Como $f \in C^1$ es diferenciable, por la regla de la cadena:
 

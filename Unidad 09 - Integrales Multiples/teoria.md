@@ -1,6 +1,6 @@
 # Unidad 9 — Integrales múltiples
 
-Resumen del material teórico de la unidad ([U09-Teoria-Integrales-Multiples.pdf](../aula-virtual/09-Integrales-Multiples/U09-Teoria-Integrales-Multiples.pdf)) y de los apuntes [Cambio de variables en integrales múltiples](../aula-virtual/09-Integrales-Multiples/Cambio-Variables-Integrales-Multiples.pdf) y [Aplicaciones de las integrales múltiples](../aula-virtual/09-Integrales-Multiples/Aplicaciones-Integrales-Multiples.pdf), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U09-Teoria-Integrales-Multiples.pdf](../aula-virtual/09-Integrales-Multiples/U09-Teoria-Integrales-Multiples.pdf)) y de los apuntes [Cambio de variables en integrales múltiples](../aula-virtual/09-Integrales-Multiples/Cambio-Variables-Integrales-Multiples.pdf) y [Aplicaciones de las integrales múltiples](../aula-virtual/09-Integrales-Multiples/Aplicaciones-Integrales-Multiples.pdf), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

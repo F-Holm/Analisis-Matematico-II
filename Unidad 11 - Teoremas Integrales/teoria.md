@@ -1,6 +1,6 @@
 # Unidad 11 — Teoremas integrales: Green, Gauss (divergencia) y Stokes (rotor)
 
-Resumen del material teórico de la unidad ([U11-Teoria-Teoremas-Integrales.pdf](../aula-virtual/11-Teoremas-Integrales/U11-Teoria-Teoremas-Integrales.pdf)), complementado con el resumen [Condiciones de existencia de la función potencial](../aula-virtual/08-Curvas-Integrales-Linea/Funcion-Potencial-Condiciones.pdf) y los [repasos del segundo parcial](../aula-virtual/Parciales/Segundo-Parcial/Repaso-Segundo-Parcial-Resuelto.pdf) y el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U11-Teoria-Teoremas-Integrales.pdf](../aula-virtual/11-Teoremas-Integrales/U11-Teoria-Teoremas-Integrales.pdf)), complementado con el resumen [Condiciones de existencia de la función potencial](../aula-virtual/08-Curvas-Integrales-Linea/Funcion-Potencial-Condiciones.pdf) y los [repasos del segundo parcial](../aula-virtual/Parciales/Segundo-Parcial/Repaso-Segundo-Parcial-Resuelto.pdf) y el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 

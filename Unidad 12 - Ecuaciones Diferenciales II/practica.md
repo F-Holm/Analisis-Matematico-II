@@ -457,6 +457,23 @@ Dada $y'' + y = f(x)$, halle su S.G. sabiendo que $y = 2x^2$ es una S.P.
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**La estructura de las ecuaciones lineales.** Para una ecuación lineal $ay'' + by' + cy = f(x)$, la solución general (S.G.) es siempre
+
+$$y = y_ H + y_ P$$
+
+donde $y_ H$ es la S.G. de la homogénea (la misma ecuación con $f = 0$) e $y_ P$ es **cualquier** solución particular de la completa.
+
+**Paso 1: la homogénea** $y'' + y = 0$. Se prueba $y = e^{rx}$: queda $r^2 + 1 = 0$ (ecuación característica), con raíces $r = \pm i$. Raíces complejas $\alpha\pm\beta i$ dan $e^{\alpha x}(C_ 1\cos\beta x + C_ 2\mathop{\mathrm{sen}}\beta x)$; aquí $\alpha = 0$ y $\beta = 1$.
+
+**Paso 2: la particular.** El enunciado la da: $y_ P = 2x^2$. Aunque no conozcamos $f$, se puede averiguar: $y_ P'' + y_ P = 4 + 2x^2$, así que $f(x) = 2x^2 + 4$. No hace falta para la respuesta.
+
+**Paso 3: sumar.** $y = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x + 2x^2$.
+
+</details>
+
 **Respuesta:** $y = y_ H + y_ P$, con $y_ H = C_ 1\cos x + C_ 2\mathop{\mathrm{sen}}x$ (raíces $\pm i$) e $y_ P = 2x^2$. No hace falta conocer $f$:
 
 $$y = C_ 1\cos(x) + C_ 2\mathop{\mathrm{sen}}(x) + 2x^2$$
@@ -876,6 +893,21 @@ Enuncie el teorema de existencia y unicidad de la solución de una ecuación dif
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué garantiza el teorema.** Que un problema de valor inicial (ecuación más condición inicial) tiene solución, y que esa solución es la única, al menos cerca del punto inicial.
+
+**Las hipótesis, explicadas.** Para $y' = f(x,y)$ con $y(x_ 0) = y_ 0$:
+- $f$ continua cerca de $(x_ 0,y_ 0)$: asegura que **existe** solución. Geométricamente, en cada punto la ecuación dice la pendiente de la curva solución, y esas pendientes varían sin saltos.
+- $f'_ y$ continua: asegura que es **única**, es decir, que dos soluciones no pueden salir del mismo punto.
+
+**Ejemplo donde falla la unicidad.** $y' = 3y^{2/3}$ con $y(0) = 0$. Aquí $f'_ y = 2y^{-1/3}$ no es continua en $y = 0$. Efectivamente, $y = 0$ e $y = x^3$ son dos soluciones distintas que pasan por $(0,0)$.
+
+**Orden** $n$. Se despeja la derivada más alta y se piden las mismas condiciones para $f$ y sus derivadas respecto de $y, y', \dots, y^{(n-1)}$. Hacen falta $n$ condiciones iniciales, una por cada constante.
+
+</details>
+
 **Respuesta (primer orden):** si $f(x,y)$ y $\dfrac{\partial f}{\partial y}$ son continuas en un rectángulo que contiene a $(x_ 0, y_ 0)$ en su interior, entonces el problema $y' = f(x,y)$, $y(x_ 0) = y_ 0$ tiene **una única** solución definida en un entorno de $x_ 0$.
 
 **Orden** $n$: si $y^{(n)} = f(x, y, y', \dots, y^{(n-1)})$, con $f$ y sus derivadas parciales respecto de $y, \dots, y^{(n-1)}$ continuas en un entorno del punto inicial, hay solución única con las $n$ condiciones $y(x_ 0), \dots, y^{(n-1)}(x_ 0)$.
@@ -890,6 +922,20 @@ Defina los tipos de soluciones de una ecuación diferencial ordinaria.
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Solución general (S.G.).** Es una fórmula con tantas constantes arbitrarias como el orden de la ecuación. "Esenciales" significa que no se pueden juntar en menos constantes (por ejemplo, $C_ 1 + C_ 2$ cuenta como una sola).
+- Ejemplo: $y' = 2x$ tiene S.G. $y = x^2 + C$, una constante porque es de orden $1$.
+
+**Solución particular (S.P.).** Es una solución concreta, sin constantes libres. Se obtiene de la S.G. dando un valor a cada constante, normalmente con condiciones iniciales.
+- Ejemplo: con $y(0) = 3$ en el caso anterior, $C = 3$ e $y = x^2 + 3$.
+
+**Solución singular (S.S.).** Es una solución que **no** sale de la S.G. para ningún valor de las constantes. Suele ser la envolvente de la familia de curvas de la S.G.
+- Ejemplo: $y' = 2\sqrt y$ tiene S.G. $y = (x + C)^2$ (con $x + C\ge0$). La función $y = 0$ también es solución, pero ningún $C$ la da: es singular.
+
+</details>
 
 **Respuesta:**
 
@@ -908,6 +954,23 @@ Si $y_ {p_ 1}$ e $y_ {p_ 2}$ son soluciones de la ec. diferencial $ay'' + by' + 
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Qué es la homogénea.** Es la misma ecuación pero con $0$ a la derecha: $ay'' + by' + cy = 0$.
+
+**La propiedad clave.** El lado izquierdo es "lineal": la derivada de una resta es la resta de las derivadas, y los coeficientes $a$, $b$, $c$ se distribuyen.
+
+**Paso 1: reemplazar** $y = y_ {p_ 1} - y_ {p_ 2}$. Se tiene $y' = y_ {p_ 1}' - y_ {p_ 2}'$ e $y'' = y_ {p_ 1}'' - y_ {p_ 2}''$.
+
+**Paso 2: reagrupar.** Se juntan los términos de $y_ {p_ 1}$ por un lado y los de $y_ {p_ 2}$ por otro: el lado izquierdo es (lo que da $y_ {p_ 1}$) menos (lo que da $y_ {p_ 2}$).
+
+**Paso 3: usar que son soluciones.** Cada paréntesis vale $f(x)$, así que queda $f - f = 0$.
+
+**Para qué sirve.** Muestra que dos soluciones de la completa difieren en una solución de la homogénea. Por eso la S.G. es $y_ H + y_ P$: con una sola particular se obtienen todas las demás sumándole $y_ H$.
+
+</details>
+
 **Respuesta:** por linealidad de la derivada:
 
 $$a(y_ {p_ 1} - y_ {p_ 2})'' + b(y_ {p_ 1} - y_ {p_ 2})' + c(y_ {p_ 1} - y_ {p_ 2}) = (ay_ {p_ 1}'' + by_ {p_ 1}' + cy_ {p_ 1}) - (ay_ {p_ 2}'' + by_ {p_ 2}' + cy_ {p_ 2}) = f - f = 0 \quad\blacksquare$$
@@ -923,6 +986,21 @@ Si $y_ {p_ 1}$ e $y_ {p_ 2}$ son respectivamente S.P. de $ay'' + by' + cy = f_ 1
 <details>
 <summary><b>Solución</b></summary>
 
+<details>
+<summary>Solución paso a paso</summary>
+
+**Para qué sirve el principio de superposición.** Si la ecuación tiene a la derecha una suma, como $f(x) = e^x + x^2$, se puede buscar una solución particular para cada término por separado y después sumarlas.
+
+**Paso 1: reemplazar** $y = y_ {p_ 1} + y_ {p_ 2}$. Como la derivada de una suma es la suma de las derivadas, $y' = y_ {p_ 1}' + y_ {p_ 2}'$ e $y'' = y_ {p_ 1}'' + y_ {p_ 2}''$.
+
+**Paso 2: reagrupar.** El lado izquierdo se separa en (lo que da $y_ {p_ 1}$) más (lo que da $y_ {p_ 2}$).
+
+**Paso 3: usar los datos.** El primer paréntesis vale $f_ 1$ y el segundo $f_ 2$. La suma es $f_ 1 + f_ 2$.
+
+**Ejemplo.** Para $y'' - y = 2 + x$: con $f_ 1 = 2$ se prueba una constante, $y_ {p_ 1} = -2$; con $f_ 2 = x$ se prueba $Ax$, $y_ {p_ 2} = -x$. Entonces $y_ P = -2 - x$.
+
+</details>
+
 **Respuesta (principio de superposición):**
 
 $$a(y_ {p_ 1} + y_ {p_ 2})'' + b(y_ {p_ 1} + y_ {p_ 2})' + c(y_ {p_ 1} + y_ {p_ 2}) = (ay_ {p_ 1}'' + by_ {p_ 1}' + cy_ {p_ 1}) + (ay_ {p_ 2}'' + by_ {p_ 2}' + cy_ {p_ 2}) = f_ 1 + f_ 2 \quad\blacksquare$$
@@ -937,6 +1015,25 @@ Halle una transformación que convierta la ecuación $y' = y\thinspace x^{-1} + 
 
 <details>
 <summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Ecuaciones de variables separables.** Son las que se pueden escribir como $g(y)\thinspace dy = h(x)\thinspace dx$: todo lo de $y$ de un lado y todo lo de $x$ del otro. Se resuelven integrando ambos lados.
+
+**El problema.** En $y' = \frac yx + 1$ no se pueden separar directamente, porque $\frac yx + 1$ mezcla las dos variables.
+
+**La idea.** El lado derecho depende solo del cociente $\frac yx$ (ecuación homogénea). Entonces conviene usar ese cociente como nueva incógnita: $z = \frac yx$, o sea $y = zx$.
+
+**Paso 1: derivar** $y = zx$. Por la regla del producto, $y' = z'x + z$.
+
+**Paso 2: reemplazar.** $z'x + z = z + 1$, y se cancela $z$: queda $xz' = 1$.
+
+**Paso 3: separar e integrar.** $dz = \frac{dx}x$, así que $z = \ln|x| + C$.
+
+**Paso 4: volver a** $y$. $y = zx = x(\ln|x| + C)$. Se puede verificar: $y' = \ln|x| + C + 1 = \frac yx + 1$.
+
+</details>
 
 **Respuesta:** la ecuación es homogénea, porque $y/x + 1$ depende sólo de $y/x$. Con la transformación $y = z\thinspace x$ (es decir $z = y/x$):
 

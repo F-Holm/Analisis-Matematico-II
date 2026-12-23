@@ -1,6 +1,6 @@
 # Unidad 1 — Ecuaciones diferenciales ordinarias (1.ª parte)
 
-Resumen del material teórico de la unidad ([U01-Teoria-Ecuaciones-Diferenciales-1.pdf](../aula-virtual/01-Ecuaciones-Diferenciales-1/U01-Teoria-Ecuaciones-Diferenciales-1.pdf)) y de los pizarrones de clase sobre ecuaciones diferenciales de primer orden (variables separables, lineales y homogéneas), complementado con el [resumen de UTNianos](../UTNianos/Resumen%20AM2.pdf).
+Resumen del material teórico de la unidad ([U01-Teoria-Ecuaciones-Diferenciales-1.pdf](../aula-virtual/01-Ecuaciones-Diferenciales-1/U01-Teoria-Ecuaciones-Diferenciales-1.pdf)) y de los pizarrones de clase sobre ecuaciones diferenciales de primer orden (variables separables, lineales y homogéneas), complementado con el [resumen de UTNianos](../UTNianos/apuntes/resumen-am2.pdf).
 
 **Objetivos de la unidad:**
 
